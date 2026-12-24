@@ -403,6 +403,19 @@
       "status": "open",
       "evidence": "Skill cards reference 《教育过程》.md, Sweller LY.md, and Bandura LY.md, none found in the scanned repository files during this audit. Dreikurs Skill marks “rewards and punishments are two sides of the same coin” as a direct quotation but its exact wording has not been verified against the specified edition.",
       "disposition": "Recover or add the source analysis manuscripts; verify all claimed quotations against specified editions; retain quotation-level labels (direct quotation, paraphrase, inference) and page/section anchors."
+    },
+    {
+      "id": "CONFLICT-0003",
+      "category": "method_conflict",
+      "title": "Developmental stages, age periods, sequences, domain trajectories, instructional phases, and developmental mechanisms are conflated",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills",
+        "xiangwujx/cangjie-psych-skills"
+      ],
+      "risk_level": "medium",
+      "status": "in_progress",
+      "evidence": "Third pilot compared Froebel's four periods, Piagetian structural stages, Gardner's domain-specific development, Chen Heqin's single-child longitudinal sequence, Herbart's instructional phases, age-stage math teaching, and neuroconstructivism. Identified object-category confusion and internal tension in the Froebel Skill between weak empirical status and exact age-binning steps.",
+      "disposition": "Classify the object before applying a stage model; distinguish sequence from timing and individual evidence from group norms; treat age-stage guidance as probabilistic and reversible. Review the Froebel and math brain-development Skills for overly deterministic execution steps."
     }
   ],
   "change_log": [
@@ -480,6 +493,11 @@
       "date": "2026-12-24",
       "action": "Completed second cross-domain method-conflict audit pilot.",
       "note": "Compared Bruner discovery, Sweller/Kirschner/Clark guidance critique, Dewey inquiry, Deci autonomy support, Dreikurs reward/punishment critique, and Bandura guided mastery. Identified conditional guidance continuum, false binary risk, control-function distinction for rewards/feedback, and clinical-to-classroom transfer limits. Added source traceability issues; no original Skills modified."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Completed third cross-domain method-conflict audit pilot.",
+      "note": "Compared developmental stages, age periods, domain-specific trajectories, longitudinal sequences, instructional phases, age-stage teaching adaptation, and multilevel developmental mechanisms. Identified category errors and internal consistency risks in the Froebel four-period Skill and math brain-development Skill. No original Skills modified."
     }
   ],
   "inventory": {
@@ -597,7 +615,8 @@
     "pilot_reports": [
       "audit/conflicts/method-conflict-pilot-01-learning-agency-and-behavior.md",
       "audit/conflicts/method-conflict-pilot-01-addendum.md",
-      "audit/conflicts/method-conflict-pilot-02-discovery-guidance-autonomy.md"
+      "audit/conflicts/method-conflict-pilot-02-discovery-guidance-autonomy.md",
+      "audit/conflicts/method-conflict-pilot-03-developmental-stage-and-domain-fit.md"
     ],
     "pilot_scope": [
       "哲学",
@@ -641,6 +660,17 @@
       ],
       "guided_mastery_transfer": [
         "班杜拉引导式掌握可迁移分级、示范、最小协助和撤除支架，但临床自我效能目标与课堂知识掌握/迁移指标必须分开。"
+      ],
+      "development_stage_taxonomy": [
+        "阶段、年龄分期、发展程序、领域发展轨迹、教学过程阶段、年龄—任务适配和发展机制/研究纲领是不同对象，不能仅凭“阶段”同名混用。",
+        "福禄贝尔四期是哲学—发展分期，皮亚杰是认知结构阶段，加德纳审查领域映射，陈鹤琴是个案纵向程序，赫尔巴特是教学过程关节，数学脑发育卡是年龄群体教学适配，神经建构主义是多层发展机制框架。"
+      ],
+      "stage_model_risks": [
+        "福禄贝尔四期卡承认经验基础不足，却在执行步骤要求按精确年龄段归类，存在内部一致性风险。",
+        "陈鹤琴单个儿童纵向记录不能单独证明群体常模或普遍发展阶段。",
+        "一般认知阶段不能未经证据直接映射到艺术或其他领域表现。",
+        "从脑发育相关性直接推出具体教学禁令存在推论鸿沟。",
+        "赫尔巴特教学形式阶段不属于儿童发展阶段。"
       ]
     },
     "limitations": [
@@ -659,10 +689,14 @@
       "扩展教育学与心理学的其他理论冲突",
       "补查布鲁纳、斯威勒、班杜拉的原始解析稿或指定版本，完成页码级核验。",
       "逐字核验德雷克斯“奖惩是同一枚硬币”是否为原文。",
-      "开展第三个方法冲突试点：发展阶段理论与任务/经验适配，检验阶段模型的适用边界。"
+      "开展第三个方法冲突试点：发展阶段理论与任务/经验适配，检验阶段模型的适用边界。",
+      "对福禄贝尔四期卡和数学脑发育分学段卡进行逐句证据与操作边界复核。",
+      "区分陈鹤琴个案观察、现代里程碑研究和群体常模证据。",
+      "对皮亚杰与加德纳的领域映射原则形成通用审查 Skill 草案，先放审计库供作者确认。"
     ],
     "source_recheck": "audit/sources/locke-crossbook-source-recheck.md",
-    "pilot_topic_2": "发现学习、指导教学、自主支持与奖惩"
+    "pilot_topic_2": "发现学习、指导教学、自主支持与奖惩",
+    "pilot_topic_3": "发展阶段、发展程序与领域适配"
   },
   "sources": {
     "status": "in_progress",
