@@ -55,3 +55,15 @@ related_skills: [cangjie-two-concepts-of-liberty, cangjie-negative-liberty-prior
 - 自我教育、自我控制和民主自治不自动构成概念置换。
 - 只有当外部权威垄断“真实自我”的解释权并以此取消个人反对权时，危险才充分显现。
 - 本卡流程属于O/T操作化。
+
+
+## 外部理论边界复核
+
+Stanford Encyclopedia of Philosophy 对积极自由的说明区分了自我主宰这一概念本身，与把“真实自我”解释权交给外部权威后可能出现的家长主义和强制风险。其分析支持本卡把批判对象限定为“外部权威垄断真实自我解释权”的修订方向，而不支持把所有积极自由理论一概视为专制。
+
+来源：Stanford Encyclopedia of Philosophy, “Positive and Negative Liberty,” https://plato.stanford.edu/entries/liberty-positive-negative/
+
+### 回归测试
+- 自我纪律、戒瘾或自主学习：若主体自主认可目标并保有修订权，不得仅因涉及自我控制就判定为强制。
+- 民主自治：集体自我治理不自动等于压迫；须继续检查少数者权利和个人反对渠道。
+- 家长主义政策：若权威声称比当事人更了解其“真实利益”，并因此取消其拒绝或申诉权，触发本卡进一步审查。

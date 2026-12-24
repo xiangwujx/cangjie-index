@@ -15,6 +15,23 @@
 - [执行有效性测试](templates/EFFECTIVENESS-TEST-TEMPLATE.md)
 - [整改与复核](templates/REMEDIATION-AND-REVIEW-TEMPLATE.md)
 
+## 最新联合测试报告
+- [五组跨学科联合任务测试与问题登记衔接报告（2026-12-25）](CROSS-DOMAIN-COMBINED-PILOT-2026-12-25.md)
+- [审计进度口径核对记录（2026-12-25）](PROGRESS-STATUS-RECONCILIATION-2026-12-25.md)
+
+- [跨库语义近重复审查：习惯与因果归因两个方法簇](duplicates/semantic-overlap-pilot-habits-and-causality-2026-12-25.md)
+- [跨库方法审查：因果识别、预测与涌现解释](duplicates/semantic-method-interface-pilot-causality-emergence-2026-12-25.md)
+- [Selwyn三问卡来源归属审查](sources/SELWYN-THREE-QUESTION-SKILL-PROVENANCE-REVIEW-2026-12-25.md)
+- [SRC-0017 Selwyn三问来源归属整改草案](remediation/cross-domain/SRC-0017-selwyn-three-question-provenance.REMEDIATION-DRAFT.md)
+- [EXEC-0008 自然实验识别边界整改草案](remediation/cross-domain/EXEC-0008-natural-experiment-identification-boundary.REMEDIATION-DRAFT.md)
+- [EXEC-0008 E0桌面验收记录](remediation/cross-domain/EXEC-0008-NATURAL-EXPERIMENT-E0-DESK-TEST-2026-12-25.md)
+
+## 本轮重点整改草案
+- [METH-0002：历史史料性质按研究问题判定](remediation/cross-domain/METH-0002-history-source-classification.REMEDIATION-DRAFT.md)
+- [EXEC-0007：洛克《政府论》第二篇五张跨书卡补齐执行步骤](remediation/cross-domain/EXEC-0007-locke-second-treatise-crossbook-execution.REMEDIATION-DRAFT.md)
+- [CONFLICT-0004：思想史语境与哲学论证双轨审查](remediation/cross-domain/CONFLICT-0004-intellectual-history-philosophical-argument-dual-track.REMEDIATION-DRAFT.md)
+- [EXEC-0005：学习契合度三轴测量边界](remediation/cross-domain/EXEC-0005-learning-fit-measurement-boundary.REMEDIATION-DRAFT.md)
+
 ## 审计报告目录
 - `inventory/`：仓库与Skill清单
 - `duplicates/`：重复候选与内容比较
@@ -27,3 +44,49 @@
 
 ## 基本工作流
 发现问题 → 登记证据 → 风险分级 → 制定整改 → 原库版本化修订 → 独立复核 → 关闭或明确延期。
+
+- [SRC-0003 德雷克斯引文与STEP项目来源复核](sources/DREIKURS-STEP-QUOTE-AND-PROGRAM-PROVENANCE-RECHECK-2026-12-25.md)
+- [SRC-0003 德雷克斯四张教育Skill整改草案](remediation/cross-domain/SRC-0003-dreikurs-step-provenance.REMEDIATION-DRAFT.md)
+
+- [SRC-0005 苏泽学前符号教学边界复核](sources/SOUSA-M230-PRESCHOOL-SYMBOL-BOUNDARY-RECHECK-2026-12-25.md)
+- [SRC-0005 苏泽数学年龄适配整改草案](remediation/cross-domain/SRC-0005-sousa-preschool-symbol-boundary.REMEDIATION-DRAFT.md)
+
+- [SRC-0004 福禄贝尔m105七张Skill来源层级复核](sources/FROEBEL-M105-SEVEN-SKILL-SOURCE-LAYER-RECHECK-2026-12-25.md)
+- [SRC-0004 福禄贝尔m105七卡整改方案](sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md)
+
+- [SRC-0015 自然正当、自然法与自然权利跨传统概念边界复核](sources/NATURAL-RIGHT-LAW-CROSS-TRADITION-CONCEPT-BOUNDARY-REVIEW-2026-12-25.md)
+
+- [政治哲学跨作者比较框架：自然正当、自然法、自然权利与政治共同体](sources/POLITICAL-PHILOSOPHY-CROSS-AUTHOR-COMPARISON-FRAMEWORK-NATURAL-RIGHT-2026-12-25.md)
+- [EXEC-0009：霍布斯自然权利不可让渡边界整改草案](remediation/political-philosophy/cangjie-natural-law-right-hobbes.REVISED-DRAFT.md)
+- [跨作者自然正当/自然法/自然权利比较审计Skill草案](remediation/political-philosophy/cangjie-natural-right-law-rights-comparative-audit.REMEDIATION-DRAFT.md)
+
+- [政治权力正当性专项审查：合法性、主权、同意与权力制衡](sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md)
+- [METH-0004：社会学合法性与规范正当性整改草案](remediation/political-philosophy/cangjie-legitimacy-effectiveness.REVISED-DRAFT.md)
+- [EXEC-0010：霍布斯主权不可分与现代制度比较整改草案](remediation/political-philosophy/cangjie-undivided-sovereignty.REVISED-DRAFT.md)
+- [SRC-0018：洛克默示同意与完整成员资格整改草案](remediation/political-philosophy/cangjie-locke-tacit-consent.REVISED-DRAFT.md)
+
+- [政治权力正当性三类制度情境E0执行测试](tests/POLITICAL-LEGITIMACY-THREE-INSTITUTIONAL-SCENARIOS-E0-2026-12-25.md)
+
+- [政治权力正当性英国历史案例E1验证](tests/POLITICAL-LEGITIMACY-BRITISH-HISTORICAL-CASES-E1-2026-12-25.md)
+
+- [政治权力正当性原典段落与版本链复核](tests/POLITICAL-LEGITIMACY-PRIMARY-TEXT-AND-EDITION-VERIFICATION-E1-2026-12-25.md)
+- [洛克《政府论》英文文本底本与写作年代来源复核](sources/LOCKE-SECOND-TREATISE-EDITION-PROVENANCE-REVIEW-2026-12-25.md)
+- [孟德斯鸠权力分配Skill修订草案](remediation/political-philosophy/cangjie-montesquieu-liberty-separation-of-powers.REMEDIATION-DRAFT.md)
+
+- [洛克《政府论》1690初版与1764 Hollis版抽样对校](sources/LOCKE-1690-1764-TARGETED-COLLATION-2026-12-25.md)
+
+- [洛克《政府论》下篇§§168、211、243追加对校](sources/LOCKE-168-211-243-SECTION-COLLATION-2026-12-25.md)
+
+- [霍布斯《利维坦》1651年初版扫描文本层复核](sources/HOBBES-LEVIATHAN-1651-CH14-18-21-SCAN-TEXT-RECHECK-2026-12-25.md)
+
+- [孟德斯鸠《论法的精神》1748初版文本状态与XI.6版本边界](sources/MONTESQUIEU-1748-EDITION-STATE-AND-XI6-PROVENANCE-REVIEW-2026-12-25.md)
+
+- [洛克PG来源说明纠偏与孟德斯鸠1748年XI.6官方摘录复核](sources/LOCKE-PG7370-PROVENANCE-AND-MONTESQUIEU-1748-XI6-EXCERPT-RECHECK-2026-12-25.md)
+
+- [洛克Library全文结构审计与孟德斯鸠1748年XI.6官方原拼写摘录](sources/LOCKE-LIBRARY-STRUCTURE-AND-MONTESQUIEU-1748-OFFICIAL-TRANSCRIPTION-RECHECK-2026-12-25.md)
+
+- [孟德斯鸠Gallica扫描件版本身份交叉核验](sources/MONTESQUIEU-GALLICA-ARK-EDITION-IDENTITY-CROSSCHECK-2026-12-25.md)
+
+- [孟德斯鸠1748年第一版扫描件题名页与XI.6目录定位](sources/MONTESQUIEU-1748-FIRST-EDITION-TITLE-PAGE-AND-XI6-LOCATOR-RECHECK-2026-12-25.md)
+
+- [孟德斯鸠1748年XI.6全文OCR与1777年版对照](sources/MONTESQUIEU-1748-XI6-E-RARA-OCR-AND-1777-COLLATION-2026-12-25.md)

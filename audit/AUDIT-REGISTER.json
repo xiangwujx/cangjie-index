@@ -5,7 +5,7 @@
   "audit_standard": "audit/AUDIT-STANDARD.md",
   "scorecard": "audit/AUDIT-SCORECARD.md",
   "roadmap": "audit/AUDIT-ROADMAP.md",
-  "status": "risk_based_audit_in_progress",
+  "status": "in_progress",
   "baseline_note": "The 15-repository inventory baseline is established. Content-level work has begun through risk-based samples and candidate reviews; this is not a card-by-card audit of all 14,305 Skills.",
   "totals": {
     "domain_repositories": 15,
@@ -406,8 +406,8 @@
       ],
       "risk_level": "high",
       "status": "accepted",
-      "evidence": "Confirmed by reading m58-guided-discovery, m138-guided-inquiry-boundary, m180-rewards-punishments-off, and m247-era-firewall-bandura. Bruner, Sweller, and Bandura analysis manuscripts referenced by the Skills are absent from scanned repository trees; the m180 Skill attributes the 'rewards and punishments are two sides of the same coin' quotation to Dreikurs, while traceable quote sources attribute the wording to Alfie Kohn's Punished by Rewards. The m180 Skill also makes an unsupported strong claim that STEP became a global family standard.",
-      "disposition": "High-priority remediation: correct or remove the Dreikurs quotation attribution; verify STEP claim; restore/add Bruner, Sweller, and Bandura source manuscripts or authoritative edition/page anchors; separate primary text, synthesis, operationalization, and transfer. See audit/sources/BRUNER-SWELLER-BANDURA-DREIKURS-SOURCE-REVIEW.md. Suspend using the misattributed sentence as a verified Dreikurs quotation until primary-source review is complete."
+      "evidence": "Confirmed by reading m58-guided-discovery, m138-guided-inquiry-boundary, m180-rewards-punishments-off, and m247-era-firewall-bandura. Bruner, Sweller, and Bandura analysis manuscripts referenced by the Skills are absent from scanned repository trees; the m180 Skill attributes the 'rewards and punishments are two sides of the same coin' quotation to Dreikurs, while traceable quote sources attribute the wording to Alfie Kohn's Punished by Rewards. The m180 Skill also makes an unsupported strong claim that STEP became a global family standard. Additional direct review of four m180 Skill bodies plus Kohn author-site sources, ERIC 1975 STEP description, CEBC program profile, and ACF Prevention Services Clearinghouse (July 2025 update).",
+      "disposition": "High-priority remediation: correct or remove the Dreikurs quotation attribution; verify STEP claim; restore/add Bruner, Sweller, and Bandura source manuscripts or authoritative edition/page anchors; separate primary text, synthesis, operationalization, and transfer. See audit/sources/BRUNER-SWELLER-BANDURA-DREIKURS-SOURCE-REVIEW.md. Suspend using the misattributed sentence as a verified Dreikurs quotation until primary-source review is complete. A further four-card family recheck confirms the reward/punishment 'two sides of the same coin' wording is attributable to Alfie Kohn in his own 1993 article and book materials, not verified as a Dreikurs quotation. Two cards also make unsupported '40 years/200 cases' and STEP-as-global-standard claims. STEP project materials identify Dinkmeyer and McKay as authors; program reach must be separated from causal effectiveness. See audit/sources/DREIKURS-STEP-QUOTE-AND-PROGRAM-PROVENANCE-RECHECK-2026-12-25.md and audit/remediation/cross-domain/SRC-0003-dreikurs-step-provenance.REMEDIATION-DRAFT.md."
     },
     {
       "id": "CONFLICT-0003",
@@ -431,8 +431,8 @@
       ],
       "risk_level": "high",
       "status": "accepted",
-      "evidence": "Primary-source recheck of the 1826 work in the 1887 Hailmann translation found §22 explicitly rejects age alone as the criterion for becoming a boy or youth. The editor's preface describes the work as covering infancy and boyhood; the full 0–3/3–7/7–14/14–21 scheme and especially the 14–21 youth period were not located in this source.",
-      "disposition": "Confirmed source-attribution risk. Remove author attribution for the four age bands; do not retain fixed age-bin prescriptions pending traceable source. See audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md."
+      "evidence": "Primary-source recheck of the 1826 work in the 1887 Hailmann translation found §22 explicitly rejects age alone as the criterion for becoming a boy or youth. The editor's preface describes the work as covering infancy and boyhood; the full 0–3/3–7/7–14/14–21 scheme and especially the 14–21 youth period were not located in this source. 2026-12-25 re-read all seven m105 Skills and expanded the provenance check: Rusk 1933 is cited in a later ERIC-indexed education history as a three-stage summary (birth–3, 3–7, 7–12), not the Skill's four-stage scheme; Heinemann's 1893 edited Froebel Letters presents a five-stage educational course on pp.49–50, but the editor explicitly says the English text is not a literal translation and includes explanatory notes/additional matter; Hadow 1931 discusses a six-stage age scheme while criticizing fixed age boundaries as artificial. None verifies the exact 0–3/3–7/7–14/14–21 four-band combination. All seven Skills were directly reread; see audit/sources/FROEBEL-M105-SEVEN-SKILL-SOURCE-LAYER-RECHECK-2026-12-25.md.",
+      "disposition": "Confirmed source-attribution risk. Remove author attribution for the four age bands; do not retain fixed age-bin prescriptions pending traceable source. See audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md. Family-level remediation must label each claim P/S/O/T, distinguish the author's text from synthesis, operationalization and transfer, and remove developmental-stages as a mandatory age-bin prerequisite from gift-sequence. See updated audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md."
     },
     {
       "id": "SRC-0005",
@@ -443,8 +443,8 @@
       ],
       "risk_level": "medium",
       "status": "open",
-      "evidence": "Primary-source recheck of Sousa, How the Brain Learns Mathematics, 2nd ed. (2015) confirms Chapters 4–6 are organized around preschool, preadolescent, and adolescent math instruction. The book explicitly includes preschool math teaching and frames its strategies as suggestions compatible with then-current research, not definitive activities. The Skill's blanket wording that advanced teaching damages number sense is not supported by the accessible source evidence.",
-      "disposition": "Rewrite as conditional risk: avoid mechanical symbolic drills before conceptual/representational foundations are ready; assess task and prior knowledge, and preserve individual variation. Verify exact evidence and age-band definitions before attributing fixed limits to the author."
+      "evidence": "Primary-source recheck of Sousa, How the Brain Learns Mathematics, 2nd ed. (2015) confirms Chapters 4–6 are organized around preschool, preadolescent, and adolescent math instruction. The book explicitly includes preschool math teaching and frames its strategies as suggestions compatible with then-current research, not definitive activities. The Skill's blanket wording that advanced teaching damages number sense is not supported by the accessible source evidence. Further direct review of cangjie-m230-age-stage-math-fit, neuro-inference-guard, number-sense-bridge and concrete-scaffold-fade confirms that the age-fit card's 'do not advance symbols early' red line overgeneralizes the author's number-sense-first emphasis. Corwin's official second-edition TOC identifies Chapter 4 as teaching mathematics to preschool/kindergarten learners. IES 2013 practice guide for ages 3–6 explicitly recommends a developmental progression that includes using numerals to quantify collections and then solving simple arithmetic; 2022/2016/2024 reviews emphasize individual differences and the role of symbolic number knowledge. See audit/sources/SOUSA-M230-PRESCHOOL-SYMBOL-BOUNDARY-RECHECK-2026-12-25.md.",
+      "disposition": "Rewrite as conditional risk: avoid mechanical symbolic drills before conceptual/representational foundations are ready; assess task and prior knowledge, and preserve individual variation. Verify exact evidence and age-band definitions before attributing fixed limits to the author. Additional recommendation: replace age-first classification with assessment of number understanding, representations, symbol knowledge and prior experience; prohibit only unsupported mechanical drills detached from meaning, not early symbol exposure. See audit/remediation/cross-domain/SRC-0005-sousa-preschool-symbol-boundary.REMEDIATION-DRAFT.md."
     },
     {
       "id": "SRC-0006",
@@ -588,8 +588,8 @@
       ],
       "risk_level": "high",
       "status": "ten_drafts_prepared_partial_primary_review_chapters_1_to_4_and_partial_5_complete_chapter_6_pending",
-      "evidence": "All ten Skill bodies, README and Skill index were read. The named LY.md source file was not found in the repository or Library search. University of Chicago Press official records and Google Books TOC confirm the 1953 edition and chapter page ranges. A third-party-hosted original scan was directly reviewed but covers only approximately pp.1–195; Chapters I–IV and part of V are directly checked. Chapter VI (Rousseau/Burke) is supported only by TOC, EBSCO 2022 overview, and specialist scholarship pending full primary-text access.",
-      "disposition": "Ten RIA++ revised drafts prepared under audit/remediation/strauss-natural-right/. Key corrections: distinguish historicism from historical research; refine the fact/value critique; avoid reducing classical/modern natural right to singular/plural wording; mark Hobbes interpretation as Strauss's reconstruction; retain chapter VI evidence limitations; correct page-citation practice; mark the four-column facts/judgments tool as O/T. See audit/sources/STRAUSS-NATURAL-RIGHT-AND-HISTORY-TEN-SKILL-REVIEW-2026-12-24.md and audit/sources/STRAUSS-NATURAL-RIGHT-TEN-SKILLS-CHAPTER-PAGE-EVIDENCE-INDEX-2026-12-24.md. Original subject-repository Skill files remain unchanged."
+      "evidence": "All ten Skill bodies, README and Skill index were read. The named LY.md source file was not found in the repository or Library search. University of Chicago Press official records and Google Books TOC confirm the 1953 edition and chapter page ranges. A third-party-hosted original scan was directly reviewed but covers only approximately pp.1–195; Chapters I–IV and part of V are directly checked. Chapter VI (Rousseau/Burke) is supported only by TOC, EBSCO 2022 overview, and specialist scholarship pending full primary-text access. Cross-tradition supplement directly compares Aristotle NE V.7 (1134b–1135a), Hobbes Leviathan XIV, Locke Second Treatise §§4–7, Rousseau Social Contract I.6/I.8, and Burke Reflections (1790). It identifies over-compression risks: Aristotle's natural justice is not simply immutable; Hobbes distinguishes right as liberty from law as obligation; Locke retains natural-law duties alongside rights; Rousseau's social contract concerns transformation from natural to civil/moral freedom and common body; Burke affirms real rights while emphasizing institutional mediation and prudential adjustment. See audit/sources/NATURAL-RIGHT-LAW-CROSS-TRADITION-CONCEPT-BOUNDARY-REVIEW-2026-12-25.md.",
+      "disposition": "Ten RIA++ revised drafts prepared under audit/remediation/strauss-natural-right/. Key corrections: distinguish historicism from historical research; refine the fact/value critique; avoid reducing classical/modern natural right to singular/plural wording; mark Hobbes interpretation as Strauss's reconstruction; retain chapter VI evidence limitations; correct page-citation practice; mark the four-column facts/judgments tool as O/T. See audit/sources/STRAUSS-NATURAL-RIGHT-AND-HISTORY-TEN-SKILL-REVIEW-2026-12-24.md and audit/sources/STRAUSS-NATURAL-RIGHT-TEN-SKILLS-CHAPTER-PAGE-EVIDENCE-INDEX-2026-12-24.md. Original subject-repository Skill files remain unchanged. Supplement the ten revised drafts with author-text cross-checks and require five dimensions: normative basis, subject, rights/duties structure, political community, institutionalization. Four core drafts (ancient-right-vs-modern-rights, classical-natural-right, hobbes-turn, crisis-rousseau-burke) now include safeguards. This remains a supplementary concept review; Strauss Chs. IV–VI full primary collation and Chinese edition/page verification remain outstanding."
     },
     {
       "id": "SRC-0016",
@@ -602,6 +602,273 @@
       "status": "ten_drafts_prepared_first_round_primary_text_review_complete_translation_and_independent_review_pending",
       "evidence": "All ten Clausewitz Skill bodies and README were read. The named source manuscript was not found in the repository or Library search. Relevant chapters were checked against the ClausewitzStudies-hosted J. J. Graham 1873 translation and publication-history scholarship. Relevant Sunzi comparison Skills in p021 were also read; the Sunzi source manuscript was not found, so cross-book comparison remains at Skill-level rather than full primary-text level.",
       "disposition": "Ten RIA++ revised drafts prepared under audit/remediation/clausewitz/. Key corrections: war-policy relationship as purpose/means/feedback; absolute/real war anchor VIII.2; friction I.7; defense VI.1; center of gravity VI.27 and VIII.4; trinity I.1.28 with tendency/organization distinction; people's war VI.26; manuscript note and 1832–34 posthumous publication nuance; theory Book II Ch.2; Sunzi comparison no longer uses the simplistic avoid-war/decisive-battle binary. See audit/sources/CLAUSEWITZ-ON-WAR-TEN-SKILL-REVIEW-2026-12-24.md and audit/sources/CLAUSEWITZ-TEN-SKILLS-BOOK-CHAPTER-SECTION-EVIDENCE-INDEX-2026-12-24.md. Original subject-repository Skill files remain unchanged."
+    },
+    {
+      "id": "METH-0001",
+      "category": "framework_integrity",
+      "title": "Math-statistics framework contains an unrelated aesthetics-history rule",
+      "repositories": [
+        "xiangwujx/cangjie-math-stat-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "FRAMEWORK.md section 2.3 inserts an aesthetics chronology (eighteenth-century taste theory, nineteenth-century systematic aesthetics, twentieth-century analytic aesthetics and critical theory) into the mathematics/statistics framework. The rule has no stated mathematical or statistical function and appears to be cross-domain content contamination.",
+      "disposition": "Remove the unrelated aesthetics paragraph after checking whether it was copied from another domain framework; review adjacent framework sections for similar contamination. Do not alter the original framework until an approved patch is reviewed."
+    },
+    {
+      "id": "METH-0002",
+      "category": "source_methodology",
+      "title": "History framework classifies all official histories, chronicles, and administrative treatises as primary sources",
+      "repositories": [
+        "xiangwujx/cangjie-history-literature-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted",
+      "evidence": "FRAMEWORK.md section 1 defines primary materials through archives, classics, and contemporary records; section 6.2 then categorically treats 正史、编年、政书 as first-hand materials. Source status depends on the research question, temporal proximity, compilation context, source base, and transmission. A later official history can be primary evidence for the compiler's era or official memory, while remaining retrospective evidence for earlier events.",
+      "disposition": "Replace genre-based blanket classification with question-relative source evaluation. Record who compiled the text, when, for whom, on what source base, and which historical claim it can directly support. Remediation draft: audit/remediation/cross-domain/METH-0002-history-source-classification.REMEDIATION-DRAFT.md; pending independent review."
+    },
+    {
+      "id": "METH-0003",
+      "category": "causal_method_boundary",
+      "title": "Management framework makes institutional-signal diagnosis an overly universal first explanation",
+      "repositories": [
+        "xiangwujx/cangjie-management-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "FRAMEWORK.md L3 says any human problem should first be reduced to an institutional-signal problem and that human behavior is mostly a correct response to signals. Its own boundary acknowledges that institutional explanation does not remove individual responsibility, but the headline rule may still suppress psychological, capability, task-design, resource, and situational explanations.",
+      "disposition": "Rephrase institutional signals as a priority hypothesis to test, not a universal reduction rule. Require comparison with individual capability, motivation, task design, resources, and context; use evidence to determine relative contribution. Remediation draft: audit/remediation/cross-domain/METH-0003-management-causal-attribution.REMEDIATION-DRAFT.md; pending independent review. First-pass E0 desk acceptance test passed; see audit/remediation/cross-domain/SECOND-BATCH-DESK-ACCEPTANCE-TESTS-2026-12-25.md. Independent review remains pending."
+    },
+    {
+      "id": "CONFLICT-0004",
+      "category": "method_conflict",
+      "title": "Intellectual-history method card treats historical context and philosophical argument assessment as mutually exclusive",
+      "repositories": [
+        "xiangwujx/cangjie-history-literature-skills",
+        "xiangwujx/cangjie-philosophy-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "History card cangjie-intellectual-history-method separates context and argument as two questions, then sets a stop condition that tells users to stop historical discussion when the task is argument evaluation. In research on a historical argument, conceptual meaning, historical context, inferential validity, and historical influence can be analyzed in parallel and then integrated.",
+      "disposition": "Retain separate analytical modules but remove the false stop rule. Require a four-part output: historical meaning/context, reconstructed argument, logical assessment, and historical reception; state which parts are in scope for a particular task."
+    },
+    {
+      "id": "EXEC-0002",
+      "category": "execution_validity",
+      "title": "Software verification-and-validation Skill incorrectly stops validation when requirements are frozen",
+      "repositories": [
+        "xiangwujx/cangjie-computer-information-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted",
+      "evidence": "books/p005-ruanjiangongcheng/skills/cangjie-verification-vs-validation/SKILL.md says it is inapplicable when requirements are frozen and known correct, and its stop condition says to stop validation and perform only verification. A frozen specification does not establish that stakeholder needs, operating context, or assumptions remain valid; validation should be planned at relevant lifecycle stages.",
+      "disposition": "Remove the blanket stop condition. Distinguish verification against specified requirements from validation against stakeholder needs and intended use; define lifecycle review points and change triggers for renewed validation. Remediation draft: audit/remediation/cross-domain/EXEC-0002-validation-lifecycle.REMEDIATION-DRAFT.md; pending independent review."
+    },
+    {
+      "id": "EXEC-0003",
+      "category": "execution_completeness",
+      "title": "Education nine-step learning loop is compressed into six execution phases without an explicit mapping",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "skills/cangjie-m106-science-learning-loop/SKILL.md defines nine stages in R/I (goal encoding, initial learning, immediate retrieval, spacing, interleaving, elaboration, exam practice, calibration, snowballing), while E contains five grouped phases plus a generic sixth iteration step. The grouping may be reasonable, but the mapping is not made explicit, so users cannot audit whether all nine stages are actually executed.",
+      "disposition": "Add an explicit nine-to-six mapping and a completion checklist. Preserve the grouped workflow while making the covered substeps and evidence for each visible. Remediation draft: audit/remediation/cross-domain/EXEC-0003-education-nine-to-six-mapping.REMEDIATION-DRAFT.md; pending independent review. First-pass E0 desk acceptance test passed; see audit/remediation/cross-domain/SECOND-BATCH-DESK-ACCEPTANCE-TESTS-2026-12-25.md. Independent review remains pending."
+    },
+    {
+      "id": "EXEC-0004",
+      "category": "measurement_design",
+      "title": "System-engineering environment-attribution Skill lacks operational metrics and a comparable baseline",
+      "repositories": [
+        "xiangwujx/cangjie-systems-engineering-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "skills/cangjie-s009-behavior-from-environment/SKILL.md asks users to quantify task difficulty and tolerance, compare the same person across environments, and write evidence and counterevidence, but it does not specify observable indicators, baseline windows, repeated observations, task comparability, or confounder controls.",
+      "disposition": "Require at least one outcome metric, environment indicators, a baseline and observation window, repeated comparable observations, and a confounder register before assigning primary attribution. Retain the card's own boundary for high-skill and emotional-response cases. Remediation draft: audit/remediation/cross-domain/EXEC-0004-system-engineering-attribution-measurement.REMEDIATION-DRAFT.md; pending independent review. First-pass E0 desk acceptance test passed; see audit/remediation/cross-domain/SECOND-BATCH-DESK-ACCEPTANCE-TESTS-2026-12-25.md. Independent review remains pending."
+    },
+    {
+      "id": "EXEC-0005",
+      "category": "measurement_validity",
+      "title": "Learning-fit triad risks presenting unvalidated preferences as a diagnostic classification",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "skills/cangjie-m115-learning-fit-diagnosis/SKILL.md classifies learners along rhythm, context, and motivation axes and proposes a two-week trial. Its B section acknowledges that the three axes come from experience-based synthesis and lack psychometric validation. The axes can guide hypotheses but should not be treated as a validated learner-type instrument.",
+      "disposition": "Label the triad as a provisional self-observation framework, not a validated diagnostic scale. Use repeated within-person task outcomes to test candidate configurations; avoid fixed learner labels or instructional restrictions based on self-report alone. Remediation draft: audit/remediation/cross-domain/EXEC-0005-learning-fit-measurement-boundary.REMEDIATION-DRAFT.md. Psychology Skills consulted: measurement-three-questions, domain-specific-measurement, fit-vs-predict-parameter-audit, internal-vs-ecological-validity."
+    },
+    {
+      "id": "EXEC-0006",
+      "category": "execution_and_anchor_quality",
+      "title": "Hegel individuality-and-law Skill has malformed execution steps and no concrete primary-text example",
+      "repositories": [
+        "xiangwujx/cangjie-philosophy-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "books/hegel-phenomenology-of-spirit/skills/cangjie-hegel-phenomenology-individuality-and-law/SKILL.md contains malformed numbering ('1. 1', and trailing numerals after steps), an empty first step, and A1 explicitly states that no original-text example is provided. The source anchor is only Chapter V.C.",
+      "disposition": "Rewrite the execution sequence with complete verbs and observable outputs; add a precise section/paragraph anchor and a primary-text example, or explicitly restrict the card to a provisional conceptual outline until the evidence is supplied. Remediation draft: audit/remediation/cross-domain/EXEC-0006-hegel-individuality-law.REMEDIATION-DRAFT.md; pending edition/translation check. First-pass E0 desk test conditionally passed; actual primary-text/translation verification remains mandatory. See audit/remediation/cross-domain/SECOND-BATCH-DESK-ACCEPTANCE-TESTS-2026-12-25.md."
+    },
+    {
+      "id": "DOC-0002",
+      "category": "document_integrity",
+      "title": "Two American Monetary History Skills contain duplicated step numbering",
+      "repositories": [
+        "xiangwujx/cangjie-economics-skills"
+      ],
+      "risk_level": "low",
+      "status": "accepted",
+      "evidence": "books/p070-mei-guo-huo-bi-shi/skills/cangjie-mh-correlation/SKILL.md and cangjie-mh-counterfactual/SKILL.md both number execution steps in the form '1. 1.', '2. 2.', etc. The procedural content is present, but the duplicated numbering is a formatting defect and suggests a generation or migration issue.",
+      "disposition": "Correct the numbering and inspect adjacent cards generated from the same book or template for repeated formatting defects. Remediation draft: audit/remediation/cross-domain/DOC-0002-american-monetary-history-numbering.REMEDIATION-DRAFT.md; pending independent review. First-pass E0 desk acceptance test passed; see audit/remediation/cross-domain/SECOND-BATCH-DESK-ACCEPTANCE-TESTS-2026-12-25.md. Independent review remains pending."
+    },
+    {
+      "id": "EXEC-0007",
+      "category": "execution_effectiveness",
+      "title": "Five Locke Second Treatise cross-book Skills have empty execution sections but are marked V2 executable",
+      "repositories": [
+        "xiangwujx/cangjie-philosophy-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "Directly read all five files under books/locke-second-treatise/cross-book/: and-us-constitutionalism; education-and-political-authority; hobbes-natural-state-and-sovereignty; montesquieu-law-and-institutional-limits; rousseau-consent-and-social-contract. Each contains an empty E — 可执行步骤 section, followed only by a generic expected-output and stop-condition statement. Each audit block nevertheless states V2 可执行性：含触发条件、步骤、预期产出与判停条件.",
+      "disposition": "Add a genuine, task-specific execution sequence to each card, or downgrade V2 and label it a conceptual comparison outline. Require each step to identify its source-side claim, comparison operation, evidence check, and output. Keep original files unchanged until independent review and approval. Remediation draft: audit/remediation/cross-domain/EXEC-0007-locke-second-treatise-crossbook-execution.REMEDIATION-DRAFT.md."
+    },
+    {
+      "id": "DUP-0006",
+      "category": "method_overlap",
+      "title": "James habit-flywheel and Duhigg habit-loop Skills partially overlap in cue-routine-reward analysis",
+      "repositories": [
+        "xiangwujx/cangjie-psych-skills",
+        "xiangwujx/cangjie-management-skills"
+      ],
+      "risk_level": "low",
+      "status": "accepted",
+      "evidence": "Directly compared skills/cangjie-m220-habit-flywheel/SKILL.md and skills/cangjie-m010-habit-loop-three-parts/SKILL.md. Both operationalize cue/线索、routine/惯常行为、reward/奖赏. James Skill additionally covers habit formation phases, energy audit, and social habit/flywheel; Duhigg Skill focuses on reconstructing and replacing an individual habit loop. Also reviewed Dewey's cangjie-m142-habit-interest-reason and Covey's cangjie-m025-habit-three-elements; both concern different constructs (motivation/internalization and knowledge-skill-desire prerequisites), not direct duplicates.",
+      "disposition": "Classify as partial containment/high semantic overlap, not an exact or direct duplicate. Do not merge or delete. Add reciprocal links and distinguish James's macro/stage/social scope from Duhigg's micro cue-routine-reward analysis. See audit/duplicates/semantic-overlap-pilot-habits-and-causality-2026-12-25.md."
+    },
+    {
+      "id": "DUP-0007",
+      "category": "method_overlap",
+      "title": "Two statistics Skills on correlation-versus-causation substantially overlap but differ in diagnostic coverage",
+      "repositories": [
+        "xiangwujx/cangjie-math-stat-skills"
+      ],
+      "risk_level": "low",
+      "status": "accepted",
+      "evidence": "Directly compared books/p004-mo-gui-shu-xue-da-shu-ju/skills/cangjie-correlation-causation-direction/SKILL.md and books/p043-shu-xue-si-wei/skills/cangjie-correlation-not-cause/SKILL.md. Both check confounding/third variables and reverse causation and restrict conclusions to association absent a credible design. The former adds Berkson/sample-selection bias and mechanism articulation; the latter adds common-trend checks and is a lighter three-question entry point.",
+      "disposition": "Classify as high semantic overlap/partial containment, not exact duplication. Retain both as full four-check and lightweight three-question variants; add reciprocal links and clarify that experimental designs still require validity checks. Do not merge or delete. See audit/duplicates/semantic-method-interface-pilot-causality-emergence-2026-12-25.md."
+    },
+    {
+      "id": "EXEC-0008",
+      "category": "causal_identification_validity",
+      "title": "American Monetary History natural-experiment Skill treats institutional changes as exogenous shocks and relies on insufficient before-after checks",
+      "repositories": [
+        "xiangwujx/cangjie-economics-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted",
+      "evidence": "Directly read books/p070-mei-guo-huo-bi-shi/skills/cangjie-mh-natural-experiment/SKILL.md. It describes institutional changes as external shocks and recommends pre/post comparison plus a placebo indicator; A2 analogizes individual training/tool changes to a low-cost natural experiment. A policy change alone does not establish exogeneity or a valid assignment mechanism; a single pre/post comparison and placebo indicator do not establish causal identification.",
+      "disposition": "Revise as a candidate quasi-experiment workflow: define treatment/outcome/estimand; reconstruct assignment mechanism; map concurrent shocks and timing; select design-specific identification assumptions (RD, DiD, IV, synthetic control as appropriate); conduct diagnostics and sensitivity checks; downgrade to descriptive historical comparison when assumptions are not credible. Remediation draft: audit/remediation/cross-domain/EXEC-0008-natural-experiment-identification-boundary.REMEDIATION-DRAFT.md. Original Skill unchanged pending independent review."
+    },
+    {
+      "id": "SRC-0017",
+      "category": "source_attribution",
+      "title": "Selwyn three-question Skill presents a distiller synthesis as an author-attributed fixed framework",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "Directly read skills/cangjie-m100-three-question-audit/SKILL.md, education repository README.md and FRAMEWORK.md. The Skill's R section displays “问题不是技术是否有用，而是谁的技术、为谁的目的、以谁的代价” as a block quotation while marking it as paraphrase/inference from an analysis manuscript; I section names “谁受益、谁付费、数据归谁” as Selwyn's three-question audit. Bloomsbury's third-edition page confirms the book's 2021 edition and chapter structure; an independent review supports Selwyn's questions about whose interests technology serves and who sets the agenda, but the evidence reviewed does not establish this exact three-question formula as an author-defined fixed model. B section also excludes some public-interest tools although I section says the three questions apply to public products.",
+      "disposition": "Retain the operational three-question tool but attribute it as a distiller synthesis based on Selwyn's sociotechnical critique; remove block-quote styling for paraphrase; distinguish primary author claim, distiller synthesis, and contemporary data-governance extension; clarify edition and chapter/page anchors; resolve the public-interest boundary contradiction. See audit/sources/SELWYN-THREE-QUESTION-SKILL-PROVENANCE-REVIEW-2026-12-25.md and audit/remediation/cross-domain/SRC-0017-selwyn-three-question-provenance.REMEDIATION-DRAFT.md."
+    },
+    {
+      "id": "EXEC-0009",
+      "category": "execution_and_method_boundary",
+      "title": "Hobbes natural-law/right Skill treats rights transfer as a required step without distinguishing non-alienable self-preservation rights",
+      "repositories": [
+        "xiangwujx/cangjie-politics-ir-skills"
+      ],
+      "risk_level": "high",
+      "status": "1651_first_edition_scan_ocr_text_layer_crosschecked_pg_transcription_sampled_image_page_check_pending",
+      "evidence": "Directly read books/p027-li-wei-tan/skills/cangjie-natural-law-right/SKILL.md. The Skill's E section requires the user to 'say one transfer step' and its expected output is 'separation + conflict + transfer', but it does not require identifying rights that cannot be transferred. Leviathan ch. XIV explicitly states that a person cannot be understood to have abandoned the right to resist force that threatens life, wounds, chains and imprisonment; ch. XXI further discusses the limits of subject obligation in relation to self-preservation. Primary-text checks: https://en.wikisource.org/wiki/Leviathan_(1651)/Chapter_14 ; https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1_2.pdf ; https://www.dhspriory.org/kenny/PhilTexts/Hobbes/leviathan-c.htm . Follow-up: located the Smithsonian 1651 A. Crooke copy and the corresponding Internet Archive full-scan PDF (catalogued as first edition, first issue). The scan's searchable OCR text layer was checked at Leviathan XIV, XVIII and XXI and compared with PG #3207. The sampled claims match: Right/Law distinction; no covenant by sovereign to subjects; non-alienable self-preservation and bodily defence; subject obligation lasts only while protection power lasts. PG #3207 states it derives from Pelican Classics prepared from the first edition and documents editorial treatment of italics, capitals, marginalia and punctuation. Screenshot tool could not display page images, so this is OCR text-layer verification, not page-image diplomatic collation. See audit/sources/HOBBES-LEVIATHAN-1651-CH14-18-21-SCAN-TEXT-RECHECK-2026-12-25.md.",
+      "disposition": "Revise the execution flow to distinguish transferable rights from non-alienable self-preservation rights; require the user to identify the contract's object, recipient, expected security benefit, and retained resistance rights. Add ch. XXI for the subject-liberty and protection boundary. Remediation draft: audit/remediation/political-philosophy/cangjie-natural-law-right-hobbes.REVISED-DRAFT.md. Original domain Skill remains unchanged pending independent review. Remediation is supported by the first-edition scan text layer. Keep independent review pending; do not claim image-level verification. Keep Hobbes's retained self-preservation rights distinct from a Lockean collective right of resistance."
+    },
+    {
+      "id": "METH-0004",
+      "category": "conceptual_boundary",
+      "title": "Lipset legitimacy-effectiveness Skill needs explicit distinction between sociological legitimacy and normative legitimacy",
+      "repositories": [
+        "xiangwujx/cangjie-politics-ir-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted_remediation_draft_prepared",
+      "evidence": "Directly read books/p029-zheng-zhi-ren/skills/cangjie-legitimacy-effectiveness/SKILL.md. It operationalizes legitimacy as acceptance and effectiveness as governance performance, and correctly excludes purely normative questions, but does not label the first dimension explicitly as sociological/descriptive legitimacy. SEP Political Legitimacy distinguishes descriptive beliefs in authority from normative justification of coercive power; the two can interact but are not equivalent. See audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md.",
+      "disposition": "Retain the empirical two-axis model, relabel the first axis sociological legitimacy/authority acceptance, and add a separate normative-legitimacy assessment route. Do not infer normative right to rule from acceptance or performance. Draft: audit/remediation/political-philosophy/cangjie-legitimacy-effectiveness.REVISED-DRAFT.md."
+    },
+    {
+      "id": "EXEC-0010",
+      "category": "execution_and_method_boundary",
+      "title": "Hobbes indivisible sovereignty Skill uses modern constitutional review as an invalid stop condition for original-text analysis",
+      "repositories": [
+        "xiangwujx/cangjie-politics-ir-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted_remediation_draft_prepared_primary_text_anchor_verified",
+      "evidence": "Directly read books/p027-li-wei-tan/skills/cangjie-undivided-sovereignty/SKILL.md. Its stop condition says to stop the indivisibility argument when mature constitutional review and coordination mechanisms exist. Leviathan XVIII treats certain rights as inseparable and incommunicable, while distinguishing statutory prerogatives that may be transferred; modern judicial review or institutional coordination is a comparison case, not a reason to stop interpreting Hobbes. See https://englishphilosophy.org/hobbes/l/full?version=original and audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md. Follow-up primary-text check: the Smithsonian/Internet Archive 1651 scan OCR text layer for ch. XVIII (mutual covenant among subjects, not a covenant between sovereign and subjects) and ch. XXI (retained bodily self-defence; obedience lasting only while protection power lasts) agrees in sampled passages with PG #3207. The page-image screenshot tool failed; this is OCR-layer verification, not manual facsimile collation. See audit/sources/HOBBES-LEVIATHAN-1651-CH14-18-21-SCAN-TEXT-RECHECK-2026-12-25.md.",
+      "disposition": "Separate Hobbes's original claim about constitutive sovereign rights from modern distribution of functions and constitutional review. Delete the modern-institutions stop condition; require separate original-text and comparative-institution outputs. Draft: audit/remediation/political-philosophy/cangjie-undivided-sovereignty.REVISED-DRAFT.md."
+    },
+    {
+      "id": "SRC-0018",
+      "category": "source_and_interpretation_boundary",
+      "title": "Locke tacit-consent Skill does not fully distinguish obedience during enjoyment from full political membership",
+      "repositories": [
+        "xiangwujx/cangjie-politics-ir-skills",
+        "xiangwujx/cangjie-philosophy-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted_remediation_draft_prepared_primary_text_anchor_verified",
+      "evidence": "Directly read politics Skill books/p037-zheng-fu-lun/skills/cangjie-consent/SKILL.md and philosophy Skill books/locke-second-treatise/skills/cangjie-locke-second-treatise-consent-and-political-society/SKILL.md. Locke Second Treatise §§119–122 distinguishes tacit consent and obedience during enjoyment from express consent and full membership. SEP Locke's Political Philosophy explains the distinction and objections; SEP Authority outlines voluntary/interpretive conditions for tacit consent; recent scholarship continues to dispute the relationship. See https://plato.stanford.edu/entries/locke-political/ and https://plato.stanford.edu/entries/authority/ .",
+      "disposition": "Separate the textual claim, membership interpretation, and normative objection; assess knowledge, voluntary/meaningful action, scope and realistic exit costs. Draft: audit/remediation/political-philosophy/cangjie-locke-tacit-consent.REVISED-DRAFT.md."
+    },
+    {
+      "id": "METH-0005",
+      "category": "conceptual_boundary",
+      "title": "Montesquieu separation-of-powers Skill compresses Book XI.6 and omits the mixed legislative structure and political balance",
+      "repositories": [
+        "xiangwujx/cangjie-philosophy-skills"
+      ],
+      "risk_level": "medium",
+      "status": "1748_full_xi6_independent_library_ocr_and_1777_text_comparison_core_argument_stable_minor_ocr_variants_and_1749_collation_pending",
+      "evidence": "Directly read books/montesquieu-spirit-of-laws/skills/cangjie-montesquieu-liberty-separation-of-powers/SKILL.md and the related textual-layer audit Skill. The Skill describes XI.6 as requiring legislative, executive and judicial powers to be separated and mutually constrained. The 1777 Garnier French text of XI.6 initially distinguishes three functions, but later describes judicial power as effectively invisible/null, divides legislative power between the hereditary nobles and the people's representatives, and gives the monarch a blocking role in legislation; the three political forces must move in concert. Iain Stewart's modern commentary distinguishes non-confusion of functions from mixed/compound sovereignty and political balance. The 1748 first-edition scan is catalogued but has not yet been collated page by page. See audit/tests/POLITICAL-LEGITIMACY-PRIMARY-TEXT-AND-EDITION-VERIFICATION-E1-2026-12-25.md. Follow-up edition-state review: BnF official article confirms the surviving manuscript is an earlier working state used until Jan. 1747, the 1748 first edition contains many errors, and the 1749 official second edition received a further correction round; later editions also changed. The 1748 first-volume Gallica scan is catalogued as Geneva, Barrillot & Fils, 1748, Tome Premier, 593 pages. The current XI.6 detailed reading is from the 1777 Garnier text; the 1748 page image/OCR has not been read, so no direct 1748/1777 textual identity is claimed. See audit/sources/MONTESQUIEU-1748-EDITION-STATE-AND-XI6-PROVENANCE-REVIEW-2026-12-25.md. Additional version-specific evidence: a French Ministry of Education examination PDF explicitly identifies its Document 2 as excerpts from Book XI, Chapter 6 of Montesquieu's 1748 edition, Geneva, Barillot & fils, 1748, pp. 244-255. The quoted 1748 text includes the separate noble and popular representative legislative bodies, their separate deliberations/interests, executive negative power, legislative scrutiny of execution, and the bar on judging the executive person. This independently supports the core mixed-legislature/checks correction, though it is an official excerpt citing the first edition, not direct page-image collation of the Gallica scan. See audit/sources/LOCKE-PG7370-PROVENANCE-AND-MONTESQUIEU-1748-XI6-EXCERPT-RECHECK-2026-12-25.md. Stronger 1748-specific evidence: French Ministry of Education EAI HGO 3 examination PDF identifies Document 2 as excerpts from Montesquieu, De l'Esprit des Lois, XI.6, Geneva, Barillot & fils, 1748, pp. 244-255; the PDF expressly says Documents 2,4,5,7 are transcribed in original spelling. The excerpt confirms the noble and popular representative legislative bodies, separate deliberations/interests, executive negative power, limits on legislative interference in executive action, legislative scrutiny, and the rule against the legislature judging the executive person. This is an official original-spelling transcription with first-edition page references, not the first-edition facsimile itself. See audit/sources/LOCKE-LIBRARY-STRUCTURE-AND-MONTESQUIEU-1748-OFFICIAL-TRANSCRIPTION-RECHECK-2026-12-25.md. Full-text OCR evidence added: Bibliothèque de Genève e-rara copy Da 157, catalogued Genève, chez Barrillot & Fils, [1748], supplies full OCR and ALTO. XI.6 printed pp.244-260 (OCR lines ~3438-3591) directly read and compared section-by-section with 1777 Garnier XI.6. Core structure and claims remain stable across editions: three powers/functions, anti-concentration, temporary/invisible judging power, two-part legislature, hereditary nobles, royal negative power, legislative scrutiny, adviser accountability, mutual checks/concert, finance/army controls and institutional decline condition. Some minor OCR-text variants in Venetian institutional labels and spelling need image confirmation. This strengthens the correction against a simplified absolute three-branch separation formula, but does not establish a full diplomatic collation. See audit/sources/MONTESQUIEU-1748-XI6-E-RARA-OCR-AND-1777-COLLATION-2026-12-25.md.",
+      "disposition": "Revise the Skill to preserve the analytical distinction of functions and the later mixed legislative/political-balance structure; distinguish Montesquieu's text from later interpretations and from modern constitutional transfer. Draft: audit/remediation/political-philosophy/cangjie-montesquieu-liberty-separation-of-powers.REMEDIATION-DRAFT.md. Original domain Skill remains unchanged. Keep the substantive remediation, but mark its direct textual anchor as 1777 edition until 1748 first-edition XI.6 page collation is completed. State the actual Paul Janet 1892 source edition in the Skill. Keep the substantive correction; evidence grade is now supported by both 1777 full-text reading and an official 1748-page excerpt. Still do not claim full 1748 XI.6 collation. The core boundary correction is now supported by the full 1748 e-rara OCR text and 1777 comparison. Keep page-image verification and 1749 edition comparison open."
+    },
+    {
+      "id": "SRC-0019",
+      "category": "source_and_version_provenance",
+      "title": "Locke Second Treatise library e-text's stated 1764 Hollis base requires clarification against Project Gutenberg's digitization provenance",
+      "repositories": [
+        "xiangwujx/cangjie-index"
+      ],
+      "risk_level": "medium",
+      "status": "library_structure_verified_243_sections_19_chapters_sampled_text_no_material_difference_provenance_note_inaccurate_full_diff_pending",
+      "evidence": "Directly read the user's Library file 《洛克〈政府论〉第二篇·英文原文.md》, which states that its Project Gutenberg #7370 text is rearranged from the 1764 Hollis edition. Project Gutenberg #7370 currently says the e-text was digitized by Dave Gowan from C. B. Macpherson's 1980 Hackett edition, while also including a 1764 editor's note and title/reprint matter. This does not prove the text is wrong, but the direct relationship between the 1764 Hollis edition and the 1980 Macpherson base is not established by the available provenance statements. The Locke Preface also explicitly refers to 'our present King William', so publication framing must be separated from body-text composition. See audit/sources/LOCKE-SECOND-TREATISE-EDITION-PROVENANCE-REVIEW-2026-12-25.md. Follow-up targeted comparison now uses the Digital Library of Liberty & Power's separately identified 1690 first-edition and 1764 Hollis edition HTML texts and facsimile-PDF entries. In Book II §§149 and 155, the digitized texts preserve the same substantive claims, conditions and argument order; no substantive theoretical variant was found in these sampled passages. Differences are chiefly capitalization, spelling, punctuation and layout. This is not full page-image collation and does not establish the complete PG #7370 -> 1764 Hollis transmission chain. See audit/sources/LOCKE-1690-1764-TARGETED-COLLATION-2026-12-25.md. Additional follow-up: user Library Markdown and PG #7370 were checked at §§168, 211 and 243 against the Online Library of Liberty's separately identified 1764 Thomas Hollis edition text. The substantive claims, conditions and argument order match in the sampled sections; user Library excerpts match PG #7370. PG #7370 explicitly says its digitization derives from C. B. Macpherson 1980, so it must not be labeled a direct 1690 first-edition transcription or assumed to descend directly from Hollis 1764. See audit/sources/LOCKE-168-211-243-SECTION-COLLATION-2026-12-25.md. New finding: the user Library file's own note says PG #7370 is based on the 1764 Hollis edition, but PG #7370's digitizer explicitly says the text was recovered from C. B. Macpherson's 1980 Hackett paperback. PG reproduces a 1764 Editor's Note and title-page material; this does not prove the body text's direct textual descent from Hollis 1764. The Library file's claim that spelling, punctuation and italics are all preserved from the source also overstates what is established without diplomatic collation. Recommend correcting the provenance note and limiting claims about typographic fidelity. See audit/sources/LOCKE-PG7370-PROVENANCE-AND-MONTESQUIEU-1748-XI6-EXCERPT-RECHECK-2026-12-25.md. Additional direct file audit: materialized and inspected the Library Markdown (771 lines, ~314,300 characters). Automated check found 19 chapters I-XIX and all 243 section markers §1-§243 in exact sequence, no duplicates or omissions; every chapter's actual section range matches the table of contents. Spot-checked the Library text against PG #7370 at the ending sections, including §§223,225,229,232-243; no substantive difference in claims or argument order was observed in the checked passages. This is structural verification plus selected text comparison, not a full normalized text diff. The Library file's statement that PG #7370 is directly reset from Hollis 1764 and preserves all punctuation/italics is unsupported; recommend correction. See audit/sources/LOCKE-LIBRARY-STRUCTURE-AND-MONTESQUIEU-1748-OFFICIAL-TRANSCRIPTION-RECHECK-2026-12-25.md.",
+      "disposition": "Keep the text for section-number navigation and preliminary analysis; do not claim a fully verified 1764 Hollis textual lineage until the 1764 edition and 1690 first edition are collated against the electronic text. Separate body composition, revision, preface, publication context and later editorial history. Partial mitigation: keep the e-text for analysis with transparent provenance notes; retain SRC-0019 pending comparison of additional high-risk sections and image-page spot checks. Do not call the file textually defective on current evidence. Split the issue: sampled substantive-text risk is low / no material variants detected in §§149,155,168,211,243; edition-provenance labeling remains medium until page-image collation and a full text diff are complete. Recommended transparent source note is recorded in the follow-up report. Correct the Library file's provenance wording: PG #7370 digitization derives from Macpherson 1980 per PG's own note; do not state it is directly reset from Hollis 1764 unless separately proven. Full normalized diff and facsimile page checks remain pending. Library structure and numbering pass. Keep full-text normalized diff and original page-image checks open. Correct the source note and qualify typography claims; no source file changed."
+    },
+    {
+      "id": "SRC-0020",
+      "category": "source_provenance_and_edition_boundary",
+      "title": "Montesquieu XI.6 separation-of-powers Skill relies on later-edition text while the 1748 first-edition textual state remains uncollated",
+      "repositories": [
+        "xiangwujx/cangjie-politics-ir-skills"
+      ],
+      "risk_level": "medium",
+      "status": "1748_independent_library_copy_full_xi6_ocr_read_and_1777_text_compared_core_argument_stable_minor_wording_variants_1749_and_page_image_collation_pending",
+      "evidence": "The Skill's source edition is Paul Janet's 1892 edited selection. The detailed XI.6 primary-text review used the 1777 Garnier French text. BnF's official account states the 1748 first edition contained numerous errors, the author sent corrections during printing, and the 1749 official second edition underwent a further correction round; later editions also changed. Gallica/BnF metadata identifies a 1748 first-edition first volume (Geneva, Barrillot & Fils, 593 pages), but the XI.6 page image/OCR has not yet been read. No direct 1748/1777 textual identity is claimed. French Ministry of Education exam PDF explicitly cites its XI.6 excerpts to the 1748 Geneva, Barillot & fils edition, pp. 244-255, and reproduces the mixed legislative structure and checks passages. This is official excerpt evidence, not direct image transcription of the Gallica scan. See audit/sources/LOCKE-PG7370-PROVENANCE-AND-MONTESQUIEU-1748-XI6-EXCERPT-RECHECK-2026-12-25.md. The French Ministry of Education EAI HGO 3 PDF identifies Document 2 as XI.6 excerpts from Geneva, Barillot & fils, 1748, pp. 244-255, and explicitly states that Document 2 is transcribed in original spelling. It reproduces the key mixed legislature and checking mechanisms. It is not direct page-image collation of the Gallica facsimile. See audit/sources/LOCKE-LIBRARY-STRUCTURE-AND-MONTESQUIEU-1748-OFFICIAL-TRANSCRIPTION-RECHECK-2026-12-25.md. Edition-identity cross-check: BnF Catalogue général lists a 1748 edition of De l'esprit des loix as consultable on Gallica; BnF Patrimoines Partagés page explicitly titled 'Montesquieu 1ère éd. 1748' links to ARK bpt6k9691133s; Commons PDF metadata for the same scan calls it 1748 first edition, Tome Premier, Geneva, Chez Barrillot & Fils, 593 pages, source Gallica/BnF. Some secondary citations (a 2023 university thesis and a Brazilian journal article) label the same ARK as 1824 Mme Veuve Dabo, creating a bibliographic conflict. The authoritative BnF catalogue and BnF heritage record, reinforced by scan metadata, support 1748; the secondary 1824 citations appear to be miscitation or mixed bibliography, not proof of scan identity. Direct scan title-page and XI.6 page-image inspection remains pending. See audit/sources/MONTESQUIEU-GALLICA-ARK-EDITION-IDENTITY-CROSSCHECK-2026-12-25.md. Direct scan follow-up: opened the Gallica/BnF-source 1748 first-volume PDF and read its text layer. Title/imprint states DE L'ESPRIT DES LOIX, TOME PREMIER, A GENEVE, Chez BARRILLOT & FILS; contents place Book XI, Chapter VI 'De la Constitution d'Angleterre' at printed p.244, with Chapter VII beginning p.261. This confirms the scan's title-page imprint and the XI.6 locator, and the p.244 start matches the French Ministry official original-spelling excerpt cited at pp.244-255. However, the PDF text extraction did not expose XI.6's body phrases and screenshot retrieval failed; no direct visual page-image collation of pp.244-255 is claimed. See audit/sources/MONTESQUIEU-1748-FIRST-EDITION-TITLE-PAGE-AND-XI6-LOCATOR-RECHECK-2026-12-25.md. Major follow-up: Bibliothèque de Genève's e-rara record for copy Da 157 explicitly catalogs the two-volume edition as Genève, chez Barrillot & Fils, [1748], provides OCR plain text and ALTO XML. Directly searched/read the OCR for Book XI, Chapter VI, printed pp.244-260 (OCR lines ~3438-3591) and compared it with the complete 1777 Garnier XI.6 text on Wikisource. Core sequence and claims match: three functions; separation against concentration; non-permanent judging power described as invisible/null; popular and noble legislative bodies; hereditary noble chamber; royal negative power; legislative scrutiny of execution; ministerial accountability; mutual checks and concert; finance and military controls; possible decay when legislature corrupts. Sampled variants include 1748 OCR 'le Conseil' vs 1777 'le grand conseil' for Venice, and 1748 OCR 'Quarcinties' vs 1777 'quaranties'; likely editorial spelling/name refinement or OCR issue, not evidence of theoretical shift. This is full-chapter OCR-text review, not manual page-image diplomatic collation; OCR has typographic and recognition errors. No 1749 official second-edition comparison yet. See audit/sources/MONTESQUIEU-1748-XI6-E-RARA-OCR-AND-1777-COLLATION-2026-12-25.md.",
+      "disposition": "Keep the substantive warning against reducing XI.6 to a modern absolute three-branch separation formula, but identify the directly reviewed textual anchor as the 1777 edition. Label Paul Janet 1892 as a later edited selection. Complete 1748 XI.6 image/text collation and, if available, compare the 1749 official second edition before closing. Report: audit/sources/MONTESQUIEU-1748-EDITION-STATE-AND-XI6-PROVENANCE-REVIEW-2026-12-25.md. Retain the issue until direct 1748 scan page-image collation and 1749 comparison are completed; the core mixed-legislature passage is no longer unverified. Do not relabel the Gallica ARK as 1824 on the basis of secondary citations. BnF Catalogue général, BnF heritage page and Commons scan metadata support its 1748 first-edition identity. Record the conflicting secondary citations as a bibliography-quality warning. Direct title-page and XI.6 scan-page collation remains required before closing. Directly read the scan's title/imprint and contents: Geneva, Chez BARRILLOT & FILS, Tome Premier; XI.6 starts p.244 and XI.7 starts p.261. The scan text layer does not expose XI.6 body and screenshot access failed. Keep open for page-image/OCR collation; do not claim the full 1748 chapter was read. The 1748/1777 core conceptual structure is now verified at OCR-text level using the Bibliothèque de Genève e-rara copy Da 157. Do not state full diplomatic collation: ALTO/image verification and 1749 official second-edition comparison remain open. The 1748 OCR is an independent library exemplar, distinct from the Gallica copy."
     }
   ],
   "change_log": [
@@ -751,6 +1018,78 @@
         "audit/AUDIT-REGISTER.json"
       ],
       "verification": "Report created; register parsed before update; original political science Skills unchanged."
+    },
+    {
+      "date": "2026-12-25",
+      "action": "Completed five cross-domain combined-task pilots and reconciled findings against the existing audit register.",
+      "note": "Added METH-0001–0003, CONFLICT-0004, EXEC-0002–0006, and DOC-0002. Earlier observations were mapped to existing SRC/CONFLICT records where overlapping; stale or unsupported observations were withdrawn or held for recheck. No original domain-repository Skill files were modified. Detailed evidence and test boundaries are recorded in audit/CROSS-DOMAIN-COMBINED-PILOT-2026-12-25.md."
+    },
+    {
+      "date": "2026-12-25",
+      "action": "Prepared first two high-priority cross-domain remediation drafts.",
+      "note": "METH-0002 proposes question-relative classification of historical sources; EXEC-0002 proposes lifecycle-based verification and validation with change-triggered revalidation. Drafts are in audit/remediation/cross-domain/ and do not modify original domain repositories. NASA primary institutional guidance was added to the V&V draft."
+    },
+    {
+      "date": "2026-12-25",
+      "action": "Prepared second-batch remediation drafts and completed A05/A08/A09 targeted rechecks.",
+      "note": "Drafts added for METH-0003, EXEC-0003, EXEC-0004, EXEC-0006, and DOC-0002. A05 retained as disclosed provenance limitation rather than defect; A08 withdrawn because s038 is one source book with eight distinct cards mapped across relevant method layers; A09 withdrawn because all seven rechecked current sample cards contain A2. Detailed evidence: audit/rechecks/A05-A08-A09-RECHECK-2026-12-25.md."
+    },
+    {
+      "date": "2026-12-25",
+      "action": "Ran first-pass E0 desk acceptance tests for second-batch remediation drafts.",
+      "note": "METH-0003, EXEC-0003, EXEC-0004, and DOC-0002 passed simulated task checks; EXEC-0006 conditionally passed pending access to and collation against the actual primary text/translation. This is not independent expert review or real-world effectiveness validation."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added DUP-0002 semantic-overlap finding for James/Duhigg habit Skills; recorded four-domain habit and causal attribution cluster review; no source Skills merged or modified."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added DUP-0006 semantic-overlap finding for James/Duhigg habit Skills; recorded four-domain habit and causal attribution cluster review; no source Skills merged or modified."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added DUP-0007 for overlapping statistics correlation-causation Skills and EXEC-0008 for natural-experiment identification overclaim; added five-domain semantic/method interface report and remediation draft. No domain Skills modified."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added SRC-0017 for Selwyn three-question Skill source attribution and boundary contradiction; added source review and remediation draft. Original education Skill unchanged."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Expanded SRC-0003 with four-card m180 provenance review: confirmed Kohn wording misattribution; flagged unsupported STEP attribution/global-standard and 40-years/200-cases claims; added remediation draft. Original education Skills unchanged."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Expanded SRC-0005 with direct four-Skill cross-check and IES/Corwin/recent review evidence; added targeted remediation draft. Original psychology Skills unchanged."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Re-read all seven Froebel m105 Skills; added Rusk three-stage, Heinemann 1893 edited five-stage, and Hadow six-stage comparison; recorded unresolved provenance of the four-band scheme and age-classification dependency from developmental-stages to gift-sequence."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added primary-text cross-tradition concept review to SRC-0015; supplemented four Strauss natural-right revised drafts with Aristotle/Hobbes/Locke/Rousseau/Burke boundary checks. No original domain Skill modified."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added EXEC-0009 for Hobbes natural-right transfer boundary; prepared revised draft and cross-author comparison framework plus reusable comparative audit Skill. No source-domain Skill modified."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Completed targeted 10-Skill political legitimacy/sovereignty/consent review; registered METH-0004, EXEC-0010, SRC-0018; prepared three remediation drafts. Montesquieu separation-of-powers Skill passed sample review with a note to distinguish division, checks and concerted movement. No source-domain Skill modified."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Completed E0 synthetic scenario execution test for political legitimacy framework: Hobbes conditional pass, Locke pass, Montesquieu pass. No new defect registered; further primary-text threshold check required for Hobbes protection failure."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Completed E1 targeted British historical case validation: Three Kingdoms/Civil Wars and Hobbes, 1688–89 settlement and Locke, eighteenth-century Britain and Montesquieu. All three conditional pass; added chronology and causal-transmission safeguards; no new Skill defect registered. Flagged an internal date contradiction on one UK Parliament timeline page and cross-checked the 22 August 1642 date with English Heritage/National Army Museum."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Completed targeted primary-text and edition-chain review for Hobbes Leviathan XIV/XVIII/XXI, Locke Second Treatise §§149/155/168/211–243, and Montesquieu Spirit of Laws XI.6. Added METH-0005 on Montesquieu's mixed legislative/political-balance structure and SRC-0019 on Locke e-text provenance. Prepared Montesquieu remediation draft and Locke provenance report. No source-domain Skill modified; first-edition full collation remains pending."
     }
   ],
   "inventory": {
@@ -850,10 +1189,14 @@
     "content_reviewed_groups": 50,
     "content_review_remaining_groups": 0,
     "latest_batch": "audit/duplicates/content-review-batch-7.md",
-    "reconciliation_note": "The initial 67 same-slug groups comprise 17 byte-identical mirror groups and 50 non-byte-identical groups. All 50 non-identical groups have now received content-level comparison across seven batches; the 17 identical groups were separately assessed in the SHA-based scan. All 67 initial candidates are accounted for. No original Skills were modified."
+    "reconciliation_note": "The initial 67 same-slug groups comprise 17 byte-identical mirror groups and 50 non-byte-identical groups. All 50 non-identical groups have now received content-level comparison across seven batches; the 17 identical groups were separately assessed in the SHA-based scan. All 67 initial candidates are accounted for. No original Skills were modified.",
+    "semantic_overlap_pilot": "audit/duplicates/semantic-overlap-pilot-habits-and-causality-2026-12-25.md",
+    "semantic_overlap_pilot_scope": "Direct content review of 11 Skills across education, psychology, management, and thought-communication repositories. James/Duhigg habit-loop pair classified as partial containment; Dewey/Covey cards are related but non-duplicate. Causal attribution cards are functionally complementary with interface risks; no direct merge candidates.",
+    "semantic_method_interface_pilot": "audit/duplicates/semantic-method-interface-pilot-causality-emergence-2026-12-25.md",
+    "semantic_method_interface_scope": "Direct content review of 13 Skills across mathematics/statistics, economics/finance, philosophy, science thought, and systems engineering. Statistics correlation-causation pair classified as partial containment. Mill causal methods are complementary to modern causal identification. Emergence/system Skills operate at different conceptual and operational levels; no direct merge candidate."
   },
   "source_audit": {
-    "status": "initial_sample_completed",
+    "status": "targeted_provenance_audit_expanded",
     "report": "audit/sources/initial-source-audit.md",
     "samples": [
       "杜威《我们怎样思维》",
@@ -861,7 +1204,11 @@
       "瓦瑟曼《统计学完全教程》"
     ],
     "key_finding": "Source filenames and chapter anchors are present, but the referenced source manuscripts were not found in the scanned repository trees; original-text accuracy remains unverified.",
-    "reliability_scores": "withheld_pending_evidence"
+    "reliability_scores": "withheld_pending_evidence",
+    "reports": [
+      "audit/sources/SELWYN-THREE-QUESTION-SKILL-PROVENANCE-REVIEW-2026-12-25.md"
+    ],
+    "latest_recheck": "audit/sources/SELWYN-THREE-QUESTION-SKILL-PROVENANCE-REVIEW-2026-12-25.md"
   },
   "method_conflicts": {
     "status": "in_progress",
@@ -974,9 +1321,35 @@
       "audit/sources/froebel-skill-family-provenance-review.md",
       "audit/sources/DREIKURS-LOCKE-EDUCATION-BATCH-2026-12-24.md",
       "audit/sources/DREIKURS-KOHN-QUOTE-ATTRIBUTION-VERIFICATION-ADDENDUM.md",
-      "audit/sources/SARTORI-DEMOCRACY-NEW-THEORY-SKILL-CLUSTER-REVIEW-2026-12-24.md"
+      "audit/sources/SARTORI-DEMOCRACY-NEW-THEORY-SKILL-CLUSTER-REVIEW-2026-12-24.md",
+      "audit/sources/DREIKURS-STEP-QUOTE-AND-PROGRAM-PROVENANCE-RECHECK-2026-12-25.md",
+      "audit/sources/SOUSA-M230-PRESCHOOL-SYMBOL-BOUNDARY-RECHECK-2026-12-25.md",
+      "audit/sources/FROEBEL-M105-SEVEN-SKILL-SOURCE-LAYER-RECHECK-2026-12-25.md",
+      "audit/sources/NATURAL-RIGHT-LAW-CROSS-TRADITION-CONCEPT-BOUNDARY-REVIEW-2026-12-25.md",
+      "audit/sources/POLITICAL-PHILOSOPHY-CROSS-AUTHOR-COMPARISON-FRAMEWORK-NATURAL-RIGHT-2026-12-25.md",
+      "audit/remediation/political-philosophy/cangjie-natural-right-law-rights-comparative-audit.REMEDIATION-DRAFT.md",
+      "audit/remediation/political-philosophy/cangjie-natural-law-right-hobbes.REVISED-DRAFT.md",
+      "audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md",
+      "audit/remediation/political-philosophy/cangjie-legitimacy-effectiveness",
+      "audit/remediation/political-philosophy/cangjie-undivided-sovereignty",
+      "audit/remediation/political-philosophy/cangjie-locke-tacit-consent",
+      "audit/tests/POLITICAL-LEGITIMACY-THREE-INSTITUTIONAL-SCENARIOS-E0-2026-12-25.md",
+      "audit/tests/POLITICAL-LEGITIMACY-BRITISH-HISTORICAL-CASES-E1-2026-12-25.md",
+      "audit/tests/POLITICAL-LEGITIMACY-PRIMARY-TEXT-AND-EDITION-VERIFICATION-E1-2026-12-25.md",
+      "audit/sources/LOCKE-SECOND-TREATISE-EDITION-PROVENANCE-REVIEW-2026-12-25.md",
+      "audit/remediation/political-philosophy/cangjie-montesquieu-liberty-separation-of-powers.REMEDIATION-DRAFT.md",
+      "audit/sources/LOCKE-1690-1764-TARGETED-COLLATION-2026-12-25.md",
+      "audit/sources/LOCKE-168-211-243-SECTION-COLLATION-2026-12-25.md",
+      "audit/sources/HOBBES-LEVIATHAN-1651-CH14-18-21-SCAN-TEXT-RECHECK-2026-12-25.md",
+      "audit/sources/MONTESQUIEU-1748-EDITION-STATE-AND-XI6-PROVENANCE-REVIEW-2026-12-25.md",
+      "audit/sources/LOCKE-PG7370-PROVENANCE-AND-MONTESQUIEU-1748-XI6-EXCERPT-RECHECK-2026-12-25.md",
+      "audit/sources/LOCKE-LIBRARY-STRUCTURE-AND-MONTESQUIEU-1748-OFFICIAL-TRANSCRIPTION-RECHECK-2026-12-25.md",
+      "audit/sources/MONTESQUIEU-GALLICA-ARK-EDITION-IDENTITY-CROSSCHECK-2026-12-25.md",
+      "audit/sources/MONTESQUIEU-1748-FIRST-EDITION-TITLE-PAGE-AND-XI6-LOCATOR-RECHECK-2026-12-25.md",
+      "audit/sources/MONTESQUIEU-1748-XI6-E-RARA-OCR-AND-1777-COLLATION-2026-12-25.md",
+      "audit/sources/MONTESQUIEU-1748-XI6-E-RARA-OCR-AND-1777-COLLATION-2026-12-25.md"
     ],
-    "latest_recheck": "audit/sources/SARTORI-DEMOCRACY-NEW-THEORY-SKILL-CLUSTER-REVIEW-2026-12-24.md",
+    "latest_recheck": "audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md",
     "findings": {
       "locke_habit_anchor_gap": "The Locke habit-formation Skill cites §§1–3 and 18–37 but omits §§64–66, the direct passages on repeated practice, few rules, sequential habit formation, and individual differences. Latest review confirms the gap; add §§64–66 and distinguish primary claims from the operational checklist.",
       "locke_discipline_nuance": "Locke opposes routine corporal punishment but retains an exception for obstinacy/rebellion in §§78–86. Latest review confirms the need to distinguish opposition to routine corporal punishment from the narrow exception for obstinacy.",
@@ -1012,6 +1385,258 @@
         "status": "reviewed_content_structure_and_toc_anchors_remediation_required",
         "detail": "All ten Skills in p003-min-zhu-xin-lun were read. Their chapter/section placement generally matches the 1987 English edition contents, but the source manuscript LY.md is absent from the project directory; R sections mostly rely on chapter skeletons, A1 sections usually repeat the contents rather than analyze a primary-text example, and E procedures need explicit O/T labels. Five cards are high priority for substantive revision: authoritarian-vs-totalitarian, iron-law-of-oligarchy, vertical-democracy, competitive-democracy, liberal-democracy.",
         "report": "audit/sources/SARTORI-DEMOCRACY-NEW-THEORY-SKILL-CLUSTER-REVIEW-2026-12-24.md"
+      },
+      "selwyn_three_question": {
+        "status": "author_attribution_needs_refinement",
+        "detail": "Selwyn's sociotechnical critique is supported, but the fixed three-question formula is currently a distiller synthesis rather than a verified author-defined framework; the R block quote is explicitly marked paraphrase/inference and risks misreading. Also correct the public-interest tool boundary contradiction.",
+        "report": "audit/sources/SELWYN-THREE-QUESTION-SKILL-PROVENANCE-REVIEW-2026-12-25.md"
+      },
+      "dreikurs_kohn_quote_step": {
+        "status": "misattribution_confirmed_step_origin_and_reach_claims_need_correction",
+        "detail": "The fixed 'two sides of the same coin' wording is directly attested in Alfie Kohn's 1993 article and official Punished by Rewards materials; do not attribute it to Dreikurs. The STEP program materials identify Dinkmeyer and McKay as authors; program reach claims are not proof of a Dreikurs-authored standard pathway or program effectiveness. '40 years/200 cases' remains unverified.",
+        "report": "audit/sources/DREIKURS-STEP-QUOTE-AND-PROGRAM-PROVENANCE-RECHECK-2026-12-25.md"
+      },
+      "sousa_preschool_symbols": {
+        "status": "age_red_line_overgeneralizes_source",
+        "detail": "Sousa's chapter structure includes preschool mathematics and symbol-related learning. External early-math guidance recommends developmental progressions including numerals; contemporary research emphasizes symbolic number knowledge and individual differences. Avoid treating age as a categorical ban on symbols; distinguish meaningful symbol mapping from mechanical drills detached from number meaning.",
+        "report": "audit/sources/SOUSA-M230-PRESCHOOL-SYMBOL-BOUNDARY-RECHECK-2026-12-25.md"
+      },
+      "froebel_m105_family": {
+        "status": "confirmed_provenance_and_dependency_risk",
+        "detail": "Seven Skills directly reread. Exact four-band scheme 0–3/3–7/7–14/14–21 remains untraced. The 1826 work §22 rejects age alone as the criterion; Rusk 1933 later summary has three stages; Heinemann 1893 edited Froebel Letters presents five stages but disclaims literal translation; Hadow 1931 discusses six stages and critiques fixed age boundaries. Remove author attribution and fixed-age execution; distinguish P/S/O/T; remove stage-classification prerequisite from gift-sequence.",
+        "report": "audit/sources/FROEBEL-M105-SEVEN-SKILL-SOURCE-LAYER-RECHECK-2026-12-25.md"
+      },
+      "natural_right_cross_tradition": {
+        "status": "supplementary_primary_text_cross_check_complete_strauss_full_text_pending",
+        "detail": "Cross-checked Aristotle NE V.7, Hobbes Leviathan XIV, Locke Second Treatise §§4–7, Rousseau Social Contract I.6/I.8, and Burke Reflections 1790. Identified overgeneralization risks: Aristotle's natural justice is changeable in human affairs; Hobbes distinguishes right/liberty from law/obligation; Locke combines rights with natural-law duties; Rousseau transforms natural into civil/moral freedom in a common body; Burke affirms real rights while emphasizing institutional/prudential mediation.",
+        "report": "audit/sources/NATURAL-RIGHT-LAW-CROSS-TRADITION-CONCEPT-BOUNDARY-REVIEW-2026-12-25.md"
+      },
+      "hobbes_non_alienable_rights": {
+        "status": "accepted_remediation_draft_prepared_primary_text_anchor_verified",
+        "detail": "The political-science Leviathan Skill requires a transfer step but omits the non-alienability limits in Leviathan XIV and the subject-liberty/protection discussion in XXI. New remediation distinguishes transferable rights from rights to resist threats to life, bodily harm, chains and imprisonment.",
+        "report": "audit/remediation/political-philosophy/cangjie-natural-law-right-hobbes.REVISED-DRAFT.md"
+      },
+      "political_legitimacy_sovereignty_consent": {
+        "status": "targeted_ten_skill_review_three_findings_drafts_prepared",
+        "detail": "Ten political legitimacy and sovereignty Skills directly read. Identified distinction gap between sociological and normative legitimacy; an invalid modern constitutional review stop condition in Hobbes indivisible sovereignty; and need to distinguish Locke tacit obedience during enjoyment from full political membership. Montesquieu powers review passed with nuance; Hobbes covenant/representation and Locke legislative trust/government dissolution structures had no confirmed defect in this sample.",
+        "report": "audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md"
+      },
+      "political_legitimacy_three_scenario_e0": {
+        "status": "completed_no_new_defect_registered",
+        "test_type": "E0_synthetic_scenario_desktop_test",
+        "scenarios": [
+          "Hobbesian unified sovereignty and security protection",
+          "Lockean fiduciary government and breach of trust",
+          "Montesquieuian formal separation versus effective checks"
+        ],
+        "results": {
+          "hobbes": "conditional_pass_threshold_of_protection_failure_requires_further_primary_text_review",
+          "locke": "pass",
+          "montesquieu": "pass"
+        },
+        "limitations": "Synthetic scenarios only; no real-world empirical case or expert review. No original disciplinary repository modified.",
+        "report": "audit/tests/POLITICAL-LEGITIMACY-THREE-INSTITUTIONAL-SCENARIOS-E0-2026-12-25.md"
+      },
+      "political_legitimacy_british_historical_e1": {
+        "status": "completed_conditional_pass_all_three_cases",
+        "test_type": "E1_targeted_historical_case_validation",
+        "cases": {
+          "hobbes_civil_wars": "conditional_pass; Hobbes's security/sovereignty framework explains the struggle over final authority and protection but cannot alone explain the Three Kingdoms' religious, fiscal, constitutional, and social conflicts.",
+          "locke_glorious_revolution": "conditional_pass; fiduciary government and resistance concepts illuminate the constitutional dispute, but the 1688 settlement cannot be reduced to Locke's theory; Two Treatises composition predates publication and is not simply a post-revolution tract.",
+          "montesquieu_eighteenth_century_britain": "conditional_pass; separation/checks framework is useful, but Book XI.6 is an idealized account with debated empirical accuracy and should not be treated as a direct institutional blueprint."
+        },
+        "method_updates": [
+          "Add a chronology separating event, author biography, composition, publication, and reception.",
+          "Require a causal transmission chain before claiming a philosopher caused or designed a historical settlement.",
+          "Cross-check institutional timelines; one UK Parliament chronology page has an internal 1642 date contradiction and must not be used alone for the precise date.",
+          "Declare the scale of political theory (city, kingdom, composite monarchy, state) before transfer."
+        ],
+        "issue_registration": "No new Skill defect registered; findings are validation limits and future test requirements.",
+        "limitations": "Targeted desktop validation, not systematic archival research, full textual collation, or independent expert review. No source-domain Skill modified.",
+        "report": "audit/tests/POLITICAL-LEGITIMACY-BRITISH-HISTORICAL-CASES-E1-2026-12-25.md",
+        "locke_composition_note": "Replace any claim that there is a single settled precise composition date with: body composed before publication, precise drafting/revision sequence disputed; publication preface and publishing context are post-1688/89."
+      },
+      "political_legitimacy_primary_text_verification": {
+        "status": "completed_targeted_textual_verification_with_edition_limits",
+        "hobbes": "Leviathan XIV/XVIII/XXI anchors checked. XIV distinguishes natural right from natural law; XVIII describes authorization by covenant of each with each; XXI preserves non-transferable self-defence and ties obedience duration to protection capacity. Not equivalent to Locke's collective political power. Gutenberg transcription is based on Pelican Classics prepared from first edition; Wikisource states first issue transcription; Smithsonian scan catalogue located. No complete scan collation yet.",
+        "locke": "Sections 149,155,168,211-243 checked against user's Library Markdown and Gutenberg text. Distinguish fiduciary breach, executive prevention of legislature, appeal to heaven, government dissolution and return of power. The user file's 1764 Hollis lineage requires clarification against Gutenberg's stated Macpherson 1980 digitization source. Composition date remains disputed; publication preface explicitly references King William.",
+        "montesquieu": "XI.6 checked in 1777 Garnier transcription. It begins with three functions but later gives judiciary a special non-permanent/invisible role, divides legislative power between nobles and representatives, and gives the monarch a blocking role. 1748 first-edition scan catalogue located but not page-collated. A remediation draft prepared.",
+        "limits": "Targeted textual anchor verification, not full collation of 1651/1690/1748 first editions, not independent specialist review. Original source-domain Skills unchanged."
+      },
+      "locke_1690_1764_targeted_collation": {
+        "status": "partial_collation_no_substantive_variants_in_two_sampled_sections",
+        "sections": [
+          "Second Treatise §§149",
+          "Second Treatise §§155"
+        ],
+        "result": "The 1690 and 1764 digitized texts preserve the same substantive claims, conditions and argumentative order in the sampled sections; observed differences are typographic/editorial normalization. No claim of complete edition collation.",
+        "remaining": [
+          "Compare §§168,211,243 across 1690,1764,PG #7370 and user Library Markdown",
+          "Spot-check original facsimile page images",
+          "Establish PG #7370's exact textual lineage to the Hollis edition or revise provenance label"
+        ]
+      },
+      "locke_targeted_sections_168_211_243": {
+        "status": "sampled_no_substantive_variants_pg_vs_1764_hollis",
+        "sections": [
+          "Second Treatise §§168",
+          "Second Treatise §§211",
+          "Second Treatise §§243"
+        ],
+        "comparison": [
+          "User Library Markdown",
+          "Project Gutenberg #7370 / Dave Gowan digitization",
+          "Online Library of Liberty 1764 Thomas Hollis edition text"
+        ],
+        "result": "No substantive difference in claims, conditions or argumentative order in sampled passages; user Library excerpts match PG #7370.",
+        "provenance_caveat": "PG #7370 states its digitization is based on C. B. Macpherson 1980. Its front matter does not prove that its body text directly descends from the 1764 Hollis edition or constitutes a direct 1690 first-edition transcription.",
+        "remaining": [
+          "Image-page collation of 1690 and 1764 editions for §§149,155,168,211,243",
+          "Full normalized text diff of user Library Markdown against PG #7370"
+        ]
+      },
+      "hobbes_1651_scan_text_layer": {
+        "status": "sampled_chapters_14_18_21_ocr_layer_matches_pg3207_image_check_pending",
+        "edition": "Thomas Hobbes, Leviathan, London: Printed for Andrew Crooke, 1651; Smithsonian copy; Internet Archive scan",
+        "sections": [
+          "Part I, Chapter XIV",
+          "Part II, Chapter XVIII",
+          "Part II, Chapter XXI"
+        ],
+        "verified": [
+          "Right/Law distinction",
+          "Non-alienable self-preservation and bodily defence",
+          "Institutional covenant is subject-to-subject, not sovereign-to-subject",
+          "Obedience lasts as long as the sovereign's power of protection lasts"
+        ],
+        "limitations": [
+          "Searchable OCR text layer, not manual page-image transcription",
+          "PG #3207 is transcribed from Pelican Classics based on the first edition and includes editorial normalization of typography/marginalia",
+          "No full-book collation"
+        ]
+      },
+      "montesquieu_1748_edition_state": {
+        "status": "1748_scan_catalogued_textual_history_verified_xi6_image_text_not_read",
+        "verified": [
+          "1748 Geneva first-edition volume 1 metadata",
+          "BnF account of manuscript/print revision history",
+          "1748 first edition contained errors; 1749 official second edition corrected text"
+        ],
+        "not_verified": [
+          "1748 first-edition XI.6 exact text",
+          "direct textual identity between 1748 and 1777",
+          "1749 vs 1748/1777 XI.6 variants"
+        ]
+      },
+      "locke_pg7370_provenance_correction": {
+        "status": "explicit_digitizer_statement_conflicts_with_library_1764_base_claim",
+        "pg_statement": "Dave Gowan says text recovered from C. B. Macpherson, Hackett 1980 paperback; PG also reproduces 1764 title-page/editor's note material.",
+        "library_note_issue": "It incorrectly states PG body was reset from 1764 Hollis edition and overclaims preservation of original punctuation/italics without diplomatic collation.",
+        "action": "Recommend metadata correction; do not mutate user Library file without explicit request."
+      },
+      "montesquieu_1748_xi6_official_excerpt": {
+        "status": "official_1748_edition_excerpt_verified_full_scan_page_image_pending",
+        "source": "French Ministry of Education examination PDF, Document 2",
+        "edition": "Geneva, Barillot & fils, 1748, pp. 244-255",
+        "verified": [
+          "noble and popular representative legislative bodies",
+          "separate assemblies/deliberations/interests",
+          "executive negative power",
+          "legislative scrutiny of execution",
+          "legislature may not judge the executive person"
+        ],
+        "limitation": "Official excerpt with first-edition page citation, not direct page-image collation of the 1748 scan."
+      },
+      "locke_library_structure_audit": {
+        "status": "passed",
+        "chapters": 19,
+        "chapter_sequence": "I-XIX",
+        "sections": 243,
+        "section_sequence": "1-243",
+        "missing": [],
+        "duplicates": [],
+        "toc_ranges_match": true,
+        "text_spot_check": "PG #7370 ending sections, including §§223,225,229,232-243; no substantive differences observed in checked passages",
+        "limitation": "No full normalized text diff; no 1690/1764 facsimile diplomatic collation"
+      },
+      "montesquieu_1748_official_original_spelling_transcription": {
+        "status": "official_transcription_original_spelling_first_edition_pages_244_255_verified_facsimile_pending",
+        "source": "French Ministry of Education EAI HGO 3, Document 2",
+        "edition": "Geneva, Barillot & fils, 1748, pp. 244-255",
+        "transcription_note": "The document states Documents 2, 4, 5 and 7 were transcribed in original spelling.",
+        "verified": [
+          "separate noble and popular legislative bodies",
+          "separate assemblies and deliberations",
+          "executive negative power",
+          "legislative scrutiny of execution",
+          "legislature does not judge the executive person"
+        ],
+        "limitation": "Official transcription excerpt, not direct facsimile-page collation; does not cover all XI.6 paragraphs."
+      },
+      "montesquieu_gallica_ark_edition_identity": {
+        "ark": "bpt6k9691133s",
+        "status": "bnf_catalogue_heritage_page_and_scan_metadata_support_1748_first_edition_secondary_1824_citations_conflict_direct_page_image_confirmation_pending",
+        "bnf_catalogue": "1748 edition listed as consultable on Gallica",
+        "bnf_heritage": "Page explicitly titled 1748 first edition links same ARK",
+        "commons_scan_metadata": "1748 first edition, Tome Premier, Geneva, Barrillot & Fils, 593 pages, source Gallica/BnF",
+        "conflict": "Some secondary citations label same ARK as 1824 Mme Veuve Dabo",
+        "resolution": "Prefer BnF catalogue and BnF heritage record plus scan metadata; treat 1824 citations as likely miscitation/mixed bibliography pending direct scan page check",
+        "limitation": "Title page and XI.6 pp.244-255 not yet directly read from scan pages"
+      },
+      "montesquieu_1748_scan_title_page_and_xi6_locator": {
+        "status": "title_imprint_and_table_of_contents_directly_read_body_page_image_collation_pending",
+        "title": "DE L'ESPRIT DES LOIX",
+        "volume": "TOME PREMIER",
+        "imprint": "A GENEVE, Chez BARRILLOT & FILS",
+        "book_xi": "Des Lois qui forment la Liberté politique dans son rapport avec la Constitution",
+        "chapter_vi": "De la Constitution d'Angleterre",
+        "chapter_vi_start_printed_page": 244,
+        "chapter_vii_start_printed_page": 261,
+        "body_text_layer": "XI.6 body phrases not returned by PDF text extraction",
+        "screenshot": "PDF screenshot retrieval failed",
+        "limitation": "No direct visual collation of printed pp.244-255"
+      },
+      "montesquieu_1748_xi6_full_ocr_1777_comparison": {
+        "status": "full_chapter_ocr_review_core_argument_stable_minor_variants_page_image_and_1749_pending",
+        "first_edition_copy": "Bibliothèque de Genève, e-rara, Da 157, Genève, chez Barrillot & Fils, [1748]",
+        "ocr_lines": "3438-3591",
+        "printed_pages": "244-260",
+        "compared_with": "Garnier 1777 Wikisource Livre XI, Chapitre VI",
+        "core_matches": [
+          "three powers/functions",
+          "anti-concentration argument",
+          "judging power's temporary/invisible institutional form",
+          "two-part legislature: nobles and representatives",
+          "hereditary noble body",
+          "monarch's negative power",
+          "legislative scrutiny of execution",
+          "executive person protected; advisers accountable",
+          "mutual checks and concert",
+          "public finance and military control",
+          "corruption condition of institutional decline"
+        ],
+        "variants": [
+          {
+            "1748": "le Conseil",
+            "1777": "le grand conseil",
+            "note": "Venetian institution label; exact scan verification pending"
+          },
+          {
+            "1748": "Quarcinties",
+            "1777": "quaranties",
+            "note": "Spelling/OCR possibility; scan verification pending"
+          },
+          {
+            "1748": "partie du Corps législatif qui est composée de Nobles",
+            "1777": "partie du corps législatif, qui est composé de nobles",
+            "note": "Minor grammatical/capitalization/punctuation difference"
+          }
+        ],
+        "limitations": [
+          "OCR text, not manual page-image diplomatic transcription",
+          "No 1749 official second edition comparison",
+          "OCR artifacts require image verification"
+        ]
       }
     },
     "next_steps": [
@@ -1024,7 +1649,11 @@
       "Review the exact evidence behind the math Skill's claims about symbolic operations and number-sense harm; distinguish rote symbolic drill from meaningful symbolic representation.",
       "Verify whether the Skill's three age bands correspond to explicit definitions in the cited 2015 edition or are a modern instructional grouping.",
       "Obtain the original Froebel analysis manuscript 《人的教育》.md and the exact Chinese/English/German edition used for the m105 Skills.",
-      "Reclassify m105 R-section claims into primary-text evidence, distiller synthesis, operationalization, and transfer."
+      "Reclassify m105 R-section claims into primary-text evidence, distiller synthesis, operationalization, and transfer.",
+      "Obtain the exact Selwyn edition/translation used for the education m100 Skills; collate author claims and chapter/page anchors; separate original argument, distiller synthesis, and contemporary data-governance operationalization.",
+      "Obtain the exact Chinese/English edition of Dreikurs and Soltz's Children: The Challenge used for m180; verify the four Skill families at page level, identify Adler/Dreikurs/coauthor contribution boundaries, and independently verify the claimed 40 years/200 cases.",
+      "For SRC-0005, obtain the exact Chinese edition and source analysis file, then trace the 'early symbol teaching damages number sense' causal claim to specific studies and independently review the proposed revision.",
+      "For SRC-0004, obtain the source-analysis manuscript and exact German/Chinese editions; verify the origin of the four-band age scheme and primary anchors for the seed, gardener, play, first-garden and self-activity claims; independently review the P/S/O/T labeling and dependency fix."
     ],
     "froebel_m105_remediation_proposal": "audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md",
     "froebel_m105_review_scope": {
