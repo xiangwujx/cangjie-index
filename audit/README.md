@@ -44,3 +44,6 @@
 
 ## 基本工作流
 发现问题 → 登记证据 → 风险分级 → 制定整改 → 原库版本化修订 → 独立复核 → 关闭或明确延期。
+
+- [SRC-0003 德雷克斯引文与STEP项目来源复核](sources/DREIKURS-STEP-QUOTE-AND-PROGRAM-PROVENANCE-RECHECK-2026-12-25.md)
+- [SRC-0003 德雷克斯四张教育Skill整改草案](remediation/cross-domain/SRC-0003-dreikurs-step-provenance.REMEDIATION-DRAFT.md)
