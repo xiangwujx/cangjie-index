@@ -359,3 +359,21 @@ A05、A08、A09定点复核结果见 [复核记录](rechecks/A05-A08-A09-RECHECK
 - ACF Prevention Services Clearinghouse：https://preventionservices.acf.hhs.gov/programs/925/show
 
 本轮未修改原始教育学库Skill；仍需取得指定版次《孩子：挑战》并完成四卡页级复核。
+
+
+## 二十、SRC-0005苏泽数学年龄适配卡补充复核
+
+新增报告：[苏泽学前符号教学边界复核](sources/SOUSA-M230-PRESCHOOL-SYMBOL-BOUNDARY-RECHECK-2026-12-25.md)；整改草案：[SRC-0005整改稿](remediation/cross-domain/SRC-0005-sousa-preschool-symbol-boundary.REMEDIATION-DRAFT.md)。
+
+直接读取心理学库 `cangjie-m230-age-stage-math-fit`、`cangjie-m230-neuro-inference-guard`、`cangjie-m230-number-sense-bridge`、`cangjie-m230-concrete-scaffold-fade`，并核对Corwin第二版目录、美国IES 3—6岁早期数学实践指南，以及2016、2022、2024年相关综述。
+
+结论：
+- 苏泽第二版第4章明确讨论学前/幼儿园数学教学，包括数感评估、学前数学内容和教学建议；分学段目录不能被直接解释成固定脑发展诊断门槛。
+- 原卡将“避免脱离数量意义的机械符号操练”扩展成“学前不提前刷符号”的年龄红线，存在过度推论。
+- IES指南建议按发展进程教授数量与运算，包括小数量识别、计数、比较集合，以及使用数字符号表示集合数量；同时建议根据每个儿童的实际技能水平持续监测和调整教学。
+- 证据强度需准确表述：IES将相关建议评为Moderate Evidence，并承认现有研究未能单独隔离某一特定发展进程的效果；不能将其写成特定顺序已被单独因果证明。
+- 2016、2022、2024年综述进一步强调符号数字知识与个体差异。它们是当代补充，不得倒写成苏泽原著观点。
+
+整改方向：删除“超前教学会破坏数感建构”的普遍因果断言；以数量理解、表征能力、符号知识和先备经验为教学判断依据；允许在意义理解支持下连接实物、图像、数字词语和书写符号；禁止的是脱离意义的机械操练，而非符号本身。
+
+本轮未修改心理学库原始Skill。指定中文译本和项目解析稿仍需补齐。
