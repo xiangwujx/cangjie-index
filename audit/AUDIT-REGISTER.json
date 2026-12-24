@@ -233,7 +233,7 @@
     {
       "id": "P4",
       "name": "来源可靠性审计",
-      "status": "not_started"
+      "status": "in_progress"
     },
     {
       "id": "P5",
@@ -324,6 +324,20 @@
       "status": "open",
       "evidence": "One Skill compares self-assessment with observed performance; the other compares stated probabilities with empirical frequencies.",
       "disposition": "Disambiguate display names and trigger metadata; keep both Skills."
+    },
+    {
+      "id": "SRC-0001",
+      "category": "source_traceability",
+      "title": "Referenced source manuscripts are not present in scanned repositories for initial audit samples",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills",
+        "xiangwujx/cangjie-med-health-skills",
+        "xiangwujx/cangjie-computer-information-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "Dewey m139 has catalog/book identity but no matching source manuscript in tree; Bernard README references FY.md and Wasserman README references LY.md, neither file appears in their repository trees.",
+      "disposition": "Obtain original analysis manuscripts or authoritative editions and add version/chapter/page-level evidence. Do not infer source inaccuracy from absence alone."
     }
   ],
   "change_log": [
@@ -356,6 +370,11 @@
       "date": "2026-12-24",
       "action": "Completed second batch of 10 same-slug content comparisons.",
       "note": "Found 2 near-duplicate pairs, 2 partial overlaps/containment, 1 shared-core complementary pair, 2 template/upper-principle relations, 1 theoretical relation, and 2 homonym/polysemy cases. Total content-reviewed groups: 13/67."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Started source reliability audit with three sample book/Skill sets.",
+      "note": "Source traceability is incomplete because referenced source manuscripts were not found in the scanned repositories. Original-text accuracy is unverified, not judged incorrect."
     }
   ],
   "inventory": {
@@ -400,5 +419,16 @@
     "same_slug_groups_total": 67,
     "content_reviewed_groups": 13,
     "content_review_remaining_groups": 54
+  },
+  "source_audit": {
+    "status": "initial_sample_completed",
+    "report": "audit/sources/initial-source-audit.md",
+    "samples": [
+      "杜威《我们怎样思维》",
+      "贝尔纳《实验医学研究导论》",
+      "瓦瑟曼《统计学完全教程》"
+    ],
+    "key_finding": "Source filenames and chapter anchors are present, but the referenced source manuscripts were not found in the scanned repository trees; original-text accuracy remains unverified.",
+    "reliability_scores": "withheld_pending_evidence"
   }
 }
