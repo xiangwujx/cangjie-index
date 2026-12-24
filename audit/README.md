@@ -1,0 +1,29 @@
+# 仓颉 Skill 质量治理与审计中心
+
+本目录是15个学科仓库的统一审计与质量治理总控区。当前登记规模：15个学科仓库、14,305张Skill卡、1,381册书目（以最近一次已核验的文件树盘点为基线）。
+
+## 核心制度
+- [跨库审计标准](AUDIT-STANDARD.md)
+- [审计评分卡](AUDIT-SCORECARD.md)
+- [审计路线图](AUDIT-ROADMAP.md)
+- [审计总登记](AUDIT-REGISTER.json)
+
+## 可复用模板
+- [单张Skill审计记录](templates/SKILL-CARD-AUDIT-TEMPLATE.md)
+- [来源证据登记](templates/SOURCE-EVIDENCE-REGISTER-TEMPLATE.md)
+- [跨库关系审查](templates/CROSS-REPO-RELATION-TEMPLATE.md)
+- [执行有效性测试](templates/EFFECTIVENESS-TEST-TEMPLATE.md)
+- [整改与复核](templates/REMEDIATION-AND-REVIEW-TEMPLATE.md)
+
+## 审计报告目录
+- `inventory/`：仓库与Skill清单
+- `duplicates/`：重复候选与内容比较
+- `conflicts/`：理论与方法冲突
+- `sources/`：原著、版本与来源核验
+- `effectiveness/`：执行测试协议与结果
+
+## 当前状态说明
+已完成全库结构基线、初始同slug候选处置和若干风险导向试点。来源审计、方法冲突审计和执行有效性仍在进行；抽样结论不得表述为14,305张Skill逐卡通过。原始学科仓库尚未因本轮制度建设而被修改。
+
+## 基本工作流
+发现问题 → 登记证据 → 风险分级 → 制定整改 → 原库版本化修订 → 独立复核 → 关闭或明确延期。
