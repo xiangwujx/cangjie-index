@@ -377,6 +377,32 @@
       "status": "open",
       "evidence": "Primary-source recheck of Locke Some Thoughts Concerning Education found §§64–66 directly address repeated practice, minimal rules, sequential habit formation, and individual differences but are absent from the habit Skill's R anchors. The Locke–Froebel and Locke–Skinner cross-book Skills have blank R and I sections. Froebel §9 and Skinner Chapters VI, XII, XV, and XXVI have now been identified as candidate primary anchors.",
       "disposition": "Add §§64–66 to Locke habit Skill anchors; complete source/method sections in both cross-book cards with exact editions and distinguish primary text from translator notes. No original Skills changed; author approval required."
+    },
+    {
+      "id": "CONFLICT-0002",
+      "category": "method_conflict",
+      "title": "Discovery, guided instruction, autonomy support, and reward critique are often collapsed into false binaries",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills",
+        "xiangwujx/cangjie-psych-skills"
+      ],
+      "risk_level": "medium",
+      "status": "in_progress",
+      "evidence": "Second pilot compared Bruner guided discovery, Sweller/Kirschner/Clark guidance critique, Dewey inquiry, Deci autonomy support, Dreikurs reward/punishment critique, and Bandura guided mastery. Primary and scholarly sources support a conditional guidance continuum; conceptual ambiguity remains around controlling rewards versus informational feedback.",
+      "disposition": "Use a guidance continuum conditioned on prior knowledge and task complexity; classify rewards/feedback by controlling function; preserve author attribution and separate clinical from classroom outcomes. Source manuscripts and some exact wording still require verification."
+    },
+    {
+      "id": "SRC-0003",
+      "category": "source_traceability",
+      "title": "Source manuscripts for Bruner, Sweller analysis, Bandura guided mastery, and Dreikurs reward critique require verification",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills",
+        "xiangwujx/cangjie-psych-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "Skill cards reference 《教育过程》.md, Sweller LY.md, and Bandura LY.md, none found in the scanned repository files during this audit. Dreikurs Skill marks “rewards and punishments are two sides of the same coin” as a direct quotation but its exact wording has not been verified against the specified edition.",
+      "disposition": "Recover or add the source analysis manuscripts; verify all claimed quotations against specified editions; retain quotation-level labels (direct quotation, paraphrase, inference) and page/section anchors."
     }
   ],
   "change_log": [
@@ -449,6 +475,11 @@
       "date": "2026-12-24",
       "action": "Completed primary-source recheck for Locke education and Locke–Froebel/Locke–Skinner comparison cards.",
       "note": "Identified omitted Locke habit anchors §§64–66; clarified routine opposition to corporal punishment with an exception for obstinacy; identified Froebel §9 and Hailmann translator-note boundary; identified Skinner Chapters VI, XII, XV, and XXVI and corrected the claim that Skinner denies self-control. Added source report and method-conflict addendum. No original Skills modified."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Completed second cross-domain method-conflict audit pilot.",
+      "note": "Compared Bruner discovery, Sweller/Kirschner/Clark guidance critique, Dewey inquiry, Deci autonomy support, Dreikurs reward/punishment critique, and Bandura guided mastery. Identified conditional guidance continuum, false binary risk, control-function distinction for rewards/feedback, and clinical-to-classroom transfer limits. Added source traceability issues; no original Skills modified."
     }
   ],
   "inventory": {
@@ -565,7 +596,8 @@
     "status": "in_progress",
     "pilot_reports": [
       "audit/conflicts/method-conflict-pilot-01-learning-agency-and-behavior.md",
-      "audit/conflicts/method-conflict-pilot-01-addendum.md"
+      "audit/conflicts/method-conflict-pilot-01-addendum.md",
+      "audit/conflicts/method-conflict-pilot-02-discovery-guidance-autonomy.md"
     ],
     "pilot_scope": [
       "哲学",
@@ -596,21 +628,41 @@
       ],
       "locke_habit_anchor_gap": [
         "§§64–66 are the direct habit-practice passages and are missing from the habit Skill's current R anchors."
+      ],
+      "discovery_guidance_tension": [
+        "布鲁纳发现学习与斯威勒/基尔希纳/克拉克最少指导批判的真实争点是新手在复杂任务中应承担多少自主搜索；不是发现与指导二选一。",
+        "指导量应按先备知识、任务复杂度和可观察掌握表现调整。"
+      ],
+      "duwey_bruner_relation": [
+        "杜威完整思维是流动的分析结构，不是固定教案模板；布鲁纳发现学习强调学科结构与学习者参与知识获得过程。两者互补但不能合并归属。"
+      ],
+      "autonomy_reward_tension": [
+        "德西自主支持允许非控制性认可和信息性反馈；德雷克斯奖惩批判针对操纵性奖惩。两者须按控制功能区分，不能把所有奖励和反馈视为同类。"
+      ],
+      "guided_mastery_transfer": [
+        "班杜拉引导式掌握可迁移分级、示范、最小协助和撤除支架，但临床自我效能目标与课堂知识掌握/迁移指标必须分开。"
       ]
     },
     "limitations": [
       "洛克—福禄贝尔和洛克—斯金纳跨书比较卡的R、I段为空，不能作为原著证据",
       "洛克底本为芬兰文译本，需区分正文、译者导论和译注",
       "现代研究和当代迁移不得反向归为历史作者原意",
-      "The Froebel Hailmann translation contains bracketed translator/editor explanations; these must not be attributed to Froebel without checking the German original."
+      "The Froebel Hailmann translation contains bracketed translator/editor explanations; these must not be attributed to Froebel without checking the German original.",
+      "布鲁纳、斯威勒和班杜拉的解析稿文件未在本轮扫描仓库中找到；外部原著/学术来源可核对部分主张，但不能替代指定版本逐页核验。",
+      "德雷克斯Skill将“奖惩是同一枚硬币”标为原文，指定版本逐字核验尚未完成。",
+      "布鲁纳关于外在奖励与内在兴趣的表述应避免概括为任何外部奖励都必然侵蚀内在动机。"
     ],
     "next_steps": [
       "补齐比较卡原著锚点",
       "核验洛克关键段落版本",
       "设计真实教学任务比较单理论与组合流程",
-      "扩展教育学与心理学的其他理论冲突"
+      "扩展教育学与心理学的其他理论冲突",
+      "补查布鲁纳、斯威勒、班杜拉的原始解析稿或指定版本，完成页码级核验。",
+      "逐字核验德雷克斯“奖惩是同一枚硬币”是否为原文。",
+      "开展第三个方法冲突试点：发展阶段理论与任务/经验适配，检验阶段模型的适用边界。"
     ],
-    "source_recheck": "audit/sources/locke-crossbook-source-recheck.md"
+    "source_recheck": "audit/sources/locke-crossbook-source-recheck.md",
+    "pilot_topic_2": "发现学习、指导教学、自主支持与奖惩"
   },
   "sources": {
     "status": "in_progress",
