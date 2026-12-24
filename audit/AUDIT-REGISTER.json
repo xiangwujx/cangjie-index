@@ -248,7 +248,7 @@
       "id": "P6",
       "name": "整改与复核",
       "status": "in_progress",
-      "note": "Sartori ten-card cluster: first-round primary-text collation and internal adversarial review complete; independent review pending. Wolff An Introduction to Political Philosophy ten-card cluster: first-round audit and ten RIA++ remediation drafts prepared; fourth-edition full-text/page-level verification and independent review pending. Wendt Social Theory of International Politics eleven-card cluster: first-round original-text review, proposition evidence index, and eleven RIA++ remediation drafts completed; independent review pending. Aristotle Politics ten-card cluster: first-round Bekker-level collation, ten RIA++ remediation drafts, and source evidence index completed; Wu Shoupeng translation page-level verification and independent review pending."
+      "note": "Sartori ten-card cluster: first-round primary-text collation and internal adversarial review complete; independent review pending. Wolff An Introduction to Political Philosophy ten-card cluster: first-round audit and ten RIA++ remediation drafts prepared; fourth-edition full-text/page-level verification and independent review pending. Wendt Social Theory of International Politics eleven-card cluster: first-round original-text review, proposition evidence index, and eleven RIA++ remediation drafts completed; independent review pending. Aristotle Politics ten-card cluster: first-round Bekker-level collation, ten RIA++ remediation drafts, and source evidence index completed; Wu Shoupeng translation page-level verification and independent review pending. Berlin Four Essays on Liberty / Liberty ten-card cluster: edition audit, OUP source verification, ten RIA++ remediation drafts, and proposition/edition evidence index completed; independent review pending."
     },
     {
       "id": "P7",
@@ -518,6 +518,18 @@
       "status": "ten_drafts_prepared_first_round_bekker_collation_complete_chinese_translation_review_pending",
       "evidence": "All ten Skill bodies, project README and Skill index were read. The project identifies Wu Shoupeng's 1965 Chinese translation, but the referenced Y.md source file was not found in the project directory or Library search. The key claims were checked against Greek text and searchable English translations using Bekker references; scholarly references were used for corroboration. A proposition-to-Bekker evidence index records each anchor.",
       "disposition": "Ten complete RIA++ revised drafts prepared under audit/remediation/aristotle/. Corrections include: logos rather than mere speech; teleological meaning of nature; rule-of-law with bounded discretion; historical scope of the middle class; context of the sweet-wine analogy; full sixfold constitutional typology; multi-factor stasis analysis; citizen definition vs civic virtue; public education tied to constitution; full Bekker page/column/line citations. See audit/sources/ARISTOTLE-POLITICS-TEN-SKILL-REVIEW-2026-12-24.md and audit/sources/ARISTOTLE-POLITICS-TEN-SKILLS-BEKKER-EVIDENCE-INDEX-2026-12-24.md. Original subject-repository files remain unchanged."
+    },
+    {
+      "id": "SRC-0011",
+      "category": "source_and_content_audit",
+      "title": "Berlin Four Essays on Liberty / Liberty: ten-card cluster requires edition separation and theoretical corrections",
+      "repositories": [
+        "xiangwujx/cangjie-politics-ir-skills"
+      ],
+      "risk_level": "high",
+      "status": "ten_drafts_prepared_first_round_source_review_complete_independent_review_pending",
+      "evidence": "All ten Skill bodies, project README and Skill index were read. The project README references a source LY.md that is absent from the named project path and was not found in Library search. Oxford University Press official records confirm Liberty (2nd edn), edited by Henry Hardy, published 7 March 2002, ISBN 9780199249893, as the expanded edition of Four Essays on Liberty (1969); OUP contents confirm five essays, additional writings, three autobiographical appendices, and the exact title The Purpose Justifies the Ways. OUP chapter pages confirm key page ranges and chapter abstracts; SEP and scholarly literature corroborate the distinction between value pluralism and relativism and the scope of Historical Inevitability.",
+      "disposition": "Ten complete RIA++ revised drafts prepared under audit/remediation/berlin/. Major corrections: negative liberty is not an absolute priority; positive liberty is not inherently coercive; Historical Inevitability does not reject causal explanation; The Purpose Justifies the Ways is a short story written when Berlin was twelve, not a mature ethical doctrine; 1969 Four Essays and 2002 Liberty must be separated. See audit/sources/BERLIN-FOUR-ESSAYS-AND-LIBERTY-TEN-SKILL-REVIEW-2026-12-24.md and audit/sources/BERLIN-TEN-SKILLS-PROPOSITION-EDITION-EVIDENCE-INDEX-2026-12-24.md. Original subject-repository Skill files remain unchanged."
     }
   ],
   "change_log": [
