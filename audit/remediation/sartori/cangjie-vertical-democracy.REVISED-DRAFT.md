@@ -16,7 +16,7 @@ related_skills: [cangjie-competitive-democracy, cangjie-iron-law-of-oligarchy]
 
 ## I — 方法论骨架（S）
 
-纵向民主的关键问题是：人民如何选择领导者，领导者如何在任职期间受到竞争和选民预期的约束，以及代表如何同时做到回应人民和承担独立责任。萨托利以“选举多头统治”（elective polyarchy）概括民主的经验结构，并进一步提出规范性要求：民主应成为“ merit-based / polyarchy of merit ”，即领导者的选择还涉及能力与质量问题。
+纵向民主的关键问题是：人民如何选择领导者，领导者如何在任职期间受到竞争和选民预期的约束，以及代表如何同时做到回应人民和承担独立责任。萨托利以“选举多头统治”（elective polyarchy）概括民主的经验结构，并提出规范性要求：民主应当是“选择性的多头统治”（selective polyarchy），也是“优绩的多头统治”（polyarchy of merit）。前者强调选择领导者的制度功能，后者强调领导者质量与能力的规范要求。
 
 代表关系包含两个不可相互替代的成分：回应性（responsiveness）与独立责任（independent responsibility）。只强调回应，可能使政府屈从于所有即时要求；只强调独立判断，则可能脱离人民授权和问责。
 
