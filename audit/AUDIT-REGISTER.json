@@ -735,6 +735,19 @@
       "status": "accepted",
       "evidence": "Directly read all five files under books/locke-second-treatise/cross-book/: and-us-constitutionalism; education-and-political-authority; hobbes-natural-state-and-sovereignty; montesquieu-law-and-institutional-limits; rousseau-consent-and-social-contract. Each contains an empty E — 可执行步骤 section, followed only by a generic expected-output and stop-condition statement. Each audit block nevertheless states V2 可执行性：含触发条件、步骤、预期产出与判停条件.",
       "disposition": "Add a genuine, task-specific execution sequence to each card, or downgrade V2 and label it a conceptual comparison outline. Require each step to identify its source-side claim, comparison operation, evidence check, and output. Keep original files unchanged until independent review and approval. Remediation draft: audit/remediation/cross-domain/EXEC-0007-locke-second-treatise-crossbook-execution.REMEDIATION-DRAFT.md."
+    },
+    {
+      "id": "DUP-0006",
+      "category": "method_overlap",
+      "title": "James habit-flywheel and Duhigg habit-loop Skills partially overlap in cue-routine-reward analysis",
+      "repositories": [
+        "xiangwujx/cangjie-psych-skills",
+        "xiangwujx/cangjie-management-skills"
+      ],
+      "risk_level": "low",
+      "status": "accepted",
+      "evidence": "Directly compared skills/cangjie-m220-habit-flywheel/SKILL.md and skills/cangjie-m010-habit-loop-three-parts/SKILL.md. Both operationalize cue/线索、routine/惯常行为、reward/奖赏. James Skill additionally covers habit formation phases, energy audit, and social habit/flywheel; Duhigg Skill focuses on reconstructing and replacing an individual habit loop. Also reviewed Dewey's cangjie-m142-habit-interest-reason and Covey's cangjie-m025-habit-three-elements; both concern different constructs (motivation/internalization and knowledge-skill-desire prerequisites), not direct duplicates.",
+      "disposition": "Classify as partial containment/high semantic overlap, not an exact or direct duplicate. Do not merge or delete. Add reciprocal links and distinguish James's macro/stage/social scope from Duhigg's micro cue-routine-reward analysis. See audit/duplicates/semantic-overlap-pilot-habits-and-causality-2026-12-25.md."
     }
   ],
   "change_log": [
@@ -908,6 +921,10 @@
     {
       "date": "2026-12-25",
       "change": "Added DUP-0002 semantic-overlap finding for James/Duhigg habit Skills; recorded four-domain habit and causal attribution cluster review; no source Skills merged or modified."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added DUP-0006 semantic-overlap finding for James/Duhigg habit Skills; recorded four-domain habit and causal attribution cluster review; no source Skills merged or modified."
     }
   ],
   "inventory": {
