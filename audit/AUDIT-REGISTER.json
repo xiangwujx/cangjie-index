@@ -365,6 +365,18 @@
       "status": "in_progress",
       "evidence": "Pilot comparison of Locke, Skinner, Bandura, and Pestalozzi Skill cards identifies tensions in explanatory level, external control, self-regulation, learner agency, and discipline.",
       "disposition": "Keep theories distinct; use task-specific combinations only with separate evidence standards. Resolve source gaps in the Locke cross-book comparison cards before treating their conclusions as source-grounded."
+    },
+    {
+      "id": "SRC-0002",
+      "category": "source_traceability",
+      "title": "Locke education habit Skill omits the direct habit-practice passages; two Locke cross-book comparison cards have empty source and method sections",
+      "repositories": [
+        "xiangwujx/cangjie-philosophy-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "Primary-source recheck of Locke Some Thoughts Concerning Education found §§64–66 directly address repeated practice, minimal rules, sequential habit formation, and individual differences but are absent from the habit Skill's R anchors. The Locke–Froebel and Locke–Skinner cross-book Skills have blank R and I sections. Froebel §9 and Skinner Chapters VI, XII, XV, and XXVI have now been identified as candidate primary anchors.",
+      "disposition": "Add §§64–66 to Locke habit Skill anchors; complete source/method sections in both cross-book cards with exact editions and distinguish primary text from translator notes. No original Skills changed; author approval required."
     }
   ],
   "change_log": [
@@ -432,6 +444,11 @@
       "date": "2026-12-24",
       "action": "Completed first cross-domain method-conflict audit pilot.",
       "note": "Compared Locke, Skinner, Bandura, and Pestalozzi on habit, reinforcement, self-regulation, discipline, and learner agency. Identified explanatory-level and normative tensions; documented source gaps in two Locke cross-book cards. No original Skills modified."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Completed primary-source recheck for Locke education and Locke–Froebel/Locke–Skinner comparison cards.",
+      "note": "Identified omitted Locke habit anchors §§64–66; clarified routine opposition to corporal punishment with an exception for obstinacy; identified Froebel §9 and Hailmann translator-note boundary; identified Skinner Chapters VI, XII, XV, and XXVI and corrected the claim that Skinner denies self-control. Added source report and method-conflict addendum. No original Skills modified."
     }
   ],
   "inventory": {
@@ -547,7 +564,8 @@
   "method_conflicts": {
     "status": "in_progress",
     "pilot_reports": [
-      "audit/conflicts/method-conflict-pilot-01-learning-agency-and-behavior.md"
+      "audit/conflicts/method-conflict-pilot-01-learning-agency-and-behavior.md",
+      "audit/conflicts/method-conflict-pilot-01-addendum.md"
     ],
     "pilot_scope": [
       "哲学",
@@ -566,25 +584,53 @@
         "洛克与斯金纳对行为、理性和人格形成的解释层级不同"
       ],
       "control_and_autonomy_tension": [
-        "斯金纳、班杜拉、洛克对外部控制与自我调节的机制说明不同"
+        "斯金纳、班杜拉、洛克对外部控制与自我调节的机制说明不同",
+        "Skinner explicitly analyzes self-control in Chapter XV as controlling responses changing variables affecting controlled responses; he does not deny self-control, but gives it a different causal account."
       ],
       "agency_and_reinforcement_tension": [
         "裴斯泰洛齐的学习者主动性与斯金纳的行为后果分析存在规范目标张力"
       ],
       "discipline_conflict": [
-        "洛克历史性体罚立场与斯金纳对惩罚的行为分析不同；现代实践必须遵循儿童保护标准"
+        "洛克历史性体罚立场与斯金纳对惩罚的行为分析不同；现代实践必须遵循儿童保护标准",
+        "Locke's position is routine opposition to corporal punishment with a retained exception for obstinacy/rebellion; avoid a simple anti-corporal-punishment label."
+      ],
+      "locke_habit_anchor_gap": [
+        "§§64–66 are the direct habit-practice passages and are missing from the habit Skill's current R anchors."
       ]
     },
     "limitations": [
       "洛克—福禄贝尔和洛克—斯金纳跨书比较卡的R、I段为空，不能作为原著证据",
       "洛克底本为芬兰文译本，需区分正文、译者导论和译注",
-      "现代研究和当代迁移不得反向归为历史作者原意"
+      "现代研究和当代迁移不得反向归为历史作者原意",
+      "The Froebel Hailmann translation contains bracketed translator/editor explanations; these must not be attributed to Froebel without checking the German original."
     ],
     "next_steps": [
       "补齐比较卡原著锚点",
       "核验洛克关键段落版本",
       "设计真实教学任务比较单理论与组合流程",
       "扩展教育学与心理学的其他理论冲突"
+    ],
+    "source_recheck": "audit/sources/locke-crossbook-source-recheck.md"
+  },
+  "sources": {
+    "status": "in_progress",
+    "reports": [
+      "audit/sources/initial-source-audit.md",
+      "audit/sources/locke-crossbook-source-recheck.md"
+    ],
+    "latest_recheck": "audit/sources/locke-crossbook-source-recheck.md",
+    "findings": {
+      "locke_habit_anchor_gap": "The Locke habit-formation Skill cites §§1–3 and 18–37 but omits §§64–66, the direct passages on repeated practice, few rules, sequential habit formation, and individual differences.",
+      "locke_discipline_nuance": "Locke opposes routine corporal punishment but retains an exception for obstinacy/rebellion in §§78–86.",
+      "locke_froebel_source_gap": "The Locke–Froebel comparison Skill has empty R/I sections. Froebel §9 has been located, but Hailmann's bracketed explanation must be separated from Froebel's own text.",
+      "locke_skinner_source_gap": "The Locke–Skinner comparison Skill has empty R/I sections. Skinner's relevant primary text chapters VI, XII, XV, and XXVI have been identified.",
+      "conceptual_clarification": "Skinner does not deny self-control; he gives it a behavioral account in which controlling responses alter variables affecting controlled responses."
+    },
+    "next_steps": [
+      "Obtain/inspect the exact Locke Finnish EPUB and English 1693 scan to verify all section-level correspondences.",
+      "Inspect the 1887 Hailmann Froebel edition page by page and separate translator notes from Froebel text.",
+      "Add explicit R/I source anchors to cross-book comparison cards only after author approval.",
+      "Expand primary-source checks to the other sample books."
     ]
   }
 }
