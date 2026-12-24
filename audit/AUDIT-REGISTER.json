@@ -1046,6 +1046,10 @@
     {
       "date": "2026-12-25",
       "change": "Completed E0 synthetic scenario execution test for political legitimacy framework: Hobbes conditional pass, Locke pass, Montesquieu pass. No new defect registered; further primary-text threshold check required for Hobbes protection failure."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Completed E1 targeted British historical case validation: Three Kingdoms/Civil Wars and Hobbes, 1688–89 settlement and Locke, eighteenth-century Britain and Montesquieu. All three conditional pass; added chronology and causal-transmission safeguards; no new Skill defect registered. Flagged an internal date contradiction on one UK Parliament timeline page and cross-checked the 22 August 1642 date with English Heritage/National Army Museum."
     }
   ],
   "inventory": {
@@ -1289,7 +1293,8 @@
       "audit/remediation/political-philosophy/cangjie-legitimacy-effectiveness",
       "audit/remediation/political-philosophy/cangjie-undivided-sovereignty",
       "audit/remediation/political-philosophy/cangjie-locke-tacit-consent",
-      "audit/tests/POLITICAL-LEGITIMACY-THREE-INSTITUTIONAL-SCENARIOS-E0-2026-12-25.md"
+      "audit/tests/POLITICAL-LEGITIMACY-THREE-INSTITUTIONAL-SCENARIOS-E0-2026-12-25.md",
+      "audit/tests/POLITICAL-LEGITIMACY-BRITISH-HISTORICAL-CASES-E1-2026-12-25.md"
     ],
     "latest_recheck": "audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md",
     "findings": {
@@ -1378,6 +1383,24 @@
         },
         "limitations": "Synthetic scenarios only; no real-world empirical case or expert review. No original disciplinary repository modified.",
         "report": "audit/tests/POLITICAL-LEGITIMACY-THREE-INSTITUTIONAL-SCENARIOS-E0-2026-12-25.md"
+      },
+      "political_legitimacy_british_historical_e1": {
+        "status": "completed_conditional_pass_all_three_cases",
+        "test_type": "E1_targeted_historical_case_validation",
+        "cases": {
+          "hobbes_civil_wars": "conditional_pass; Hobbes's security/sovereignty framework explains the struggle over final authority and protection but cannot alone explain the Three Kingdoms' religious, fiscal, constitutional, and social conflicts.",
+          "locke_glorious_revolution": "conditional_pass; fiduciary government and resistance concepts illuminate the constitutional dispute, but the 1688 settlement cannot be reduced to Locke's theory; Two Treatises composition predates publication and is not simply a post-revolution tract.",
+          "montesquieu_eighteenth_century_britain": "conditional_pass; separation/checks framework is useful, but Book XI.6 is an idealized account with debated empirical accuracy and should not be treated as a direct institutional blueprint."
+        },
+        "method_updates": [
+          "Add a chronology separating event, author biography, composition, publication, and reception.",
+          "Require a causal transmission chain before claiming a philosopher caused or designed a historical settlement.",
+          "Cross-check institutional timelines; one UK Parliament chronology page has an internal 1642 date contradiction and must not be used alone for the precise date.",
+          "Declare the scale of political theory (city, kingdom, composite monarchy, state) before transfer."
+        ],
+        "issue_registration": "No new Skill defect registered; findings are validation limits and future test requirements.",
+        "limitations": "Targeted desktop validation, not systematic archival research, full textual collation, or independent expert review. No source-domain Skill modified.",
+        "report": "audit/tests/POLITICAL-LEGITIMACY-BRITISH-HISTORICAL-CASES-E1-2026-12-25.md"
       }
     },
     "next_steps": [
