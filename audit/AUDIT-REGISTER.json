@@ -698,7 +698,7 @@
       "risk_level": "medium",
       "status": "accepted",
       "evidence": "skills/cangjie-m115-learning-fit-diagnosis/SKILL.md classifies learners along rhythm, context, and motivation axes and proposes a two-week trial. Its B section acknowledges that the three axes come from experience-based synthesis and lack psychometric validation. The axes can guide hypotheses but should not be treated as a validated learner-type instrument.",
-      "disposition": "Label the triad as a provisional self-observation framework, not a validated diagnostic scale. Use repeated within-person task outcomes to test candidate configurations; avoid fixed learner labels or instructional restrictions based on self-report alone."
+      "disposition": "Label the triad as a provisional self-observation framework, not a validated diagnostic scale. Use repeated within-person task outcomes to test candidate configurations; avoid fixed learner labels or instructional restrictions based on self-report alone. Remediation draft: audit/remediation/cross-domain/EXEC-0005-learning-fit-measurement-boundary.REMEDIATION-DRAFT.md. Psychology Skills consulted: measurement-three-questions, domain-specific-measurement, fit-vs-predict-parameter-audit, internal-vs-ecological-validity."
     },
     {
       "id": "EXEC-0006",
