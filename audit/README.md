@@ -76,3 +76,5 @@
 - [洛克《政府论》1690初版与1764 Hollis版抽样对校](sources/LOCKE-1690-1764-TARGETED-COLLATION-2026-12-25.md)
 
 - [洛克《政府论》下篇§§168、211、243追加对校](sources/LOCKE-168-211-243-SECTION-COLLATION-2026-12-25.md)
+
+- [霍布斯《利维坦》1651年初版扫描文本层复核](sources/HOBBES-LEVIATHAN-1651-CH14-18-21-SCAN-TEXT-RECHECK-2026-12-25.md)
