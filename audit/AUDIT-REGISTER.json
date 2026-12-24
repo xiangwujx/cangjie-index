@@ -406,8 +406,8 @@
       ],
       "risk_level": "high",
       "status": "accepted",
-      "evidence": "Confirmed by reading m58-guided-discovery, m138-guided-inquiry-boundary, m180-rewards-punishments-off, and m247-era-firewall-bandura. Bruner, Sweller, and Bandura analysis manuscripts referenced by the Skills are absent from scanned repository trees; the m180 Skill attributes the 'rewards and punishments are two sides of the same coin' quotation to Dreikurs, while traceable quote sources attribute the wording to Alfie Kohn's Punished by Rewards. The m180 Skill also makes an unsupported strong claim that STEP became a global family standard.",
-      "disposition": "High-priority remediation: correct or remove the Dreikurs quotation attribution; verify STEP claim; restore/add Bruner, Sweller, and Bandura source manuscripts or authoritative edition/page anchors; separate primary text, synthesis, operationalization, and transfer. See audit/sources/BRUNER-SWELLER-BANDURA-DREIKURS-SOURCE-REVIEW.md. Suspend using the misattributed sentence as a verified Dreikurs quotation until primary-source review is complete."
+      "evidence": "Confirmed by reading m58-guided-discovery, m138-guided-inquiry-boundary, m180-rewards-punishments-off, and m247-era-firewall-bandura. Bruner, Sweller, and Bandura analysis manuscripts referenced by the Skills are absent from scanned repository trees; the m180 Skill attributes the 'rewards and punishments are two sides of the same coin' quotation to Dreikurs, while traceable quote sources attribute the wording to Alfie Kohn's Punished by Rewards. The m180 Skill also makes an unsupported strong claim that STEP became a global family standard. Additional direct review of four m180 Skill bodies plus Kohn author-site sources, ERIC 1975 STEP description, CEBC program profile, and ACF Prevention Services Clearinghouse (July 2025 update).",
+      "disposition": "High-priority remediation: correct or remove the Dreikurs quotation attribution; verify STEP claim; restore/add Bruner, Sweller, and Bandura source manuscripts or authoritative edition/page anchors; separate primary text, synthesis, operationalization, and transfer. See audit/sources/BRUNER-SWELLER-BANDURA-DREIKURS-SOURCE-REVIEW.md. Suspend using the misattributed sentence as a verified Dreikurs quotation until primary-source review is complete. A further four-card family recheck confirms the reward/punishment 'two sides of the same coin' wording is attributable to Alfie Kohn in his own 1993 article and book materials, not verified as a Dreikurs quotation. Two cards also make unsupported '40 years/200 cases' and STEP-as-global-standard claims. STEP project materials identify Dinkmeyer and McKay as authors; program reach must be separated from causal effectiveness. See audit/sources/DREIKURS-STEP-QUOTE-AND-PROGRAM-PROVENANCE-RECHECK-2026-12-25.md and audit/remediation/cross-domain/SRC-0003-dreikurs-step-provenance.REMEDIATION-DRAFT.md."
     },
     {
       "id": "CONFLICT-0003",
@@ -969,6 +969,10 @@
     {
       "date": "2026-12-25",
       "change": "Added SRC-0017 for Selwyn three-question Skill source attribution and boundary contradiction; added source review and remediation draft. Original education Skill unchanged."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Expanded SRC-0003 with four-card m180 provenance review: confirmed Kohn wording misattribution; flagged unsupported STEP attribution/global-standard and 40-years/200-cases claims; added remediation draft. Original education Skills unchanged."
     }
   ],
   "inventory": {
@@ -1200,9 +1204,10 @@
       "audit/sources/froebel-skill-family-provenance-review.md",
       "audit/sources/DREIKURS-LOCKE-EDUCATION-BATCH-2026-12-24.md",
       "audit/sources/DREIKURS-KOHN-QUOTE-ATTRIBUTION-VERIFICATION-ADDENDUM.md",
-      "audit/sources/SARTORI-DEMOCRACY-NEW-THEORY-SKILL-CLUSTER-REVIEW-2026-12-24.md"
+      "audit/sources/SARTORI-DEMOCRACY-NEW-THEORY-SKILL-CLUSTER-REVIEW-2026-12-24.md",
+      "audit/sources/DREIKURS-STEP-QUOTE-AND-PROGRAM-PROVENANCE-RECHECK-2026-12-25.md"
     ],
-    "latest_recheck": "audit/sources/SARTORI-DEMOCRACY-NEW-THEORY-SKILL-CLUSTER-REVIEW-2026-12-24.md",
+    "latest_recheck": "audit/sources/DREIKURS-STEP-QUOTE-AND-PROGRAM-PROVENANCE-RECHECK-2026-12-25.md",
     "findings": {
       "locke_habit_anchor_gap": "The Locke habit-formation Skill cites §§1–3 and 18–37 but omits §§64–66, the direct passages on repeated practice, few rules, sequential habit formation, and individual differences. Latest review confirms the gap; add §§64–66 and distinguish primary claims from the operational checklist.",
       "locke_discipline_nuance": "Locke opposes routine corporal punishment but retains an exception for obstinacy/rebellion in §§78–86. Latest review confirms the need to distinguish opposition to routine corporal punishment from the narrow exception for obstinacy.",
@@ -1243,6 +1248,11 @@
         "status": "author_attribution_needs_refinement",
         "detail": "Selwyn's sociotechnical critique is supported, but the fixed three-question formula is currently a distiller synthesis rather than a verified author-defined framework; the R block quote is explicitly marked paraphrase/inference and risks misreading. Also correct the public-interest tool boundary contradiction.",
         "report": "audit/sources/SELWYN-THREE-QUESTION-SKILL-PROVENANCE-REVIEW-2026-12-25.md"
+      },
+      "dreikurs_kohn_quote_step": {
+        "status": "misattribution_confirmed_step_origin_and_reach_claims_need_correction",
+        "detail": "The fixed 'two sides of the same coin' wording is directly attested in Alfie Kohn's 1993 article and official Punished by Rewards materials; do not attribute it to Dreikurs. The STEP program materials identify Dinkmeyer and McKay as authors; program reach claims are not proof of a Dreikurs-authored standard pathway or program effectiveness. '40 years/200 cases' remains unverified.",
+        "report": "audit/sources/DREIKURS-STEP-QUOTE-AND-PROGRAM-PROVENANCE-RECHECK-2026-12-25.md"
       }
     },
     "next_steps": [
@@ -1256,7 +1266,8 @@
       "Verify whether the Skill's three age bands correspond to explicit definitions in the cited 2015 edition or are a modern instructional grouping.",
       "Obtain the original Froebel analysis manuscript 《人的教育》.md and the exact Chinese/English/German edition used for the m105 Skills.",
       "Reclassify m105 R-section claims into primary-text evidence, distiller synthesis, operationalization, and transfer.",
-      "Obtain the exact Selwyn edition/translation used for the education m100 Skills; collate author claims and chapter/page anchors; separate original argument, distiller synthesis, and contemporary data-governance operationalization."
+      "Obtain the exact Selwyn edition/translation used for the education m100 Skills; collate author claims and chapter/page anchors; separate original argument, distiller synthesis, and contemporary data-governance operationalization.",
+      "Obtain the exact Chinese/English edition of Dreikurs and Soltz's Children: The Challenge used for m180; verify the four Skill families at page level, identify Adler/Dreikurs/coauthor contribution boundaries, and independently verify the claimed 40 years/200 cases."
     ],
     "froebel_m105_remediation_proposal": "audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md",
     "froebel_m105_review_scope": {
