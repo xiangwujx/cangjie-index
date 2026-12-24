@@ -66,3 +66,5 @@
 - [SRC-0018：洛克默示同意与完整成员资格整改草案](remediation/political-philosophy/cangjie-locke-tacit-consent.REVISED-DRAFT.md)
 
 - [政治权力正当性三类制度情境E0执行测试](tests/POLITICAL-LEGITIMACY-THREE-INSTITUTIONAL-SCENARIOS-E0-2026-12-25.md)
+
+- [政治权力正当性英国历史案例E1验证](tests/POLITICAL-LEGITIMACY-BRITISH-HISTORICAL-CASES-E1-2026-12-25.md)
