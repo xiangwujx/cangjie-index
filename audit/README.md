@@ -64,3 +64,5 @@
 - [METH-0004：社会学合法性与规范正当性整改草案](remediation/political-philosophy/cangjie-legitimacy-effectiveness.REVISED-DRAFT.md)
 - [EXEC-0010：霍布斯主权不可分与现代制度比较整改草案](remediation/political-philosophy/cangjie-undivided-sovereignty.REVISED-DRAFT.md)
 - [SRC-0018：洛克默示同意与完整成员资格整改草案](remediation/political-philosophy/cangjie-locke-tacit-consent.REVISED-DRAFT.md)
+
+- [政治权力正当性三类制度情境E0执行测试](tests/POLITICAL-LEGITIMACY-THREE-INSTITUTIONAL-SCENARIOS-E0-2026-12-25.md)
