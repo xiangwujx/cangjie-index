@@ -285,6 +285,45 @@
       "status": "accepted",
       "evidence": "SKILL-INDEX.md declares 16 total and 12 original Skills, but its original-Skill table has 13 entries plus 4 cross-book entries; actual tree has 17 files; root README says 13 + 4.",
       "disposition": "Correct index counts after user-approved source-repository maintenance; no Skill content change required."
+    },
+    {
+      "id": "DUP-0003",
+      "category": "method_overlap",
+      "title": "Satisficing threshold Skills are near-duplicate methods across management and thought-communication libraries",
+      "repositories": [
+        "xiangwujx/cangjie-management-skills",
+        "xiangwujx/cangjie-thought-communication-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "Both define a threshold before search and stop at the first acceptable option; implementation details differ.",
+      "disposition": "Consider shared canonical core plus domain configurations; no automatic merge."
+    },
+    {
+      "id": "DUP-0004",
+      "category": "method_overlap",
+      "title": "P-value critique Skills substantially overlap across medicine and computer-information libraries",
+      "repositories": [
+        "xiangwujx/cangjie-med-health-skills",
+        "xiangwujx/cangjie-computer-information-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "Both explain conditional interpretation of p-values and warn against equating significance with truth; both recommend effect sizes/intervals.",
+      "disposition": "Consider shared statistical-inference core with domain examples and source-specific provenance."
+    },
+    {
+      "id": "TERM-0001",
+      "category": "terminology_collision",
+      "title": "Calibration has distinct meanings in educational self-assessment and probabilistic forecasting",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills",
+        "xiangwujx/cangjie-math-stat-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "One Skill compares self-assessment with observed performance; the other compares stated probabilities with empirical frequencies.",
+      "disposition": "Disambiguate display names and trigger metadata; keep both Skills."
     }
   ],
   "change_log": [
@@ -312,6 +351,11 @@
       "date": "2026-12-24",
       "action": "Reviewed three same-slug candidate groups at content level.",
       "note": "Nine-step-loop and map-not-territory are distinct methods; evidence-grading shares an upper-level evidence-strength principle but uses different domain-specific evidence rules. No merge recommended."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Completed second batch of 10 same-slug content comparisons.",
+      "note": "Found 2 near-duplicate pairs, 2 partial overlaps/containment, 1 shared-core complementary pair, 2 template/upper-principle relations, 1 theoretical relation, and 2 homonym/polysemy cases. Total content-reviewed groups: 13/67."
     }
   ],
   "inventory": {
@@ -338,6 +382,23 @@
     "machine_results": "audit/duplicates/exact-duplicate-candidates.json",
     "interpretation": "All exact groups are mirrored between philosophy and science repositories and concern Kant's Critique of Judgment. Intentionality and canonical source are pending review; no original files changed.",
     "exact_groups_interpretation": "All 17 exact pairs are mirrored Kant Critique of Judgment Skills in philosophy and science repositories. The book README and framework are identical in both repositories and both root indexes include the book; likely intentional dual-domain mirror. Canonical-source and synchronization policy remain to be confirmed.",
-    "sample_content_review": "audit/duplicates/content-review-samples.md"
+    "sample_content_review": "audit/duplicates/content-review-samples.md",
+    "content_review_batches": [
+      {
+        "file": "audit/duplicates/content-review-batch-2.md",
+        "sample_groups": 10,
+        "findings": {
+          "near_duplicates": 2,
+          "partial_overlap_or_containment": 2,
+          "shared_core_complementary": 1,
+          "template_or_upper_principle": 2,
+          "theoretical_relation": 1,
+          "homonym_or_polysemy": 2
+        }
+      }
+    ],
+    "same_slug_groups_total": 67,
+    "content_reviewed_groups": 13,
+    "content_review_remaining_groups": 54
   }
 }
