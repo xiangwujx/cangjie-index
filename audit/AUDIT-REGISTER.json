@@ -271,8 +271,8 @@
       "title": "67 cross-repository same-slug candidate groups",
       "risk_level": "low",
       "status": "investigating",
-      "evidence": "Initial 67-group candidate set; content-review batches 1–5. Latest batch identified three high-risk homonym/term collisions (autopoiesis, self-description, eight principles) and five shared citation/verification principles with domain-specific configurations.",
-      "disposition": "37 of 67 same-slug candidate groups have now been reviewed at content level. Five batches are recorded; remaining 30 require review. Same slug is not evidence of method duplication."
+      "evidence": "Initial 67-group candidate set; content-review batches 1–6. Latest batch identified two homonym groups and four shared upper-level principles with domain-specific steps.",
+      "disposition": "43 of 67 same-slug candidate groups have now been reviewed at content level. Six batches are recorded; remaining 24 require reconciliation, including byte-identical mirror groups already identified by the SHA scan. Same slug is not evidence of method duplication."
     },
     {
       "id": "DOC-0001",
@@ -390,6 +390,11 @@
       "date": "2026-12-24",
       "action": "Completed fifth batch of 8 same-slug content comparisons.",
       "note": "Reviewed anchor-part-chapter, quote-verification, autopoiesis, self-description, section-anchor, eight-principles, volume-chapter-anchor, and self-translation. No direct merge candidates; three high-risk term collisions and five shared citation/verification principles with domain configurations identified. Cumulative content review 37/67; 30 remain."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Completed sixth batch of 6 same-slug content comparisons.",
+      "note": "Reviewed essay-collection, anchor-structure, three-phases, Whig-history-critique, deep-time-scale, and four-questions. No direct merge candidates; two homonym groups and four shared principles with domain-specific steps identified. Cumulative content review 43/67; 24 remain for reconciliation."
     }
   ],
   "inventory": {
@@ -464,12 +469,21 @@
           "shared_upper_level_citation_or_verification_principles": 5,
           "direct_merge_candidates": 0
         }
+      },
+      {
+        "file": "audit/duplicates/content-review-batch-6.md",
+        "sample_groups": 6,
+        "findings": {
+          "same_name_different_meaning": 2,
+          "shared_upper_level_principle_with_domain_specific_steps": 4,
+          "direct_merge_candidates": 0
+        }
       }
     ],
     "same_slug_groups_total": 67,
-    "content_reviewed_groups": 37,
-    "content_review_remaining_groups": 30,
-    "latest_batch": "audit/duplicates/content-review-batch-5.md"
+    "content_reviewed_groups": 43,
+    "content_review_remaining_groups": 24,
+    "latest_batch": "audit/duplicates/content-review-batch-6.md"
   },
   "source_audit": {
     "status": "initial_sample_completed",
