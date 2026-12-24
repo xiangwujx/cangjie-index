@@ -538,3 +538,12 @@ BnF官方资料确认：现存手稿是1747年1月以前的工作稿，和刊印
 新增报告：audit/sources/MONTESQUIEU-GALLICA-ARK-EDITION-IDENTITY-CROSSCHECK-2026-12-25.md
 
 上一轮检索到两条二手文献把Gallica ARK bpt6k9691133s标成1824年版，因此先前出现了“可能是1824年版”的初步疑点。进一步核验后，BnF Catalogue général将1748年版列为可在Gallica查阅；BnF专题页面标题明确为“Montesquieu 1ère éd. 1748”，并直接链接同一ARK；Wikimedia Commons对应扫描PDF的元数据亦著录为1748年第一版第一卷、Geneva、Chez Barrillot & Fils，593页，来源Gallica/BnF。因此，现有权威记录整体支持该扫描件为1748年第一版。二手文献的1824年著录应暂视为误引或书目混淆，不能用来推翻BnF目录。直接从扫描件读取题名页及XI.6第244—255页仍未完成，最终页图确认保持开放。
+
+
+## 三十五、孟德斯鸠1748年第一版扫描件题名页与XI.6目录定位
+
+新增报告：audit/sources/MONTESQUIEU-1748-FIRST-EDITION-TITLE-PAGE-AND-XI6-LOCATOR-RECHECK-2026-12-25.md
+
+本轮直接打开Gallica/BnF来源的1748年第一版第一卷PDF并读取其文本层。题名页/出版信息显示《DE L’ESPRIT DES LOIX》、TOME PREMIER、A GENEVE、Chez BARRILLOT & FILS。目录直接列明第十一卷主题、XI.6《De la Constitution d’Angleterre》从印刷页244开始，XI.7从页261开始。该定位与法国教育部1748年版pp.244—255的原拼写摘录吻合。
+
+限制：PDF文本层未返回XI.6正文关键短语，截图工具也未能读取目标页图。因此本轮完成的是扫描件题名页、出版者和目录定位核验，不是XI.6正文逐页校勘。1777版全文分析及1748官方原拼写摘录仍可支持“不可将XI.6简化为现代三权机关绝对隔离公式”的核心修订，但必须将1748正文页图校勘保留为待办。
