@@ -431,8 +431,8 @@
       ],
       "risk_level": "high",
       "status": "accepted",
-      "evidence": "Primary-source recheck of the 1826 work in the 1887 Hailmann translation found §22 explicitly rejects age alone as the criterion for becoming a boy or youth. The editor's preface describes the work as covering infancy and boyhood; the full 0–3/3–7/7–14/14–21 scheme and especially the 14–21 youth period were not located in this source.",
-      "disposition": "Confirmed source-attribution risk. Remove author attribution for the four age bands; do not retain fixed age-bin prescriptions pending traceable source. See audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md."
+      "evidence": "Primary-source recheck of the 1826 work in the 1887 Hailmann translation found §22 explicitly rejects age alone as the criterion for becoming a boy or youth. The editor's preface describes the work as covering infancy and boyhood; the full 0–3/3–7/7–14/14–21 scheme and especially the 14–21 youth period were not located in this source. 2026-12-25 re-read all seven m105 Skills and expanded the provenance check: Rusk 1933 is cited in a later ERIC-indexed education history as a three-stage summary (birth–3, 3–7, 7–12), not the Skill's four-stage scheme; Heinemann's 1893 edited Froebel Letters presents a five-stage educational course on pp.49–50, but the editor explicitly says the English text is not a literal translation and includes explanatory notes/additional matter; Hadow 1931 discusses a six-stage age scheme while criticizing fixed age boundaries as artificial. None verifies the exact 0–3/3–7/7–14/14–21 four-band combination. All seven Skills were directly reread; see audit/sources/FROEBEL-M105-SEVEN-SKILL-SOURCE-LAYER-RECHECK-2026-12-25.md.",
+      "disposition": "Confirmed source-attribution risk. Remove author attribution for the four age bands; do not retain fixed age-bin prescriptions pending traceable source. See audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md. Family-level remediation must label each claim P/S/O/T, distinguish the author's text from synthesis, operationalization and transfer, and remove developmental-stages as a mandatory age-bin prerequisite from gift-sequence. See updated audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md."
     },
     {
       "id": "SRC-0005",
@@ -977,6 +977,10 @@
     {
       "date": "2026-12-25",
       "change": "Expanded SRC-0005 with direct four-Skill cross-check and IES/Corwin/recent review evidence; added targeted remediation draft. Original psychology Skills unchanged."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Re-read all seven Froebel m105 Skills; added Rusk three-stage, Heinemann 1893 edited five-stage, and Hadow six-stage comparison; recorded unresolved provenance of the four-band scheme and age-classification dependency from developmental-stages to gift-sequence."
     }
   ],
   "inventory": {
@@ -1210,9 +1214,10 @@
       "audit/sources/DREIKURS-KOHN-QUOTE-ATTRIBUTION-VERIFICATION-ADDENDUM.md",
       "audit/sources/SARTORI-DEMOCRACY-NEW-THEORY-SKILL-CLUSTER-REVIEW-2026-12-24.md",
       "audit/sources/DREIKURS-STEP-QUOTE-AND-PROGRAM-PROVENANCE-RECHECK-2026-12-25.md",
-      "audit/sources/SOUSA-M230-PRESCHOOL-SYMBOL-BOUNDARY-RECHECK-2026-12-25.md"
+      "audit/sources/SOUSA-M230-PRESCHOOL-SYMBOL-BOUNDARY-RECHECK-2026-12-25.md",
+      "audit/sources/FROEBEL-M105-SEVEN-SKILL-SOURCE-LAYER-RECHECK-2026-12-25.md"
     ],
-    "latest_recheck": "audit/sources/SOUSA-M230-PRESCHOOL-SYMBOL-BOUNDARY-RECHECK-2026-12-25.md",
+    "latest_recheck": "audit/sources/FROEBEL-M105-SEVEN-SKILL-SOURCE-LAYER-RECHECK-2026-12-25.md",
     "findings": {
       "locke_habit_anchor_gap": "The Locke habit-formation Skill cites §§1–3 and 18–37 but omits §§64–66, the direct passages on repeated practice, few rules, sequential habit formation, and individual differences. Latest review confirms the gap; add §§64–66 and distinguish primary claims from the operational checklist.",
       "locke_discipline_nuance": "Locke opposes routine corporal punishment but retains an exception for obstinacy/rebellion in §§78–86. Latest review confirms the need to distinguish opposition to routine corporal punishment from the narrow exception for obstinacy.",
@@ -1263,6 +1268,11 @@
         "status": "age_red_line_overgeneralizes_source",
         "detail": "Sousa's chapter structure includes preschool mathematics and symbol-related learning. External early-math guidance recommends developmental progressions including numerals; contemporary research emphasizes symbolic number knowledge and individual differences. Avoid treating age as a categorical ban on symbols; distinguish meaningful symbol mapping from mechanical drills detached from number meaning.",
         "report": "audit/sources/SOUSA-M230-PRESCHOOL-SYMBOL-BOUNDARY-RECHECK-2026-12-25.md"
+      },
+      "froebel_m105_family": {
+        "status": "confirmed_provenance_and_dependency_risk",
+        "detail": "Seven Skills directly reread. Exact four-band scheme 0–3/3–7/7–14/14–21 remains untraced. The 1826 work §22 rejects age alone as the criterion; Rusk 1933 later summary has three stages; Heinemann 1893 edited Froebel Letters presents five stages but disclaims literal translation; Hadow 1931 discusses six stages and critiques fixed age boundaries. Remove author attribution and fixed-age execution; distinguish P/S/O/T; remove stage-classification prerequisite from gift-sequence.",
+        "report": "audit/sources/FROEBEL-M105-SEVEN-SKILL-SOURCE-LAYER-RECHECK-2026-12-25.md"
       }
     },
     "next_steps": [
@@ -1278,7 +1288,8 @@
       "Reclassify m105 R-section claims into primary-text evidence, distiller synthesis, operationalization, and transfer.",
       "Obtain the exact Selwyn edition/translation used for the education m100 Skills; collate author claims and chapter/page anchors; separate original argument, distiller synthesis, and contemporary data-governance operationalization.",
       "Obtain the exact Chinese/English edition of Dreikurs and Soltz's Children: The Challenge used for m180; verify the four Skill families at page level, identify Adler/Dreikurs/coauthor contribution boundaries, and independently verify the claimed 40 years/200 cases.",
-      "For SRC-0005, obtain the exact Chinese edition and source analysis file, then trace the 'early symbol teaching damages number sense' causal claim to specific studies and independently review the proposed revision."
+      "For SRC-0005, obtain the exact Chinese edition and source analysis file, then trace the 'early symbol teaching damages number sense' causal claim to specific studies and independently review the proposed revision.",
+      "For SRC-0004, obtain the source-analysis manuscript and exact German/Chinese editions; verify the origin of the four-band age scheme and primary anchors for the seed, gardener, play, first-garden and self-activity claims; independently review the P/S/O/T labeling and dependency fix."
     ],
     "froebel_m105_remediation_proposal": "audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md",
     "froebel_m105_review_scope": {
