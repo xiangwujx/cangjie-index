@@ -194,3 +194,12 @@
 ## 八、变更边界
 
 本报告和问题登记更新仅进入总控审计仓库的独立分支。15个学科原始仓库未被修改；本轮不删除、不覆盖、不合并任何原始Skill。合并总控分支及向学科仓库写回修订，仍需审阅和独立复核。
+
+
+## 九、首批整改草案
+
+已在总控审计仓库新增两份待复核草案：
+- [METH-0002：史料性质相对于研究问题判定](remediation/cross-domain/METH-0002-history-source-classification.REMEDIATION-DRAFT.md)
+- [EXEC-0002：验证与确认按生命周期持续规划](remediation/cross-domain/EXEC-0002-validation-lifecycle.REMEDIATION-DRAFT.md)
+
+两份文件均为建议文本，尚未写回学科仓库；需独立复核后再决定是否建立原库修订分支。
