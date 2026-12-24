@@ -1,0 +1,1485 @@
+{
+  "schema_version": "1.0",
+  "scope": "Cross-repository exact duplicate candidates based on Git blob SHA",
+  "generated_at": "2026-12-24",
+  "method": "A matching Git blob SHA indicates byte-identical file content. Same slug is only a name-based candidate and does not establish duplicate methodology.",
+  "repositories_scanned": 15,
+  "skill_files_scanned": 14305,
+  "exact_duplicate_groups": 17,
+  "exact_duplicate_files_in_groups": 34,
+  "same_slug_groups": 67,
+  "exact_duplicates": [
+    {
+      "sha": "7cfb01a29418ed1fd7f70454cb00aa882853c468",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/cross-book/cangjie-cross-book-aesthetic-experience-concept/SKILL.md",
+          "sha": "7cfb01a29418ed1fd7f70454cb00aa882853c468",
+          "size": 2291
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/cross-book/cangjie-cross-book-aesthetic-experience-concept/SKILL.md",
+          "sha": "7cfb01a29418ed1fd7f70454cb00aa882853c468",
+          "size": 2291
+        }
+      ]
+    },
+    {
+      "sha": "6c3dc1c4ac55e05ad5adbf3735349056bf6b3780",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/cross-book/cangjie-cross-book-oken-whole-purpose/SKILL.md",
+          "sha": "6c3dc1c4ac55e05ad5adbf3735349056bf6b3780",
+          "size": 3055
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/cross-book/cangjie-cross-book-oken-whole-purpose/SKILL.md",
+          "sha": "6c3dc1c4ac55e05ad5adbf3735349056bf6b3780",
+          "size": 3055
+        }
+      ]
+    },
+    {
+      "sha": "9f55042ebd5c707aaf28c00d364759954dbe7226",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/cross-book/cangjie-cross-book-theory-boundary-self-correction/SKILL.md",
+          "sha": "9f55042ebd5c707aaf28c00d364759954dbe7226",
+          "size": 2297
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/cross-book/cangjie-cross-book-theory-boundary-self-correction/SKILL.md",
+          "sha": "9f55042ebd5c707aaf28c00d364759954dbe7226",
+          "size": 2297
+        }
+      ]
+    },
+    {
+      "sha": "c17181aa4bd466ef851241d23080283ae17ab2d7",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/cross-book/cangjie-cross-book-whewell-concept-fact/SKILL.md",
+          "sha": "c17181aa4bd466ef851241d23080283ae17ab2d7",
+          "size": 3089
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/cross-book/cangjie-cross-book-whewell-concept-fact/SKILL.md",
+          "sha": "c17181aa4bd466ef851241d23080283ae17ab2d7",
+          "size": 3089
+        }
+      ]
+    },
+    {
+      "sha": "42d7138da5250591d287506895fa6be51b284760",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-aesthetic-antimony-deduction/SKILL.md",
+          "sha": "42d7138da5250591d287506895fa6be51b284760",
+          "size": 3305
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-aesthetic-antimony-deduction/SKILL.md",
+          "sha": "42d7138da5250591d287506895fa6be51b284760",
+          "size": 3305
+        }
+      ]
+    },
+    {
+      "sha": "bcec36a28f9d81d76bcfab69a8ec61eea32d059d",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-beauty-moral-symbol/SKILL.md",
+          "sha": "bcec36a28f9d81d76bcfab69a8ec61eea32d059d",
+          "size": 3034
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-beauty-moral-symbol/SKILL.md",
+          "sha": "bcec36a28f9d81d76bcfab69a8ec61eea32d059d",
+          "size": 3034
+        }
+      ]
+    },
+    {
+      "sha": "2e1257635877908dd0c4a754009948c277938a2e",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-disinterest-and-value-distinction/SKILL.md",
+          "sha": "2e1257635877908dd0c4a754009948c277938a2e",
+          "size": 3258
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-disinterest-and-value-distinction/SKILL.md",
+          "sha": "2e1257635877908dd0c4a754009948c277938a2e",
+          "size": 3258
+        }
+      ]
+    },
+    {
+      "sha": "bee5b639a4b18c942c92db9e81a299bcdf4b25e0",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-four-moments-of-taste/SKILL.md",
+          "sha": "bee5b639a4b18c942c92db9e81a299bcdf4b25e0",
+          "size": 3361
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-four-moments-of-taste/SKILL.md",
+          "sha": "bee5b639a4b18c942c92db9e81a299bcdf4b25e0",
+          "size": 3361
+        }
+      ]
+    },
+    {
+      "sha": "16a665c9b1df63465f99dffac1f11d9e593a1897",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-genius-fine-art/SKILL.md",
+          "sha": "16a665c9b1df63465f99dffac1f11d9e593a1897",
+          "size": 3174
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-genius-fine-art/SKILL.md",
+          "sha": "16a665c9b1df63465f99dffac1f11d9e593a1897",
+          "size": 3174
+        }
+      ]
+    },
+    {
+      "sha": "c2e46972cf01b1bfaa4ff8ddd979308b3b1854b3",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-internal-external-purposiveness/SKILL.md",
+          "sha": "c2e46972cf01b1bfaa4ff8ddd979308b3b1854b3",
+          "size": 3117
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-internal-external-purposiveness/SKILL.md",
+          "sha": "c2e46972cf01b1bfaa4ff8ddd979308b3b1854b3",
+          "size": 3117
+        }
+      ]
+    },
+    {
+      "sha": "28257613ffbca15f96b67950da282abcc8b08c12",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-mechanism-teleology-coordination/SKILL.md",
+          "sha": "28257613ffbca15f96b67950da282abcc8b08c12",
+          "size": 3381
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-mechanism-teleology-coordination/SKILL.md",
+          "sha": "28257613ffbca15f96b67950da282abcc8b08c12",
+          "size": 3381
+        }
+      ]
+    },
+    {
+      "sha": "52ed466dcd748a2569cc3b2be4511460bb102e25",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-natural-purpose-organism/SKILL.md",
+          "sha": "52ed466dcd748a2569cc3b2be4511460bb102e25",
+          "size": 3200
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-natural-purpose-organism/SKILL.md",
+          "sha": "52ed466dcd748a2569cc3b2be4511460bb102e25",
+          "size": 3200
+        }
+      ]
+    },
+    {
+      "sha": "6df37c12e7418758a08216f7e0bd359dcf05319e",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-reflective-judgment/SKILL.md",
+          "sha": "6df37c12e7418758a08216f7e0bd359dcf05319e",
+          "size": 3461
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-reflective-judgment/SKILL.md",
+          "sha": "6df37c12e7418758a08216f7e0bd359dcf05319e",
+          "size": 3461
+        }
+      ]
+    },
+    {
+      "sha": "6c7d30b829d42b342edde405f62e215136dabf08",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-subjective-universality-common-sense/SKILL.md",
+          "sha": "6c7d30b829d42b342edde405f62e215136dabf08",
+          "size": 3192
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-subjective-universality-common-sense/SKILL.md",
+          "sha": "6c7d30b829d42b342edde405f62e215136dabf08",
+          "size": 3192
+        }
+      ]
+    },
+    {
+      "sha": "a6d2be882ea1f927da27713ebc4f56457e97bed7",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-sublime/SKILL.md",
+          "sha": "a6d2be882ea1f927da27713ebc4f56457e97bed7",
+          "size": 3073
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-sublime/SKILL.md",
+          "sha": "a6d2be882ea1f927da27713ebc4f56457e97bed7",
+          "size": 3073
+        }
+      ]
+    },
+    {
+      "sha": "1d362f65f3ecaea6d10190ce4de505dc1926c8ee",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-teleological-antimony-boundary/SKILL.md",
+          "sha": "1d362f65f3ecaea6d10190ce4de505dc1926c8ee",
+          "size": 3345
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-teleological-antimony-boundary/SKILL.md",
+          "sha": "1d362f65f3ecaea6d10190ce4de505dc1926c8ee",
+          "size": 3345
+        }
+      ]
+    },
+    {
+      "sha": "19e877720ca9db5b1db1c76cde95946d8899207c",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-teleology-methodology-final-purpose/SKILL.md",
+          "sha": "19e877720ca9db5b1db1c76cde95946d8899207c",
+          "size": 3383
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-teleology-methodology-final-purpose/SKILL.md",
+          "sha": "19e877720ca9db5b1db1c76cde95946d8899207c",
+          "size": 3383
+        }
+      ]
+    }
+  ],
+  "same_slug_candidates": [
+    {
+      "slug": "cross-book-aesthetic-experience-concept",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/cross-book/cangjie-cross-book-aesthetic-experience-concept/SKILL.md",
+          "sha": "7cfb01a29418ed1fd7f70454cb00aa882853c468",
+          "size": 2291
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/cross-book/cangjie-cross-book-aesthetic-experience-concept/SKILL.md",
+          "sha": "7cfb01a29418ed1fd7f70454cb00aa882853c468",
+          "size": 2291
+        }
+      ]
+    },
+    {
+      "slug": "cross-book-oken-whole-purpose",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/cross-book/cangjie-cross-book-oken-whole-purpose/SKILL.md",
+          "sha": "6c3dc1c4ac55e05ad5adbf3735349056bf6b3780",
+          "size": 3055
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/cross-book/cangjie-cross-book-oken-whole-purpose/SKILL.md",
+          "sha": "6c3dc1c4ac55e05ad5adbf3735349056bf6b3780",
+          "size": 3055
+        }
+      ]
+    },
+    {
+      "slug": "cross-book-theory-boundary-self-correction",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/cross-book/cangjie-cross-book-theory-boundary-self-correction/SKILL.md",
+          "sha": "9f55042ebd5c707aaf28c00d364759954dbe7226",
+          "size": 2297
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/cross-book/cangjie-cross-book-theory-boundary-self-correction/SKILL.md",
+          "sha": "9f55042ebd5c707aaf28c00d364759954dbe7226",
+          "size": 2297
+        }
+      ]
+    },
+    {
+      "slug": "cross-book-whewell-concept-fact",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/cross-book/cangjie-cross-book-whewell-concept-fact/SKILL.md",
+          "sha": "c17181aa4bd466ef851241d23080283ae17ab2d7",
+          "size": 3089
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/cross-book/cangjie-cross-book-whewell-concept-fact/SKILL.md",
+          "sha": "c17181aa4bd466ef851241d23080283ae17ab2d7",
+          "size": 3089
+        }
+      ]
+    },
+    {
+      "slug": "kant-aesthetic-antimony-deduction",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-aesthetic-antimony-deduction/SKILL.md",
+          "sha": "42d7138da5250591d287506895fa6be51b284760",
+          "size": 3305
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-aesthetic-antimony-deduction/SKILL.md",
+          "sha": "42d7138da5250591d287506895fa6be51b284760",
+          "size": 3305
+        }
+      ]
+    },
+    {
+      "slug": "kant-beauty-moral-symbol",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-beauty-moral-symbol/SKILL.md",
+          "sha": "bcec36a28f9d81d76bcfab69a8ec61eea32d059d",
+          "size": 3034
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-beauty-moral-symbol/SKILL.md",
+          "sha": "bcec36a28f9d81d76bcfab69a8ec61eea32d059d",
+          "size": 3034
+        }
+      ]
+    },
+    {
+      "slug": "kant-disinterest-and-value-distinction",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-disinterest-and-value-distinction/SKILL.md",
+          "sha": "2e1257635877908dd0c4a754009948c277938a2e",
+          "size": 3258
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-disinterest-and-value-distinction/SKILL.md",
+          "sha": "2e1257635877908dd0c4a754009948c277938a2e",
+          "size": 3258
+        }
+      ]
+    },
+    {
+      "slug": "kant-four-moments-of-taste",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-four-moments-of-taste/SKILL.md",
+          "sha": "bee5b639a4b18c942c92db9e81a299bcdf4b25e0",
+          "size": 3361
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-four-moments-of-taste/SKILL.md",
+          "sha": "bee5b639a4b18c942c92db9e81a299bcdf4b25e0",
+          "size": 3361
+        }
+      ]
+    },
+    {
+      "slug": "kant-genius-fine-art",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-genius-fine-art/SKILL.md",
+          "sha": "16a665c9b1df63465f99dffac1f11d9e593a1897",
+          "size": 3174
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-genius-fine-art/SKILL.md",
+          "sha": "16a665c9b1df63465f99dffac1f11d9e593a1897",
+          "size": 3174
+        }
+      ]
+    },
+    {
+      "slug": "kant-internal-external-purposiveness",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-internal-external-purposiveness/SKILL.md",
+          "sha": "c2e46972cf01b1bfaa4ff8ddd979308b3b1854b3",
+          "size": 3117
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-internal-external-purposiveness/SKILL.md",
+          "sha": "c2e46972cf01b1bfaa4ff8ddd979308b3b1854b3",
+          "size": 3117
+        }
+      ]
+    },
+    {
+      "slug": "kant-mechanism-teleology-coordination",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-mechanism-teleology-coordination/SKILL.md",
+          "sha": "28257613ffbca15f96b67950da282abcc8b08c12",
+          "size": 3381
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-mechanism-teleology-coordination/SKILL.md",
+          "sha": "28257613ffbca15f96b67950da282abcc8b08c12",
+          "size": 3381
+        }
+      ]
+    },
+    {
+      "slug": "kant-natural-purpose-organism",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-natural-purpose-organism/SKILL.md",
+          "sha": "52ed466dcd748a2569cc3b2be4511460bb102e25",
+          "size": 3200
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-natural-purpose-organism/SKILL.md",
+          "sha": "52ed466dcd748a2569cc3b2be4511460bb102e25",
+          "size": 3200
+        }
+      ]
+    },
+    {
+      "slug": "kant-reflective-judgment",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-reflective-judgment/SKILL.md",
+          "sha": "6df37c12e7418758a08216f7e0bd359dcf05319e",
+          "size": 3461
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-reflective-judgment/SKILL.md",
+          "sha": "6df37c12e7418758a08216f7e0bd359dcf05319e",
+          "size": 3461
+        }
+      ]
+    },
+    {
+      "slug": "kant-subjective-universality-common-sense",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-subjective-universality-common-sense/SKILL.md",
+          "sha": "6c7d30b829d42b342edde405f62e215136dabf08",
+          "size": 3192
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-subjective-universality-common-sense/SKILL.md",
+          "sha": "6c7d30b829d42b342edde405f62e215136dabf08",
+          "size": 3192
+        }
+      ]
+    },
+    {
+      "slug": "kant-sublime",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-sublime/SKILL.md",
+          "sha": "a6d2be882ea1f927da27713ebc4f56457e97bed7",
+          "size": 3073
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-sublime/SKILL.md",
+          "sha": "a6d2be882ea1f927da27713ebc4f56457e97bed7",
+          "size": 3073
+        }
+      ]
+    },
+    {
+      "slug": "kant-teleological-antimony-boundary",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-teleological-antimony-boundary/SKILL.md",
+          "sha": "1d362f65f3ecaea6d10190ce4de505dc1926c8ee",
+          "size": 3345
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-teleological-antimony-boundary/SKILL.md",
+          "sha": "1d362f65f3ecaea6d10190ce4de505dc1926c8ee",
+          "size": 3345
+        }
+      ]
+    },
+    {
+      "slug": "kant-teleology-methodology-final-purpose",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-teleology-methodology-final-purpose/SKILL.md",
+          "sha": "19e877720ca9db5b1db1c76cde95946d8899207c",
+          "size": 3383
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/kant-critique-of-judgement/skills/cangjie-kant-teleology-methodology-final-purpose/SKILL.md",
+          "sha": "19e877720ca9db5b1db1c76cde95946d8899207c",
+          "size": 3383
+        }
+      ]
+    },
+    {
+      "slug": "chapter-only-anchor",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/p226-lun-shen-sheng-ming-hao/skills/cangjie-chapter-only-anchor/SKILL.md",
+          "sha": "121d1f464bca39dc2e3aecedb1d35e3684b9a254",
+          "size": 2439
+        },
+        {
+          "repository": "xiangwujx/cangjie-history-literature-skills",
+          "path": "books/p082-kao-gu-xue-si-xiang-shi/skills/cangjie-chapter-only-anchor/SKILL.md",
+          "sha": "eeebed1e3ff8d4f146a6474e8c73ef4ed0975fb2",
+          "size": 2084
+        }
+      ]
+    },
+    {
+      "slug": "anchor-confessions",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/p230-chan-hui-lu/skills/cangjie-anchor-confessions/SKILL.md",
+          "sha": "a9a72cd286585d7714c0cda893d5074e0f500304",
+          "size": 2215
+        },
+        {
+          "repository": "xiangwujx/cangjie-history-literature-skills",
+          "path": "books/p066-chan-hui-lu/skills/cangjie-anchor-confessions/SKILL.md",
+          "sha": "248e590751280738ff75ad58186fa64f204663c9",
+          "size": 2161
+        }
+      ]
+    },
+    {
+      "slug": "lecture-anchor",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/p232-zong-jiao-jing-yan-zhi-zhong-zhong/skills/cangjie-lecture-anchor/SKILL.md",
+          "sha": "8103346b846a1418a14082e09d0f7b91dea434b8",
+          "size": 2325
+        },
+        {
+          "repository": "xiangwujx/cangjie-socio-anthro-skills",
+          "path": "books/p098-fa-li-xue-de-fan-wei/skills/cangjie-lecture-anchor/SKILL.md",
+          "sha": "f931502f88912485c9bcceebaba94f8ca33ad3a2",
+          "size": 2250
+        }
+      ]
+    },
+    {
+      "slug": "three-paths",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/p240-bao-ga-fan-ge/skills/cangjie-three-paths/SKILL.md",
+          "sha": "4a1cb07c043b555a1cd463685d6dd6cbd6250f33",
+          "size": 2326
+        },
+        {
+          "repository": "xiangwujx/cangjie-history-literature-skills",
+          "path": "books/p012-shen-me-shi-quan-qiu-shi/skills/cangjie-three-paths/SKILL.md",
+          "sha": "00738bca36e0ca75195f05e4592363f5d1186d7a",
+          "size": 2340
+        }
+      ]
+    },
+    {
+      "slug": "esoteric-writing",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-philosophy-skills",
+          "path": "books/p245-mi-tu-zhi-jin/skills/cangjie-esoteric-writing/SKILL.md",
+          "sha": "4c5865bcdbaa5e5e1d127a92dfc71138fadebc7b",
+          "size": 2235
+        },
+        {
+          "repository": "xiangwujx/cangjie-politics-ir-skills",
+          "path": "books/p011-gu-jin-zheng-zhi-zhe-xue/skills/cangjie-esoteric-writing/SKILL.md",
+          "sha": "108ba095fe465ec3daefb644b4f53b0092310fa8",
+          "size": 2489
+        }
+      ]
+    },
+    {
+      "slug": "map-not-territory",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-psych-skills",
+          "path": "skills/cangjie-m216-map-not-territory/SKILL.md",
+          "sha": "4f70ccd9478232ed30967503f73ba9b3df1a8bb8",
+          "size": 10075
+        },
+        {
+          "repository": "xiangwujx/cangjie-thought-communication-skills",
+          "path": "skills/cangjie-m048-map-not-territory/SKILL.md",
+          "sha": "e365b6cf008f5baca058853c2e12d108e4023b3f",
+          "size": 3987
+        }
+      ]
+    },
+    {
+      "slug": "three-misreadings",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-psych-skills",
+          "path": "skills/cangjie-m280-three-misreadings/SKILL.md",
+          "sha": "fc8a54cb2bb6a610a07302529f0f90ca37113aae",
+          "size": 5728
+        },
+        {
+          "repository": "xiangwujx/cangjie-psych-skills",
+          "path": "skills/cangjie-m283-three-misreadings/SKILL.md",
+          "sha": "377aec99b6d02350c7bc1bcf24dc064b2376ebdf",
+          "size": 6830
+        },
+        {
+          "repository": "xiangwujx/cangjie-thought-communication-skills",
+          "path": "skills/cangjie-m017-three-misreadings/SKILL.md",
+          "sha": "1f807e7c2f7e86e214774d38df11ed73be77ae9d",
+          "size": 4833
+        }
+      ]
+    },
+    {
+      "slug": "satisficing-threshold",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-thought-communication-skills",
+          "path": "skills/cangjie-m003-satisficing-threshold/SKILL.md",
+          "sha": "4f1aad6e249c2d3c12c81d979588acf63ab82c84",
+          "size": 5645
+        },
+        {
+          "repository": "xiangwujx/cangjie-management-skills",
+          "path": "skills/cangjie-m014-satisficing-threshold/SKILL.md",
+          "sha": "b70c5bd7f19d38abc95d2920a7041e404140ab45",
+          "size": 4531
+        }
+      ]
+    },
+    {
+      "slug": "nine-step-loop",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-thought-communication-skills",
+          "path": "skills/cangjie-m008-nine-step-loop/SKILL.md",
+          "sha": "cf5a818b3166c78effb49928cc2acddc3f42b4e9",
+          "size": 5878
+        },
+        {
+          "repository": "xiangwujx/cangjie-edu-skills",
+          "path": "skills/cangjie-m103-nine-step-loop/SKILL.md",
+          "sha": "30adb60e98589b1fe2b5a17a8551f183a0db9c26",
+          "size": 8238
+        },
+        {
+          "repository": "xiangwujx/cangjie-edu-skills",
+          "path": "skills/cangjie-m166-nine-step-loop/SKILL.md",
+          "sha": "e6128295e149f21c595ee2cd5a7e38c855e29ab3",
+          "size": 9291
+        },
+        {
+          "repository": "xiangwujx/cangjie-edu-skills",
+          "path": "skills/cangjie-m87-nine-step-loop/SKILL.md",
+          "sha": "804475999d5d36809640cd1714acd65935a35121",
+          "size": 7941
+        }
+      ]
+    },
+    {
+      "slug": "figure-ground",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-thought-communication-skills",
+          "path": "skills/cangjie-m028-figure-ground/SKILL.md",
+          "sha": "57042f4fb699b237cabc3bc1cd018925b61ba66f",
+          "size": 4262
+        },
+        {
+          "repository": "xiangwujx/cangjie-aesthetics-skills",
+          "path": "books/p120-yi-shu-shi-zhi-jue/skills/cangjie-figure-ground/SKILL.md",
+          "sha": "22b70b697184556fa3f2cfc142319d609d6c46e6",
+          "size": 2571
+        }
+      ]
+    },
+    {
+      "slug": "evidence-grading",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-thought-communication-skills",
+          "path": "skills/cangjie-m030-evidence-grading/SKILL.md",
+          "sha": "de47df4433efef7a84c4c6cb094627f10180b456",
+          "size": 4105
+        },
+        {
+          "repository": "xiangwujx/cangjie-edu-skills",
+          "path": "skills/cangjie-m136-evidence-grading/SKILL.md",
+          "sha": "f28c200d2ef1c0109b68349ea7d989ffb00d9c1f",
+          "size": 7987
+        }
+      ]
+    },
+    {
+      "slug": "grammar-as-generator",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-thought-communication-skills",
+          "path": "skills/cangjie-m036-grammar-as-generator/SKILL.md",
+          "sha": "b83688536c30992779f15e3f8d6826541a4cf560",
+          "size": 4420
+        },
+        {
+          "repository": "xiangwujx/cangjie-computer-information-skills",
+          "path": "books/p027-sanzhongmiaoshuyuyandemoxing/skills/cangjie-grammar-as-generator/SKILL.md",
+          "sha": "7cabf9b271749139d216542189f204977b282c6e",
+          "size": 2241
+        }
+      ]
+    },
+    {
+      "slug": "abstraction-ladder",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-thought-communication-skills",
+          "path": "skills/cangjie-m040-abstraction-ladder/SKILL.md",
+          "sha": "e907901b8a01df22e360081f71e40a75900147b5",
+          "size": 4132
+        },
+        {
+          "repository": "xiangwujx/cangjie-math-stat-skills",
+          "path": "books/p053-shu-xue/skills/cangjie-abstraction-ladder/SKILL.md",
+          "sha": "9309406e600e176de33f06b7b092f71b484f0d26",
+          "size": 2489
+        }
+      ]
+    },
+    {
+      "slug": "three-elements",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-thought-communication-skills",
+          "path": "skills/cangjie-m055-three-elements/SKILL.md",
+          "sha": "d63d88ea5b3b0d21097a09063b5c9e2c15de5e6a",
+          "size": 3974
+        },
+        {
+          "repository": "xiangwujx/cangjie-politics-ir-skills",
+          "path": "books/p024-zheng-zhi-zhi-xu-yu-zheng/skills/cangjie-three-elements/SKILL.md",
+          "sha": "4927bd93e78b0127295c96769f2c3ef2bf0c1200",
+          "size": 3177
+        }
+      ]
+    },
+    {
+      "slug": "craft-not-science",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-management-skills",
+          "path": "skills/cangjie-m017-craft-not-science/SKILL.md",
+          "sha": "20e35e5ef910dafffec7505f1274ac9e42e960a1",
+          "size": 4267
+        },
+        {
+          "repository": "xiangwujx/cangjie-history-literature-skills",
+          "path": "books/p040-li-shi-xue-jia-de-ji-yi/skills/cangjie-craft-not-science/SKILL.md",
+          "sha": "2674941e3d636000f585c737c25510c6054c86ce",
+          "size": 2569
+        }
+      ]
+    },
+    {
+      "slug": "developmental-stages",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-edu-skills",
+          "path": "skills/cangjie-m105-developmental-stages/SKILL.md",
+          "sha": "158a4e6cd46c1a321e32e1c86eff64fea897fccf",
+          "size": 7443
+        },
+        {
+          "repository": "xiangwujx/cangjie-aesthetics-skills",
+          "path": "books/p102-tong-guo-yi-shu-de-jiao-yu/skills/cangjie-developmental-stages/SKILL.md",
+          "sha": "711a571675bd7d0dd409c83630cc50cc81a8660f",
+          "size": 2961
+        }
+      ]
+    },
+    {
+      "slug": "hypothesis-deduction",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-edu-skills",
+          "path": "skills/cangjie-m139-hypothesis-deduction/SKILL.md",
+          "sha": "6d71c5aa451624e7de78b8bea80ac6cb753a5fc1",
+          "size": 7797
+        },
+        {
+          "repository": "xiangwujx/cangjie-med-health-skills",
+          "path": "books/p021-shi-yan-yi-xue-yan-jiu-dao/skills/cangjie-hypothesis-deduction/SKILL.md",
+          "sha": "699fe38203dd9bf5522415e72844050ef3e375fc",
+          "size": 2277
+        }
+      ]
+    },
+    {
+      "slug": "calibration-check",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-edu-skills",
+          "path": "skills/cangjie-m185-calibration-check/SKILL.md",
+          "sha": "4332c05161b5044b2b2d1e28dcc24d82291cc0fe",
+          "size": 8401
+        },
+        {
+          "repository": "xiangwujx/cangjie-math-stat-skills",
+          "path": "books/p046-bei-ye-si-si-wei/skills/cangjie-calibration-check/SKILL.md",
+          "sha": "9e13286ac822db5b78f56d2659c111024e5f3063",
+          "size": 2543
+        }
+      ]
+    },
+    {
+      "slug": "soliloquy",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-aesthetics-skills",
+          "path": "books/p056-lun-ren-feng-su-yu-lun-he/skills/cangjie-soliloquy/SKILL.md",
+          "sha": "ee73b4dcef852d95fa10eac93d68984918c1cd77",
+          "size": 2743
+        },
+        {
+          "repository": "xiangwujx/cangjie-history-literature-skills",
+          "path": "books/p047-ha-mu-lei-te/skills/cangjie-soliloquy/SKILL.md",
+          "sha": "62af6982fd378410b8e6c1ffa2130b7766f4afb2",
+          "size": 2160
+        }
+      ]
+    },
+    {
+      "slug": "three-layers",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-aesthetics-skills",
+          "path": "books/p069-she-ying-xiao-shi/skills/cangjie-three-layers/SKILL.md",
+          "sha": "753ee0c384a96547b7972341b0643886ecbeeb9e",
+          "size": 2813
+        },
+        {
+          "repository": "xiangwujx/cangjie-aesthetics-skills",
+          "path": "books/p076-xu-shu-xue/skills/cangjie-three-layers/SKILL.md",
+          "sha": "3252b75ae130e752850d23394607c5da43091c8a",
+          "size": 2684
+        },
+        {
+          "repository": "xiangwujx/cangjie-politics-ir-skills",
+          "path": "books/p035-wen-ming-lun-gai-lve/skills/cangjie-three-layers/SKILL.md",
+          "sha": "d55a61fb691eeb53bb9a12f19ea03764b803026b",
+          "size": 2863
+        },
+        {
+          "repository": "xiangwujx/cangjie-socio-anthro-skills",
+          "path": "books/p014-yi-lai-de-gou-zao/skills/cangjie-three-layers/SKILL.md",
+          "sha": "aea62ce33651322013d1826696e5ff128f6e06bf",
+          "size": 2554
+        }
+      ]
+    },
+    {
+      "slug": "double-function",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-aesthetics-skills",
+          "path": "books/p087-jian-zhu-de-fu-za-xing-yu/skills/cangjie-double-function/SKILL.md",
+          "sha": "c86761b17f6154c732022ff7fd4d365fdd9630a7",
+          "size": 2778
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/p021-ganjuedefenxi/skills/cangjie-double-function/SKILL.md",
+          "sha": "5486e79aa9805366688cbf5531cab0928c324f2c",
+          "size": 2380
+        }
+      ]
+    },
+    {
+      "slug": "inside-outside",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-aesthetics-skills",
+          "path": "books/p087-jian-zhu-de-fu-za-xing-yu/skills/cangjie-inside-outside/SKILL.md",
+          "sha": "9c4953596d437079790fa047c55f574e5a223d6b",
+          "size": 2752
+        },
+        {
+          "repository": "xiangwujx/cangjie-history-literature-skills",
+          "path": "books/p030-li-shi-de-guan-nian/skills/cangjie-inside-outside/SKILL.md",
+          "sha": "3151ffea885bec2e640dc2fa63439368aa77315e",
+          "size": 2230
+        }
+      ]
+    },
+    {
+      "slug": "reenactment",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-aesthetics-skills",
+          "path": "books/p089-yi-shu-yuan-li/skills/cangjie-reenactment/SKILL.md",
+          "sha": "2a413e792dec43ce338241931089ad87f4b5afc4",
+          "size": 2878
+        },
+        {
+          "repository": "xiangwujx/cangjie-history-literature-skills",
+          "path": "books/p030-li-shi-de-guan-nian/skills/cangjie-reenactment/SKILL.md",
+          "sha": "4d77edc4e2d744194e275d30739bae8ddf323806",
+          "size": 2259
+        }
+      ]
+    },
+    {
+      "slug": "description-first",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-aesthetics-skills",
+          "path": "books/p094-fan-dui-chan-shi/skills/cangjie-description-first/SKILL.md",
+          "sha": "a9a3d7aed349df7f7e4dd00d4bd2d80a933b291e",
+          "size": 2819
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/p068-miaoshuwulihaiyangxuedaolun/skills/cangjie-description-first/SKILL.md",
+          "sha": "5bf6d087f75af2b558e02e56920d876e358776c5",
+          "size": 2532
+        }
+      ]
+    },
+    {
+      "slug": "reproduction",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-aesthetics-skills",
+          "path": "books/p104-mei-xue-yu-yi-shu-jiao-yu/skills/cangjie-reproduction/SKILL.md",
+          "sha": "3f2b0f140b41f3cd49140a6bf84151503f2f97a1",
+          "size": 2670
+        },
+        {
+          "repository": "xiangwujx/cangjie-socio-anthro-skills",
+          "path": "books/p031-zai-sheng-chan/skills/cangjie-reproduction/SKILL.md",
+          "sha": "f2213fda2e6f38e0c079edcc0bc58e9cda87741d",
+          "size": 2450
+        },
+        {
+          "repository": "xiangwujx/cangjie-socio-anthro-skills",
+          "path": "books/p048-qu-fen/skills/cangjie-reproduction/SKILL.md",
+          "sha": "2947d71d43d2b1949a5ccb84d9b501590217c17c",
+          "size": 2290
+        }
+      ]
+    },
+    {
+      "slug": "national-character-critique",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-aesthetics-skills",
+          "path": "books/p116-yi-shu-zhe-xue/skills/cangjie-national-character-critique/SKILL.md",
+          "sha": "15255692290d351b38bd6ecdf25ed53376d76cc1",
+          "size": 2874
+        },
+        {
+          "repository": "xiangwujx/cangjie-socio-anthro-skills",
+          "path": "books/p078-ju-yu-dao/skills/cangjie-national-character-critique/SKILL.md",
+          "sha": "2b3c13d24e90f1790571f273f7074a6c556c0452",
+          "size": 2457
+        }
+      ]
+    },
+    {
+      "slug": "negative-definition",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-math-stat-skills",
+          "path": "books/p033-ji-he-yuan-ben/skills/cangjie-negative-definition/SKILL.md",
+          "sha": "b3578fdb543ad6c5a0373ae23cf1daf6716e34b5",
+          "size": 2553
+        },
+        {
+          "repository": "xiangwujx/cangjie-politics-ir-skills",
+          "path": "books/p003-min-zhu-xin-lun/skills/cangjie-negative-definition/SKILL.md",
+          "sha": "d82e11f67dc81254ea6cdf39f0e8a93cb2afb503",
+          "size": 2391
+        }
+      ]
+    },
+    {
+      "slug": "unfinished-manuscript",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-politics-ir-skills",
+          "path": "books/p020-lun-guo-jia-de-zuo-yong/skills/cangjie-unfinished-manuscript/SKILL.md",
+          "sha": "b23ee965d8bed2b65bc658e5f2aa8ad659c38867",
+          "size": 2449
+        },
+        {
+          "repository": "xiangwujx/cangjie-history-literature-skills",
+          "path": "books/p040-li-shi-xue-jia-de-ji-yi/skills/cangjie-unfinished-manuscript/SKILL.md",
+          "sha": "148403bf0c6624506cc0878ab934dfed524218a1",
+          "size": 2252
+        }
+      ]
+    },
+    {
+      "slug": "two-books-structure",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-politics-ir-skills",
+          "path": "books/p026-wu-tuo-bang/skills/cangjie-two-books-structure/SKILL.md",
+          "sha": "2bdf70dfc0a74e58d3bc58e9ee47be5ecae3f99c",
+          "size": 2578
+        },
+        {
+          "repository": "xiangwujx/cangjie-socio-anthro-skills",
+          "path": "books/p092-fa-yu-guo-jia-de-yi-ban-li-lun/skills/cangjie-two-books-structure/SKILL.md",
+          "sha": "34dd0d2413b78dd74e9356af47af94daeb029d7f",
+          "size": 2307
+        }
+      ]
+    },
+    {
+      "slug": "imagined-community",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-politics-ir-skills",
+          "path": "books/p028-xiang-xiang-de-gong-tong-ti/skills/cangjie-imagined-community/SKILL.md",
+          "sha": "c5f48c23d0b331987245b4b4a1b9ff4c69b569fc",
+          "size": 2696
+        },
+        {
+          "repository": "xiangwujx/cangjie-socio-anthro-skills",
+          "path": "books/p035-gong-tong-ti/skills/cangjie-imagined-community/SKILL.md",
+          "sha": "7023152170b42dad4042fc367940ad0fd286fe28",
+          "size": 2381
+        }
+      ]
+    },
+    {
+      "slug": "three-premises",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-politics-ir-skills",
+          "path": "books/p038-da-guo-zheng-zhi-de-bei-ju/skills/cangjie-three-premises/SKILL.md",
+          "sha": "9fc8b44519c5862986f85bbf033423b4ccd87a3b",
+          "size": 2877
+        },
+        {
+          "repository": "xiangwujx/cangjie-socio-anthro-skills",
+          "path": "books/p063-fu-hao-hu-dong-lun/skills/cangjie-three-premises/SKILL.md",
+          "sha": "6682a157052f6d2a782997d11f2620f9cac1f1de",
+          "size": 2565
+        },
+        {
+          "repository": "xiangwujx/cangjie-med-health-skills",
+          "path": "books/p008-shuai-lao-de-biao-zhi-2023/skills/cangjie-three-premises/SKILL.md",
+          "sha": "7d6a962107840a026dea4c2ffc1a681ac19331ae",
+          "size": 2348
+        }
+      ]
+    },
+    {
+      "slug": "natural-experiment",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-politics-ir-skills",
+          "path": "books/p041-shi-min-zhu-yun-zhuan-qi-lai/skills/cangjie-natural-experiment/SKILL.md",
+          "sha": "6b4d4946632218efcb1f1737eee7ed15c933a78e",
+          "size": 2702
+        },
+        {
+          "repository": "xiangwujx/cangjie-med-health-skills",
+          "path": "books/p046-lun-huo-luan-de-chuan-bo/skills/cangjie-natural-experiment/SKILL.md",
+          "sha": "36f672b211d088785e8c17ee3bb35023a9c2aab5",
+          "size": 2233
+        }
+      ]
+    },
+    {
+      "slug": "performance-measure",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-politics-ir-skills",
+          "path": "books/p041-shi-min-zhu-yun-zhuan-qi-lai/skills/cangjie-performance-measure/SKILL.md",
+          "sha": "cf159db0dac6651296f82f3ebdf7a5183c2dde24",
+          "size": 2472
+        },
+        {
+          "repository": "xiangwujx/cangjie-computer-information-skills",
+          "path": "books/p015-jisuanjizuchengyushejiyingjianruanjianjiekou/skills/cangjie-performance-measure/SKILL.md",
+          "sha": "43d02c534fda1f2e2349d476d130fb9872fe1f75",
+          "size": 2328
+        }
+      ]
+    },
+    {
+      "slug": "anchor-part-topic",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-politics-ir-skills",
+          "path": "books/p043-min-zhu-ji-qi-pi-ping-zhe/skills/cangjie-anchor-part-topic/SKILL.md",
+          "sha": "6d0b8f76ffc20fdadf1203b472e13500909add1e",
+          "size": 2526
+        },
+        {
+          "repository": "xiangwujx/cangjie-med-health-skills",
+          "path": "books/p006-shen-ti-huo-dong-liu-xing/skills/cangjie-anchor-part-topic/SKILL.md",
+          "sha": "46bdb9ff08059c7c61fc41b80dcffadd2eb07ef3",
+          "size": 2459
+        }
+      ]
+    },
+    {
+      "slug": "anchor-part-chapter",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-politics-ir-skills",
+          "path": "books/p054-jiu-zhi-du-yu-da-ge-ming/skills/cangjie-anchor-part-chapter/SKILL.md",
+          "sha": "ec0e264276ae0dd523d7285ae0104e621659149a",
+          "size": 2681
+        },
+        {
+          "repository": "xiangwujx/cangjie-med-health-skills",
+          "path": "books/p011-jiu-ming-yin-shi-zhong-guo/skills/cangjie-anchor-part-chapter/SKILL.md",
+          "sha": "0fbed3acbf6c6a0675a72fbd96c816a6feeef016",
+          "size": 2418
+        }
+      ]
+    },
+    {
+      "slug": "quote-verification",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-socio-anthro-skills",
+          "path": "books/p017-zi-sha-lun/skills/cangjie-quote-verification/SKILL.md",
+          "sha": "8ffea83c1252ca847304d87f4edb42eda0bb654a",
+          "size": 2317
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/p049-feimanwulixuejiangyibubi/skills/cangjie-quote-verification/SKILL.md",
+          "sha": "1955420303a6f1989c254d1207f4c65cf3404bf0",
+          "size": 2576
+        }
+      ]
+    },
+    {
+      "slug": "autopoiesis",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-socio-anthro-skills",
+          "path": "books/p029-she-hui-de-she-hui/skills/cangjie-autopoiesis/SKILL.md",
+          "sha": "4fa8bfe9fe66f19c7de66ab285e34903971a22f6",
+          "size": 2476
+        },
+        {
+          "repository": "xiangwujx/cangjie-med-health-skills",
+          "path": "books/p051-jiu-ming-ni-zhuan-he-yu/skills/cangjie-autopoiesis/SKILL.md",
+          "sha": "213539f6289ca3a26bec0acc8da594cb5c77ea8b",
+          "size": 2282
+        }
+      ]
+    },
+    {
+      "slug": "self-description",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-socio-anthro-skills",
+          "path": "books/p029-she-hui-de-she-hui/skills/cangjie-self-description/SKILL.md",
+          "sha": "4c5c7da7e9c95a60bc0b9601cdb6895b1bbc8cea",
+          "size": 2450
+        },
+        {
+          "repository": "xiangwujx/cangjie-computer-information-skills",
+          "path": "books/p013-cchengxushejiyuyan/skills/cangjie-self-description/SKILL.md",
+          "sha": "50a64ab606207ae36fbf65130251eff114ff0578",
+          "size": 2339
+        }
+      ]
+    },
+    {
+      "slug": "section-anchor",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-socio-anthro-skills",
+          "path": "books/p081-de-guo-xing-fa-xue-zong-lun/skills/cangjie-section-anchor/SKILL.md",
+          "sha": "c19e1aa73aa067b5cb3fb5ad7990c963c52dac78",
+          "size": 2170
+        },
+        {
+          "repository": "xiangwujx/cangjie-history-literature-skills",
+          "path": "books/p060-wen-xue-de-yi-shu-zuo-pin/skills/cangjie-section-anchor/SKILL.md",
+          "sha": "3b554c785acda5903fad796d93f8f58836b107e4",
+          "size": 2426
+        }
+      ]
+    },
+    {
+      "slug": "eight-principles",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-socio-anthro-skills",
+          "path": "books/p087-fa-lv-de-dao-de-xing/skills/cangjie-eight-principles/SKILL.md",
+          "sha": "075cce4bbef466e59b59b7006cc993e2a4690510",
+          "size": 2332
+        },
+        {
+          "repository": "xiangwujx/cangjie-med-health-skills",
+          "path": "books/p015-zhong-guo-ju-min-shan-shi/skills/cangjie-eight-principles/SKILL.md",
+          "sha": "191f2536273370fc1a40c50f71f103ec421239ec",
+          "size": 2768
+        }
+      ]
+    },
+    {
+      "slug": "volume-chapter-anchor",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-socio-anthro-skills",
+          "path": "books/p091-lun-fa-de-jing-shen/skills/cangjie-volume-chapter-anchor/SKILL.md",
+          "sha": "101f6df6553ad37ca0fff7d655476cf96a8f931a",
+          "size": 2175
+        },
+        {
+          "repository": "xiangwujx/cangjie-history-literature-skills",
+          "path": "books/p023-luo-ma-di-guo-shuai-wang-shi/skills/cangjie-volume-chapter-anchor/SKILL.md",
+          "sha": "8008b572d3fecc7d4a69d69618f1c3cda5b46b9d",
+          "size": 2311
+        }
+      ]
+    },
+    {
+      "slug": "self-translation",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-socio-anthro-skills",
+          "path": "books/p095-mei-li-jian-he-zhong-guo-xian-fa-fen-xi-yu-jie-shi/skills/cangjie-self-translation/SKILL.md",
+          "sha": "bf083db0e82cff95e5db61c7fc7249b4e99b235f",
+          "size": 2160
+        },
+        {
+          "repository": "xiangwujx/cangjie-history-literature-skills",
+          "path": "books/p065-you-li-xi-si/skills/cangjie-self-translation/SKILL.md",
+          "sha": "eebef352f1d108441edfe82c1fab7858389570b0",
+          "size": 2117
+        }
+      ]
+    },
+    {
+      "slug": "essay-collection",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-socio-anthro-skills",
+          "path": "books/p097-fa-lv-de-quan-wei/skills/cangjie-essay-collection/SKILL.md",
+          "sha": "1feebd5e9be2c21cc0f82190634d23879d703792",
+          "size": 2265
+        },
+        {
+          "repository": "xiangwujx/cangjie-history-literature-skills",
+          "path": "books/p002-li-shi-yu-si-xiang/skills/cangjie-essay-collection/SKILL.md",
+          "sha": "3e40e6032d7811101bbc04364a87060a57fa81b5",
+          "size": 2320
+        }
+      ]
+    },
+    {
+      "slug": "anchor-structure",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-med-health-skills",
+          "path": "books/p015-zhong-guo-ju-min-shan-shi/skills/cangjie-anchor-structure/SKILL.md",
+          "sha": "829f8e748e31dd81cedb3feab4f5cd7dd215eaec",
+          "size": 2184
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/p023-kexuegemingdejiegou/skills/cangjie-anchor-structure/SKILL.md",
+          "sha": "134849da242c1745e60afdf9b5bcb1527bb8e987",
+          "size": 2628
+        }
+      ]
+    },
+    {
+      "slug": "three-phases",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-med-health-skills",
+          "path": "books/p037-zong-shi-e/skills/cangjie-three-phases/SKILL.md",
+          "sha": "8dd26d156ad6b555921cb93cf6da702a896081fb",
+          "size": 2331
+        },
+        {
+          "repository": "xiangwujx/cangjie-history-literature-skills",
+          "path": "books/p082-kao-gu-xue-si-xiang-shi/skills/cangjie-three-phases/SKILL.md",
+          "sha": "8a1af7dc10676d1ec93ad51d78c4ee2600d84eaf",
+          "size": 2414
+        }
+      ]
+    },
+    {
+      "slug": "randomization",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-med-health-skills",
+          "path": "books/p045-yin-guo-tui-duan-what-if/skills/cangjie-randomization/SKILL.md",
+          "sha": "41f08628defefa2a613a3f72dfe0d913071dc5d2",
+          "size": 2243
+        },
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/p014-nvshipincha/skills/cangjie-randomization/SKILL.md",
+          "sha": "3b6bf0cd4f52a1b0585bb2de6efea573054443c4",
+          "size": 2182
+        }
+      ]
+    },
+    {
+      "slug": "pvalue-critique",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-med-health-skills",
+          "path": "books/p049-xian-dai-liu-xing-bing-xue/skills/cangjie-pvalue-critique/SKILL.md",
+          "sha": "b9e478bcd5bf6c780c157e0a456a4f7c13cee07a",
+          "size": 2187
+        },
+        {
+          "repository": "xiangwujx/cangjie-computer-information-skills",
+          "path": "books/p042-tongjixuewanquanjiaocheng/skills/cangjie-pvalue-critique/SKILL.md",
+          "sha": "73fd091fea3ef868887117aaa256058392e56c70",
+          "size": 2163
+        }
+      ]
+    },
+    {
+      "slug": "whig-history-critique",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/p012-kexuedelicheng/skills/cangjie-whig-history-critique/SKILL.md",
+          "sha": "155577e008b700979751fcb7187bd811b4371a3b",
+          "size": 2230
+        },
+        {
+          "repository": "xiangwujx/cangjie-computer-information-skills",
+          "path": "books/p019-weishenmeguanyuyinguoguanxidexinkexue/skills/cangjie-whig-history-critique/SKILL.md",
+          "sha": "ac762b5eb652813a1872e432d0a6cf95a1d944a8",
+          "size": 2379
+        }
+      ]
+    },
+    {
+      "slug": "deep-time-scale",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-science-skills",
+          "path": "books/p046-shengmingjianshi/skills/cangjie-deep-time-scale/SKILL.md",
+          "sha": "e3a6a637a7ffaae1072668e0febd36dd2f0a7a15",
+          "size": 2165
+        },
+        {
+          "repository": "xiangwujx/cangjie-history-literature-skills",
+          "path": "books/p020-wan-wu-jian-shi/skills/cangjie-deep-time-scale/SKILL.md",
+          "sha": "2a366c546f63ffa1fe9e6df40afc15b9b3cfb5c9",
+          "size": 2325
+        }
+      ]
+    },
+    {
+      "slug": "four-questions",
+      "items": [
+        {
+          "repository": "xiangwujx/cangjie-history-literature-skills",
+          "path": "books/p086-kao-gu-xue-yu-yi-chan/skills/cangjie-four-questions/SKILL.md",
+          "sha": "55872ec5fceabd3cd1717827c362b265c66e88ab",
+          "size": 2423
+        },
+        {
+          "repository": "xiangwujx/cangjie-computer-information-skills",
+          "path": "books/p006-shenduxuexijichuyugainian/skills/cangjie-four-questions/SKILL.md",
+          "sha": "fefda80b22789d1311f749171af5a720aee49b19",
+          "size": 2621
+        }
+      ]
+    }
+  ]
+}
