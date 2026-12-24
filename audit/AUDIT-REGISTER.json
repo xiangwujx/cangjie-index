@@ -440,6 +440,31 @@
       "status": "open",
       "evidence": "Primary-source recheck of Sousa, How the Brain Learns Mathematics, 2nd ed. (2015) confirms Chapters 4–6 are organized around preschool, preadolescent, and adolescent math instruction. The book explicitly includes preschool math teaching and frames its strategies as suggestions compatible with then-current research, not definitive activities. The Skill's blanket wording that advanced teaching damages number sense is not supported by the accessible source evidence.",
       "disposition": "Rewrite as conditional risk: avoid mechanical symbolic drills before conceptual/representational foundations are ready; assess task and prior knowledge, and preserve individual variation. Verify exact evidence and age-band definitions before attributing fixed limits to the author."
+    },
+    {
+      "id": "SRC-0006",
+      "category": "source_traceability",
+      "title": "Froebel m105 Skill family mixes primary text, distiller synthesis, and modern operationalization",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Six m105 Skills were reviewed. Their cited 《人的教育》.md analysis manuscript is not present in the scanned GitHub tree. The four exact age bands are unverified in the primary source; the five-step preschool design procedure is a cross-chapter operational synthesis; several slogans and management transfers are not direct author quotations.",
+      "disposition": "Recover the source analysis manuscript and exact edition; mark P (primary text), S (cross-chapter synthesis), O (operationalization), and T (transfer) separately. Do not modify originals until source and user approval."
+    },
+    {
+      "id": "EFF-0001",
+      "category": "execution_effectiveness",
+      "title": "Education Skill combinations show provisional desk-test quality gains but lack independent and classroom validation",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills",
+        "xiangwujx/cangjie-psych-skills"
+      ],
+      "risk_level": "medium",
+      "status": "in_progress",
+      "evidence": "A common Grade 5 equivalent-fractions task was compared under no-Skill baseline, Sweller single-Skill, and a multi-Skill combination. Provisional rubric scores were 65, 81, and 90, respectively. This was a model self-evaluation and desk simulation only.",
+      "disposition": "Treat as hypothesis-generating. Require independent blind teacher review and classroom measures before claiming effectiveness."
     }
   ],
   "change_log": [
@@ -532,6 +557,11 @@
       "date": "2026-12-24",
       "action": "Completed primary-source recheck of Sousa mathematics age-fit Skill.",
       "note": "Verified 2015 second edition and Chapters 4–6. The book explicitly discusses preschool mathematics and frames its strategies as research-informed suggestions, not absolute age bans. Registered SRC-0005 for overstrong claim that advanced teaching damages number sense. No original Skill modified."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Expanded Froebel source review to the full m105 Skill family and initiated execution-effectiveness testing.",
+      "note": "Reviewed six related Froebel Skills; identified mixed provenance layers and missing source manuscript. Created a three-condition education task benchmark and completed the first desk simulation (C0/C1/C2). Results are provisional and not classroom evidence. No original Skills modified."
     }
   ],
   "inventory": {
@@ -710,7 +740,8 @@
       ],
       "froebel_internal_consistency": [
         "The Skill's R/E sections present exact age bands and require assignment to one of four age bins, while the cited original §22 says stages depend on living through developmental requirements of mind, feeling, and body, not merely reaching a certain age.",
-        "The source volume's stated scope is infancy and boyhood; the 14–21 youth category cannot be attributed to this volume without a separate source."
+        "The source volume's stated scope is infancy and boyhood; the 14–21 youth category cannot be attributed to this volume without a separate source.",
+        "Family-level review found R sections across the m105 series mix primary text, cross-chapter synthesis, and modern operationalization. The five-step preschool design sequence should be labeled as the distiller's synthesis, not a direct Froebel procedure."
       ],
       "sousa_math_age_fit": [
         "Age groupings are instructional design baselines, not individual diagnosis or fixed developmental stage thresholds.",
@@ -750,9 +781,10 @@
       "audit/sources/initial-source-audit.md",
       "audit/sources/locke-crossbook-source-recheck.md",
       "audit/sources/froebel-development-periods-recheck.md",
-      "audit/sources/sousa-math-development-age-fit-recheck.md"
+      "audit/sources/sousa-math-development-age-fit-recheck.md",
+      "audit/sources/froebel-skill-family-provenance-review.md"
     ],
-    "latest_recheck": "audit/sources/sousa-math-development-age-fit-recheck.md",
+    "latest_recheck": "audit/sources/froebel-skill-family-provenance-review.md",
     "findings": {
       "locke_habit_anchor_gap": "The Locke habit-formation Skill cites §§1–3 and 18–37 but omits §§64–66, the direct passages on repeated practice, few rules, sequential habit formation, and individual differences.",
       "locke_discipline_nuance": "Locke opposes routine corporal punishment but retains an exception for obstinacy/rebellion in §§78–86.",
@@ -768,6 +800,11 @@
         "status": "reviewed_with_qualification",
         "detail": "The 2015 second edition organizes Chapters 4–6 around preschool/kindergarten, preadolescent, and adolescent mathematics teaching. Its introduction describes the book's suggestions as research-compatible instructional options, not definitive activities, and notes that the information reflects research current at publication. Chapter 4 explicitly addresses preschool mathematics; the book cannot support a blanket ban on preschool mathematics or symbols. The Skill's absolute statement that early/advanced teaching will damage number sense needs conditional evidence and softer wording.",
         "report": "audit/sources/sousa-math-development-age-fit-recheck.md"
+      },
+      "froebel_skill_family": {
+        "status": "high_priority_family_level_provenance_review",
+        "detail": "Six cangjie-m105 Skills were reviewed. The source analysis manuscript 《人的教育》.md is absent from the scanned GitHub repository tree. The 0–3/3–7/7–14/14–21 scheme is not verified in Froebel's primary text; nineteenth-century educational sources show other periodizations, including three seven-year epochs, while scholarship summarizes Froebel's child development in three broad stages. The five-step preschool design procedure and several compressed slogans appear to be distillation/operationalization and need separate labels.",
+        "report": "audit/sources/froebel-skill-family-provenance-review.md"
       }
     },
     "next_steps": [
@@ -778,7 +815,25 @@
       "Trace the origin of the 0–3 / 3–7 / 7–14 / 14–21 four-period scheme; do not attribute it to Froebel until the exact source is identified.",
       "Revise the Froebel developmental-stage Skill's R and E sections after author approval so age is a contextual reference, not a hard stage classifier.",
       "Review the exact evidence behind the math Skill's claims about symbolic operations and number-sense harm; distinguish rote symbolic drill from meaningful symbolic representation.",
-      "Verify whether the Skill's three age bands correspond to explicit definitions in the cited 2015 edition or are a modern instructional grouping."
+      "Verify whether the Skill's three age bands correspond to explicit definitions in the cited 2015 edition or are a modern instructional grouping.",
+      "Obtain the original Froebel analysis manuscript 《人的教育》.md and the exact Chinese/English/German edition used for the m105 Skills.",
+      "Reclassify m105 R-section claims into primary-text evidence, distiller synthesis, operationalization, and transfer."
+    ]
+  },
+  "effectiveness": {
+    "status": "in_progress",
+    "protocol": "audit/effectiveness/EDU-EFFECTIVENESS-PILOT-01-PROTOCOL.md",
+    "completed_tests": [
+      "audit/effectiveness/EDU-EFFECTIVENESS-PILOT-01-DESKTOP-RESULTS.md"
+    ],
+    "limitations": [
+      "First three-condition comparison is a model-generated desk simulation, not independent blind evaluation or classroom evidence.",
+      "Scores 65/81/90 are provisional rubric self-scores and must not be interpreted as learning outcome effect sizes."
+    ],
+    "next_steps": [
+      "Obtain independent teacher blind ratings for C0/C1/C2 lesson plans.",
+      "Run a small classroom pilot and measure explanation, representation, transfer, retention, and teacher preparation cost.",
+      "Test another domain (e.g. student inquiry writing or mathematical problem solving) to see whether gains generalize."
     ]
   }
 }
