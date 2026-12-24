@@ -203,3 +203,17 @@
 - [EXEC-0002：验证与确认按生命周期持续规划](remediation/cross-domain/EXEC-0002-validation-lifecycle.REMEDIATION-DRAFT.md)
 
 两份文件均为建议文本，尚未写回学科仓库；需独立复核后再决定是否建立原库修订分支。
+
+
+## 十、第二批整改草案与定点复核
+
+第二批整改草案：
+- [METH-0003：管理问题的制度归因与竞争解释](remediation/cross-domain/METH-0003-management-causal-attribution.REMEDIATION-DRAFT.md)
+- [EXEC-0003：教育九步闭环与六阶段映射](remediation/cross-domain/EXEC-0003-education-nine-to-six-mapping.REMEDIATION-DRAFT.md)
+- [EXEC-0004：系统工程归因测量与基线](remediation/cross-domain/EXEC-0004-system-engineering-attribution-measurement.REMEDIATION-DRAFT.md)
+- [EXEC-0006：黑格尔个体性与法律卡修订](remediation/cross-domain/EXEC-0006-hegel-individuality-law.REMEDIATION-DRAFT.md)
+- [DOC-0002：《美国货币史》步骤编号修复](remediation/cross-domain/DOC-0002-american-monetary-history-numbering.REMEDIATION-DRAFT.md)
+
+A05、A08、A09定点复核结果见 [复核记录](rechecks/A05-A08-A09-RECHECK-2026-12-25.md)。A08和A09已撤回；A05作为已披露的版本学限制保留，不列为内容缺陷。
+
+以上均为总控审计分支中的整改草案，尚未写回原始学科仓库。
