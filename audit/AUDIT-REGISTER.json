@@ -1,12 +1,12 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "project": "Cangjie Skills Cross-Repository Audit",
   "repository": "xiangwujx/cangjie-index",
   "audit_standard": "audit/AUDIT-STANDARD.md",
   "scorecard": "audit/AUDIT-SCORECARD.md",
   "roadmap": "audit/AUDIT-ROADMAP.md",
-  "status": "baseline_completed_content_audit_pending",
-  "baseline_note": "Inventory counts reflect the previously verified repository scan; content-level audit has not started.",
+  "status": "risk_based_audit_in_progress",
+  "baseline_note": "The 15-repository inventory baseline is established. Content-level work has begun through risk-based samples and candidate reviews; this is not a card-by-card audit of all 14,305 Skills.",
   "totals": {
     "domain_repositories": 15,
     "skill_cards": 14305,
@@ -223,22 +223,26 @@
     {
       "id": "P2",
       "name": "重复扫描",
-      "status": "in_progress"
+      "status": "in_progress",
+      "note": "67 initial same-slug candidates fully reconciled (17 exact mirrors + 50 content-reviewed); semantic discovery across different slugs remains pending."
     },
     {
       "id": "P3",
       "name": "方法冲突审计",
-      "status": "not_started"
+      "status": "in_progress",
+      "note": "Four education/psychology/philosophy pilot reports completed; broader cross-domain audit remains pending."
     },
     {
       "id": "P4",
       "name": "来源可靠性审计",
-      "status": "in_progress"
+      "status": "in_progress",
+      "note": "Risk-based source samples and targeted primary-source rechecks completed; multiple provenance issues remain open."
     },
     {
       "id": "P5",
       "name": "执行有效性测试",
-      "status": "not_started"
+      "status": "in_progress",
+      "note": "One three-condition desk simulation completed at E0; independent blind evaluation and real-world pilot remain pending."
     },
     {
       "id": "P6",
@@ -562,6 +566,11 @@
       "date": "2026-12-24",
       "action": "Expanded Froebel source review to the full m105 Skill family and initiated execution-effectiveness testing.",
       "note": "Reviewed six related Froebel Skills; identified mixed provenance layers and missing source manuscript. Created a three-condition education task benchmark and completed the first desk simulation (C0/C1/C2). Results are provisional and not classroom evidence. No original Skills modified."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Operationalized the audit governance system and created reusable templates.",
+      "note": "Updated audit standard with P/S/O/T provenance labels, source verification states, quality state machine, release gates, responsibility fields, cross-repository disposition rules, and E0–E4 effectiveness evidence levels. Added audit center README and five reusable templates for card review, source evidence, cross-repository relations, effectiveness testing, and remediation/review. Updated roadmap with verified progress and risk-prioritized execution order. No original Skills in the 15 domain repositories were modified."
     }
   ],
   "inventory": {
@@ -835,5 +844,44 @@
       "Run a small classroom pilot and measure explanation, representation, transfer, retention, and teacher preparation cost.",
       "Test another domain (e.g. student inquiry writing or mathematical problem solving) to see whether gains generalize."
     ]
+  },
+  "templates": {
+    "skill_card": "audit/templates/SKILL-CARD-AUDIT-TEMPLATE.md",
+    "source_evidence": "audit/templates/SOURCE-EVIDENCE-REGISTER-TEMPLATE.md",
+    "cross_repository_relation": "audit/templates/CROSS-REPO-RELATION-TEMPLATE.md",
+    "effectiveness_test": "audit/templates/EFFECTIVENESS-TEST-TEMPLATE.md",
+    "remediation_review": "audit/templates/REMEDIATION-AND-REVIEW-TEMPLATE.md"
+  },
+  "governance": {
+    "quality_state_machine": [
+      "未审查",
+      "审查中",
+      "待补证据",
+      "待整改",
+      "复核中",
+      "正式发布",
+      "限制使用",
+      "暂停调用"
+    ],
+    "provenance_labels": {
+      "P": "Primary：原著明确表达或准确转述",
+      "S": "Synthesis：跨章节/文本综合",
+      "O": "Operationalization：蒸馏者操作化",
+      "T": "Transfer：现代或跨学科迁移"
+    },
+    "source_verification_states": [
+      "verified",
+      "partial",
+      "unverified",
+      "disputed"
+    ],
+    "effectiveness_evidence_levels": {
+      "E0": "设计推演或模型自评",
+      "E1": "独立盲评或专家评估",
+      "E2": "受控任务对照",
+      "E3": "真实场景小规模试用",
+      "E4": "多场景重复验证"
+    },
+    "original_skill_mutation_policy": "No deletion, merge, or overwrite in domain repositories without evidence-backed remediation, versioned change, and independent review."
   }
 }
