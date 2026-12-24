@@ -1042,6 +1042,10 @@
     {
       "date": "2026-12-25",
       "change": "Completed targeted 10-Skill political legitimacy/sovereignty/consent review; registered METH-0004, EXEC-0010, SRC-0018; prepared three remediation drafts. Montesquieu separation-of-powers Skill passed sample review with a note to distinguish division, checks and concerted movement. No source-domain Skill modified."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Completed E0 synthetic scenario execution test for political legitimacy framework: Hobbes conditional pass, Locke pass, Montesquieu pass. No new defect registered; further primary-text threshold check required for Hobbes protection failure."
     }
   ],
   "inventory": {
@@ -1284,7 +1288,8 @@
       "audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md",
       "audit/remediation/political-philosophy/cangjie-legitimacy-effectiveness",
       "audit/remediation/political-philosophy/cangjie-undivided-sovereignty",
-      "audit/remediation/political-philosophy/cangjie-locke-tacit-consent"
+      "audit/remediation/political-philosophy/cangjie-locke-tacit-consent",
+      "audit/tests/POLITICAL-LEGITIMACY-THREE-INSTITUTIONAL-SCENARIOS-E0-2026-12-25.md"
     ],
     "latest_recheck": "audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md",
     "findings": {
@@ -1357,6 +1362,22 @@
         "status": "targeted_ten_skill_review_three_findings_drafts_prepared",
         "detail": "Ten political legitimacy and sovereignty Skills directly read. Identified distinction gap between sociological and normative legitimacy; an invalid modern constitutional review stop condition in Hobbes indivisible sovereignty; and need to distinguish Locke tacit obedience during enjoyment from full political membership. Montesquieu powers review passed with nuance; Hobbes covenant/representation and Locke legislative trust/government dissolution structures had no confirmed defect in this sample.",
         "report": "audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md"
+      },
+      "political_legitimacy_three_scenario_e0": {
+        "status": "completed_no_new_defect_registered",
+        "test_type": "E0_synthetic_scenario_desktop_test",
+        "scenarios": [
+          "Hobbesian unified sovereignty and security protection",
+          "Lockean fiduciary government and breach of trust",
+          "Montesquieuian formal separation versus effective checks"
+        ],
+        "results": {
+          "hobbes": "conditional_pass_threshold_of_protection_failure_requires_further_primary_text_review",
+          "locke": "pass",
+          "montesquieu": "pass"
+        },
+        "limitations": "Synthetic scenarios only; no real-world empirical case or expert review. No original disciplinary repository modified.",
+        "report": "audit/tests/POLITICAL-LEGITIMACY-THREE-INSTITUTIONAL-SCENARIOS-E0-2026-12-25.md"
       }
     },
     "next_steps": [
