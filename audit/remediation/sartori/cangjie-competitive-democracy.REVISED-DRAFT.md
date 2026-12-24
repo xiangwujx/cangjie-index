@@ -3,7 +3,7 @@ name: cangjie-competitive-democracy
 description: |
   当评估政治竞争是否构成有效民主约束时使用。考察竞争开放性、反对派活动、选举规则、真实替换可能、领导者回应性及代表责任；不要把竞争简化为“谁都能参选”或“是否发生轮替”。
 source_book: Giovanni Sartori, The Theory of Democracy Revisited (1987)
-source_chapter: Chapter 6, §6.7, p.152; related §§6.8–6.9
+source_chapter: Chapter 6, §6.7, pp.152–155; related §§6.8–6.9
 tags: [sartori, competition, polyarchy, accountability]
 related_skills: [cangjie-vertical-democracy, cangjie-iron-law-of-oligarchy]
 ---
@@ -24,11 +24,19 @@ related_skills: [cangjie-vertical-democracy, cangjie-iron-law-of-oligarchy]
 
 竞争必须真实、开放并有后果；但竞争式民主只是描述大规模民主如何运作的理论模型，不等于民主全部理论，也不保证政策结果必然优良。
 
+## A1 — 原著论证结构（P/S）
+
 - §6.7：熊彼特的竞争性领导者选拔定义。
 - 萨托利指出，熊彼特定义主要说明民主的输入端，尚需解释治理输出。
 - “预期反应”规则连接选举程序与当选者的决策行为。
 - 萨托利将其概括为竞争—反馈理论；其描述性最低定义是“选举多头统治”。
 - 该模型解释民主如何运作，不代表民主理想、治理质量和制度完善程度的全部。
+
+## A2 — 迁移场景（T）
+
+适用于政党竞争、选举制度、公共问责和政治制度比较。用于非政治组织时，应明确说明这是类比迁移，不能把组织绩效竞聘直接等同于民主政治。
+
+## E — 操作流程（O/T）
 
 1. **检查竞争入口**：反对派能否组织、表达、参选和获取必要信息？
 2. **检查选举真实性**：选民是否面对真实选择？在位者是否可能失去权力？
@@ -40,18 +48,10 @@ related_skills: [cangjie-vertical-democracy, cangjie-iron-law-of-oligarchy]
 
 **产出**：选举输入—当选者预期—治理决策—选民反馈循环图。
 
-## A2 — 迁移场景（T）
-
-适用于政党竞争、选举制度、组织领导竞聘、公共问责和政治制度比较。用于非政治组织时，应明确说明这是类比迁移，不能把组织绩效竞聘直接等同于民主政治。
-
-## E — 操作流程（O/T）
-
-undefined
-
 ## B — 边界与误用防护
 
 - “谁都能上来试”不准确；制度规则和资源条件会影响竞争开放程度。
 - 单次没有发生政党轮替，不足以证明竞争不存在。
 - 形式选举和候选人数量也不足以证明竞争有效。
 - 竞争式民主不保证政策正确或治理绩效优良；民主性质与治理结果质量需要分开评价。
-- 本卡五维评估表为操作化（O/T），不能伪装成萨托利原著的原生指标体系。
+- 本卡的评估流程为操作化（O/T），不能伪装成萨托利原著的原生指标体系。
