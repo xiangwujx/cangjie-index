@@ -15,6 +15,9 @@
 - [执行有效性测试](templates/EFFECTIVENESS-TEST-TEMPLATE.md)
 - [整改与复核](templates/REMEDIATION-AND-REVIEW-TEMPLATE.md)
 
+## 最新联合测试报告
+- [五组跨学科联合任务测试与问题登记衔接报告（2026-12-25）](CROSS-DOMAIN-COMBINED-PILOT-2026-12-25.md)
+
 ## 审计报告目录
 - `inventory/`：仓库与Skill清单
 - `duplicates/`：重复候选与内容比较
