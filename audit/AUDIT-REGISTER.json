@@ -588,8 +588,8 @@
       ],
       "risk_level": "high",
       "status": "ten_drafts_prepared_partial_primary_review_chapters_1_to_4_and_partial_5_complete_chapter_6_pending",
-      "evidence": "All ten Skill bodies, README and Skill index were read. The named LY.md source file was not found in the repository or Library search. University of Chicago Press official records and Google Books TOC confirm the 1953 edition and chapter page ranges. A third-party-hosted original scan was directly reviewed but covers only approximately pp.1–195; Chapters I–IV and part of V are directly checked. Chapter VI (Rousseau/Burke) is supported only by TOC, EBSCO 2022 overview, and specialist scholarship pending full primary-text access.",
-      "disposition": "Ten RIA++ revised drafts prepared under audit/remediation/strauss-natural-right/. Key corrections: distinguish historicism from historical research; refine the fact/value critique; avoid reducing classical/modern natural right to singular/plural wording; mark Hobbes interpretation as Strauss's reconstruction; retain chapter VI evidence limitations; correct page-citation practice; mark the four-column facts/judgments tool as O/T. See audit/sources/STRAUSS-NATURAL-RIGHT-AND-HISTORY-TEN-SKILL-REVIEW-2026-12-24.md and audit/sources/STRAUSS-NATURAL-RIGHT-TEN-SKILLS-CHAPTER-PAGE-EVIDENCE-INDEX-2026-12-24.md. Original subject-repository Skill files remain unchanged."
+      "evidence": "All ten Skill bodies, README and Skill index were read. The named LY.md source file was not found in the repository or Library search. University of Chicago Press official records and Google Books TOC confirm the 1953 edition and chapter page ranges. A third-party-hosted original scan was directly reviewed but covers only approximately pp.1–195; Chapters I–IV and part of V are directly checked. Chapter VI (Rousseau/Burke) is supported only by TOC, EBSCO 2022 overview, and specialist scholarship pending full primary-text access. Cross-tradition supplement directly compares Aristotle NE V.7 (1134b–1135a), Hobbes Leviathan XIV, Locke Second Treatise §§4–7, Rousseau Social Contract I.6/I.8, and Burke Reflections (1790). It identifies over-compression risks: Aristotle's natural justice is not simply immutable; Hobbes distinguishes right as liberty from law as obligation; Locke retains natural-law duties alongside rights; Rousseau's social contract concerns transformation from natural to civil/moral freedom and common body; Burke affirms real rights while emphasizing institutional mediation and prudential adjustment. See audit/sources/NATURAL-RIGHT-LAW-CROSS-TRADITION-CONCEPT-BOUNDARY-REVIEW-2026-12-25.md.",
+      "disposition": "Ten RIA++ revised drafts prepared under audit/remediation/strauss-natural-right/. Key corrections: distinguish historicism from historical research; refine the fact/value critique; avoid reducing classical/modern natural right to singular/plural wording; mark Hobbes interpretation as Strauss's reconstruction; retain chapter VI evidence limitations; correct page-citation practice; mark the four-column facts/judgments tool as O/T. See audit/sources/STRAUSS-NATURAL-RIGHT-AND-HISTORY-TEN-SKILL-REVIEW-2026-12-24.md and audit/sources/STRAUSS-NATURAL-RIGHT-TEN-SKILLS-CHAPTER-PAGE-EVIDENCE-INDEX-2026-12-24.md. Original subject-repository Skill files remain unchanged. Supplement the ten revised drafts with author-text cross-checks and require five dimensions: normative basis, subject, rights/duties structure, political community, institutionalization. Four core drafts (ancient-right-vs-modern-rights, classical-natural-right, hobbes-turn, crisis-rousseau-burke) now include safeguards. This remains a supplementary concept review; Strauss Chs. IV–VI full primary collation and Chinese edition/page verification remain outstanding."
     },
     {
       "id": "SRC-0016",
@@ -981,6 +981,10 @@
     {
       "date": "2026-12-25",
       "change": "Re-read all seven Froebel m105 Skills; added Rusk three-stage, Heinemann 1893 edited five-stage, and Hadow six-stage comparison; recorded unresolved provenance of the four-band scheme and age-classification dependency from developmental-stages to gift-sequence."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added primary-text cross-tradition concept review to SRC-0015; supplemented four Strauss natural-right revised drafts with Aristotle/Hobbes/Locke/Rousseau/Burke boundary checks. No original domain Skill modified."
     }
   ],
   "inventory": {
@@ -1215,9 +1219,10 @@
       "audit/sources/SARTORI-DEMOCRACY-NEW-THEORY-SKILL-CLUSTER-REVIEW-2026-12-24.md",
       "audit/sources/DREIKURS-STEP-QUOTE-AND-PROGRAM-PROVENANCE-RECHECK-2026-12-25.md",
       "audit/sources/SOUSA-M230-PRESCHOOL-SYMBOL-BOUNDARY-RECHECK-2026-12-25.md",
-      "audit/sources/FROEBEL-M105-SEVEN-SKILL-SOURCE-LAYER-RECHECK-2026-12-25.md"
+      "audit/sources/FROEBEL-M105-SEVEN-SKILL-SOURCE-LAYER-RECHECK-2026-12-25.md",
+      "audit/sources/NATURAL-RIGHT-LAW-CROSS-TRADITION-CONCEPT-BOUNDARY-REVIEW-2026-12-25.md"
     ],
-    "latest_recheck": "audit/sources/FROEBEL-M105-SEVEN-SKILL-SOURCE-LAYER-RECHECK-2026-12-25.md",
+    "latest_recheck": "audit/sources/NATURAL-RIGHT-LAW-CROSS-TRADITION-CONCEPT-BOUNDARY-REVIEW-2026-12-25.md",
     "findings": {
       "locke_habit_anchor_gap": "The Locke habit-formation Skill cites §§1–3 and 18–37 but omits §§64–66, the direct passages on repeated practice, few rules, sequential habit formation, and individual differences. Latest review confirms the gap; add §§64–66 and distinguish primary claims from the operational checklist.",
       "locke_discipline_nuance": "Locke opposes routine corporal punishment but retains an exception for obstinacy/rebellion in §§78–86. Latest review confirms the need to distinguish opposition to routine corporal punishment from the narrow exception for obstinacy.",
@@ -1273,6 +1278,11 @@
         "status": "confirmed_provenance_and_dependency_risk",
         "detail": "Seven Skills directly reread. Exact four-band scheme 0–3/3–7/7–14/14–21 remains untraced. The 1826 work §22 rejects age alone as the criterion; Rusk 1933 later summary has three stages; Heinemann 1893 edited Froebel Letters presents five stages but disclaims literal translation; Hadow 1931 discusses six stages and critiques fixed age boundaries. Remove author attribution and fixed-age execution; distinguish P/S/O/T; remove stage-classification prerequisite from gift-sequence.",
         "report": "audit/sources/FROEBEL-M105-SEVEN-SKILL-SOURCE-LAYER-RECHECK-2026-12-25.md"
+      },
+      "natural_right_cross_tradition": {
+        "status": "supplementary_primary_text_cross_check_complete_strauss_full_text_pending",
+        "detail": "Cross-checked Aristotle NE V.7, Hobbes Leviathan XIV, Locke Second Treatise §§4–7, Rousseau Social Contract I.6/I.8, and Burke Reflections 1790. Identified overgeneralization risks: Aristotle's natural justice is changeable in human affairs; Hobbes distinguishes right/liberty from law/obligation; Locke combines rights with natural-law duties; Rousseau transforms natural into civil/moral freedom in a common body; Burke affirms real rights while emphasizing institutional/prudential mediation.",
+        "report": "audit/sources/NATURAL-RIGHT-LAW-CROSS-TRADITION-CONCEPT-BOUNDARY-REVIEW-2026-12-25.md"
       }
     },
     "next_steps": [
