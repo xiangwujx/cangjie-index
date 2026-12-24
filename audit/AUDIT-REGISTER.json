@@ -339,9 +339,9 @@
         "xiangwujx/cangjie-computer-information-skills"
       ],
       "risk_level": "medium",
-      "status": "open",
+      "status": "accepted",
       "evidence": "Dewey m139 has catalog/book identity but no matching source manuscript in tree; Bernard README references FY.md and Wasserman README references LY.md, neither file appears in their repository trees.",
-      "disposition": "Obtain original analysis manuscripts or authoritative editions and add version/chapter/page-level evidence. Do not infer source inaccuracy from absence alone."
+      "disposition": "Confirmed source-chain gap for the sampled Dewey m139, Bernard hypothesis-deduction, and Wasserman p-value Skills: the referenced analysis manuscripts are absent from scanned repository trees; the Skill R sections provide only coarse chapter anchors and no page-level evidence. This does not establish that their interpretations are wrong. See audit/sources/DEWEY-BERNARD-WASSERMAN-SOURCE-REVIEW.md for card-level findings and remediation."
     },
     {
       "id": "DUP-0005",
@@ -586,6 +586,11 @@
       "date": "2026-12-24",
       "action": "Completed source-focused review of Bruner, Sweller, Bandura, and Dreikurs-related Skills.",
       "note": "Reviewed four Skills across education and psychology repositories. Confirmed missing referenced analysis manuscripts for Bruner, Sweller, and Bandura; identified that the 'rewards and punishments are two sides of the same coin' quotation in the Dreikurs Skill is traceably associated with Alfie Kohn's Punished by Rewards rather than verified as a Dreikurs quotation; flagged the unsupported STEP global-standard claim. Created audit/sources/BRUNER-SWELLER-BANDURA-DREIKURS-SOURCE-REVIEW.md. SRC-0003 elevated to high and accepted pending remediation. No original Skills modified."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Completed targeted source review of Dewey, Bernard, and Wasserman Skills.",
+      "note": "Reviewed three Skill cards and confirmed that their referenced source analysis manuscripts are absent from scanned repository trees. Recorded specific anchor, version, and P/S/O/T separation requirements in audit/sources/DEWEY-BERNARD-WASSERMAN-SOURCE-REVIEW.md. SRC-0001 moved to accepted as a confirmed traceability gap, not as a finding of factual error. No original Skills modified."
     }
   ],
   "inventory": {
@@ -881,6 +886,21 @@
       ],
       "finding": "Source traceability gaps confirmed; a high-risk quotation attribution issue identified in the Dreikurs Skill.",
       "limitation": "Referenced analysis manuscripts were not found in scanned repository trees; Kohn quotation page-level verification against the specified primary edition remains outstanding."
+    },
+    "dewey_bernard_wasserman_review": "audit/sources/DEWEY-BERNARD-WASSERMAN-SOURCE-REVIEW.md",
+    "dewey_bernard_wasserman_scope": {
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills",
+        "xiangwujx/cangjie-med-health-skills",
+        "xiangwujx/cangjie-computer-information-skills"
+      ],
+      "skill_cards_reviewed": [
+        "cangjie-m139-hypothesis-deduction",
+        "cangjie-hypothesis-deduction",
+        "cangjie-pvalue-critique"
+      ],
+      "finding": "All three Skills need more precise original-edition anchors and P/S/O/T separation; the current R sections rely on missing analysis manuscripts or coarse chapter references.",
+      "limitation": "No source manuscript was found in the scanned repository trees; the review does not infer source inaccuracy from absence."
     }
   },
   "effectiveness": {
