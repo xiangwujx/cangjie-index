@@ -443,8 +443,8 @@
       ],
       "risk_level": "medium",
       "status": "open",
-      "evidence": "Primary-source recheck of Sousa, How the Brain Learns Mathematics, 2nd ed. (2015) confirms Chapters 4–6 are organized around preschool, preadolescent, and adolescent math instruction. The book explicitly includes preschool math teaching and frames its strategies as suggestions compatible with then-current research, not definitive activities. The Skill's blanket wording that advanced teaching damages number sense is not supported by the accessible source evidence.",
-      "disposition": "Rewrite as conditional risk: avoid mechanical symbolic drills before conceptual/representational foundations are ready; assess task and prior knowledge, and preserve individual variation. Verify exact evidence and age-band definitions before attributing fixed limits to the author."
+      "evidence": "Primary-source recheck of Sousa, How the Brain Learns Mathematics, 2nd ed. (2015) confirms Chapters 4–6 are organized around preschool, preadolescent, and adolescent math instruction. The book explicitly includes preschool math teaching and frames its strategies as suggestions compatible with then-current research, not definitive activities. The Skill's blanket wording that advanced teaching damages number sense is not supported by the accessible source evidence. 2026-12-25: Corwin's publisher record confirms the second edition, ISBN 9781483368467, and its 2014 publication date; catalog records may list 2015. The contents explicitly include separate chapters on preschool/kindergarten, preadolescent, and adolescent mathematics teaching. The source supports age-group-specific discussion, but the m230 claim that advanced teaching 'will damage number sense' and yield negative benefit is not established by the chapter structure or cited page-level evidence. The skill's age-first execution rule also conflicts with its own boundary against judging solely by age.",
+      "disposition": "Rewrite as conditional risk: avoid mechanical symbolic drills before conceptual/representational foundations are ready; assess task and prior knowledge, and preserve individual variation. Verify exact evidence and age-band definitions before attributing fixed limits to the author. 2026-12-25: keep open pending remediation. Distinguish chapter cohorts from fixed developmental cutoffs; remove or substantiate the strong causal claim; make task demands, prior knowledge, representations and observed performance primary, with age as contextual information. See audit/sources/SOUSA-M230-AGE-STAGE-SOURCE-REVIEW-2026-12-25.md."
     },
     {
       "id": "SRC-0006",
@@ -1179,5 +1179,5 @@
     },
     "original_skill_mutation_policy": "No deletion, merge, or overwrite in domain repositories without evidence-backed remediation, versioned change, and independent review."
   },
-  "last_recheck": "2026-12-25: Locke primary anchors confirmed; Bruner quotation attribution corrected at source level; Sweller 1988/1994/2006 publication chain expanded; Froebel 1887 Hailmann edition and §22 age-stage limitation reconfirmed. No original subject-repository Skill files modified."
+  "last_recheck": "2026-12-25: Locke, Bruner, Sweller, Froebel and Sousa source rechecks recorded; original subject-repository Skill files remain unchanged."
 }
