@@ -1,0 +1,265 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-24",
+  "source": "GitHub main branch recursive Git tree",
+  "scope": "15 subject repositories; structural inventory only",
+  "totals": {
+    "repositories": 15,
+    "skill_files": 14305,
+    "empty_skill_files": 0,
+    "skill_files_under_500_bytes": 0,
+    "tree_truncated_repositories": 0,
+    "count_mismatches": 0
+  },
+  "repositories": [
+    {
+      "repository": "xiangwujx/cangjie-philosophy-skills",
+      "domain": "哲学",
+      "expected": 3401,
+      "actual": 3401,
+      "tree_entries": 8042,
+      "tree_truncated": false,
+      "empty_skill_files": 0,
+      "under_500_bytes": 0,
+      "layout": "books/<book>/skills/<skill>/SKILL.md",
+      "root_docs": [
+        "README.md",
+        "FRAMEWORK.md",
+        "SKILL-INDEX.md"
+      ]
+    },
+    {
+      "repository": "xiangwujx/cangjie-psych-skills",
+      "domain": "心理学",
+      "expected": 1166,
+      "actual": 1166,
+      "tree_entries": 2345,
+      "tree_truncated": false,
+      "empty_skill_files": 0,
+      "under_500_bytes": 0,
+      "layout": "skills/<skill>/SKILL.md",
+      "root_docs": [
+        "README.md",
+        "FRAMEWORK.md",
+        "SKILL-INDEX.md"
+      ]
+    },
+    {
+      "repository": "xiangwujx/cangjie-thought-communication-skills",
+      "domain": "思想与交流",
+      "expected": 696,
+      "actual": 696,
+      "tree_entries": 1441,
+      "tree_truncated": false,
+      "empty_skill_files": 0,
+      "under_500_bytes": 0,
+      "layout": "skills/<skill>/SKILL.md",
+      "root_docs": [
+        "README.md",
+        "FRAMEWORK.md",
+        "SKILL-INDEX.md"
+      ]
+    },
+    {
+      "repository": "xiangwujx/cangjie-management-skills",
+      "domain": "管理与组织行为",
+      "expected": 518,
+      "actual": 518,
+      "tree_entries": 1045,
+      "tree_truncated": false,
+      "empty_skill_files": 0,
+      "under_500_bytes": 0,
+      "layout": "skills/<skill>/SKILL.md",
+      "root_docs": [
+        "README.md",
+        "FRAMEWORK.md",
+        "SKILL-INDEX.md"
+      ]
+    },
+    {
+      "repository": "xiangwujx/cangjie-edu-skills",
+      "domain": "教育学",
+      "expected": 903,
+      "actual": 903,
+      "tree_entries": 1814,
+      "tree_truncated": false,
+      "empty_skill_files": 0,
+      "under_500_bytes": 0,
+      "layout": "skills/<skill>/SKILL.md",
+      "root_docs": [
+        "README.md",
+        "FRAMEWORK.md",
+        "SKILL-INDEX.md"
+      ]
+    },
+    {
+      "repository": "xiangwujx/cangjie-aesthetics-skills",
+      "domain": "美学与艺术学",
+      "expected": 1080,
+      "actual": 1080,
+      "tree_entries": 2773,
+      "tree_truncated": false,
+      "empty_skill_files": 0,
+      "under_500_bytes": 0,
+      "layout": "books/<book>/skills/<skill>/SKILL.md",
+      "root_docs": [
+        "README.md",
+        "FRAMEWORK.md",
+        "SKILL-INDEX.md"
+      ]
+    },
+    {
+      "repository": "xiangwujx/cangjie-math-stat-skills",
+      "domain": "数学与统计学",
+      "expected": 600,
+      "actual": 600,
+      "tree_entries": 1494,
+      "tree_truncated": false,
+      "empty_skill_files": 0,
+      "under_500_bytes": 0,
+      "layout": "books/<book>/skills/<skill>/SKILL.md",
+      "root_docs": [
+        "README.md",
+        "FRAMEWORK.md",
+        "SKILL-INDEX.md"
+      ]
+    },
+    {
+      "repository": "xiangwujx/cangjie-politics-ir-skills",
+      "domain": "政治学与国际关系",
+      "expected": 547,
+      "actual": 547,
+      "tree_entries": 1388,
+      "tree_truncated": false,
+      "empty_skill_files": 0,
+      "under_500_bytes": 0,
+      "layout": "books/<book>/skills/<skill>/SKILL.md",
+      "root_docs": [
+        "README.md",
+        "FRAMEWORK.md",
+        "SKILL-INDEX.md"
+      ]
+    },
+    {
+      "repository": "xiangwujx/cangjie-economics-skills",
+      "domain": "经济学与金融",
+      "expected": 1639,
+      "actual": 1639,
+      "tree_entries": 3881,
+      "tree_truncated": false,
+      "empty_skill_files": 0,
+      "under_500_bytes": 0,
+      "layout": "books/<book>/skills/<skill>/SKILL.md",
+      "root_docs": [
+        "README.md",
+        "FRAMEWORK.md",
+        "SKILL-INDEX.md"
+      ]
+    },
+    {
+      "repository": "xiangwujx/cangjie-socio-anthro-skills",
+      "domain": "社会学与人类学",
+      "expected": 902,
+      "actual": 902,
+      "tree_entries": 2336,
+      "tree_truncated": false,
+      "empty_skill_files": 0,
+      "under_500_bytes": 0,
+      "layout": "books/<book>/skills/<skill>/SKILL.md",
+      "root_docs": [
+        "README.md",
+        "FRAMEWORK.md",
+        "SKILL-INDEX.md"
+      ]
+    },
+    {
+      "repository": "xiangwujx/cangjie-med-health-skills",
+      "domain": "生命健康与医学",
+      "expected": 658,
+      "actual": 658,
+      "tree_entries": 1707,
+      "tree_truncated": false,
+      "empty_skill_files": 0,
+      "under_500_bytes": 0,
+      "layout": "books/<book>/skills/<skill>/SKILL.md",
+      "root_docs": [
+        "README.md",
+        "FRAMEWORK.md",
+        "SKILL-INDEX.md"
+      ]
+    },
+    {
+      "repository": "xiangwujx/cangjie-science-skills",
+      "domain": "科学思想与自然哲学",
+      "expected": 816,
+      "actual": 816,
+      "tree_entries": 2175,
+      "tree_truncated": false,
+      "empty_skill_files": 0,
+      "under_500_bytes": 0,
+      "layout": "mixed: books/... and skills/...",
+      "root_docs": [
+        "README.md",
+        "FRAMEWORK.md",
+        "SKILL-INDEX.md"
+      ]
+    },
+    {
+      "repository": "xiangwujx/cangjie-history-literature-skills",
+      "domain": "历史学与文学",
+      "expected": 649,
+      "actual": 649,
+      "tree_entries": 1769,
+      "tree_truncated": false,
+      "empty_skill_files": 0,
+      "under_500_bytes": 0,
+      "layout": "books/<book>/skills/<skill>/SKILL.md",
+      "root_docs": [
+        "README.md",
+        "FRAMEWORK.md",
+        "SKILL-INDEX.md"
+      ]
+    },
+    {
+      "repository": "xiangwujx/cangjie-computer-information-skills",
+      "domain": "计算机与信息科学",
+      "expected": 384,
+      "actual": 384,
+      "tree_entries": 1020,
+      "tree_truncated": false,
+      "empty_skill_files": 0,
+      "under_500_bytes": 0,
+      "layout": "books/<book>/skills/<skill>/SKILL.md",
+      "root_docs": [
+        "README.md",
+        "FRAMEWORK.md",
+        "SKILL-INDEX.md"
+      ]
+    },
+    {
+      "repository": "xiangwujx/cangjie-systems-engineering-skills",
+      "domain": "系统与工程",
+      "expected": 346,
+      "actual": 346,
+      "tree_entries": 749,
+      "tree_truncated": false,
+      "empty_skill_files": 0,
+      "under_500_bytes": 0,
+      "layout": "skills/<skill>/SKILL.md",
+      "root_docs": [
+        "README.md",
+        "FRAMEWORK.md",
+        "SKILL-INDEX.md"
+      ]
+    }
+  ],
+  "notes": [
+    "All 15 repositories returned complete recursive trees (truncated=false).",
+    "All actual SKILL.md counts matched the previously registered counts.",
+    "No empty SKILL.md files and no SKILL.md files under 500 bytes were found.",
+    "All 15 repositories contain root README.md, FRAMEWORK.md, and SKILL-INDEX.md.",
+    "Directory layouts differ; science repository uses a mixed layout. Inventory tools must not assume one path convention.",
+    "The 500-byte threshold is only a structural anomaly screen, not a quality criterion.",
+    "No content-wide frontmatter, citation, or source verification has been completed."
+  ]
+}
