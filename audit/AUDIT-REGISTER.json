@@ -248,7 +248,7 @@
       "id": "P6",
       "name": "整改与复核",
       "status": "in_progress",
-      "note": "Sartori ten-card cluster: first-round primary-text collation and internal adversarial review complete; independent review pending. Wolff An Introduction to Political Philosophy ten-card cluster: first-round audit and ten RIA++ remediation drafts prepared; fourth-edition full-text/page-level verification and independent review pending. Wendt Social Theory of International Politics eleven-card cluster: first-round original-text review, proposition evidence index, and eleven RIA++ remediation drafts completed; independent review pending. Aristotle Politics ten-card cluster: first-round Bekker-level collation, ten RIA++ remediation drafts, and source evidence index completed; Wu Shoupeng translation page-level verification and independent review pending. Berlin Four Essays on Liberty / Liberty ten-card cluster: edition audit, OUP source verification, ten RIA++ remediation drafts, and proposition/edition evidence index completed; independent review pending."
+      "note": "Sartori ten-card cluster: first-round primary-text collation and internal adversarial review complete; independent review pending. Wolff An Introduction to Political Philosophy ten-card cluster: first-round audit and ten RIA++ remediation drafts prepared; fourth-edition full-text/page-level verification and independent review pending. Wendt Social Theory of International Politics eleven-card cluster: first-round original-text review, proposition evidence index, and eleven RIA++ remediation drafts completed; independent review pending. Aristotle Politics ten-card cluster: first-round Bekker-level collation, ten RIA++ remediation drafts, and source evidence index completed; Wu Shoupeng translation page-level verification and independent review pending. Berlin Four Essays on Liberty / Liberty ten-card cluster: edition audit, OUP source verification, ten RIA++ remediation drafts, and proposition/edition evidence index completed; independent review pending. Berlin expanded Liberty nine-card cluster: OUP contents/abstract audit, nine RIA++ remediation drafts, and authorship/edition evidence index completed; cross-cluster overlap with the prior Four Essays cluster recorded; independent review pending."
     },
     {
       "id": "P7",
@@ -530,6 +530,18 @@
       "status": "ten_drafts_prepared_first_round_source_review_complete_independent_review_pending",
       "evidence": "All ten Skill bodies, project README and Skill index were read. The project README references a source LY.md that is absent from the named project path and was not found in Library search. Oxford University Press official records confirm Liberty (2nd edn), edited by Henry Hardy, published 7 March 2002, ISBN 9780199249893, as the expanded edition of Four Essays on Liberty (1969); OUP contents confirm five essays, additional writings, three autobiographical appendices, and the exact title The Purpose Justifies the Ways. OUP chapter pages confirm key page ranges and chapter abstracts; SEP and scholarly literature corroborate the distinction between value pluralism and relativism and the scope of Historical Inevitability.",
       "disposition": "Ten complete RIA++ revised drafts prepared under audit/remediation/berlin/. Major corrections: negative liberty is not an absolute priority; positive liberty is not inherently coercive; Historical Inevitability does not reject causal explanation; The Purpose Justifies the Ways is a short story written when Berlin was twelve, not a mature ethical doctrine; 1969 Four Essays and 2002 Liberty must be separated. See audit/sources/BERLIN-FOUR-ESSAYS-AND-LIBERTY-TEN-SKILL-REVIEW-2026-12-24.md and audit/sources/BERLIN-TEN-SKILLS-PROPOSITION-EDITION-EVIDENCE-INDEX-2026-12-24.md. Original subject-repository Skill files remain unchanged."
+    },
+    {
+      "id": "SRC-0012",
+      "category": "source_and_content_audit",
+      "title": "Berlin Liberty expanded-edition cluster: nine Skills require correction of structure, authorship, and essay scope",
+      "repositories": [
+        "xiangwujx/cangjie-politics-ir-skills"
+      ],
+      "risk_level": "high",
+      "status": "nine_drafts_prepared_first_round_oup_source_review_complete_independent_review_pending",
+      "evidence": "All nine Skill bodies, project README and Skill index were read. Oxford University Press official contents and chapter abstracts directly confirm the five-essay structure, Other Writings, autobiographical appendices, Ian Harris authorship of Berlin and his Critics, and the exact abstracts/pages for From Hope and Fear Set Free, The Birth of Greek Individualism, and Final Retrospect. The project source LY.md was not found at the named path or in Library search.",
+      "disposition": "Nine complete RIA++ revised drafts prepared under audit/remediation/berlin-expanded/. Corrections include: From Hope and Fear Set Free is the fifth essay and concerns knowledge/freedom; Greek Individualism is a 1962 Storrs lecture and should not be reduced to polis-collapse causation; Final Retrospect excerpts My Intellectual Path; Berlin and his Critics is by Ian Harris; modern anti-paternalism and policy tools are T/O, not Berlin's own methods. See audit/sources/BERLIN-EXPANDED-LIBERTY-NINE-SKILL-REVIEW-2026-12-24.md and audit/sources/BERLIN-EXPANDED-LIBERTY-NINE-SKILLS-EVIDENCE-INDEX-2026-12-24.md. Cross-cluster relations with SRC-0011 are documented. Original subject-repository files remain unchanged."
     }
   ],
   "change_log": [
