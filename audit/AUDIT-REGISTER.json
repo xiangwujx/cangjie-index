@@ -271,8 +271,8 @@
       "title": "67 cross-repository same-slug candidate groups",
       "risk_level": "low",
       "status": "investigating",
-      "evidence": "Initial 67-group candidate set; content-review batches 1–4. Latest batches identify domain-specific homonyms, shared upper-level principles, and candidate core/configuration relationships; no automatic merge.",
-      "disposition": "29 of 67 same-slug candidate groups have now been reviewed at content level. Four batches are recorded; remaining 38 require review. Same slug is not evidence of method duplication."
+      "evidence": "Initial 67-group candidate set; content-review batches 1–5. Latest batch identified three high-risk homonym/term collisions (autopoiesis, self-description, eight principles) and five shared citation/verification principles with domain-specific configurations.",
+      "disposition": "37 of 67 same-slug candidate groups have now been reviewed at content level. Five batches are recorded; remaining 30 require review. Same slug is not evidence of method duplication."
     },
     {
       "id": "DOC-0001",
@@ -385,6 +385,11 @@
       "date": "2026-12-24",
       "action": "Completed fourth batch of 8 same-slug content comparisons.",
       "note": "Reviewed lecture-anchor, three-paths, soliloquy, unfinished-manuscript, two-books-structure, natural-experiment, performance-measure, and anchor-part-topic. No direct merge candidates; identified five shared principles suitable for core/configuration mapping and three homonym/structural collisions. Cumulative content review 29/67; 38 remain."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Completed fifth batch of 8 same-slug content comparisons.",
+      "note": "Reviewed anchor-part-chapter, quote-verification, autopoiesis, self-description, section-anchor, eight-principles, volume-chapter-anchor, and self-translation. No direct merge candidates; three high-risk term collisions and five shared citation/verification principles with domain configurations identified. Cumulative content review 37/67; 30 remain."
     }
   ],
   "inventory": {
@@ -450,12 +455,21 @@
           "shared_upper_level_principle_with_domain_configuration": 5,
           "direct_merge_candidates": 0
         }
+      },
+      {
+        "file": "audit/duplicates/content-review-batch-5.md",
+        "sample_groups": 8,
+        "findings": {
+          "high_risk_homonyms": 3,
+          "shared_upper_level_citation_or_verification_principles": 5,
+          "direct_merge_candidates": 0
+        }
       }
     ],
     "same_slug_groups_total": 67,
-    "content_reviewed_groups": 29,
-    "content_review_remaining_groups": 38,
-    "latest_batch": "audit/duplicates/content-review-batch-4.md"
+    "content_reviewed_groups": 37,
+    "content_review_remaining_groups": 30,
+    "latest_batch": "audit/duplicates/content-review-batch-5.md"
   },
   "source_audit": {
     "status": "initial_sample_completed",
