@@ -248,7 +248,7 @@
       "id": "P6",
       "name": "整改与复核",
       "status": "in_progress",
-      "note": "All ten Sartori RIA++ drafts have completed first-round primary-text collation and an internal adversarial review. Independent second-person review, Chinese/English edition crosswalk, final proposition-level evidence verification, and approval before original-repository changes remain pending."
+      "note": "Sartori ten-card cluster: first-round primary-text collation and internal adversarial review complete; independent review pending. Wolff An Introduction to Political Philosophy ten-card cluster: first-round audit and ten RIA++ remediation drafts prepared; fourth-edition full-text/page-level verification and independent review pending."
     },
     {
       "id": "P7",
@@ -482,6 +482,18 @@
       "status": "ten_of_ten_drafts_first_round_primary_text_collation_complete_independent_review_pending",
       "evidence": "All ten Skill bodies in the Sartori book cluster were read directly. Chapter/section anchors were checked against the 1987 English edition's university-library scan; searchable primary-text passages were reviewed for the main propositions. Eight cards received substantive corrections to the first draft; the remaining two concept-method cards were then collated and revised. A proposition-to-source evidence index records page anchors, claim scope, evidence grade, and independent-review questions. Chinese translation pagination and the repository source LY.md remain unavailable. Evidence grades are internal first-round triage, not external certification. Internal adversarial review completed and documented at audit/remediation/SARTORI-TEN-CARD-ADVERSARIAL-REVIEW-2026-12-24.md. It is explicitly not an independent second-person review; it records residual risks and cross-card boundaries.",
       "disposition": "Retain all ten cards. All ten now have complete RIA++ revised drafts and have completed first-round primary-text collation. See audit/remediation/sartori/ and audit/sources/SARTORI-TEN-SKILLS-PROPOSITION-EVIDENCE-INDEX-2026-12-24.md. Three supporting reports/addenda document the substantive corrections. Original subject-repository Skill files remain unchanged. Next gates: independent second-person review, Chinese/English edition crosswalk, final proposition-level evidence verification, then approval before any write-back to the original repository. Internal adversarial review is complete; independent second-person review remains a mandatory gate. The bronze-law attribution is qualified as a secondary-source characterization, not a verified direct quotation."
+    },
+    {
+      "id": "SRC-0008",
+      "category": "source_and_content_audit",
+      "title": "Wolff An Introduction to Political Philosophy: ten-card cluster requires edition control and substantive remediation",
+      "repositories": [
+        "xiangwujx/cangjie-politics-ir-skills"
+      ],
+      "risk_level": "high",
+      "status": "ten_drafts_prepared_first_round_source_review_complete_fourth_edition_page_level_review_pending",
+      "evidence": "All ten Skill bodies and the project README/SKILL-INDEX were read. Bibliographic records identify the 2023 fourth edition (ISBN 9780192847904); Google Books contents provide chapter page anchors. The 2006 revised edition full text was used as a predecessor-text comparator for the first five chapters; its title page and preface identify 1996 first publication and 2006 revision, and its preface records the correction to Plato's navigation analogy. The fourth-edition preface says the first five chapters received light edits and Chapter 6 was substantially expanded. Exact source Markdown referenced by the project README was not found in the project directory or Library search. Fourth-edition Chapter 6 full text was not available for page-level verification.",
+      "disposition": "Ten complete RIA++ revised drafts prepared under audit/remediation/wolff/. The false claim that the author gives no conclusions has been corrected; state-of-nature, political obligation, democracy, harm principle, property entitlement, and fourth-edition justice scope have been expanded. See audit/sources/WOLFF-INTRODUCTION-TO-POLITICAL-PHILOSOPHY-TEN-SKILL-REVIEW-2026-12-24.md. Original subject-repository Skill files remain unchanged. Next gates: obtain/verify fourth-edition full text, confirm chapter 6 details and exact page anchors, independently review, then consider write-back."
     }
   ],
   "change_log": [
