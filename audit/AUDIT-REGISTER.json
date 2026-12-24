@@ -609,6 +609,15 @@
         "audit/AUDIT-REGISTER.json"
       ],
       "verification": "Addendum created and register updated; original education Skill remains unchanged."
+    },
+    {
+      "date": "2026-12-24",
+      "change": "Added ten-card Sartori Democracy Revisited cluster review with cross-skill overlap matrix and prioritized remediation.",
+      "files": [
+        "audit/sources/SARTORI-DEMOCRACY-NEW-THEORY-SKILL-CLUSTER-REVIEW-2026-12-24.md",
+        "audit/AUDIT-REGISTER.json"
+      ],
+      "verification": "Report created; register parsed before update; original political science Skills unchanged."
     }
   ],
   "inventory": {
@@ -831,9 +840,10 @@
       "audit/sources/sousa-math-development-age-fit-recheck.md",
       "audit/sources/froebel-skill-family-provenance-review.md",
       "audit/sources/DREIKURS-LOCKE-EDUCATION-BATCH-2026-12-24.md",
-      "audit/sources/DREIKURS-KOHN-QUOTE-ATTRIBUTION-VERIFICATION-ADDENDUM.md"
+      "audit/sources/DREIKURS-KOHN-QUOTE-ATTRIBUTION-VERIFICATION-ADDENDUM.md",
+      "audit/sources/SARTORI-DEMOCRACY-NEW-THEORY-SKILL-CLUSTER-REVIEW-2026-12-24.md"
     ],
-    "latest_recheck": "audit/sources/DREIKURS-KOHN-QUOTE-ATTRIBUTION-VERIFICATION-ADDENDUM.md",
+    "latest_recheck": "audit/sources/SARTORI-DEMOCRACY-NEW-THEORY-SKILL-CLUSTER-REVIEW-2026-12-24.md",
     "findings": {
       "locke_habit_anchor_gap": "The Locke habit-formation Skill cites §§1–3 and 18–37 but omits §§64–66, the direct passages on repeated practice, few rules, sequential habit formation, and individual differences. Latest review confirms the gap; add §§64–66 and distinguish primary claims from the operational checklist.",
       "locke_discipline_nuance": "Locke opposes routine corporal punishment but retains an exception for obstinacy/rebellion in §§78–86. Latest review confirms the need to distinguish opposition to routine corporal punishment from the narrow exception for obstinacy.",
@@ -864,6 +874,11 @@
         "status": "content_gap_confirmed",
         "detail": "The Locke–Froebel and Locke–Skinner cross-book Skills have empty R and I sections. Their comparison procedures are present, but primary-text evidence and conceptual reconstruction are absent; they should be treated as drafts pending rebuild.",
         "report": "audit/sources/DREIKURS-LOCKE-EDUCATION-BATCH-2026-12-24.md"
+      },
+      "sartori_democracy_new_theory_cluster": {
+        "status": "reviewed_content_structure_and_toc_anchors_remediation_required",
+        "detail": "All ten Skills in p003-min-zhu-xin-lun were read. Their chapter/section placement generally matches the 1987 English edition contents, but the source manuscript LY.md is absent from the project directory; R sections mostly rely on chapter skeletons, A1 sections usually repeat the contents rather than analyze a primary-text example, and E procedures need explicit O/T labels. Five cards are high priority for substantive revision: authoritarian-vs-totalitarian, iron-law-of-oligarchy, vertical-democracy, competitive-democracy, liberal-democracy.",
+        "report": "audit/sources/SARTORI-DEMOCRACY-NEW-THEORY-SKILL-CLUSTER-REVIEW-2026-12-24.md"
       }
     },
     "next_steps": [
@@ -959,6 +974,20 @@
         "https://www.alfiekohn.org/article/risks-rewards/",
         "https://files.eric.ed.gov/fulltext/ED243561.pdf",
         "https://www.ojp.gov/pdffiles1/Digitization/137396NCJRS.pdf"
+      ]
+    },
+    "sartori_cluster_scope": {
+      "repository": "xiangwujx/cangjie-politics-ir-skills",
+      "book": "books/p003-min-zhu-xin-lun/",
+      "skill_cards_reviewed": 10,
+      "toc_anchors_cross_checked": true,
+      "proposition_level_primary_text_collation": false,
+      "original_analysis_manuscript_found": false,
+      "finding": "Content structure and cross-skill relations reviewed; primary proposition-level collation remains open.",
+      "limitations": [
+        "The LY.md analysis manuscript was not found in the project directory.",
+        "1987 English edition contents and section page anchors were checked; Chinese translation pagination was not verified.",
+        "No original political science Skill was modified."
       ]
     }
   },
