@@ -74,3 +74,5 @@
 - [孟德斯鸠权力分配Skill修订草案](remediation/political-philosophy/cangjie-montesquieu-liberty-separation-of-powers.REMEDIATION-DRAFT.md)
 
 - [洛克《政府论》1690初版与1764 Hollis版抽样对校](sources/LOCKE-1690-1764-TARGETED-COLLATION-2026-12-25.md)
+
+- [洛克《政府论》下篇§§168、211、243追加对校](sources/LOCKE-168-211-243-SECTION-COLLATION-2026-12-25.md)
