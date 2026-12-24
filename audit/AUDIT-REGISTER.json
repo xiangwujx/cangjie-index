@@ -301,8 +301,8 @@
       ],
       "risk_level": "medium",
       "status": "open",
-      "evidence": "Both define a threshold before search and stop at the first acceptable option; implementation details differ.",
-      "disposition": "Consider shared canonical core plus domain configurations; no automatic merge."
+      "evidence": "Both define a threshold before search and stop at the first acceptable option; implementation details differ. 2026-12-25 line-by-line recheck of management m014 and thought-communication m003 confirms D3 partial overlap: both set an acceptance threshold before search and stop at the first qualifying option; m014 uses three hard indicators and records unreviewed options/reasons, while m003 uses three hard standards plus two bonuses, freezes requirements and caps search. Management m015 Simon source card adds a restart-on-environment-change rule.",
+      "disposition": "Consider shared canonical core plus domain configurations; no automatic merge. 2026-12-25: retain both cards; recommend shared satisficing core plus distinct source/domain configurations. Do not merge. Add a risk-tiered rule for irreversible decisions and record search order. See audit/duplicates/DUP-0003-SATISFICING-COMPARISON-2026-12-25.md."
     },
     {
       "id": "DUP-0004",
