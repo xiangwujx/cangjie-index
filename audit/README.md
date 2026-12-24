@@ -59,3 +59,8 @@
 - [政治哲学跨作者比较框架：自然正当、自然法、自然权利与政治共同体](sources/POLITICAL-PHILOSOPHY-CROSS-AUTHOR-COMPARISON-FRAMEWORK-NATURAL-RIGHT-2026-12-25.md)
 - [EXEC-0009：霍布斯自然权利不可让渡边界整改草案](remediation/political-philosophy/cangjie-natural-law-right-hobbes.REVISED-DRAFT.md)
 - [跨作者自然正当/自然法/自然权利比较审计Skill草案](remediation/political-philosophy/cangjie-natural-right-law-rights-comparative-audit.REMEDIATION-DRAFT.md)
+
+- [政治权力正当性专项审查：合法性、主权、同意与权力制衡](sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md)
+- [METH-0004：社会学合法性与规范正当性整改草案](remediation/political-philosophy/cangjie-legitimacy-effectiveness.REVISED-DRAFT.md)
+- [EXEC-0010：霍布斯主权不可分与现代制度比较整改草案](remediation/political-philosophy/cangjie-undivided-sovereignty.REVISED-DRAFT.md)
+- [SRC-0018：洛克默示同意与完整成员资格整改草案](remediation/political-philosophy/cangjie-locke-tacit-consent.REVISED-DRAFT.md)
