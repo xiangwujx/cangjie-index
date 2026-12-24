@@ -904,6 +904,10 @@
       "date": "2026-12-25",
       "action": "Ran first-pass E0 desk acceptance tests for second-batch remediation drafts.",
       "note": "METH-0003, EXEC-0003, EXEC-0004, and DOC-0002 passed simulated task checks; EXEC-0006 conditionally passed pending access to and collation against the actual primary text/translation. This is not independent expert review or real-world effectiveness validation."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added DUP-0002 semantic-overlap finding for James/Duhigg habit Skills; recorded four-domain habit and causal attribution cluster review; no source Skills merged or modified."
     }
   ],
   "inventory": {
@@ -1003,7 +1007,9 @@
     "content_reviewed_groups": 50,
     "content_review_remaining_groups": 0,
     "latest_batch": "audit/duplicates/content-review-batch-7.md",
-    "reconciliation_note": "The initial 67 same-slug groups comprise 17 byte-identical mirror groups and 50 non-byte-identical groups. All 50 non-identical groups have now received content-level comparison across seven batches; the 17 identical groups were separately assessed in the SHA-based scan. All 67 initial candidates are accounted for. No original Skills were modified."
+    "reconciliation_note": "The initial 67 same-slug groups comprise 17 byte-identical mirror groups and 50 non-byte-identical groups. All 50 non-identical groups have now received content-level comparison across seven batches; the 17 identical groups were separately assessed in the SHA-based scan. All 67 initial candidates are accounted for. No original Skills were modified.",
+    "semantic_overlap_pilot": "audit/duplicates/semantic-overlap-pilot-habits-and-causality-2026-12-25.md",
+    "semantic_overlap_pilot_scope": "Direct content review of 11 Skills across education, psychology, management, and thought-communication repositories. James/Duhigg habit-loop pair classified as partial containment; Dewey/Covey cards are related but non-duplicate. Causal attribution cards are functionally complementary with interface risks; no direct merge candidates."
   },
   "source_audit": {
     "status": "initial_sample_completed",
