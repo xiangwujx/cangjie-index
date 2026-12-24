@@ -17,6 +17,11 @@
 
 ## 最新联合测试报告
 - [五组跨学科联合任务测试与问题登记衔接报告（2026-12-25）](CROSS-DOMAIN-COMBINED-PILOT-2026-12-25.md)
+- [审计进度口径核对记录（2026-12-25）](PROGRESS-STATUS-RECONCILIATION-2026-12-25.md)
+
+## 本轮重点整改草案
+- [METH-0002：历史史料性质按研究问题判定](remediation/cross-domain/METH-0002-history-source-classification.REMEDIATION-DRAFT.md)
+- [EXEC-0007：洛克《政府论》第二篇五张跨书卡补齐执行步骤](remediation/cross-domain/EXEC-0007-locke-second-treatise-crossbook-execution.REMEDIATION-DRAFT.md)
 
 ## 审计报告目录
 - `inventory/`：仓库与Skill清单
