@@ -253,3 +253,16 @@ A05、A08、A09定点复核结果见 [复核记录](rechecks/A05-A08-A09-RECHECK
 外部依据：https://plato.stanford.edu/entries/liberty-positive-negative/
 
 以上均为总控仓库的整改草案和审计记录，未写回原始学科仓库。
+
+
+## 十五、教育学习契合度三轴的测量边界
+
+本轮读取教育学库 `cangjie-m115-learning-fit-diagnosis`、`cangjie-m115-trial-match-learning`、`cangjie-m115-mismatch-attribution`，并实际调用心理学库四张相关Skill：
+- `cangjie-m219-measurement-three-questions`
+- `cangjie-m271-domain-specific-measurement`
+- `cangjie-m252-fit-vs-predict-parameter-audit`
+- `cangjie-m249-validity-tradeoff-internal-ecological`
+
+复核结论：教育卡的B段已经承认三轴缺乏测量学验证，因此不宜把它当成稳定的学习类型诊断。整改方向是保留三轴作为自我观察和提出候选条件的工具，要求用重复的个体内任务表现检验；把主观偏好、实际成绩、能力、人格标签分开记录；“两周”只作为经验性观察建议，不作为普遍科学阈值。
+
+已建立 [EXEC-0005整改草案](remediation/cross-domain/EXEC-0005-learning-fit-measurement-boundary.REMEDIATION-DRAFT.md)，并把整改路径写入问题登记表。原始教育学和心理学Skill均未修改。
