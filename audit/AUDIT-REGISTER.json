@@ -429,9 +429,9 @@
         "xiangwujx/cangjie-edu-skills"
       ],
       "risk_level": "high",
-      "status": "open",
+      "status": "accepted",
       "evidence": "Primary-source recheck of the 1826 work in the 1887 Hailmann translation found §22 explicitly rejects age alone as the criterion for becoming a boy or youth. The editor's preface describes the work as covering infancy and boyhood; the full 0–3/3–7/7–14/14–21 scheme and especially the 14–21 youth period were not located in this source.",
-      "disposition": "Trace the later source of the age bands. Until verified, label them as later interpretation or remove the attribution. Revise execution steps to avoid hard age-bin classification. No original Skill modified."
+      "disposition": "Confirmed source-attribution risk. Remove author attribution for the four age bands; do not retain fixed age-bin prescriptions pending traceable source. See audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md."
     },
     {
       "id": "SRC-0005",
@@ -453,9 +453,9 @@
         "xiangwujx/cangjie-edu-skills"
       ],
       "risk_level": "high",
-      "status": "open",
+      "status": "accepted",
       "evidence": "Six m105 Skills were reviewed. Their cited 《人的教育》.md analysis manuscript is not present in the scanned GitHub tree. The four exact age bands are unverified in the primary source; the five-step preschool design procedure is a cross-chapter operational synthesis; several slogans and management transfers are not direct author quotations.",
-      "disposition": "Recover the source analysis manuscript and exact edition; mark P (primary text), S (cross-chapter synthesis), O (operationalization), and T (transfer) separately. Do not modify originals until source and user approval."
+      "disposition": "Confirmed family-level provenance-layer mixing across seven reviewed Skills. Apply P/S/O/T labels and split original text, synthesis, operationalization, and transfer. See audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md."
     },
     {
       "id": "EFF-0001",
@@ -571,6 +571,11 @@
       "date": "2026-12-24",
       "action": "Operationalized the audit governance system and created reusable templates.",
       "note": "Updated audit standard with P/S/O/T provenance labels, source verification states, quality state machine, release gates, responsibility fields, cross-repository disposition rules, and E0–E4 effectiveness evidence levels. Added audit center README and five reusable templates for card review, source evidence, cross-repository relations, effectiveness testing, and remediation/review. Updated roadmap with verified progress and risk-prioritized execution order. No original Skills in the 15 domain repositories were modified."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Completed card-by-card content review of the seven Froebel m105 Skills and created a remediation proposal.",
+      "note": "Read all seven current SKILL.md files in cangjie-edu-skills. Confirmed the four-period age-bin attribution is unsupported by the checked Froebel §22 source and that R sections mix primary text, synthesis, operationalization, and transfer. Created audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md with per-card corrections. SRC-0004 and SRC-0006 moved to accepted (confirmed, awaiting remediation). No original Skill files modified because the exact source manuscript/base edition is still missing and this stage is an audit proposal."
     }
   ],
   "inventory": {
@@ -827,7 +832,23 @@
       "Verify whether the Skill's three age bands correspond to explicit definitions in the cited 2015 edition or are a modern instructional grouping.",
       "Obtain the original Froebel analysis manuscript 《人的教育》.md and the exact Chinese/English/German edition used for the m105 Skills.",
       "Reclassify m105 R-section claims into primary-text evidence, distiller synthesis, operationalization, and transfer."
-    ]
+    ],
+    "froebel_m105_remediation_proposal": "audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md",
+    "froebel_m105_review_scope": {
+      "repository": "xiangwujx/cangjie-edu-skills",
+      "skill_cards_reviewed": 7,
+      "paths": [
+        "skills/cangjie-m105-developmental-stages/SKILL.md",
+        "skills/cangjie-m105-first-garden/SKILL.md",
+        "skills/cangjie-m105-gardener-model/SKILL.md",
+        "skills/cangjie-m105-gift-sequence/SKILL.md",
+        "skills/cangjie-m105-play-as-work/SKILL.md",
+        "skills/cangjie-m105-seed-lens/SKILL.md",
+        "skills/cangjie-m105-self-activity-audit/SKILL.md"
+      ],
+      "finding": "R sections mix primary text, cross-chapter synthesis, operationalization, and transfer. The four-period age scheme is not verified in the checked Froebel §22 source; exact age-bin instructions should not be used as author-verified developmental thresholds.",
+      "limitation": "The source analysis manuscript and specified base edition were not found in the scanned repository tree; this is a content-level review of the seven Skill files plus the prior source report, not a complete collation against the exact source manuscript."
+    }
   },
   "effectiveness": {
     "status": "in_progress",
