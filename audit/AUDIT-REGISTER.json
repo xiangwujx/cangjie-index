@@ -248,7 +248,7 @@
       "id": "P6",
       "name": "整改与复核",
       "status": "in_progress",
-      "note": "Sartori ten-card cluster: first-round primary-text collation and internal adversarial review complete; independent review pending. Wolff An Introduction to Political Philosophy ten-card cluster: first-round audit and ten RIA++ remediation drafts prepared; fourth-edition full-text/page-level verification and independent review pending."
+      "note": "Sartori ten-card cluster: first-round primary-text collation and internal adversarial review complete; independent review pending. Wolff An Introduction to Political Philosophy ten-card cluster: first-round audit and ten RIA++ remediation drafts prepared; fourth-edition full-text/page-level verification and independent review pending. Wendt Social Theory of International Politics eleven-card cluster: first-round original-text review, proposition evidence index, and eleven RIA++ remediation drafts completed; independent review pending."
     },
     {
       "id": "P7",
@@ -494,6 +494,18 @@
       "status": "ten_drafts_prepared_first_round_source_review_complete_fourth_edition_page_level_review_pending",
       "evidence": "All ten Skill bodies and the project README/SKILL-INDEX were read. Bibliographic records identify the 2023 fourth edition (ISBN 9780192847904); Google Books contents provide chapter page anchors. The 2006 revised edition full text was used as a predecessor-text comparator for the first five chapters; its title page and preface identify 1996 first publication and 2006 revision, and its preface records the correction to Plato's navigation analogy. The fourth-edition preface says the first five chapters received light edits and that some new developments were added to earlier chapters; the current Chapter 6 framework and title had already been introduced in the third edition (2016). Exact source Markdown referenced by the project README was not found in the project directory or Library search. Fourth-edition Chapter 6 full text was not available for page-level verification. A proposition-to-source evidence index was created at audit/sources/WOLFF-TEN-SKILLS-PROPOSITION-EVIDENCE-INDEX-2026-12-24.md, separating fourth-edition page anchors, predecessor-text evidence, and unresolved fourth-edition Chapter 6 claims.",
       "disposition": "Ten complete RIA++ revised drafts prepared under audit/remediation/wolff/. The false claim that the author gives no conclusions has been corrected; state-of-nature, political obligation, democracy, harm principle, property entitlement, and fourth-edition justice scope have been expanded. See audit/sources/WOLFF-INTRODUCTION-TO-POLITICAL-PHILOSOPHY-TEN-SKILL-REVIEW-2026-12-24.md. Original subject-repository Skill files remain unchanged. Next gates: obtain/verify fourth-edition full text, confirm chapter 6 details and exact page anchors, independently review, then consider write-back. Edition-history correction: the current Chapter 6 title/framework originated in the third edition (2016), not the fourth; the fourth edition continues it and adds developments to earlier chapters. The evidence index records the edition/page crosswalk and grades the first-five-chapter claims as predecessor-text evidence pending exact fourth-edition wording checks; Chapter 6 remains C-level pending the fourth-edition full text."
+    },
+    {
+      "id": "SRC-0009",
+      "category": "source_and_content_audit",
+      "title": "Wendt Social Theory of International Politics: eleven-card cluster requires correction of theoretical classifications and provenance",
+      "repositories": [
+        "xiangwujx/cangjie-politics-ir-skills"
+      ],
+      "risk_level": "high",
+      "status": "eleven_drafts_prepared_first_round_primary_text_review_complete_independent_review_pending",
+      "evidence": "All eleven Skill bodies, project README, and Skill index were read. The 1999 Cambridge original text scan was reviewed directly; Cambridge University Press book and chapter pages corroborate bibliographic data, page ranges, and chapter summaries. The repository README references an LY.md source file, but the file was not present at the named project path and was not found in Library search. A proposition-level evidence index records exact chapter/page anchors and remaining provenance questions.",
+      "disposition": "Eleven complete RIA++ revised drafts prepared under audit/remediation/wendt/. Key corrections include: anarchy does not logically entail self-help; three cultures are role structures; internalization degrees are not developmental stages; Wendt's 'Ideas all the way down?' retains materialist constraints; causal/constitutive explanations are complementary and empirical; micro/macro levels differ from causal/constitutive effects; self-restraint is a permissive cause; two selection logics must be separated from four master variables; Wendt defends states as real corporate actors; ontology precedes epistemology but does not replace empirical inquiry. See audit/sources/WENDT-SOCIAL-THEORY-INTERNATIONAL-POLITICS-ELEVEN-SKILL-REVIEW-2026-12-24.md and audit/sources/WENDT-ELEVEN-SKILLS-PROPOSITION-EVIDENCE-INDEX-2026-12-24.md. Original subject-repository files remain unchanged."
     }
   ],
   "change_log": [
