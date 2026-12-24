@@ -431,8 +431,8 @@
       ],
       "risk_level": "high",
       "status": "accepted",
-      "evidence": "Primary-source recheck of the 1826 work in the 1887 Hailmann translation found §22 explicitly rejects age alone as the criterion for becoming a boy or youth. The editor's preface describes the work as covering infancy and boyhood; the full 0–3/3–7/7–14/14–21 scheme and especially the 14–21 youth period were not located in this source.",
-      "disposition": "Confirmed source-attribution risk. Remove author attribution for the four age bands; do not retain fixed age-bin prescriptions pending traceable source. See audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md."
+      "evidence": "Primary-source recheck of the 1826 work in the 1887 Hailmann translation found §22 explicitly rejects age alone as the criterion for becoming a boy or youth. The editor's preface describes the work as covering infancy and boyhood; the full 0–3/3–7/7–14/14–21 scheme and especially the 14–21 youth period were not located in this source. 2026-12-25: Library of Congress catalog independently confirms the 1887 Hailmann English translation of Menschenerziehung (first published 1826), with Hailmann as translator/annotator. The primary-source distinction remains: developmental stages are discussed, but the fixed 0–3/3–7/7–14/14–21 table has not been evidenced in this text; §22 rejects age alone as the criterion for stage attainment.",
+      "disposition": "Confirmed source-attribution risk. Remove author attribution for the four age bands; do not retain fixed age-bin prescriptions pending traceable source. See audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md. 2026-12-25: maintain high-risk restriction until fixed-age attribution is removed and age-bin instructions are rewritten. See audit/sources/FROEBEL-M105-PRIMARY-RECHECK-2026-12-25.md."
     },
     {
       "id": "SRC-0005",
@@ -455,8 +455,8 @@
       ],
       "risk_level": "high",
       "status": "accepted",
-      "evidence": "Six m105 Skills were reviewed. Their cited 《人的教育》.md analysis manuscript is not present in the scanned GitHub tree. The four exact age bands are unverified in the primary source; the five-step preschool design procedure is a cross-chapter operational synthesis; several slogans and management transfers are not direct author quotations.",
-      "disposition": "Confirmed family-level provenance-layer mixing across seven reviewed Skills. Apply P/S/O/T labels and split original text, synthesis, operationalization, and transfer. See audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md."
+      "evidence": "Six m105 Skills were reviewed. Their cited 《人的教育》.md analysis manuscript is not present in the scanned GitHub tree. The four exact age bands are unverified in the primary source; the five-step preschool design procedure is a cross-chapter operational synthesis; several slogans and management transfers are not direct author quotations. 2026-12-25: the 1887 Hailmann edition identity and translator/editor layer were independently reconfirmed through the Library of Congress record. The seven-card count is reaffirmed; the missing analysis manuscript remains missing.",
+      "disposition": "Confirmed family-level provenance-layer mixing across seven reviewed Skills. Apply P/S/O/T labels and split original text, synthesis, operationalization, and transfer. See audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md. 2026-12-25: require P/S/O/T separation across all seven cards; edition identification does not count as full source verification. See audit/sources/FROEBEL-M105-PRIMARY-RECHECK-2026-12-25.md."
     },
     {
       "id": "EFF-0001",
@@ -1179,5 +1179,5 @@
     },
     "original_skill_mutation_policy": "No deletion, merge, or overwrite in domain repositories without evidence-backed remediation, versioned change, and independent review."
   },
-  "last_recheck": "2026-12-25: Locke primary anchors confirmed; Bruner quotation attribution corrected at source level; Sweller publication chain expanded. No original subject-repository Skill files modified."
+  "last_recheck": "2026-12-25: Locke primary anchors confirmed; Bruner quotation attribution corrected at source level; Sweller 1988/1994/2006 publication chain expanded; Froebel 1887 Hailmann edition and §22 age-stage limitation reconfirmed. No original subject-repository Skill files modified."
 }
