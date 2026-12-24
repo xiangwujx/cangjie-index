@@ -204,3 +204,12 @@ UK Parliament的“November 1640–1660”时间线在同一条目中将1642年8
 ## 九、最终限制
 
 本轮完成的是定向历史桌面验证和学术来源交叉核对，不是对全部档案的系统检索，不是对相关原典的逐页校勘，也不是独立历史学专家评审。所有原始学科仓库Skill保持未修改。
+
+
+## 十、后续原典与版本链复核补记
+
+本报告第一轮完成时，三案均有条件通过，且未登记新缺陷。随后进行的原典段落与版本链核验新增了两项独立发现：
+- METH-0005：孟德斯鸠XI.6的权力分配Skill把复杂的混合立法结构和政治平衡压缩成三权分立公式；修订草案已另行建立。
+- SRC-0019：用户资料库《洛克〈政府论〉第二篇·英文原文.md》所声明的1764 Hollis底本与Project Gutenberg #7370当前所述Macpherson 1980数字化来源之间，直接传承关系待核。
+
+详细证据、原典节号和版本边界见 audit/tests/POLITICAL-LEGITIMACY-PRIMARY-TEXT-AND-EDITION-VERIFICATION-E1-2026-12-25.md 及 audit/sources/LOCKE-SECOND-TREATISE-EDITION-PROVENANCE-REVIEW-2026-12-25.md。上述发现不推翻第一轮三个历史案例的“有条件通过”，但收紧了原典归属、版本引用和孟德斯鸠理论概括的适用边界。
