@@ -423,3 +423,22 @@ A05、A08、A09定点复核结果见 [复核记录](rechecks/A05-A08-A09-RECHECK
 - audit/remediation/political-philosophy/cangjie-natural-right-law-rights-comparative-audit.REMEDIATION-DRAFT.md
 
 **执行边界**：洛克—霍布斯、洛克—卢梭两张跨书Skill的E段为空，属于既有EXEC-0007，不重复登记；本轮没有修改原始学科Skill。新增框架和两张整改草案均待独立复核。
+
+
+## 二十四、政治权力正当性：合法性、主权、同意与权力制衡（METH-0004 / EXEC-0010 / SRC-0018）
+
+新增专项报告：audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md。本轮直接读取政治学、哲学两个仓库10张相关Skill。
+
+新增三项问题：
+- **METH-0004**：李普塞特合法性—有效性模型需明确第一轴是社会学/描述性合法性（权威接受度），不能与规范正当性混用。保留经验四格模型，另设规范正当性审查入口。
+- **EXEC-0010**：霍布斯主权不可分Skill把现代宪法审查/协调机制写成停止原典不可分论的判停条件。霍布斯《利维坦》第XVIII章区分主权构成性不可分权能与可转移的法定特权；现代制度应作为比较对象，不应成为原典解释的停止条件。
+- **SRC-0018**：洛克默示同意Skill需区分《政府论》下篇§119的享有期间服从义务与§122的完整政治成员资格，并分开洛克文本主张、解释争论和规范批评；退出需考察现实成本、知情和自愿性。
+
+新增三份整改草案：
+- audit/remediation/political-philosophy/cangjie-legitimacy-effectiveness.REVISED-DRAFT.md
+- audit/remediation/political-philosophy/cangjie-undivided-sovereignty.REVISED-DRAFT.md
+- audit/remediation/political-philosophy/cangjie-locke-tacit-consent.REVISED-DRAFT.md
+
+**样本通过项**：孟德斯鸠《论法的精神》XI.6权力分立Skill已要求区分形式与实质制衡、警惕把英国制度观察当作现代蓝图，整体通过；补充提醒应同时呈现职能分立、相互制约和协同运动。霍布斯契约/代表人格、洛克立法信托与政府解体/抵抗两组Skill在本轮未发现足以另立缺陷的实质问题。
+
+所有整改均留在中央审计仓库；原始政治学和哲学Skill未修改。
