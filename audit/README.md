@@ -21,6 +21,8 @@
 
 - [跨库语义近重复审查：习惯与因果归因两个方法簇](duplicates/semantic-overlap-pilot-habits-and-causality-2026-12-25.md)
 - [跨库方法审查：因果识别、预测与涌现解释](duplicates/semantic-method-interface-pilot-causality-emergence-2026-12-25.md)
+- [Selwyn三问卡来源归属审查](sources/SELWYN-THREE-QUESTION-SKILL-PROVENANCE-REVIEW-2026-12-25.md)
+- [SRC-0017 Selwyn三问来源归属整改草案](remediation/cross-domain/SRC-0017-selwyn-three-question-provenance.REMEDIATION-DRAFT.md)
 - [EXEC-0008 自然实验识别边界整改草案](remediation/cross-domain/EXEC-0008-natural-experiment-identification-boundary.REMEDIATION-DRAFT.md)
 - [EXEC-0008 E0桌面验收记录](remediation/cross-domain/EXEC-0008-NATURAL-EXPERIMENT-E0-DESK-TEST-2026-12-25.md)
 
