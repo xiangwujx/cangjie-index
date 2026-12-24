@@ -55,3 +55,7 @@
 - [SRC-0004 福禄贝尔m105七卡整改方案](sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md)
 
 - [SRC-0015 自然正当、自然法与自然权利跨传统概念边界复核](sources/NATURAL-RIGHT-LAW-CROSS-TRADITION-CONCEPT-BOUNDARY-REVIEW-2026-12-25.md)
+
+- [政治哲学跨作者比较框架：自然正当、自然法、自然权利与政治共同体](sources/POLITICAL-PHILOSOPHY-CROSS-AUTHOR-COMPARISON-FRAMEWORK-NATURAL-RIGHT-2026-12-25.md)
+- [EXEC-0009：霍布斯自然权利不可让渡边界整改草案](remediation/political-philosophy/cangjie-natural-law-right-hobbes.REVISED-DRAFT.md)
+- [跨作者自然正当/自然法/自然权利比较审计Skill草案](remediation/political-philosophy/cangjie-natural-right-law-rights-comparative-audit.REMEDIATION-DRAFT.md)
