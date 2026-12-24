@@ -772,6 +772,18 @@
       "status": "accepted",
       "evidence": "Directly read books/p070-mei-guo-huo-bi-shi/skills/cangjie-mh-natural-experiment/SKILL.md. It describes institutional changes as external shocks and recommends pre/post comparison plus a placebo indicator; A2 analogizes individual training/tool changes to a low-cost natural experiment. A policy change alone does not establish exogeneity or a valid assignment mechanism; a single pre/post comparison and placebo indicator do not establish causal identification.",
       "disposition": "Revise as a candidate quasi-experiment workflow: define treatment/outcome/estimand; reconstruct assignment mechanism; map concurrent shocks and timing; select design-specific identification assumptions (RD, DiD, IV, synthetic control as appropriate); conduct diagnostics and sensitivity checks; downgrade to descriptive historical comparison when assumptions are not credible. Remediation draft: audit/remediation/cross-domain/EXEC-0008-natural-experiment-identification-boundary.REMEDIATION-DRAFT.md. Original Skill unchanged pending independent review."
+    },
+    {
+      "id": "SRC-0017",
+      "category": "source_attribution",
+      "title": "Selwyn three-question Skill presents a distiller synthesis as an author-attributed fixed framework",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "Directly read skills/cangjie-m100-three-question-audit/SKILL.md, education repository README.md and FRAMEWORK.md. The Skill's R section displays “问题不是技术是否有用，而是谁的技术、为谁的目的、以谁的代价” as a block quotation while marking it as paraphrase/inference from an analysis manuscript; I section names “谁受益、谁付费、数据归谁” as Selwyn's three-question audit. Bloomsbury's third-edition page confirms the book's 2021 edition and chapter structure; an independent review supports Selwyn's questions about whose interests technology serves and who sets the agenda, but the evidence reviewed does not establish this exact three-question formula as an author-defined fixed model. B section also excludes some public-interest tools although I section says the three questions apply to public products.",
+      "disposition": "Retain the operational three-question tool but attribute it as a distiller synthesis based on Selwyn's sociotechnical critique; remove block-quote styling for paraphrase; distinguish primary author claim, distiller synthesis, and contemporary data-governance extension; clarify edition and chapter/page anchors; resolve the public-interest boundary contradiction. See audit/sources/SELWYN-THREE-QUESTION-SKILL-PROVENANCE-REVIEW-2026-12-25.md and audit/remediation/cross-domain/SRC-0017-selwyn-three-question-provenance.REMEDIATION-DRAFT.md."
     }
   ],
   "change_log": [
@@ -953,6 +965,10 @@
     {
       "date": "2026-12-25",
       "change": "Added DUP-0007 for overlapping statistics correlation-causation Skills and EXEC-0008 for natural-experiment identification overclaim; added five-domain semantic/method interface report and remediation draft. No domain Skills modified."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added SRC-0017 for Selwyn three-question Skill source attribution and boundary contradiction; added source review and remediation draft. Original education Skill unchanged."
     }
   ],
   "inventory": {
@@ -1059,7 +1075,7 @@
     "semantic_method_interface_scope": "Direct content review of 13 Skills across mathematics/statistics, economics/finance, philosophy, science thought, and systems engineering. Statistics correlation-causation pair classified as partial containment. Mill causal methods are complementary to modern causal identification. Emergence/system Skills operate at different conceptual and operational levels; no direct merge candidate."
   },
   "source_audit": {
-    "status": "initial_sample_completed",
+    "status": "targeted_provenance_audit_expanded",
     "report": "audit/sources/initial-source-audit.md",
     "samples": [
       "杜威《我们怎样思维》",
@@ -1067,7 +1083,11 @@
       "瓦瑟曼《统计学完全教程》"
     ],
     "key_finding": "Source filenames and chapter anchors are present, but the referenced source manuscripts were not found in the scanned repository trees; original-text accuracy remains unverified.",
-    "reliability_scores": "withheld_pending_evidence"
+    "reliability_scores": "withheld_pending_evidence",
+    "reports": [
+      "audit/sources/SELWYN-THREE-QUESTION-SKILL-PROVENANCE-REVIEW-2026-12-25.md"
+    ],
+    "latest_recheck": "audit/sources/SELWYN-THREE-QUESTION-SKILL-PROVENANCE-REVIEW-2026-12-25.md"
   },
   "method_conflicts": {
     "status": "in_progress",
@@ -1218,6 +1238,11 @@
         "status": "reviewed_content_structure_and_toc_anchors_remediation_required",
         "detail": "All ten Skills in p003-min-zhu-xin-lun were read. Their chapter/section placement generally matches the 1987 English edition contents, but the source manuscript LY.md is absent from the project directory; R sections mostly rely on chapter skeletons, A1 sections usually repeat the contents rather than analyze a primary-text example, and E procedures need explicit O/T labels. Five cards are high priority for substantive revision: authoritarian-vs-totalitarian, iron-law-of-oligarchy, vertical-democracy, competitive-democracy, liberal-democracy.",
         "report": "audit/sources/SARTORI-DEMOCRACY-NEW-THEORY-SKILL-CLUSTER-REVIEW-2026-12-24.md"
+      },
+      "selwyn_three_question": {
+        "status": "author_attribution_needs_refinement",
+        "detail": "Selwyn's sociotechnical critique is supported, but the fixed three-question formula is currently a distiller synthesis rather than a verified author-defined framework; the R block quote is explicitly marked paraphrase/inference and risks misreading. Also correct the public-interest tool boundary contradiction.",
+        "report": "audit/sources/SELWYN-THREE-QUESTION-SKILL-PROVENANCE-REVIEW-2026-12-25.md"
       }
     },
     "next_steps": [
@@ -1230,7 +1255,8 @@
       "Review the exact evidence behind the math Skill's claims about symbolic operations and number-sense harm; distinguish rote symbolic drill from meaningful symbolic representation.",
       "Verify whether the Skill's three age bands correspond to explicit definitions in the cited 2015 edition or are a modern instructional grouping.",
       "Obtain the original Froebel analysis manuscript 《人的教育》.md and the exact Chinese/English/German edition used for the m105 Skills.",
-      "Reclassify m105 R-section claims into primary-text evidence, distiller synthesis, operationalization, and transfer."
+      "Reclassify m105 R-section claims into primary-text evidence, distiller synthesis, operationalization, and transfer.",
+      "Obtain the exact Selwyn edition/translation used for the education m100 Skills; collate author claims and chapter/page anchors; separate original argument, distiller synthesis, and contemporary data-governance operationalization."
     ],
     "froebel_m105_remediation_proposal": "audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md",
     "froebel_m105_review_scope": {
