@@ -223,7 +223,7 @@
     {
       "id": "P2",
       "name": "重复扫描",
-      "status": "not_started"
+      "status": "in_progress"
     },
     {
       "id": "P3",
@@ -251,7 +251,30 @@
       "status": "not_started"
     }
   ],
-  "issue_register": [],
+  "issue_register": [
+    {
+      "id": "DUP-0001",
+      "category": "exact_duplicate",
+      "title": "17 pairs of byte-identical Kant Critique of Judgment Skills across philosophy and science repositories",
+      "repositories": [
+        "xiangwujx/cangjie-philosophy-skills",
+        "xiangwujx/cangjie-science-skills"
+      ],
+      "risk_level": "medium",
+      "status": "investigating",
+      "evidence": "Matching Git blob SHA and matching paths in both repositories.",
+      "disposition": "Confirm intentional mirror vs accidental duplication; do not delete or merge before review."
+    },
+    {
+      "id": "DUP-0002",
+      "category": "same_slug_candidates",
+      "title": "67 cross-repository same-slug candidate groups",
+      "risk_level": "low",
+      "status": "open",
+      "evidence": "Normalized Skill directory slug matches across repositories.",
+      "disposition": "Content comparison required; same name is not proof of methodological duplication."
+    }
+  ],
   "change_log": [
     {
       "date": "2026-12-24",
@@ -262,6 +285,11 @@
       "date": "2026-12-24",
       "action": "Completed structural inventory of all 15 repositories and generated file manifest.",
       "note": "14,305 SKILL.md files counted; all counts match prior register; no empty or sub-500-byte files; no recursive tree truncation. Content audit remains pending."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Started cross-repository duplicate scan; found 17 exact-content groups and 67 same-slug candidate groups.",
+      "note": "All exact groups are mirrored between philosophy and science repositories in the Kant Critique of Judgment set. No source files modified."
     }
   ],
   "inventory": {
@@ -277,5 +305,15 @@
       "Repository layouts differ; some use books/.../skills/..., some use skills/..., and science is mixed.",
       "Structural checks do not establish content correctness or source reliability."
     ]
+  },
+  "duplicates": {
+    "scan_scope_repositories": 15,
+    "scanned_skill_files": 14305,
+    "exact_duplicate_groups": 17,
+    "exact_duplicate_files": 34,
+    "same_slug_candidate_groups": 67,
+    "report": "audit/duplicates/initial-scan-report.md",
+    "machine_results": "audit/duplicates/exact-duplicate-candidates.json",
+    "interpretation": "All exact groups are mirrored between philosophy and science repositories and concern Kant's Critique of Judgment. Intentionality and canonical source are pending review; no original files changed."
   }
 }
