@@ -354,8 +354,8 @@
       ],
       "risk_level": "medium",
       "status": "open",
-      "evidence": "Both Skills derive from Chomsky's generative definition of grammar as generating all and only grammatical sentences and use coverage/exclusion checks. One expands the method into legal-set definition, undergeneration/overgeneration tests, revision, and boundaries; the other provides a shorter formulation.",
-      "disposition": "Candidate for shared canonical core plus source-specific configurations. Compare line by line and seek author approval before changing either original Skill."
+      "evidence": "Both Skills derive from Chomsky's generative definition of grammar as generating all and only grammatical sentences and use coverage/exclusion checks. One expands the method into legal-set definition, undergeneration/overgeneration tests, revision, and boundaries; the other provides a shorter formulation. 2026-12-25 line-by-line review confirms D3 partial overlap: both Chomsky Skills define grammar as generating all and only grammatical sentences and require coverage (no undergeneration) plus exclusion (no overgeneration). The Syntactic Structures card adds finite rules/infinite set and broad rule-design transfer; the Three Models card must retain the finite-state/phrase-structure/transformational model comparison.",
+      "disposition": "Candidate for shared canonical core plus source-specific configurations. Compare line by line and seek author approval before changing either original Skill. 2026-12-25: retain both; recommend shared generative-definition core with source-specific theory configurations. Keep broad rule-system transfer in O/T, not Chomsky P. Restore model-comparison content in the computer-information card and add page-level anchors. See audit/duplicates/DUP-0005-GENERATIVE-GRAMMAR-COMPARISON-2026-12-25.md."
     },
     {
       "id": "CONFLICT-0001",
