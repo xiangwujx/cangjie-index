@@ -351,6 +351,20 @@
       "status": "open",
       "evidence": "Both Skills derive from Chomsky's generative definition of grammar as generating all and only grammatical sentences and use coverage/exclusion checks. One expands the method into legal-set definition, undergeneration/overgeneration tests, revision, and boundaries; the other provides a shorter formulation.",
       "disposition": "Candidate for shared canonical core plus source-specific configurations. Compare line by line and seek author approval before changing either original Skill."
+    },
+    {
+      "id": "CONFLICT-0001",
+      "category": "method_conflict",
+      "title": "Behavior shaping, self-regulation, and learner agency involve distinct theoretical premises",
+      "repositories": [
+        "xiangwujx/cangjie-philosophy-skills",
+        "xiangwujx/cangjie-edu-skills",
+        "xiangwujx/cangjie-psych-skills"
+      ],
+      "risk_level": "medium",
+      "status": "in_progress",
+      "evidence": "Pilot comparison of Locke, Skinner, Bandura, and Pestalozzi Skill cards identifies tensions in explanatory level, external control, self-regulation, learner agency, and discipline.",
+      "disposition": "Keep theories distinct; use task-specific combinations only with separate evidence standards. Resolve source gaps in the Locke cross-book comparison cards before treating their conclusions as source-grounded."
     }
   ],
   "change_log": [
@@ -413,6 +427,11 @@
       "date": "2026-12-24",
       "action": "Completed seventh and final batch of same-slug content comparisons; reconciled all 67 initial candidates.",
       "note": "Reviewed three-misreadings, figure-ground, grammar-as-generator, abstraction-ladder, three-elements, craft-not-science, and developmental-stages. Cumulative content comparison covers all 50 non-byte-identical groups; 17 byte-identical Kant mirror groups were separately assessed. All 67 initial candidates are accounted for. Identified grammar-as-generator as a third near-duplicate remediation candidate; no original Skills changed."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Completed first cross-domain method-conflict audit pilot.",
+      "note": "Compared Locke, Skinner, Bandura, and Pestalozzi on habit, reinforcement, self-regulation, discipline, and learner agency. Identified explanatory-level and normative tensions; documented source gaps in two Locke cross-book cards. No original Skills modified."
     }
   ],
   "inventory": {
@@ -524,5 +543,48 @@
     ],
     "key_finding": "Source filenames and chapter anchors are present, but the referenced source manuscripts were not found in the scanned repository trees; original-text accuracy remains unverified.",
     "reliability_scores": "withheld_pending_evidence"
+  },
+  "method_conflicts": {
+    "status": "in_progress",
+    "pilot_reports": [
+      "audit/conflicts/method-conflict-pilot-01-learning-agency-and-behavior.md"
+    ],
+    "pilot_scope": [
+      "哲学",
+      "教育学",
+      "心理学"
+    ],
+    "pilot_topic": "习惯、奖惩、自我调节与学习者主动性",
+    "reviewed_theoretical_positions": [
+      "洛克：理性自制、习惯与德性教育",
+      "斯金纳：行为后果与强化",
+      "班杜拉：社会标准内化与自我调节",
+      "裴斯泰洛齐：学习者自我活动"
+    ],
+    "findings": {
+      "explanatory_level_tension": [
+        "洛克与斯金纳对行为、理性和人格形成的解释层级不同"
+      ],
+      "control_and_autonomy_tension": [
+        "斯金纳、班杜拉、洛克对外部控制与自我调节的机制说明不同"
+      ],
+      "agency_and_reinforcement_tension": [
+        "裴斯泰洛齐的学习者主动性与斯金纳的行为后果分析存在规范目标张力"
+      ],
+      "discipline_conflict": [
+        "洛克历史性体罚立场与斯金纳对惩罚的行为分析不同；现代实践必须遵循儿童保护标准"
+      ]
+    },
+    "limitations": [
+      "洛克—福禄贝尔和洛克—斯金纳跨书比较卡的R、I段为空，不能作为原著证据",
+      "洛克底本为芬兰文译本，需区分正文、译者导论和译注",
+      "现代研究和当代迁移不得反向归为历史作者原意"
+    ],
+    "next_steps": [
+      "补齐比较卡原著锚点",
+      "核验洛克关键段落版本",
+      "设计真实教学任务比较单理论与组合流程",
+      "扩展教育学与心理学的其他理论冲突"
+    ]
   }
 }
