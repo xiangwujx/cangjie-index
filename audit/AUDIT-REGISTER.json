@@ -796,6 +796,43 @@
       "status": "accepted_remediation_draft_prepared_primary_text_anchor_verified",
       "evidence": "Directly read books/p027-li-wei-tan/skills/cangjie-natural-law-right/SKILL.md. The Skill's E section requires the user to 'say one transfer step' and its expected output is 'separation + conflict + transfer', but it does not require identifying rights that cannot be transferred. Leviathan ch. XIV explicitly states that a person cannot be understood to have abandoned the right to resist force that threatens life, wounds, chains and imprisonment; ch. XXI further discusses the limits of subject obligation in relation to self-preservation. Primary-text checks: https://en.wikisource.org/wiki/Leviathan_(1651)/Chapter_14 ; https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1_2.pdf ; https://www.dhspriory.org/kenny/PhilTexts/Hobbes/leviathan-c.htm .",
       "disposition": "Revise the execution flow to distinguish transferable rights from non-alienable self-preservation rights; require the user to identify the contract's object, recipient, expected security benefit, and retained resistance rights. Add ch. XXI for the subject-liberty and protection boundary. Remediation draft: audit/remediation/political-philosophy/cangjie-natural-law-right-hobbes.REVISED-DRAFT.md. Original domain Skill remains unchanged pending independent review."
+    },
+    {
+      "id": "METH-0004",
+      "category": "conceptual_boundary",
+      "title": "Lipset legitimacy-effectiveness Skill needs explicit distinction between sociological legitimacy and normative legitimacy",
+      "repositories": [
+        "xiangwujx/cangjie-politics-ir-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted_remediation_draft_prepared",
+      "evidence": "Directly read books/p029-zheng-zhi-ren/skills/cangjie-legitimacy-effectiveness/SKILL.md. It operationalizes legitimacy as acceptance and effectiveness as governance performance, and correctly excludes purely normative questions, but does not label the first dimension explicitly as sociological/descriptive legitimacy. SEP Political Legitimacy distinguishes descriptive beliefs in authority from normative justification of coercive power; the two can interact but are not equivalent. See audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md.",
+      "disposition": "Retain the empirical two-axis model, relabel the first axis sociological legitimacy/authority acceptance, and add a separate normative-legitimacy assessment route. Do not infer normative right to rule from acceptance or performance. Draft: audit/remediation/political-philosophy/cangjie-legitimacy-effectiveness.REVISED-DRAFT.md."
+    },
+    {
+      "id": "EXEC-0010",
+      "category": "execution_and_method_boundary",
+      "title": "Hobbes indivisible sovereignty Skill uses modern constitutional review as an invalid stop condition for original-text analysis",
+      "repositories": [
+        "xiangwujx/cangjie-politics-ir-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted_remediation_draft_prepared_primary_text_anchor_verified",
+      "evidence": "Directly read books/p027-li-wei-tan/skills/cangjie-undivided-sovereignty/SKILL.md. Its stop condition says to stop the indivisibility argument when mature constitutional review and coordination mechanisms exist. Leviathan XVIII treats certain rights as inseparable and incommunicable, while distinguishing statutory prerogatives that may be transferred; modern judicial review or institutional coordination is a comparison case, not a reason to stop interpreting Hobbes. See https://englishphilosophy.org/hobbes/l/full?version=original and audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md.",
+      "disposition": "Separate Hobbes's original claim about constitutive sovereign rights from modern distribution of functions and constitutional review. Delete the modern-institutions stop condition; require separate original-text and comparative-institution outputs. Draft: audit/remediation/political-philosophy/cangjie-undivided-sovereignty.REVISED-DRAFT.md."
+    },
+    {
+      "id": "SRC-0018",
+      "category": "source_and_interpretation_boundary",
+      "title": "Locke tacit-consent Skill does not fully distinguish obedience during enjoyment from full political membership",
+      "repositories": [
+        "xiangwujx/cangjie-politics-ir-skills",
+        "xiangwujx/cangjie-philosophy-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted_remediation_draft_prepared_primary_text_anchor_verified",
+      "evidence": "Directly read politics Skill books/p037-zheng-fu-lun/skills/cangjie-consent/SKILL.md and philosophy Skill books/locke-second-treatise/skills/cangjie-locke-second-treatise-consent-and-political-society/SKILL.md. Locke Second Treatise §§119–122 distinguishes tacit consent and obedience during enjoyment from express consent and full membership. SEP Locke's Political Philosophy explains the distinction and objections; SEP Authority outlines voluntary/interpretive conditions for tacit consent; recent scholarship continues to dispute the relationship. See https://plato.stanford.edu/entries/locke-political/ and https://plato.stanford.edu/entries/authority/ .",
+      "disposition": "Separate the textual claim, membership interpretation, and normative objection; assess knowledge, voluntary/meaningful action, scope and realistic exit costs. Draft: audit/remediation/political-philosophy/cangjie-locke-tacit-consent.REVISED-DRAFT.md."
     }
   ],
   "change_log": [
@@ -1001,6 +1038,10 @@
     {
       "date": "2026-12-25",
       "change": "Added EXEC-0009 for Hobbes natural-right transfer boundary; prepared revised draft and cross-author comparison framework plus reusable comparative audit Skill. No source-domain Skill modified."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Completed targeted 10-Skill political legitimacy/sovereignty/consent review; registered METH-0004, EXEC-0010, SRC-0018; prepared three remediation drafts. Montesquieu separation-of-powers Skill passed sample review with a note to distinguish division, checks and concerted movement. No source-domain Skill modified."
     }
   ],
   "inventory": {
@@ -1239,9 +1280,13 @@
       "audit/sources/NATURAL-RIGHT-LAW-CROSS-TRADITION-CONCEPT-BOUNDARY-REVIEW-2026-12-25.md",
       "audit/sources/POLITICAL-PHILOSOPHY-CROSS-AUTHOR-COMPARISON-FRAMEWORK-NATURAL-RIGHT-2026-12-25.md",
       "audit/remediation/political-philosophy/cangjie-natural-right-law-rights-comparative-audit.REMEDIATION-DRAFT.md",
-      "audit/remediation/political-philosophy/cangjie-natural-law-right-hobbes.REVISED-DRAFT.md"
+      "audit/remediation/political-philosophy/cangjie-natural-law-right-hobbes.REVISED-DRAFT.md",
+      "audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md",
+      "audit/remediation/political-philosophy/cangjie-legitimacy-effectiveness",
+      "audit/remediation/political-philosophy/cangjie-undivided-sovereignty",
+      "audit/remediation/political-philosophy/cangjie-locke-tacit-consent"
     ],
-    "latest_recheck": "audit/sources/NATURAL-RIGHT-LAW-CROSS-TRADITION-CONCEPT-BOUNDARY-REVIEW-2026-12-25.md",
+    "latest_recheck": "audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md",
     "findings": {
       "locke_habit_anchor_gap": "The Locke habit-formation Skill cites §§1–3 and 18–37 but omits §§64–66, the direct passages on repeated practice, few rules, sequential habit formation, and individual differences. Latest review confirms the gap; add §§64–66 and distinguish primary claims from the operational checklist.",
       "locke_discipline_nuance": "Locke opposes routine corporal punishment but retains an exception for obstinacy/rebellion in §§78–86. Latest review confirms the need to distinguish opposition to routine corporal punishment from the narrow exception for obstinacy.",
@@ -1307,6 +1352,11 @@
         "status": "accepted_remediation_draft_prepared_primary_text_anchor_verified",
         "detail": "The political-science Leviathan Skill requires a transfer step but omits the non-alienability limits in Leviathan XIV and the subject-liberty/protection discussion in XXI. New remediation distinguishes transferable rights from rights to resist threats to life, bodily harm, chains and imprisonment.",
         "report": "audit/remediation/political-philosophy/cangjie-natural-law-right-hobbes.REVISED-DRAFT.md"
+      },
+      "political_legitimacy_sovereignty_consent": {
+        "status": "targeted_ten_skill_review_three_findings_drafts_prepared",
+        "detail": "Ten political legitimacy and sovereignty Skills directly read. Identified distinction gap between sociological and normative legitimacy; an invalid modern constitutional review stop condition in Hobbes indivisible sovereignty; and need to distinguish Locke tacit obedience during enjoyment from full political membership. Montesquieu powers review passed with nuance; Hobbes covenant/representation and Locke legislative trust/government dissolution structures had no confirmed defect in this sample.",
+        "report": "audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md"
       }
     },
     "next_steps": [
