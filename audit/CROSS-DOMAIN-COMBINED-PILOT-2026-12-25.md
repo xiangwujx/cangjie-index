@@ -314,3 +314,24 @@ A05、A08、A09定点复核结果见 [复核记录](rechecks/A05-A08-A09-RECHECK
 - 共同上位问题不构成可合并理由；本轮未发现直接合并候选。
 
 本轮未修改五个学科原始仓库中的Skill。
+
+
+## 十八、来源归属专项抽样：Selwyn“教育技术三问”
+
+新增审查：[Selwyn三问卡来源归属审查](sources/SELWYN-THREE-QUESTION-SKILL-PROVENANCE-REVIEW-2026-12-25.md)与[SRC-0017整改草案](remediation/cross-domain/SRC-0017-selwyn-three-question-provenance.REMEDIATION-DRAFT.md)。
+
+直接读取教育学库 `cangjie-m100-three-question-audit`、库README与FRAMEWORK，并核对Bloomsbury第三版书目页和第三版书评。
+
+发现：
+- Selwyn以社会技术视角审视教育技术，关注技术背后的利益、权力、制度与社会关系，这一理论方向有来源支持。
+- “谁受益、谁付费、数据归谁”作为固定三问，目前更适合标记为蒸馏者的操作化综合；现有证据不足以证明它是作者原著中定型的三问模型。
+- R段用块引用形式呈现一段同时标注为“转述·推断”的话，易造成直接引文误读。
+- I段说三问适用于公共产品，B段又把部分公益小工具排除，存在边界不一致。
+
+新增SRC-0017，建议保留三问工具，但区分原著主张、蒸馏者综合和当代数据治理扩展；补足实际使用版次及章页锚点，去掉伪引文格式，并修正公益属性的边界逻辑。
+
+外部书目证据：
+- Bloomsbury第三版页面确认作者、2021年版次、ISBN及章节结构：https://www.bloomsbury.com/uk/education-and-technology-9781350145566/
+- 第三版书评概述第二章对“技术服务于谁的利益、谁设定议程”的追问：https://englishaustralia.com.au/documents/item/1678
+
+本轮未修改原始教育学Skill。由于未取得本项目实际使用的完整解析稿与指定版次，结论限于归属标注不足与误读风险，不宣称作者绝对没有提出类似问题。
