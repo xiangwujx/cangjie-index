@@ -591,6 +591,15 @@
       "date": "2026-12-24",
       "action": "Completed targeted source review of Dewey, Bernard, and Wasserman Skills.",
       "note": "Reviewed three Skill cards and confirmed that their referenced source analysis manuscripts are absent from scanned repository trees. Recorded specific anchor, version, and P/S/O/T separation requirements in audit/sources/DEWEY-BERNARD-WASSERMAN-SOURCE-REVIEW.md. SRC-0001 moved to accepted as a confirmed traceability gap, not as a finding of factual error. No original Skills modified."
+    },
+    {
+      "date": "2026-12-24",
+      "change": "Added Dreikurs and Locke education source/content review batch; registered high-risk quotation attribution and Locke cross-book R/I content gaps.",
+      "files": [
+        "audit/sources/DREIKURS-LOCKE-EDUCATION-BATCH-2026-12-24.md",
+        "audit/AUDIT-REGISTER.json"
+      ],
+      "verification": "JSON parsed before update; report created successfully; original domain Skills unchanged."
     }
   ],
   "inventory": {
@@ -811,12 +820,13 @@
       "audit/sources/locke-crossbook-source-recheck.md",
       "audit/sources/froebel-development-periods-recheck.md",
       "audit/sources/sousa-math-development-age-fit-recheck.md",
-      "audit/sources/froebel-skill-family-provenance-review.md"
+      "audit/sources/froebel-skill-family-provenance-review.md",
+      "audit/sources/DREIKURS-LOCKE-EDUCATION-BATCH-2026-12-24.md"
     ],
-    "latest_recheck": "audit/sources/froebel-skill-family-provenance-review.md",
+    "latest_recheck": "audit/sources/DREIKURS-LOCKE-EDUCATION-BATCH-2026-12-24.md",
     "findings": {
-      "locke_habit_anchor_gap": "The Locke habit-formation Skill cites §§1–3 and 18–37 but omits §§64–66, the direct passages on repeated practice, few rules, sequential habit formation, and individual differences.",
-      "locke_discipline_nuance": "Locke opposes routine corporal punishment but retains an exception for obstinacy/rebellion in §§78–86.",
+      "locke_habit_anchor_gap": "The Locke habit-formation Skill cites §§1–3 and 18–37 but omits §§64–66, the direct passages on repeated practice, few rules, sequential habit formation, and individual differences. Latest review confirms the gap; add §§64–66 and distinguish primary claims from the operational checklist.",
+      "locke_discipline_nuance": "Locke opposes routine corporal punishment but retains an exception for obstinacy/rebellion in §§78–86. Latest review confirms the need to distinguish opposition to routine corporal punishment from the narrow exception for obstinacy.",
       "locke_froebel_source_gap": "The Locke–Froebel comparison Skill has empty R/I sections. Froebel §9 has been located, but Hailmann's bracketed explanation must be separated from Froebel's own text.",
       "locke_skinner_source_gap": "The Locke–Skinner comparison Skill has empty R/I sections. Skinner's relevant primary text chapters VI, XII, XV, and XXVI have been identified.",
       "conceptual_clarification": "Skinner does not deny self-control; he gives it a behavioral account in which controlling responses alter variables affecting controlled responses.",
@@ -834,6 +844,16 @@
         "status": "high_priority_family_level_provenance_review",
         "detail": "Six cangjie-m105 Skills were reviewed. The source analysis manuscript 《人的教育》.md is absent from the scanned GitHub repository tree. The 0–3/3–7/7–14/14–21 scheme is not verified in Froebel's primary text; nineteenth-century educational sources show other periodizations, including three seven-year epochs, while scholarship summarizes Froebel's child development in three broad stages. The five-step preschool design procedure and several compressed slogans appear to be distillation/operationalization and need separate labels.",
         "report": "audit/sources/froebel-skill-family-provenance-review.md"
+      },
+      "dreikurs_rewards_quote_attribution": {
+        "status": "high_risk_attribution_issue_confirmed_pending_primary_text_check",
+        "detail": "The cangjie-m180-rewards-punishments-off Skill labels a composite statement about rewards and punishments as a Dreikurs verbatim quotation. The cited analysis manuscript is absent from the scanned repository tree; prior traceability points toward Alfie Kohn's Punished by Rewards. The exact Kohn edition/page and Dreikurs passage still require primary-text verification.",
+        "report": "audit/sources/DREIKURS-LOCKE-EDUCATION-BATCH-2026-12-24.md"
+      },
+      "locke_crossbook_r_i_empty": {
+        "status": "content_gap_confirmed",
+        "detail": "The Locke–Froebel and Locke–Skinner cross-book Skills have empty R and I sections. Their comparison procedures are present, but primary-text evidence and conceptual reconstruction are absent; they should be treated as drafts pending rebuild.",
+        "report": "audit/sources/DREIKURS-LOCKE-EDUCATION-BATCH-2026-12-24.md"
       }
     },
     "next_steps": [
@@ -901,6 +921,26 @@
       ],
       "finding": "All three Skills need more precise original-edition anchors and P/S/O/T separation; the current R sections rely on missing analysis manuscripts or coarse chapter references.",
       "limitation": "No source manuscript was found in the scanned repository trees; the review does not infer source inaccuracy from absence."
+    },
+    "dreikurs_locke_batch_scope": {
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills",
+        "xiangwujx/cangjie-philosophy-skills"
+      ],
+      "skill_cards_read": 8,
+      "skill_cards_with_primary_source_page_level_collation": 0,
+      "paths": [
+        "skills/cangjie-m180-rewards-punishments-off/SKILL.md",
+        "skills/cangjie-m180-mistaken-goals-translator/SKILL.md",
+        "skills/cangjie-m180-natural-logical-consequences/SKILL.md",
+        "skills/cangjie-m180-encouragement-refill/SKILL.md",
+        "books/locke-some-thoughts-concerning-education/cross-book/cangjie-cross-book-locke-education-02-locke-froebel-self-activity/SKILL.md",
+        "books/locke-some-thoughts-concerning-education/cross-book/cangjie-cross-book-locke-education-04-locke-skinner-behavior-and-discipline/SKILL.md",
+        "books/locke-some-thoughts-concerning-education/skills/cangjie-locke-education-custom-habit-formation/SKILL.md",
+        "books/locke-some-thoughts-concerning-education/skills/cangjie-locke-education-discipline-and-corporal-punishment/SKILL.md"
+      ],
+      "finding": "Confirmed a high-risk quotation attribution problem in the Dreikurs rewards Skill; both Locke cross-book cards have empty R/I sections; Locke habit and discipline cards need anchor and nuance refinements.",
+      "limitation": "This batch reviewed Skill content and project version metadata, not a page-by-page collation against the specified Kohn, Dreikurs, Locke, Froebel, or Skinner primary editions. No original domain Skill was modified."
     }
   },
   "effectiveness": {
