@@ -270,9 +270,9 @@
       "category": "same_slug_candidates",
       "title": "67 cross-repository same-slug candidate groups",
       "risk_level": "low",
-      "status": "investigating",
-      "evidence": "Initial 67-group candidate set; content-review batches 1–6. Latest batch identified two homonym groups and four shared upper-level principles with domain-specific steps.",
-      "disposition": "43 of 67 same-slug candidate groups have now been reviewed at content level. Six batches are recorded; remaining 24 require reconciliation, including byte-identical mirror groups already identified by the SHA scan. Same slug is not evidence of method duplication."
+      "status": "closed",
+      "evidence": "Initial machine inventory lists 67 same-slug candidate groups: 17 byte-identical mirror groups independently assessed by Git blob SHA, plus 50 non-byte-identical groups compared at content level in batches 1–7.",
+      "disposition": "Content-level review is complete for all 50 non-byte-identical groups; the 17 byte-identical groups were separately assessed as likely intentional Kant dual-domain mirrors. All 67 initial candidates are accounted for. No automatic merge or deletion was performed. Remaining work is separate: semantic near-duplicate discovery across different slugs and author-approved remediation of identified near-duplicates."
     },
     {
       "id": "DOC-0001",
@@ -338,6 +338,19 @@
       "status": "open",
       "evidence": "Dewey m139 has catalog/book identity but no matching source manuscript in tree; Bernard README references FY.md and Wasserman README references LY.md, neither file appears in their repository trees.",
       "disposition": "Obtain original analysis manuscripts or authoritative editions and add version/chapter/page-level evidence. Do not infer source inaccuracy from absence alone."
+    },
+    {
+      "id": "DUP-0005",
+      "category": "method_overlap",
+      "title": "Grammar-as-generative-device Skills substantially overlap across thought-communication and computer-information libraries",
+      "repositories": [
+        "xiangwujx/cangjie-thought-communication-skills",
+        "xiangwujx/cangjie-computer-information-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "Both Skills derive from Chomsky's generative definition of grammar as generating all and only grammatical sentences and use coverage/exclusion checks. One expands the method into legal-set definition, undergeneration/overgeneration tests, revision, and boundaries; the other provides a shorter formulation.",
+      "disposition": "Candidate for shared canonical core plus source-specific configurations. Compare line by line and seek author approval before changing either original Skill."
     }
   ],
   "change_log": [
@@ -395,6 +408,11 @@
       "date": "2026-12-24",
       "action": "Completed sixth batch of 6 same-slug content comparisons.",
       "note": "Reviewed essay-collection, anchor-structure, three-phases, Whig-history-critique, deep-time-scale, and four-questions. No direct merge candidates; two homonym groups and four shared principles with domain-specific steps identified. Cumulative content review 43/67; 24 remain for reconciliation."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Completed seventh and final batch of same-slug content comparisons; reconciled all 67 initial candidates.",
+      "note": "Reviewed three-misreadings, figure-ground, grammar-as-generator, abstraction-ladder, three-elements, craft-not-science, and developmental-stages. Cumulative content comparison covers all 50 non-byte-identical groups; 17 byte-identical Kant mirror groups were separately assessed. All 67 initial candidates are accounted for. Identified grammar-as-generator as a third near-duplicate remediation candidate; no original Skills changed."
     }
   ],
   "inventory": {
@@ -478,12 +496,23 @@
           "shared_upper_level_principle_with_domain_specific_steps": 4,
           "direct_merge_candidates": 0
         }
+      },
+      {
+        "file": "audit/duplicates/content-review-batch-7.md",
+        "sample_groups": 7,
+        "findings": {
+          "same_name_different_meaning": 1,
+          "shared_principle_with_domain_specific_steps": 5,
+          "near_duplicate_candidates": 1,
+          "direct_merge_candidates": 0
+        }
       }
     ],
     "same_slug_groups_total": 67,
-    "content_reviewed_groups": 43,
-    "content_review_remaining_groups": 24,
-    "latest_batch": "audit/duplicates/content-review-batch-6.md"
+    "content_reviewed_groups": 50,
+    "content_review_remaining_groups": 0,
+    "latest_batch": "audit/duplicates/content-review-batch-7.md",
+    "reconciliation_note": "The initial 67 same-slug groups comprise 17 byte-identical mirror groups and 50 non-byte-identical groups. All 50 non-identical groups have now received content-level comparison across seven batches; the 17 identical groups were separately assessed in the SHA-based scan. All 67 initial candidates are accounted for. No original Skills were modified."
   },
   "source_audit": {
     "status": "initial_sample_completed",
