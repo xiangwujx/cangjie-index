@@ -47,3 +47,6 @@
 
 - [SRC-0003 德雷克斯引文与STEP项目来源复核](sources/DREIKURS-STEP-QUOTE-AND-PROGRAM-PROVENANCE-RECHECK-2026-12-25.md)
 - [SRC-0003 德雷克斯四张教育Skill整改草案](remediation/cross-domain/SRC-0003-dreikurs-step-provenance.REMEDIATION-DRAFT.md)
+
+- [SRC-0005 苏泽学前符号教学边界复核](sources/SOUSA-M230-PRESCHOOL-SYMBOL-BOUNDARY-RECHECK-2026-12-25.md)
+- [SRC-0005 苏泽数学年龄适配整改草案](remediation/cross-domain/SRC-0005-sousa-preschool-symbol-boundary.REMEDIATION-DRAFT.md)
