@@ -271,8 +271,8 @@
       "title": "67 cross-repository same-slug candidate groups",
       "risk_level": "low",
       "status": "investigating",
-      "evidence": "Normalized Skill directory slug matches across repositories.",
-      "disposition": "Three content samples reviewed: same slug produced two distinct methods and one upper-level principle overlap; retain separately and record cross-domain relationships. Remaining candidates require review."
+      "evidence": "Initial 67-group candidate set; content-review batches 1–3. Batch 3 found no direct merge candidates and identified shared upper-level principles, domain-specific methods, homonyms and related theories.",
+      "disposition": "21 of 67 same-slug candidate groups have now been reviewed at content level. Three batches are recorded; remaining 46 require review. Same slug is not evidence of method duplication."
     },
     {
       "id": "DOC-0001",
@@ -375,6 +375,11 @@
       "date": "2026-12-24",
       "action": "Started source reliability audit with three sample book/Skill sets.",
       "note": "Source traceability is incomplete because referenced source manuscripts were not found in the scanned repositories. Original-text accuracy is unverified, not judged incorrect."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Completed third batch of 8 same-slug content comparisons.",
+      "note": "Reviewed three-layers, reproduction, three-premises, double-function, inside-outside, reenactment, description-first, and national-character-critique. No direct merge candidates; identified shared parent principles and terminology collisions. Cumulative content review 21/67; 46 remain."
     }
   ],
   "inventory": {
@@ -414,11 +419,21 @@
           "theoretical_relation": 1,
           "homonym_or_polysemy": 2
         }
+      },
+      {
+        "file": "audit/duplicates/content-review-batch-3.md",
+        "sample_groups": 8,
+        "findings": {
+          "same_name_different_structure_or_meaning": 4,
+          "shared_principle_or_related_theory": 4,
+          "direct_merge_candidates": 0
+        }
       }
     ],
     "same_slug_groups_total": 67,
-    "content_reviewed_groups": 13,
-    "content_review_remaining_groups": 54
+    "content_reviewed_groups": 21,
+    "content_review_remaining_groups": 46,
+    "latest_batch": "audit/duplicates/content-review-batch-3.md"
   },
   "source_audit": {
     "status": "initial_sample_completed",
