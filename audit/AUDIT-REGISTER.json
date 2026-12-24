@@ -327,8 +327,8 @@
       ],
       "risk_level": "medium",
       "status": "open",
-      "evidence": "One Skill compares self-assessment with observed performance; the other compares stated probabilities with empirical frequencies.",
-      "disposition": "Disambiguate display names and trigger metadata; keep both Skills."
+      "evidence": "One Skill compares self-assessment with observed performance; the other compares stated probabilities with empirical frequencies. 2026-12-25 comparison of education m185-calibration-check and math-stat cangjie-overconfidence-interval confirms a D4 terminology collision: education means self-judgment versus observed performance/process evidence; forecasting means nominal interval confidence versus realized coverage. They share an upper-level judgment-outcome alignment idea but use different constructs, measures and evidence.",
+      "disposition": "Disambiguate display names and trigger metadata; keep both Skills. 2026-12-25: keep both; use domain-qualified labels '自我评估校准' and '预测区间校准'. Do not merge or cross-link as the same method. Add a separate umbrella concept only if needed. See audit/duplicates/TERM-0001-CALIBRATION-TERMINOLOGY-REVIEW-2026-12-25.md."
     },
     {
       "id": "SRC-0001",
