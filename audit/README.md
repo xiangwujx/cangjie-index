@@ -20,6 +20,9 @@
 - [审计进度口径核对记录（2026-12-25）](PROGRESS-STATUS-RECONCILIATION-2026-12-25.md)
 
 - [跨库语义近重复审查：习惯与因果归因两个方法簇](duplicates/semantic-overlap-pilot-habits-and-causality-2026-12-25.md)
+- [跨库方法审查：因果识别、预测与涌现解释](duplicates/semantic-method-interface-pilot-causality-emergence-2026-12-25.md)
+- [EXEC-0008 自然实验识别边界整改草案](remediation/cross-domain/EXEC-0008-natural-experiment-identification-boundary.REMEDIATION-DRAFT.md)
+- [EXEC-0008 E0桌面验收记录](remediation/cross-domain/EXEC-0008-NATURAL-EXPERIMENT-E0-DESK-TEST-2026-12-25.md)
 
 ## 本轮重点整改草案
 - [METH-0002：历史史料性质按研究问题判定](remediation/cross-domain/METH-0002-history-source-classification.REMEDIATION-DRAFT.md)
