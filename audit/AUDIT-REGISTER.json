@@ -248,7 +248,7 @@
       "id": "P6",
       "name": "整改与复核",
       "status": "in_progress",
-      "note": "Five Sartori high-priority cards now have complete revised RIA++ draft files in audit/remediation/sartori/. Independent review, source verification, and approval before original-repository replacement remain pending."
+      "note": "All ten Sartori Skills have RIA++ revised drafts in audit/remediation/sartori/. Source-level proposition checking, independent review, and approval before modifying the original subject repository remain pending."
     },
     {
       "id": "P7",
@@ -479,9 +479,9 @@
         "xiangwujx/cangjie-politics-ir-skills"
       ],
       "risk_level": "high",
-      "status": "remediation_draft_prepared_pending_independent_review",
+      "status": "all_ten_remediation_drafts_prepared_pending_source_verification_and_independent_review",
       "evidence": "Five Skill bodies were read directly. The 1987 English edition's chapter/section anchors were checked against a university-library scan; searchable text was reviewed for Ch.6 and Ch.7, and secondary scholarly discussion was used to verify the feedback/responsiveness framing. Chinese translation pagination and the source LY.md remain unavailable.",
-      "disposition": "Retain all five cards; rewrite oversimplified I sections, restore primary theoretical distinctions, label operational steps O/T, and repair provenance before any source-repository modification. See audit/sources/SARTORI-FIVE-PRIORITY-SKILLS-PRIMARY-CLAIM-REVIEW-2026-12-24.md. Five complete RIA++ revised draft files have now been created under audit/remediation/sartori/; original source Skill files remain unchanged pending independent review and user authorization."
+      "disposition": "Retain all five cards; rewrite oversimplified I sections, restore primary theoretical distinctions, label operational steps O/T, and repair provenance before any source-repository modification. See audit/sources/SARTORI-FIVE-PRIORITY-SKILLS-PRIMARY-CLAIM-REVIEW-2026-12-24.md. Five complete RIA++ revised draft files have now been created under audit/remediation/sartori/; original source Skill files remain unchanged pending independent review and user authorization. All ten Sartori Skills now have complete RIA++ revised drafts under audit/remediation/sartori/. Five remaining-card review: audit/remediation/SARTORI-REMAINING-FIVE-REMEDIATION-REVIEW-2026-12-24.md. No original Skill files were changed."
     }
   ],
   "change_log": [
