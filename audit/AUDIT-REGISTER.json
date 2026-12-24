@@ -637,7 +637,7 @@
       "risk_level": "medium",
       "status": "accepted",
       "evidence": "FRAMEWORK.md L3 says any human problem should first be reduced to an institutional-signal problem and that human behavior is mostly a correct response to signals. Its own boundary acknowledges that institutional explanation does not remove individual responsibility, but the headline rule may still suppress psychological, capability, task-design, resource, and situational explanations.",
-      "disposition": "Rephrase institutional signals as a priority hypothesis to test, not a universal reduction rule. Require comparison with individual capability, motivation, task design, resources, and context; use evidence to determine relative contribution."
+      "disposition": "Rephrase institutional signals as a priority hypothesis to test, not a universal reduction rule. Require comparison with individual capability, motivation, task design, resources, and context; use evidence to determine relative contribution. Remediation draft: audit/remediation/cross-domain/METH-0003-management-causal-attribution.REMEDIATION-DRAFT.md; pending independent review."
     },
     {
       "id": "CONFLICT-0004",
@@ -674,7 +674,7 @@
       "risk_level": "medium",
       "status": "accepted",
       "evidence": "skills/cangjie-m106-science-learning-loop/SKILL.md defines nine stages in R/I (goal encoding, initial learning, immediate retrieval, spacing, interleaving, elaboration, exam practice, calibration, snowballing), while E contains five grouped phases plus a generic sixth iteration step. The grouping may be reasonable, but the mapping is not made explicit, so users cannot audit whether all nine stages are actually executed.",
-      "disposition": "Add an explicit nine-to-six mapping and a completion checklist. Preserve the grouped workflow while making the covered substeps and evidence for each visible."
+      "disposition": "Add an explicit nine-to-six mapping and a completion checklist. Preserve the grouped workflow while making the covered substeps and evidence for each visible. Remediation draft: audit/remediation/cross-domain/EXEC-0003-education-nine-to-six-mapping.REMEDIATION-DRAFT.md; pending independent review."
     },
     {
       "id": "EXEC-0004",
@@ -686,7 +686,7 @@
       "risk_level": "medium",
       "status": "accepted",
       "evidence": "skills/cangjie-s009-behavior-from-environment/SKILL.md asks users to quantify task difficulty and tolerance, compare the same person across environments, and write evidence and counterevidence, but it does not specify observable indicators, baseline windows, repeated observations, task comparability, or confounder controls.",
-      "disposition": "Require at least one outcome metric, environment indicators, a baseline and observation window, repeated comparable observations, and a confounder register before assigning primary attribution. Retain the card's own boundary for high-skill and emotional-response cases."
+      "disposition": "Require at least one outcome metric, environment indicators, a baseline and observation window, repeated comparable observations, and a confounder register before assigning primary attribution. Retain the card's own boundary for high-skill and emotional-response cases. Remediation draft: audit/remediation/cross-domain/EXEC-0004-system-engineering-attribution-measurement.REMEDIATION-DRAFT.md; pending independent review."
     },
     {
       "id": "EXEC-0005",
@@ -710,7 +710,7 @@
       "risk_level": "medium",
       "status": "accepted",
       "evidence": "books/hegel-phenomenology-of-spirit/skills/cangjie-hegel-phenomenology-individuality-and-law/SKILL.md contains malformed numbering ('1. 1', and trailing numerals after steps), an empty first step, and A1 explicitly states that no original-text example is provided. The source anchor is only Chapter V.C.",
-      "disposition": "Rewrite the execution sequence with complete verbs and observable outputs; add a precise section/paragraph anchor and a primary-text example, or explicitly restrict the card to a provisional conceptual outline until the evidence is supplied."
+      "disposition": "Rewrite the execution sequence with complete verbs and observable outputs; add a precise section/paragraph anchor and a primary-text example, or explicitly restrict the card to a provisional conceptual outline until the evidence is supplied. Remediation draft: audit/remediation/cross-domain/EXEC-0006-hegel-individuality-law.REMEDIATION-DRAFT.md; pending edition/translation check."
     },
     {
       "id": "DOC-0002",
@@ -722,7 +722,7 @@
       "risk_level": "low",
       "status": "accepted",
       "evidence": "books/p070-mei-guo-huo-bi-shi/skills/cangjie-mh-correlation/SKILL.md and cangjie-mh-counterfactual/SKILL.md both number execution steps in the form '1. 1.', '2. 2.', etc. The procedural content is present, but the duplicated numbering is a formatting defect and suggests a generation or migration issue.",
-      "disposition": "Correct the numbering and inspect adjacent cards generated from the same book or template for repeated formatting defects."
+      "disposition": "Correct the numbering and inspect adjacent cards generated from the same book or template for repeated formatting defects. Remediation draft: audit/remediation/cross-domain/DOC-0002-american-monetary-history-numbering.REMEDIATION-DRAFT.md; pending independent review."
     }
   ],
   "change_log": [
@@ -882,6 +882,11 @@
       "date": "2026-12-25",
       "action": "Prepared first two high-priority cross-domain remediation drafts.",
       "note": "METH-0002 proposes question-relative classification of historical sources; EXEC-0002 proposes lifecycle-based verification and validation with change-triggered revalidation. Drafts are in audit/remediation/cross-domain/ and do not modify original domain repositories. NASA primary institutional guidance was added to the V&V draft."
+    },
+    {
+      "date": "2026-12-25",
+      "action": "Prepared second-batch remediation drafts and completed A05/A08/A09 targeted rechecks.",
+      "note": "Drafts added for METH-0003, EXEC-0003, EXEC-0004, EXEC-0006, and DOC-0002. A05 retained as disclosed provenance limitation rather than defect; A08 withdrawn because s038 is one source book with eight distinct cards mapped across relevant method layers; A09 withdrawn because all seven rechecked current sample cards contain A2. Detailed evidence: audit/rechecks/A05-A08-A09-RECHECK-2026-12-25.md."
     }
   ],
   "inventory": {
