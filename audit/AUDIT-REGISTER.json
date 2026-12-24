@@ -854,9 +854,9 @@
         "xiangwujx/cangjie-index"
       ],
       "risk_level": "medium",
-      "status": "source_chain_review_prepared_collation_pending",
-      "evidence": "Directly read the user's Library file 《洛克〈政府论〉第二篇·英文原文.md》, which states that its Project Gutenberg #7370 text is rearranged from the 1764 Hollis edition. Project Gutenberg #7370 currently says the e-text was digitized by Dave Gowan from C. B. Macpherson's 1980 Hackett edition, while also including a 1764 editor's note and title/reprint matter. This does not prove the text is wrong, but the direct relationship between the 1764 Hollis edition and the 1980 Macpherson base is not established by the available provenance statements. The Locke Preface also explicitly refers to 'our present King William', so publication framing must be separated from body-text composition. See audit/sources/LOCKE-SECOND-TREATISE-EDITION-PROVENANCE-REVIEW-2026-12-25.md.",
-      "disposition": "Keep the text for section-number navigation and preliminary analysis; do not claim a fully verified 1764 Hollis textual lineage until the 1764 edition and 1690 first edition are collated against the electronic text. Separate body composition, revision, preface, publication context and later editorial history."
+      "status": "partial_collation_completed_no_substantive_variants_in_sections_149_155_full_collation_pending",
+      "evidence": "Directly read the user's Library file 《洛克〈政府论〉第二篇·英文原文.md》, which states that its Project Gutenberg #7370 text is rearranged from the 1764 Hollis edition. Project Gutenberg #7370 currently says the e-text was digitized by Dave Gowan from C. B. Macpherson's 1980 Hackett edition, while also including a 1764 editor's note and title/reprint matter. This does not prove the text is wrong, but the direct relationship between the 1764 Hollis edition and the 1980 Macpherson base is not established by the available provenance statements. The Locke Preface also explicitly refers to 'our present King William', so publication framing must be separated from body-text composition. See audit/sources/LOCKE-SECOND-TREATISE-EDITION-PROVENANCE-REVIEW-2026-12-25.md. Follow-up targeted comparison now uses the Digital Library of Liberty & Power's separately identified 1690 first-edition and 1764 Hollis edition HTML texts and facsimile-PDF entries. In Book II §§149 and 155, the digitized texts preserve the same substantive claims, conditions and argument order; no substantive theoretical variant was found in these sampled passages. Differences are chiefly capitalization, spelling, punctuation and layout. This is not full page-image collation and does not establish the complete PG #7370 -> 1764 Hollis transmission chain. See audit/sources/LOCKE-1690-1764-TARGETED-COLLATION-2026-12-25.md.",
+      "disposition": "Keep the text for section-number navigation and preliminary analysis; do not claim a fully verified 1764 Hollis textual lineage until the 1764 edition and 1690 first edition are collated against the electronic text. Separate body composition, revision, preface, publication context and later editorial history. Partial mitigation: keep the e-text for analysis with transparent provenance notes; retain SRC-0019 pending comparison of additional high-risk sections and image-page spot checks. Do not call the file textually defective on current evidence."
     }
   ],
   "change_log": [
@@ -1325,7 +1325,8 @@
       "audit/tests/POLITICAL-LEGITIMACY-BRITISH-HISTORICAL-CASES-E1-2026-12-25.md",
       "audit/tests/POLITICAL-LEGITIMACY-PRIMARY-TEXT-AND-EDITION-VERIFICATION-E1-2026-12-25.md",
       "audit/sources/LOCKE-SECOND-TREATISE-EDITION-PROVENANCE-REVIEW-2026-12-25.md",
-      "audit/remediation/political-philosophy/cangjie-montesquieu-liberty-separation-of-powers.REMEDIATION-DRAFT.md"
+      "audit/remediation/political-philosophy/cangjie-montesquieu-liberty-separation-of-powers.REMEDIATION-DRAFT.md",
+      "audit/sources/LOCKE-1690-1764-TARGETED-COLLATION-2026-12-25.md"
     ],
     "latest_recheck": "audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md",
     "findings": {
@@ -1440,6 +1441,19 @@
         "locke": "Sections 149,155,168,211-243 checked against user's Library Markdown and Gutenberg text. Distinguish fiduciary breach, executive prevention of legislature, appeal to heaven, government dissolution and return of power. The user file's 1764 Hollis lineage requires clarification against Gutenberg's stated Macpherson 1980 digitization source. Composition date remains disputed; publication preface explicitly references King William.",
         "montesquieu": "XI.6 checked in 1777 Garnier transcription. It begins with three functions but later gives judiciary a special non-permanent/invisible role, divides legislative power between nobles and representatives, and gives the monarch a blocking role. 1748 first-edition scan catalogue located but not page-collated. A remediation draft prepared.",
         "limits": "Targeted textual anchor verification, not full collation of 1651/1690/1748 first editions, not independent specialist review. Original source-domain Skills unchanged."
+      },
+      "locke_1690_1764_targeted_collation": {
+        "status": "partial_collation_no_substantive_variants_in_two_sampled_sections",
+        "sections": [
+          "Second Treatise §§149",
+          "Second Treatise §§155"
+        ],
+        "result": "The 1690 and 1764 digitized texts preserve the same substantive claims, conditions and argumentative order in the sampled sections; observed differences are typographic/editorial normalization. No claim of complete edition collation.",
+        "remaining": [
+          "Compare §§168,211,243 across 1690,1764,PG #7370 and user Library Markdown",
+          "Spot-check original facsimile page images",
+          "Establish PG #7370's exact textual lineage to the Hollis edition or revise provenance label"
+        ]
       }
     },
     "next_steps": [
