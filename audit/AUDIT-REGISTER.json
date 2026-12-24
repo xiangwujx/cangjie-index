@@ -248,7 +248,7 @@
       "id": "P6",
       "name": "整改与复核",
       "status": "in_progress",
-      "note": "Sartori ten-card cluster: first-round primary-text collation and internal adversarial review complete; independent review pending. Wolff An Introduction to Political Philosophy ten-card cluster: first-round audit and ten RIA++ remediation drafts prepared; fourth-edition full-text/page-level verification and independent review pending. Wendt Social Theory of International Politics eleven-card cluster: first-round original-text review, proposition evidence index, and eleven RIA++ remediation drafts completed; independent review pending. Aristotle Politics ten-card cluster: first-round Bekker-level collation, ten RIA++ remediation drafts, and source evidence index completed; Wu Shoupeng translation page-level verification and independent review pending. Berlin Four Essays on Liberty / Liberty ten-card cluster: edition audit, OUP source verification, ten RIA++ remediation drafts, and proposition/edition evidence index completed; independent review pending. Berlin expanded Liberty nine-card cluster: OUP contents/abstract audit, nine RIA++ remediation drafts, and authorship/edition evidence index completed; cross-cluster overlap with the prior Four Essays cluster recorded; independent review pending. Thucydides Peloponnesian War eleven-card cluster: first-round Greek/English text collation, eleven RIA++ remediation drafts, and book-chapter-section evidence index completed; specified Chinese translation and independent review pending."
+      "note": "Sartori ten-card cluster: first-round primary-text collation and internal adversarial review complete; independent review pending. Wolff An Introduction to Political Philosophy ten-card cluster: first-round audit and ten RIA++ remediation drafts prepared; fourth-edition full-text/page-level verification and independent review pending. Wendt Social Theory of International Politics eleven-card cluster: first-round original-text review, proposition evidence index, and eleven RIA++ remediation drafts completed; independent review pending. Aristotle Politics ten-card cluster: first-round Bekker-level collation, ten RIA++ remediation drafts, and source evidence index completed; Wu Shoupeng translation page-level verification and independent review pending. Berlin Four Essays on Liberty / Liberty ten-card cluster: edition audit, OUP source verification, ten RIA++ remediation drafts, and proposition/edition evidence index completed; independent review pending. Berlin expanded Liberty nine-card cluster: OUP contents/abstract audit, nine RIA++ remediation drafts, and authorship/edition evidence index completed; cross-cluster overlap with the prior Four Essays cluster recorded; independent review pending. Thucydides Peloponnesian War eleven-card cluster: first-round Greek/English text collation, eleven RIA++ remediation drafts, and book-chapter-section evidence index completed; specified Chinese translation and independent review pending. Strauss-Cropsey History of Political Philosophy nine-card cluster: publisher/intro/authorship audit and nine RIA++ drafts completed; p011 broken index reference also logged as INV-0001; independent review pending."
     },
     {
       "id": "P7",
@@ -554,6 +554,30 @@
       "status": "eleven_drafts_prepared_first_round_primary_text_review_complete_chinese_translation_check_pending",
       "evidence": "All eleven Skill bodies, project README and Skill index were read. The README references an LY.md source file not found at the named repository path or in Library search. The key claims were checked against Greek text and multiple searchable English translations using Book.Chapter.Section references; Oxford Bibliographies and Cambridge scholarship were used for context and Book VIII composition questions.",
       "disposition": "Eleven complete RIA++ revised drafts prepared under audit/remediation/thucydides/. Corrections include: public grievances vs truest cause; power growth/fear as a later security-dilemma interpretation; Melian Dialogue as a staged debate not authorial doctrine; Funeral Oration as reconstructed civic self-presentation; plague's social effects without universal psychologizing; Corcyra stasis with war/faction/external intervention; Mytilenean debate as strategic policy argument rather than mercy vs cruelty; source criticism vs reconstructed speeches; Sicilian Expedition as multi-causal strategic failure; Book VIII ending as an abrupt textual terminus, not proof of authorial intention or a mid-sentence break. See audit/sources/THUCYDIDES-PELOPONNESIAN-WAR-ELEVEN-SKILL-REVIEW-2026-12-24.md and audit/sources/THUCYDIDES-ELEVEN-SKILLS-BOOK-CHAPTER-SECTION-EVIDENCE-INDEX-2026-12-24.md. Original subject-repository Skill files remain unchanged."
+    },
+    {
+      "id": "SRC-0014",
+      "category": "source_and_content_audit",
+      "title": "Strauss-Cropsey History of Political Philosophy: nine-card cluster requires clearer authorship, edition, and edited-volume boundaries",
+      "repositories": [
+        "xiangwujx/cangjie-politics-ir-skills"
+      ],
+      "risk_level": "medium",
+      "status": "nine_drafts_prepared_first_round_publisher_and_primary_intro_review_complete_independent_review_pending",
+      "evidence": "All nine Skill bodies, README and Skill index were read. University of Chicago Press third-edition page and TOC confirm editors, 1987 edition, expanded/revised specialist chapters, chapter authors, and Tarcov/Pangle epilogue. Strauss's Introduction text and bibliography confirm its classical/modern framing and Strauss's own chapter authorship. Bibliographic records corroborate the 2020 Chinese translation by Li Hongrun, Law Press, ISBN 9787519742935, two volumes, 1155 pages. The repository README references an LY.md source file that was not found at the named path or in Library search.",
+      "disposition": "Nine complete RIA++ revised drafts prepared under audit/remediation/strauss-history/. Key corrections: the collection is a multi-author edited volume; collective-cost applies to such volumes (original B boundary was contradictory); ancient/modern is Strauss's framing, not a uniform doctrine shared by all contributors; Strauss wrote Introduction, Plato, Marsilius, and Machiavelli; the epilogue is by Nathan Tarcov and Thomas L. Pangle; the volume is a reading aid, not a replacement for primary texts. See audit/sources/STRAUSS-CROPSEY-HISTORY-OF-POLITICAL-PHILOSOPHY-NINE-SKILL-REVIEW-2026-12-24.md and audit/sources/STRAUSS-CROPSEY-NINE-SKILLS-EDITION-AUTHORSHIP-EVIDENCE-INDEX-2026-12-24.md. Original subject-repository Skill files remain unchanged."
+    },
+    {
+      "id": "INV-0001",
+      "category": "repository_index_integrity",
+      "title": "Political-IR SKILL-INDEX contains unresolved p011 path",
+      "repositories": [
+        "xiangwujx/cangjie-politics-ir-skills"
+      ],
+      "risk_level": "medium",
+      "status": "confirmed_broken_reference_pending_repository_repair",
+      "evidence": "The root SKILL-INDEX references books/p011-gu-jin-zheng-zhi-xue/, but README.md and SKILL-INDEX.md under that path returned 404 and GitHub search found no matching files.",
+      "disposition": "Do not count p011 as audited or completed. Repair the index path or restore the missing project directory before reviewing its contents."
     }
   ],
   "change_log": [
