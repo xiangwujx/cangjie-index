@@ -9,7 +9,7 @@
 - Alexander Wendt, *Social Theory of International Politics*, Cambridge University Press, 1999.
 - 原书ISBN：0521465575（精装），0521469600（平装）；Cambridge官方页面列出书目、页数及各章内容。
 - 可检索原著扫描PDF显示Cambridge University Press 1999版权信息和原书目录。
-- 项目README引用源稿：`亚历山大·温特《国际政治的社会理论》LY.md`。该文件未在项目目录中找到；Library检索亦未找到用户文件副本。当前可直接核验的依据是原著全文扫描文本及Cambridge官方章节页，不是仓库中引用的LY.md。
+- 项目README引用源稿：`亚历山大·温特《国际政治的社会理论》LY.md`。该文件未在项目目录中找到；Library检索亦未找到用户文件副本。当前可直接核验的依据是第三方网站托管的1999年原著扫描文本，以及Cambridge官方书目页和章节摘要；该PDF扫描件本身不是出版社官方托管文件，也不是仓库中引用的LY.md。
 
 ### 原著章节页码
 | 章节 | 标题 | 页码 |
