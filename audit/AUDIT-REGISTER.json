@@ -723,6 +723,18 @@
       "status": "accepted",
       "evidence": "books/p070-mei-guo-huo-bi-shi/skills/cangjie-mh-correlation/SKILL.md and cangjie-mh-counterfactual/SKILL.md both number execution steps in the form '1. 1.', '2. 2.', etc. The procedural content is present, but the duplicated numbering is a formatting defect and suggests a generation or migration issue.",
       "disposition": "Correct the numbering and inspect adjacent cards generated from the same book or template for repeated formatting defects. Remediation draft: audit/remediation/cross-domain/DOC-0002-american-monetary-history-numbering.REMEDIATION-DRAFT.md; pending independent review. First-pass E0 desk acceptance test passed; see audit/remediation/cross-domain/SECOND-BATCH-DESK-ACCEPTANCE-TESTS-2026-12-25.md. Independent review remains pending."
+    },
+    {
+      "id": "EXEC-0007",
+      "category": "execution_effectiveness",
+      "title": "Five Locke Second Treatise cross-book Skills have empty execution sections but are marked V2 executable",
+      "repositories": [
+        "xiangwujx/cangjie-philosophy-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "Directly read all five files under books/locke-second-treatise/cross-book/: and-us-constitutionalism; education-and-political-authority; hobbes-natural-state-and-sovereignty; montesquieu-law-and-institutional-limits; rousseau-consent-and-social-contract. Each contains an empty E — 可执行步骤 section, followed only by a generic expected-output and stop-condition statement. Each audit block nevertheless states V2 可执行性：含触发条件、步骤、预期产出与判停条件.",
+      "disposition": "Add a genuine, task-specific execution sequence to each card, or downgrade V2 and label it a conceptual comparison outline. Require each step to identify its source-side claim, comparison operation, evidence check, and output. Keep original files unchanged until independent review and approval. Remediation draft: audit/remediation/cross-domain/EXEC-0007-locke-second-treatise-crossbook-execution.REMEDIATION-DRAFT.md."
     }
   ],
   "change_log": [
