@@ -625,7 +625,7 @@
       "risk_level": "high",
       "status": "accepted",
       "evidence": "FRAMEWORK.md section 1 defines primary materials through archives, classics, and contemporary records; section 6.2 then categorically treats 正史、编年、政书 as first-hand materials. Source status depends on the research question, temporal proximity, compilation context, source base, and transmission. A later official history can be primary evidence for the compiler's era or official memory, while remaining retrospective evidence for earlier events.",
-      "disposition": "Replace genre-based blanket classification with question-relative source evaluation. Record who compiled the text, when, for whom, on what source base, and which historical claim it can directly support."
+      "disposition": "Replace genre-based blanket classification with question-relative source evaluation. Record who compiled the text, when, for whom, on what source base, and which historical claim it can directly support. Remediation draft: audit/remediation/cross-domain/METH-0002-history-source-classification.REMEDIATION-DRAFT.md; pending independent review."
     },
     {
       "id": "METH-0003",
@@ -662,7 +662,7 @@
       "risk_level": "high",
       "status": "accepted",
       "evidence": "books/p005-ruanjiangongcheng/skills/cangjie-verification-vs-validation/SKILL.md says it is inapplicable when requirements are frozen and known correct, and its stop condition says to stop validation and perform only verification. A frozen specification does not establish that stakeholder needs, operating context, or assumptions remain valid; validation should be planned at relevant lifecycle stages.",
-      "disposition": "Remove the blanket stop condition. Distinguish verification against specified requirements from validation against stakeholder needs and intended use; define lifecycle review points and change triggers for renewed validation."
+      "disposition": "Remove the blanket stop condition. Distinguish verification against specified requirements from validation against stakeholder needs and intended use; define lifecycle review points and change triggers for renewed validation. Remediation draft: audit/remediation/cross-domain/EXEC-0002-validation-lifecycle.REMEDIATION-DRAFT.md; pending independent review."
     },
     {
       "id": "EXEC-0003",
@@ -877,6 +877,11 @@
       "date": "2026-12-25",
       "action": "Completed five cross-domain combined-task pilots and reconciled findings against the existing audit register.",
       "note": "Added METH-0001–0003, CONFLICT-0004, EXEC-0002–0006, and DOC-0002. Earlier observations were mapped to existing SRC/CONFLICT records where overlapping; stale or unsupported observations were withdrawn or held for recheck. No original domain-repository Skill files were modified. Detailed evidence and test boundaries are recorded in audit/CROSS-DOMAIN-COMBINED-PILOT-2026-12-25.md."
+    },
+    {
+      "date": "2026-12-25",
+      "action": "Prepared first two high-priority cross-domain remediation drafts.",
+      "note": "METH-0002 proposes question-relative classification of historical sources; EXEC-0002 proposes lifecycle-based verification and validation with change-triggered revalidation. Drafts are in audit/remediation/cross-domain/ and do not modify original domain repositories. NASA primary institutional guidance was added to the V&V draft."
     }
   ],
   "inventory": {
