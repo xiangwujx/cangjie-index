@@ -51,3 +51,15 @@ related_skills: [cangjie-two-concepts-of-liberty, cangjie-value-pluralism]
 - 不把“没有他人干涉”与“具备现实行动能力”混为一谈。
 - 不把伯林的价值多元主义简化成任何价值都无法比较。
 - 本卡流程属于O/T操作化。
+
+
+## 外部理论边界复核
+
+Stanford Encyclopedia of Philosophy 将积极自由描述为自我主宰/自我决定的可能性，并讨论其可能与消极自由发生张力；其“积极自由悖论”部分将风险定位在外部权威代表个人或集体定义“真实利益”，继而以自由之名实施强制。该来源同时说明积极自由与消极自由是不同问题，不能将积极自由直接化约为专制。
+
+来源：Stanford Encyclopedia of Philosophy, “Positive and Negative Liberty,” https://plato.stanford.edu/entries/liberty-positive-negative/
+
+### 回归测试
+- 个人自主能力不足但没有他人阻拦：不要把能力不足直接记作伯林意义上的消极自由受限。
+- 国家以“真实自我”为由强迫个人：检查解释权、授权、异议渠道及少数者保护。
+- 政府为保障基本能力提供教育或医疗服务：不能只凭国家介入就判定为自由压迫；须分析其是否扩大行动能力、是否保留退出和反对权，以及是否存在不成比例的强制。
