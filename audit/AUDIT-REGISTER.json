@@ -236,7 +236,7 @@
       "id": "P4",
       "name": "来源可靠性审计",
       "status": "in_progress",
-      "note": "Risk-based source samples and targeted primary-source rechecks completed; multiple provenance issues remain open."
+      "note": "Risk-based source samples and targeted primary-source rechecks completed; multiple provenance issues remain open. Sartori five priority cards received a primary-claim/anchor review; remediation remains pending."
     },
     {
       "id": "P5",
@@ -247,7 +247,8 @@
     {
       "id": "P6",
       "name": "整改与复核",
-      "status": "not_started"
+      "status": "in_progress",
+      "note": "Remediation proposals and card-level replacement guidance are being accumulated in the audit center; source repositories have not been modified."
     },
     {
       "id": "P7",
@@ -469,6 +470,18 @@
       "status": "in_progress",
       "evidence": "A common Grade 5 equivalent-fractions task was compared under no-Skill baseline, Sweller single-Skill, and a multi-Skill combination. Provisional rubric scores were 65, 81, and 90, respectively. This was a model self-evaluation and desk simulation only.",
       "disposition": "Treat as hypothesis-generating. Require independent blind teacher review and classroom measures before claiming effectiveness."
+    },
+    {
+      "id": "SRC-0007",
+      "category": "primary_claim_review",
+      "title": "Sartori Democracy Revisited: five priority Skills require theory and provenance remediation",
+      "repositories": [
+        "xiangwujx/cangjie-politics-ir-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted",
+      "evidence": "Five Skill bodies were read directly. The 1987 English edition's chapter/section anchors were checked against a university-library scan; searchable text was reviewed for Ch.6 and Ch.7, and secondary scholarly discussion was used to verify the feedback/responsiveness framing. Chinese translation pagination and the source LY.md remain unavailable.",
+      "disposition": "Retain all five cards; rewrite oversimplified I sections, restore primary theoretical distinctions, label operational steps O/T, and repair provenance before any source-repository modification. See audit/sources/SARTORI-FIVE-PRIORITY-SKILLS-PRIMARY-CLAIM-REVIEW-2026-12-24.md."
     }
   ],
   "change_log": [
