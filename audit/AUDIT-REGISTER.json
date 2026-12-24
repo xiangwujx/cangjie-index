@@ -1,0 +1,262 @@
+{
+  "schema_version": "1.0",
+  "project": "Cangjie Skills Cross-Repository Audit",
+  "repository": "xiangwujx/cangjie-index",
+  "audit_standard": "audit/AUDIT-STANDARD.md",
+  "scorecard": "audit/AUDIT-SCORECARD.md",
+  "roadmap": "audit/AUDIT-ROADMAP.md",
+  "status": "setup_in_progress",
+  "baseline_note": "Inventory counts reflect the previously verified repository scan; content-level audit has not started.",
+  "totals": {
+    "domain_repositories": 15,
+    "skill_cards": 14305,
+    "books": 1381
+  },
+  "repositories": [
+    {
+      "repository": "xiangwujx/cangjie-philosophy-skills",
+      "domain": "哲学",
+      "skill_count": 3401,
+      "inventory_status": "previously_counted",
+      "content_audit_status": "not_started",
+      "duplicate_audit_status": "not_started",
+      "conflict_audit_status": "not_started",
+      "source_audit_status": "not_started",
+      "execution_test_status": "not_started",
+      "findings_open": 0,
+      "notes": ""
+    },
+    {
+      "repository": "xiangwujx/cangjie-psych-skills",
+      "domain": "心理学",
+      "skill_count": 1166,
+      "inventory_status": "previously_counted",
+      "content_audit_status": "not_started",
+      "duplicate_audit_status": "not_started",
+      "conflict_audit_status": "not_started",
+      "source_audit_status": "not_started",
+      "execution_test_status": "not_started",
+      "findings_open": 0,
+      "notes": ""
+    },
+    {
+      "repository": "xiangwujx/cangjie-thought-communication-skills",
+      "domain": "思想与交流",
+      "skill_count": 696,
+      "inventory_status": "previously_counted",
+      "content_audit_status": "not_started",
+      "duplicate_audit_status": "not_started",
+      "conflict_audit_status": "not_started",
+      "source_audit_status": "not_started",
+      "execution_test_status": "not_started",
+      "findings_open": 0,
+      "notes": ""
+    },
+    {
+      "repository": "xiangwujx/cangjie-management-skills",
+      "domain": "管理与组织行为",
+      "skill_count": 518,
+      "inventory_status": "previously_counted",
+      "content_audit_status": "not_started",
+      "duplicate_audit_status": "not_started",
+      "conflict_audit_status": "not_started",
+      "source_audit_status": "not_started",
+      "execution_test_status": "not_started",
+      "findings_open": 0,
+      "notes": ""
+    },
+    {
+      "repository": "xiangwujx/cangjie-edu-skills",
+      "domain": "教育学",
+      "skill_count": 903,
+      "inventory_status": "previously_counted",
+      "content_audit_status": "not_started",
+      "duplicate_audit_status": "not_started",
+      "conflict_audit_status": "not_started",
+      "source_audit_status": "not_started",
+      "execution_test_status": "not_started",
+      "findings_open": 0,
+      "notes": ""
+    },
+    {
+      "repository": "xiangwujx/cangjie-aesthetics-skills",
+      "domain": "美学与艺术学",
+      "skill_count": 1080,
+      "inventory_status": "previously_counted",
+      "content_audit_status": "not_started",
+      "duplicate_audit_status": "not_started",
+      "conflict_audit_status": "not_started",
+      "source_audit_status": "not_started",
+      "execution_test_status": "not_started",
+      "findings_open": 0,
+      "notes": ""
+    },
+    {
+      "repository": "xiangwujx/cangjie-math-stat-skills",
+      "domain": "数学与统计学",
+      "skill_count": 600,
+      "inventory_status": "previously_counted",
+      "content_audit_status": "not_started",
+      "duplicate_audit_status": "not_started",
+      "conflict_audit_status": "not_started",
+      "source_audit_status": "not_started",
+      "execution_test_status": "not_started",
+      "findings_open": 0,
+      "notes": ""
+    },
+    {
+      "repository": "xiangwujx/cangjie-politics-ir-skills",
+      "domain": "政治学与国际关系",
+      "skill_count": 547,
+      "inventory_status": "previously_counted",
+      "content_audit_status": "not_started",
+      "duplicate_audit_status": "not_started",
+      "conflict_audit_status": "not_started",
+      "source_audit_status": "not_started",
+      "execution_test_status": "not_started",
+      "findings_open": 0,
+      "notes": ""
+    },
+    {
+      "repository": "xiangwujx/cangjie-economics-skills",
+      "domain": "经济学与金融",
+      "skill_count": 1639,
+      "inventory_status": "previously_counted",
+      "content_audit_status": "not_started",
+      "duplicate_audit_status": "not_started",
+      "conflict_audit_status": "not_started",
+      "source_audit_status": "not_started",
+      "execution_test_status": "not_started",
+      "findings_open": 0,
+      "notes": ""
+    },
+    {
+      "repository": "xiangwujx/cangjie-socio-anthro-skills",
+      "domain": "社会学与人类学",
+      "skill_count": 902,
+      "inventory_status": "previously_counted",
+      "content_audit_status": "not_started",
+      "duplicate_audit_status": "not_started",
+      "conflict_audit_status": "not_started",
+      "source_audit_status": "not_started",
+      "execution_test_status": "not_started",
+      "findings_open": 0,
+      "notes": ""
+    },
+    {
+      "repository": "xiangwujx/cangjie-med-health-skills",
+      "domain": "生命健康与医学",
+      "skill_count": 658,
+      "inventory_status": "previously_counted",
+      "content_audit_status": "not_started",
+      "duplicate_audit_status": "not_started",
+      "conflict_audit_status": "not_started",
+      "source_audit_status": "not_started",
+      "execution_test_status": "not_started",
+      "findings_open": 0,
+      "notes": ""
+    },
+    {
+      "repository": "xiangwujx/cangjie-science-skills",
+      "domain": "科学思想与自然哲学",
+      "skill_count": 816,
+      "inventory_status": "previously_counted",
+      "content_audit_status": "not_started",
+      "duplicate_audit_status": "not_started",
+      "conflict_audit_status": "not_started",
+      "source_audit_status": "not_started",
+      "execution_test_status": "not_started",
+      "findings_open": 0,
+      "notes": ""
+    },
+    {
+      "repository": "xiangwujx/cangjie-history-literature-skills",
+      "domain": "历史学与文学",
+      "skill_count": 649,
+      "inventory_status": "previously_counted",
+      "content_audit_status": "not_started",
+      "duplicate_audit_status": "not_started",
+      "conflict_audit_status": "not_started",
+      "source_audit_status": "not_started",
+      "execution_test_status": "not_started",
+      "findings_open": 0,
+      "notes": ""
+    },
+    {
+      "repository": "xiangwujx/cangjie-computer-information-skills",
+      "domain": "计算机与信息科学",
+      "skill_count": 384,
+      "inventory_status": "previously_counted",
+      "content_audit_status": "not_started",
+      "duplicate_audit_status": "not_started",
+      "conflict_audit_status": "not_started",
+      "source_audit_status": "not_started",
+      "execution_test_status": "not_started",
+      "findings_open": 0,
+      "notes": ""
+    },
+    {
+      "repository": "xiangwujx/cangjie-systems-engineering-skills",
+      "domain": "系统与工程",
+      "skill_count": 346,
+      "inventory_status": "previously_counted",
+      "content_audit_status": "not_started",
+      "duplicate_audit_status": "not_started",
+      "conflict_audit_status": "not_started",
+      "source_audit_status": "not_started",
+      "execution_test_status": "not_started",
+      "findings_open": 0,
+      "notes": ""
+    }
+  ],
+  "phases": [
+    {
+      "id": "P0",
+      "name": "制度准备",
+      "status": "in_progress"
+    },
+    {
+      "id": "P1",
+      "name": "全库数据基线",
+      "status": "not_started"
+    },
+    {
+      "id": "P2",
+      "name": "重复扫描",
+      "status": "not_started"
+    },
+    {
+      "id": "P3",
+      "name": "方法冲突审计",
+      "status": "not_started"
+    },
+    {
+      "id": "P4",
+      "name": "来源可靠性审计",
+      "status": "not_started"
+    },
+    {
+      "id": "P5",
+      "name": "执行有效性测试",
+      "status": "not_started"
+    },
+    {
+      "id": "P6",
+      "name": "整改与复核",
+      "status": "not_started"
+    },
+    {
+      "id": "P7",
+      "name": "推广与持续治理",
+      "status": "not_started"
+    }
+  ],
+  "issue_register": [],
+  "change_log": [
+    {
+      "date": "2026-12-24",
+      "action": "Initialized audit register from previously verified repository inventory.",
+      "note": "No Skill content has yet been judged or modified."
+    }
+  ]
+}
