@@ -784,6 +784,18 @@
       "status": "accepted",
       "evidence": "Directly read skills/cangjie-m100-three-question-audit/SKILL.md, education repository README.md and FRAMEWORK.md. The Skill's R section displays “问题不是技术是否有用，而是谁的技术、为谁的目的、以谁的代价” as a block quotation while marking it as paraphrase/inference from an analysis manuscript; I section names “谁受益、谁付费、数据归谁” as Selwyn's three-question audit. Bloomsbury's third-edition page confirms the book's 2021 edition and chapter structure; an independent review supports Selwyn's questions about whose interests technology serves and who sets the agenda, but the evidence reviewed does not establish this exact three-question formula as an author-defined fixed model. B section also excludes some public-interest tools although I section says the three questions apply to public products.",
       "disposition": "Retain the operational three-question tool but attribute it as a distiller synthesis based on Selwyn's sociotechnical critique; remove block-quote styling for paraphrase; distinguish primary author claim, distiller synthesis, and contemporary data-governance extension; clarify edition and chapter/page anchors; resolve the public-interest boundary contradiction. See audit/sources/SELWYN-THREE-QUESTION-SKILL-PROVENANCE-REVIEW-2026-12-25.md and audit/remediation/cross-domain/SRC-0017-selwyn-three-question-provenance.REMEDIATION-DRAFT.md."
+    },
+    {
+      "id": "EXEC-0009",
+      "category": "execution_and_method_boundary",
+      "title": "Hobbes natural-law/right Skill treats rights transfer as a required step without distinguishing non-alienable self-preservation rights",
+      "repositories": [
+        "xiangwujx/cangjie-politics-ir-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted_remediation_draft_prepared_primary_text_anchor_verified",
+      "evidence": "Directly read books/p027-li-wei-tan/skills/cangjie-natural-law-right/SKILL.md. The Skill's E section requires the user to 'say one transfer step' and its expected output is 'separation + conflict + transfer', but it does not require identifying rights that cannot be transferred. Leviathan ch. XIV explicitly states that a person cannot be understood to have abandoned the right to resist force that threatens life, wounds, chains and imprisonment; ch. XXI further discusses the limits of subject obligation in relation to self-preservation. Primary-text checks: https://en.wikisource.org/wiki/Leviathan_(1651)/Chapter_14 ; https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1_2.pdf ; https://www.dhspriory.org/kenny/PhilTexts/Hobbes/leviathan-c.htm .",
+      "disposition": "Revise the execution flow to distinguish transferable rights from non-alienable self-preservation rights; require the user to identify the contract's object, recipient, expected security benefit, and retained resistance rights. Add ch. XXI for the subject-liberty and protection boundary. Remediation draft: audit/remediation/political-philosophy/cangjie-natural-law-right-hobbes.REVISED-DRAFT.md. Original domain Skill remains unchanged pending independent review."
     }
   ],
   "change_log": [
@@ -985,6 +997,10 @@
     {
       "date": "2026-12-25",
       "change": "Added primary-text cross-tradition concept review to SRC-0015; supplemented four Strauss natural-right revised drafts with Aristotle/Hobbes/Locke/Rousseau/Burke boundary checks. No original domain Skill modified."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added EXEC-0009 for Hobbes natural-right transfer boundary; prepared revised draft and cross-author comparison framework plus reusable comparative audit Skill. No source-domain Skill modified."
     }
   ],
   "inventory": {
@@ -1220,7 +1236,10 @@
       "audit/sources/DREIKURS-STEP-QUOTE-AND-PROGRAM-PROVENANCE-RECHECK-2026-12-25.md",
       "audit/sources/SOUSA-M230-PRESCHOOL-SYMBOL-BOUNDARY-RECHECK-2026-12-25.md",
       "audit/sources/FROEBEL-M105-SEVEN-SKILL-SOURCE-LAYER-RECHECK-2026-12-25.md",
-      "audit/sources/NATURAL-RIGHT-LAW-CROSS-TRADITION-CONCEPT-BOUNDARY-REVIEW-2026-12-25.md"
+      "audit/sources/NATURAL-RIGHT-LAW-CROSS-TRADITION-CONCEPT-BOUNDARY-REVIEW-2026-12-25.md",
+      "audit/sources/POLITICAL-PHILOSOPHY-CROSS-AUTHOR-COMPARISON-FRAMEWORK-NATURAL-RIGHT-2026-12-25.md",
+      "audit/remediation/political-philosophy/cangjie-natural-right-law-rights-comparative-audit.REMEDIATION-DRAFT.md",
+      "audit/remediation/political-philosophy/cangjie-natural-law-right-hobbes.REVISED-DRAFT.md"
     ],
     "latest_recheck": "audit/sources/NATURAL-RIGHT-LAW-CROSS-TRADITION-CONCEPT-BOUNDARY-REVIEW-2026-12-25.md",
     "findings": {
@@ -1283,6 +1302,11 @@
         "status": "supplementary_primary_text_cross_check_complete_strauss_full_text_pending",
         "detail": "Cross-checked Aristotle NE V.7, Hobbes Leviathan XIV, Locke Second Treatise §§4–7, Rousseau Social Contract I.6/I.8, and Burke Reflections 1790. Identified overgeneralization risks: Aristotle's natural justice is changeable in human affairs; Hobbes distinguishes right/liberty from law/obligation; Locke combines rights with natural-law duties; Rousseau transforms natural into civil/moral freedom in a common body; Burke affirms real rights while emphasizing institutional/prudential mediation.",
         "report": "audit/sources/NATURAL-RIGHT-LAW-CROSS-TRADITION-CONCEPT-BOUNDARY-REVIEW-2026-12-25.md"
+      },
+      "hobbes_non_alienable_rights": {
+        "status": "accepted_remediation_draft_prepared_primary_text_anchor_verified",
+        "detail": "The political-science Leviathan Skill requires a transfer step but omits the non-alienability limits in Leviathan XIV and the subject-liberty/protection discussion in XXI. New remediation distinguishes transferable rights from rights to resist threats to life, bodily harm, chains and imprisonment.",
+        "report": "audit/remediation/political-philosophy/cangjie-natural-law-right-hobbes.REVISED-DRAFT.md"
       }
     },
     "next_steps": [
