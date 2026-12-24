@@ -403,10 +403,10 @@
         "xiangwujx/cangjie-edu-skills",
         "xiangwujx/cangjie-psych-skills"
       ],
-      "risk_level": "medium",
-      "status": "open",
-      "evidence": "Skill cards reference 《教育过程》.md, Sweller LY.md, and Bandura LY.md, none found in the scanned repository files during this audit. Dreikurs Skill marks “rewards and punishments are two sides of the same coin” as a direct quotation but its exact wording has not been verified against the specified edition.",
-      "disposition": "Recover or add the source analysis manuscripts; verify all claimed quotations against specified editions; retain quotation-level labels (direct quotation, paraphrase, inference) and page/section anchors."
+      "risk_level": "high",
+      "status": "accepted",
+      "evidence": "Confirmed by reading m58-guided-discovery, m138-guided-inquiry-boundary, m180-rewards-punishments-off, and m247-era-firewall-bandura. Bruner, Sweller, and Bandura analysis manuscripts referenced by the Skills are absent from scanned repository trees; the m180 Skill attributes the 'rewards and punishments are two sides of the same coin' quotation to Dreikurs, while traceable quote sources attribute the wording to Alfie Kohn's Punished by Rewards. The m180 Skill also makes an unsupported strong claim that STEP became a global family standard.",
+      "disposition": "High-priority remediation: correct or remove the Dreikurs quotation attribution; verify STEP claim; restore/add Bruner, Sweller, and Bandura source manuscripts or authoritative edition/page anchors; separate primary text, synthesis, operationalization, and transfer. See audit/sources/BRUNER-SWELLER-BANDURA-DREIKURS-SOURCE-REVIEW.md. Suspend using the misattributed sentence as a verified Dreikurs quotation until primary-source review is complete."
     },
     {
       "id": "CONFLICT-0003",
@@ -581,6 +581,11 @@
       "date": "2026-12-24",
       "action": "Completed targeted review of three Locke education original Skills and two cross-book Skills.",
       "note": "Confirmed SRC-0002. Added §§64–66 as the missing core habit-formation anchor; clarified Locke's opposition to routine corporal punishment while retaining an exception for obstinate resistance; preserved §108's account of growing rational freedom and curiosity; identified empty R/I sections in Locke–Froebel and Locke–Skinner comparison Skills. Created audit/sources/LOCKE-EDUCATION-SKILL-REMEDIATION-PROPOSAL.md. No original Skill files modified."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Completed source-focused review of Bruner, Sweller, Bandura, and Dreikurs-related Skills.",
+      "note": "Reviewed four Skills across education and psychology repositories. Confirmed missing referenced analysis manuscripts for Bruner, Sweller, and Bandura; identified that the 'rewards and punishments are two sides of the same coin' quotation in the Dreikurs Skill is traceably associated with Alfie Kohn's Punished by Rewards rather than verified as a Dreikurs quotation; flagged the unsupported STEP global-standard claim. Created audit/sources/BRUNER-SWELLER-BANDURA-DREIKURS-SOURCE-REVIEW.md. SRC-0003 elevated to high and accepted pending remediation. No original Skills modified."
     }
   ],
   "inventory": {
@@ -861,6 +866,21 @@
       "cross_book_skills_reviewed": 2,
       "finding": "Three Locke original Skills require anchor and interpretation refinement; two Locke cross-book Skills have empty R and I sections and require substantive source-grounded comparison.",
       "limitation": "Review is based on current Skill files, project README/BOOKS/audit notes, and prior source recheck. No original analysis manuscript was found in the book folder."
+    },
+    "bruner_sweller_bandura_dreikurs_review": "audit/sources/BRUNER-SWELLER-BANDURA-DREIKURS-SOURCE-REVIEW.md",
+    "bruner_sweller_bandura_dreikurs_scope": {
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills",
+        "xiangwujx/cangjie-psych-skills"
+      ],
+      "skill_cards_reviewed": [
+        "cangjie-m58-guided-discovery",
+        "cangjie-m138-guided-inquiry-boundary",
+        "cangjie-m180-rewards-punishments-off",
+        "cangjie-m247-era-firewall-bandura"
+      ],
+      "finding": "Source traceability gaps confirmed; a high-risk quotation attribution issue identified in the Dreikurs Skill.",
+      "limitation": "Referenced analysis manuscripts were not found in scanned repository trees; Kohn quotation page-level verification against the specified primary edition remains outstanding."
     }
   },
   "effectiveness": {
