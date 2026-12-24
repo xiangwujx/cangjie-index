@@ -793,9 +793,9 @@
         "xiangwujx/cangjie-politics-ir-skills"
       ],
       "risk_level": "high",
-      "status": "accepted_remediation_draft_prepared_primary_text_anchor_verified",
-      "evidence": "Directly read books/p027-li-wei-tan/skills/cangjie-natural-law-right/SKILL.md. The Skill's E section requires the user to 'say one transfer step' and its expected output is 'separation + conflict + transfer', but it does not require identifying rights that cannot be transferred. Leviathan ch. XIV explicitly states that a person cannot be understood to have abandoned the right to resist force that threatens life, wounds, chains and imprisonment; ch. XXI further discusses the limits of subject obligation in relation to self-preservation. Primary-text checks: https://en.wikisource.org/wiki/Leviathan_(1651)/Chapter_14 ; https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1_2.pdf ; https://www.dhspriory.org/kenny/PhilTexts/Hobbes/leviathan-c.htm .",
-      "disposition": "Revise the execution flow to distinguish transferable rights from non-alienable self-preservation rights; require the user to identify the contract's object, recipient, expected security benefit, and retained resistance rights. Add ch. XXI for the subject-liberty and protection boundary. Remediation draft: audit/remediation/political-philosophy/cangjie-natural-law-right-hobbes.REVISED-DRAFT.md. Original domain Skill remains unchanged pending independent review."
+      "status": "1651_first_edition_scan_ocr_text_layer_crosschecked_pg_transcription_sampled_image_page_check_pending",
+      "evidence": "Directly read books/p027-li-wei-tan/skills/cangjie-natural-law-right/SKILL.md. The Skill's E section requires the user to 'say one transfer step' and its expected output is 'separation + conflict + transfer', but it does not require identifying rights that cannot be transferred. Leviathan ch. XIV explicitly states that a person cannot be understood to have abandoned the right to resist force that threatens life, wounds, chains and imprisonment; ch. XXI further discusses the limits of subject obligation in relation to self-preservation. Primary-text checks: https://en.wikisource.org/wiki/Leviathan_(1651)/Chapter_14 ; https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1_2.pdf ; https://www.dhspriory.org/kenny/PhilTexts/Hobbes/leviathan-c.htm . Follow-up: located the Smithsonian 1651 A. Crooke copy and the corresponding Internet Archive full-scan PDF (catalogued as first edition, first issue). The scan's searchable OCR text layer was checked at Leviathan XIV, XVIII and XXI and compared with PG #3207. The sampled claims match: Right/Law distinction; no covenant by sovereign to subjects; non-alienable self-preservation and bodily defence; subject obligation lasts only while protection power lasts. PG #3207 states it derives from Pelican Classics prepared from the first edition and documents editorial treatment of italics, capitals, marginalia and punctuation. Screenshot tool could not display page images, so this is OCR text-layer verification, not page-image diplomatic collation. See audit/sources/HOBBES-LEVIATHAN-1651-CH14-18-21-SCAN-TEXT-RECHECK-2026-12-25.md.",
+      "disposition": "Revise the execution flow to distinguish transferable rights from non-alienable self-preservation rights; require the user to identify the contract's object, recipient, expected security benefit, and retained resistance rights. Add ch. XXI for the subject-liberty and protection boundary. Remediation draft: audit/remediation/political-philosophy/cangjie-natural-law-right-hobbes.REVISED-DRAFT.md. Original domain Skill remains unchanged pending independent review. Remediation is supported by the first-edition scan text layer. Keep independent review pending; do not claim image-level verification. Keep Hobbes's retained self-preservation rights distinct from a Lockean collective right of resistance."
     },
     {
       "id": "METH-0004",
@@ -818,7 +818,7 @@
       ],
       "risk_level": "high",
       "status": "accepted_remediation_draft_prepared_primary_text_anchor_verified",
-      "evidence": "Directly read books/p027-li-wei-tan/skills/cangjie-undivided-sovereignty/SKILL.md. Its stop condition says to stop the indivisibility argument when mature constitutional review and coordination mechanisms exist. Leviathan XVIII treats certain rights as inseparable and incommunicable, while distinguishing statutory prerogatives that may be transferred; modern judicial review or institutional coordination is a comparison case, not a reason to stop interpreting Hobbes. See https://englishphilosophy.org/hobbes/l/full?version=original and audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md.",
+      "evidence": "Directly read books/p027-li-wei-tan/skills/cangjie-undivided-sovereignty/SKILL.md. Its stop condition says to stop the indivisibility argument when mature constitutional review and coordination mechanisms exist. Leviathan XVIII treats certain rights as inseparable and incommunicable, while distinguishing statutory prerogatives that may be transferred; modern judicial review or institutional coordination is a comparison case, not a reason to stop interpreting Hobbes. See https://englishphilosophy.org/hobbes/l/full?version=original and audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md. Follow-up primary-text check: the Smithsonian/Internet Archive 1651 scan OCR text layer for ch. XVIII (mutual covenant among subjects, not a covenant between sovereign and subjects) and ch. XXI (retained bodily self-defence; obedience lasting only while protection power lasts) agrees in sampled passages with PG #3207. The page-image screenshot tool failed; this is OCR-layer verification, not manual facsimile collation. See audit/sources/HOBBES-LEVIATHAN-1651-CH14-18-21-SCAN-TEXT-RECHECK-2026-12-25.md.",
       "disposition": "Separate Hobbes's original claim about constitutive sovereign rights from modern distribution of functions and constitutional review. Delete the modern-institutions stop condition; require separate original-text and comparative-institution outputs. Draft: audit/remediation/political-philosophy/cangjie-undivided-sovereignty.REVISED-DRAFT.md."
     },
     {
@@ -1327,7 +1327,8 @@
       "audit/sources/LOCKE-SECOND-TREATISE-EDITION-PROVENANCE-REVIEW-2026-12-25.md",
       "audit/remediation/political-philosophy/cangjie-montesquieu-liberty-separation-of-powers.REMEDIATION-DRAFT.md",
       "audit/sources/LOCKE-1690-1764-TARGETED-COLLATION-2026-12-25.md",
-      "audit/sources/LOCKE-168-211-243-SECTION-COLLATION-2026-12-25.md"
+      "audit/sources/LOCKE-168-211-243-SECTION-COLLATION-2026-12-25.md",
+      "audit/sources/HOBBES-LEVIATHAN-1651-CH14-18-21-SCAN-TEXT-RECHECK-2026-12-25.md"
     ],
     "latest_recheck": "audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md",
     "findings": {
@@ -1473,6 +1474,26 @@
         "remaining": [
           "Image-page collation of 1690 and 1764 editions for §§149,155,168,211,243",
           "Full normalized text diff of user Library Markdown against PG #7370"
+        ]
+      },
+      "hobbes_1651_scan_text_layer": {
+        "status": "sampled_chapters_14_18_21_ocr_layer_matches_pg3207_image_check_pending",
+        "edition": "Thomas Hobbes, Leviathan, London: Printed for Andrew Crooke, 1651; Smithsonian copy; Internet Archive scan",
+        "sections": [
+          "Part I, Chapter XIV",
+          "Part II, Chapter XVIII",
+          "Part II, Chapter XXI"
+        ],
+        "verified": [
+          "Right/Law distinction",
+          "Non-alienable self-preservation and bodily defence",
+          "Institutional covenant is subject-to-subject, not sovereign-to-subject",
+          "Obedience lasts as long as the sovereign's power of protection lasts"
+        ],
+        "limitations": [
+          "Searchable OCR text layer, not manual page-image transcription",
+          "PG #3207 is transcribed from Pelican Classics based on the first edition and includes editorial normalization of typography/marginalia",
+          "No full-book collation"
         ]
       }
     },
