@@ -50,3 +50,6 @@
 
 - [SRC-0005 苏泽学前符号教学边界复核](sources/SOUSA-M230-PRESCHOOL-SYMBOL-BOUNDARY-RECHECK-2026-12-25.md)
 - [SRC-0005 苏泽数学年龄适配整改草案](remediation/cross-domain/SRC-0005-sousa-preschool-symbol-boundary.REMEDIATION-DRAFT.md)
+
+- [SRC-0004 福禄贝尔m105七张Skill来源层级复核](sources/FROEBEL-M105-SEVEN-SKILL-SOURCE-LAYER-RECHECK-2026-12-25.md)
+- [SRC-0004 福禄贝尔m105七卡整改方案](sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md)
