@@ -409,6 +409,14 @@
     "sample_content_review": "audit/duplicates/content-review-samples.md",
     "content_review_batches": [
       {
+        "file": "audit/duplicates/content-review-samples.md",
+        "sample_groups": 3,
+        "findings": {
+          "distinct_methods": 2,
+          "shared_upper_level_principle": 1
+        }
+      },
+      {
         "file": "audit/duplicates/content-review-batch-2.md",
         "sample_groups": 10,
         "findings": {
