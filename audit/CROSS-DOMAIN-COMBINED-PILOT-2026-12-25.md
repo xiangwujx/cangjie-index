@@ -335,3 +335,27 @@ A05、A08、A09定点复核结果见 [复核记录](rechecks/A05-A08-A09-RECHECK
 - 第三版书评概述第二章对“技术服务于谁的利益、谁设定议程”的追问：https://englishaustralia.com.au/documents/item/1678
 
 本轮未修改原始教育学Skill。由于未取得本项目实际使用的完整解析稿与指定版次，结论限于归属标注不足与误读风险，不宣称作者绝对没有提出类似问题。
+
+
+## 十九、SRC-0003德雷克斯四张教育Skill来源复核
+
+新增报告：[德雷克斯引文与STEP项目来源复核](sources/DREIKURS-STEP-QUOTE-AND-PROGRAM-PROVENANCE-RECHECK-2026-12-25.md)；整改草案：[SRC-0003德雷克斯四张教育Skill整改](remediation/cross-domain/SRC-0003-dreikurs-step-provenance.REMEDIATION-DRAFT.md)。
+
+直接读取教育学库m180四张Skill：奖惩断电、错误目标翻译器、自然/逻辑结果、鼓励补水。
+
+确认：
+- “惩罚与奖赏是同一枚硬币”固定措辞可在Alfie Kohn 1993年文章及其《Punished by Rewards》作者官网材料中核实。当前卡片把该措辞作为德雷克斯原文引用，属于错误归属。
+- 德雷克斯《孩子：挑战》第五章确实批判惩罚与奖励，但主题相近不能证明Kohn固定措辞出自德雷克斯。
+- STEP项目1975年ERIC材料列Don Dinkmeyer与Gary D. McKay为作者。其项目内容与阿德勒取向育儿思想相关，但不能直接写成德雷克斯个人某条固定路径的全球标准化推广。
+- 项目覆盖数据（例如CEBC记录的实施机构和覆盖人数）与项目效果证据必须分开。美国ACF Prevention Services Clearinghouse 2025年7月更新显示，STEP目前没有达到可获评级的中高质量研究证明目标结果有利效果。
+- “40年、200个案例”未见可复核来源、样本定义或研究设计，暂列未证实。
+
+整改方向：撤销错误引文标签；把STEP作者、项目历史、覆盖范围和效果证据分开；删除“全球家庭标准流程”和未证实的“40年、200个案例”；四张卡分别标注原著主张、跨章节综合、蒸馏操作化和当代迁移。
+
+外部依据：
+- Kohn作者官网：https://www.alfiekohn.org/article/case-gold-stars-2/ ; https://www.alfiekohn.org/punished-rewards/
+- ERIC 1975 STEP项目介绍：https://files.eric.ed.gov/fulltext/ED116068.pdf
+- CEBC STEP项目资料：https://www.cebc4cw.org/program/systematic-training-for-effective-parenting/
+- ACF Prevention Services Clearinghouse：https://preventionservices.acf.hhs.gov/programs/925/show
+
+本轮未修改原始教育学库Skill；仍需取得指定版次《孩子：挑战》并完成四卡页级复核。
