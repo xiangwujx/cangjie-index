@@ -378,9 +378,9 @@
         "xiangwujx/cangjie-philosophy-skills"
       ],
       "risk_level": "medium",
-      "status": "open",
+      "status": "accepted",
       "evidence": "Primary-source recheck of Locke Some Thoughts Concerning Education found §§64–66 directly address repeated practice, minimal rules, sequential habit formation, and individual differences but are absent from the habit Skill's R anchors. The Locke–Froebel and Locke–Skinner cross-book Skills have blank R and I sections. Froebel §9 and Skinner Chapters VI, XII, XV, and XXVI have now been identified as candidate primary anchors.",
-      "disposition": "Add §§64–66 to Locke habit Skill anchors; complete source/method sections in both cross-book cards with exact editions and distinguish primary text from translator notes. No original Skills changed; author approval required."
+      "disposition": "Confirmed by reading three Locke original Skills and two cross-book Skills. The habit-formation Skill omits §§64–66; the discipline Skill must explicitly preserve Locke's routine-opposition/exception-retention position on corporal punishment; the desire/self-command Skill should retain §108's combined account of growing rational freedom and curiosity. Both Locke–Froebel and Locke–Skinner cross-book Skills have empty R and I sections and are not publication-ready. Card-by-card remediation is recorded in audit/sources/LOCKE-EDUCATION-SKILL-REMEDIATION-PROPOSAL.md. Original philosophy repository files remain unchanged pending approval and independent review."
     },
     {
       "id": "CONFLICT-0002",
@@ -576,6 +576,11 @@
       "date": "2026-12-24",
       "action": "Completed card-by-card content review of the seven Froebel m105 Skills and created a remediation proposal.",
       "note": "Read all seven current SKILL.md files in cangjie-edu-skills. Confirmed the four-period age-bin attribution is unsupported by the checked Froebel §22 source and that R sections mix primary text, synthesis, operationalization, and transfer. Created audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md with per-card corrections. SRC-0004 and SRC-0006 moved to accepted (confirmed, awaiting remediation). No original Skill files modified because the exact source manuscript/base edition is still missing and this stage is an audit proposal."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Completed targeted review of three Locke education original Skills and two cross-book Skills.",
+      "note": "Confirmed SRC-0002. Added §§64–66 as the missing core habit-formation anchor; clarified Locke's opposition to routine corporal punishment while retaining an exception for obstinate resistance; preserved §108's account of growing rational freedom and curiosity; identified empty R/I sections in Locke–Froebel and Locke–Skinner comparison Skills. Created audit/sources/LOCKE-EDUCATION-SKILL-REMEDIATION-PROPOSAL.md. No original Skill files modified."
     }
   ],
   "inventory": {
@@ -848,6 +853,14 @@
       ],
       "finding": "R sections mix primary text, cross-chapter synthesis, operationalization, and transfer. The four-period age scheme is not verified in the checked Froebel §22 source; exact age-bin instructions should not be used as author-verified developmental thresholds.",
       "limitation": "The source analysis manuscript and specified base edition were not found in the scanned repository tree; this is a content-level review of the seven Skill files plus the prior source report, not a complete collation against the exact source manuscript."
+    },
+    "locke_education_remediation_proposal": "audit/sources/LOCKE-EDUCATION-SKILL-REMEDIATION-PROPOSAL.md",
+    "locke_education_review_scope": {
+      "repository": "xiangwujx/cangjie-philosophy-skills",
+      "original_skills_reviewed": 3,
+      "cross_book_skills_reviewed": 2,
+      "finding": "Three Locke original Skills require anchor and interpretation refinement; two Locke cross-book Skills have empty R and I sections and require substantive source-grounded comparison.",
+      "limitation": "Review is based on current Skill files, project README/BOOKS/audit notes, and prior source recheck. No original analysis manuscript was found in the book folder."
     }
   },
   "effectiveness": {
