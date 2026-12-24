@@ -833,6 +833,30 @@
       "status": "accepted_remediation_draft_prepared_primary_text_anchor_verified",
       "evidence": "Directly read politics Skill books/p037-zheng-fu-lun/skills/cangjie-consent/SKILL.md and philosophy Skill books/locke-second-treatise/skills/cangjie-locke-second-treatise-consent-and-political-society/SKILL.md. Locke Second Treatise §§119–122 distinguishes tacit consent and obedience during enjoyment from express consent and full membership. SEP Locke's Political Philosophy explains the distinction and objections; SEP Authority outlines voluntary/interpretive conditions for tacit consent; recent scholarship continues to dispute the relationship. See https://plato.stanford.edu/entries/locke-political/ and https://plato.stanford.edu/entries/authority/ .",
       "disposition": "Separate the textual claim, membership interpretation, and normative objection; assess knowledge, voluntary/meaningful action, scope and realistic exit costs. Draft: audit/remediation/political-philosophy/cangjie-locke-tacit-consent.REVISED-DRAFT.md."
+    },
+    {
+      "id": "METH-0005",
+      "category": "conceptual_boundary",
+      "title": "Montesquieu separation-of-powers Skill compresses Book XI.6 and omits the mixed legislative structure and political balance",
+      "repositories": [
+        "xiangwujx/cangjie-philosophy-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted_remediation_draft_prepared_1777_text_verified_1748_scan_located",
+      "evidence": "Directly read books/montesquieu-spirit-of-laws/skills/cangjie-montesquieu-liberty-separation-of-powers/SKILL.md and the related textual-layer audit Skill. The Skill describes XI.6 as requiring legislative, executive and judicial powers to be separated and mutually constrained. The 1777 Garnier French text of XI.6 initially distinguishes three functions, but later describes judicial power as effectively invisible/null, divides legislative power between the hereditary nobles and the people's representatives, and gives the monarch a blocking role in legislation; the three political forces must move in concert. Iain Stewart's modern commentary distinguishes non-confusion of functions from mixed/compound sovereignty and political balance. The 1748 first-edition scan is catalogued but has not yet been collated page by page. See audit/tests/POLITICAL-LEGITIMACY-PRIMARY-TEXT-AND-EDITION-VERIFICATION-E1-2026-12-25.md.",
+      "disposition": "Revise the Skill to preserve the analytical distinction of functions and the later mixed legislative/political-balance structure; distinguish Montesquieu's text from later interpretations and from modern constitutional transfer. Draft: audit/remediation/political-philosophy/cangjie-montesquieu-liberty-separation-of-powers.REMEDIATION-DRAFT.md. Original domain Skill remains unchanged."
+    },
+    {
+      "id": "SRC-0019",
+      "category": "source_and_version_provenance",
+      "title": "Locke Second Treatise library e-text's stated 1764 Hollis base requires clarification against Project Gutenberg's digitization provenance",
+      "repositories": [
+        "xiangwujx/cangjie-index"
+      ],
+      "risk_level": "medium",
+      "status": "source_chain_review_prepared_collation_pending",
+      "evidence": "Directly read the user's Library file 《洛克〈政府论〉第二篇·英文原文.md》, which states that its Project Gutenberg #7370 text is rearranged from the 1764 Hollis edition. Project Gutenberg #7370 currently says the e-text was digitized by Dave Gowan from C. B. Macpherson's 1980 Hackett edition, while also including a 1764 editor's note and title/reprint matter. This does not prove the text is wrong, but the direct relationship between the 1764 Hollis edition and the 1980 Macpherson base is not established by the available provenance statements. The Locke Preface also explicitly refers to 'our present King William', so publication framing must be separated from body-text composition. See audit/sources/LOCKE-SECOND-TREATISE-EDITION-PROVENANCE-REVIEW-2026-12-25.md.",
+      "disposition": "Keep the text for section-number navigation and preliminary analysis; do not claim a fully verified 1764 Hollis textual lineage until the 1764 edition and 1690 first edition are collated against the electronic text. Separate body composition, revision, preface, publication context and later editorial history."
     }
   ],
   "change_log": [
@@ -1050,6 +1074,10 @@
     {
       "date": "2026-12-25",
       "change": "Completed E1 targeted British historical case validation: Three Kingdoms/Civil Wars and Hobbes, 1688–89 settlement and Locke, eighteenth-century Britain and Montesquieu. All three conditional pass; added chronology and causal-transmission safeguards; no new Skill defect registered. Flagged an internal date contradiction on one UK Parliament timeline page and cross-checked the 22 August 1642 date with English Heritage/National Army Museum."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Completed targeted primary-text and edition-chain review for Hobbes Leviathan XIV/XVIII/XXI, Locke Second Treatise §§149/155/168/211–243, and Montesquieu Spirit of Laws XI.6. Added METH-0005 on Montesquieu's mixed legislative/political-balance structure and SRC-0019 on Locke e-text provenance. Prepared Montesquieu remediation draft and Locke provenance report. No source-domain Skill modified; first-edition full collation remains pending."
     }
   ],
   "inventory": {
@@ -1294,7 +1322,10 @@
       "audit/remediation/political-philosophy/cangjie-undivided-sovereignty",
       "audit/remediation/political-philosophy/cangjie-locke-tacit-consent",
       "audit/tests/POLITICAL-LEGITIMACY-THREE-INSTITUTIONAL-SCENARIOS-E0-2026-12-25.md",
-      "audit/tests/POLITICAL-LEGITIMACY-BRITISH-HISTORICAL-CASES-E1-2026-12-25.md"
+      "audit/tests/POLITICAL-LEGITIMACY-BRITISH-HISTORICAL-CASES-E1-2026-12-25.md",
+      "audit/tests/POLITICAL-LEGITIMACY-PRIMARY-TEXT-AND-EDITION-VERIFICATION-E1-2026-12-25.md",
+      "audit/sources/LOCKE-SECOND-TREATISE-EDITION-PROVENANCE-REVIEW-2026-12-25.md",
+      "audit/remediation/political-philosophy/cangjie-montesquieu-liberty-separation-of-powers.REMEDIATION-DRAFT.md"
     ],
     "latest_recheck": "audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md",
     "findings": {
@@ -1400,7 +1431,15 @@
         ],
         "issue_registration": "No new Skill defect registered; findings are validation limits and future test requirements.",
         "limitations": "Targeted desktop validation, not systematic archival research, full textual collation, or independent expert review. No source-domain Skill modified.",
-        "report": "audit/tests/POLITICAL-LEGITIMACY-BRITISH-HISTORICAL-CASES-E1-2026-12-25.md"
+        "report": "audit/tests/POLITICAL-LEGITIMACY-BRITISH-HISTORICAL-CASES-E1-2026-12-25.md",
+        "locke_composition_note": "Replace any claim that there is a single settled precise composition date with: body composed before publication, precise drafting/revision sequence disputed; publication preface and publishing context are post-1688/89."
+      },
+      "political_legitimacy_primary_text_verification": {
+        "status": "completed_targeted_textual_verification_with_edition_limits",
+        "hobbes": "Leviathan XIV/XVIII/XXI anchors checked. XIV distinguishes natural right from natural law; XVIII describes authorization by covenant of each with each; XXI preserves non-transferable self-defence and ties obedience duration to protection capacity. Not equivalent to Locke's collective political power. Gutenberg transcription is based on Pelican Classics prepared from first edition; Wikisource states first issue transcription; Smithsonian scan catalogue located. No complete scan collation yet.",
+        "locke": "Sections 149,155,168,211-243 checked against user's Library Markdown and Gutenberg text. Distinguish fiduciary breach, executive prevention of legislature, appeal to heaven, government dissolution and return of power. The user file's 1764 Hollis lineage requires clarification against Gutenberg's stated Macpherson 1980 digitization source. Composition date remains disputed; publication preface explicitly references King William.",
+        "montesquieu": "XI.6 checked in 1777 Garnier transcription. It begins with three functions but later gives judiciary a special non-permanent/invisible role, divides legislative power between nobles and representatives, and gives the monarch a blocking role. 1748 first-edition scan catalogue located but not page-collated. A remediation draft prepared.",
+        "limits": "Targeted textual anchor verification, not full collation of 1651/1690/1748 first editions, not independent specialist review. Original source-domain Skills unchanged."
       }
     },
     "next_steps": [
