@@ -416,6 +416,18 @@
       "status": "in_progress",
       "evidence": "Third pilot compared Froebel's four periods, Piagetian structural stages, Gardner's domain-specific development, Chen Heqin's single-child longitudinal sequence, Herbart's instructional phases, age-stage math teaching, and neuroconstructivism. Identified object-category confusion and internal tension in the Froebel Skill between weak empirical status and exact age-binning steps.",
       "disposition": "Classify the object before applying a stage model; distinguish sequence from timing and individual evidence from group norms; treat age-stage guidance as probabilistic and reversible. Review the Froebel and math brain-development Skills for overly deterministic execution steps."
+    },
+    {
+      "id": "SRC-0004",
+      "category": "source_traceability",
+      "title": "Froebel developmental-stage Skill attributes an unverified four-period age scheme to The Education of Man",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Primary-source recheck of the 1826 work in the 1887 Hailmann translation found §22 explicitly rejects age alone as the criterion for becoming a boy or youth. The editor's preface describes the work as covering infancy and boyhood; the full 0–3/3–7/7–14/14–21 scheme and especially the 14–21 youth period were not located in this source.",
+      "disposition": "Trace the later source of the age bands. Until verified, label them as later interpretation or remove the attribution. Revise execution steps to avoid hard age-bin classification. No original Skill modified."
     }
   ],
   "change_log": [
@@ -498,6 +510,11 @@
       "date": "2026-12-24",
       "action": "Completed third cross-domain method-conflict audit pilot.",
       "note": "Compared developmental stages, age periods, domain-specific trajectories, longitudinal sequences, instructional phases, age-stage teaching adaptation, and multilevel developmental mechanisms. Identified category errors and internal consistency risks in the Froebel four-period Skill and math brain-development Skill. No original Skills modified."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Completed primary-source recheck of Froebel developmental-period Skill.",
+      "note": "Hailmann 1887 translation of Froebel's 1826 work, §22, states that stage attainment is not determined by age alone but by living through the requirements of mind, feeling, and body. The complete 0–3/3–7/7–14/14–21 age scheme was not found in this source; the 14–21 youth period exceeds the stated scope of the volume. Registered high-priority source issue SRC-0004. No original Skill modified."
     }
   ],
   "inventory": {
@@ -670,7 +687,12 @@
         "陈鹤琴单个儿童纵向记录不能单独证明群体常模或普遍发展阶段。",
         "一般认知阶段不能未经证据直接映射到艺术或其他领域表现。",
         "从脑发育相关性直接推出具体教学禁令存在推论鸿沟。",
-        "赫尔巴特教学形式阶段不属于儿童发展阶段。"
+        "赫尔巴特教学形式阶段不属于儿童发展阶段。",
+        "Primary-source recheck of Froebel §22 directly rejects age alone as the criterion for entering a developmental stage; the Skill's precise 0–3/3–7/7–14/14–21 age bins are not verified in the cited work, and the 14–21 youth period exceeds the scope stated for this volume."
+      ],
+      "froebel_internal_consistency": [
+        "The Skill's R/E sections present exact age bands and require assignment to one of four age bins, while the cited original §22 says stages depend on living through developmental requirements of mind, feeling, and body, not merely reaching a certain age.",
+        "The source volume's stated scope is infancy and boyhood; the 14–21 youth category cannot be attributed to this volume without a separate source."
       ]
     },
     "limitations": [
@@ -692,7 +714,8 @@
       "开展第三个方法冲突试点：发展阶段理论与任务/经验适配，检验阶段模型的适用边界。",
       "对福禄贝尔四期卡和数学脑发育分学段卡进行逐句证据与操作边界复核。",
       "区分陈鹤琴个案观察、现代里程碑研究和群体常模证据。",
-      "对皮亚杰与加德纳的领域映射原则形成通用审查 Skill 草案，先放审计库供作者确认。"
+      "对皮亚杰与加德纳的领域映射原则形成通用审查 Skill 草案，先放审计库供作者确认。",
+      "Trace and verify the historical source of the four age bands in the Froebel Skill; prioritize this as a high-risk source-attribution correction."
     ],
     "source_recheck": "audit/sources/locke-crossbook-source-recheck.md",
     "pilot_topic_2": "发现学习、指导教学、自主支持与奖惩",
@@ -702,21 +725,29 @@
     "status": "in_progress",
     "reports": [
       "audit/sources/initial-source-audit.md",
-      "audit/sources/locke-crossbook-source-recheck.md"
+      "audit/sources/locke-crossbook-source-recheck.md",
+      "audit/sources/froebel-development-periods-recheck.md"
     ],
-    "latest_recheck": "audit/sources/locke-crossbook-source-recheck.md",
+    "latest_recheck": "audit/sources/froebel-development-periods-recheck.md",
     "findings": {
       "locke_habit_anchor_gap": "The Locke habit-formation Skill cites §§1–3 and 18–37 but omits §§64–66, the direct passages on repeated practice, few rules, sequential habit formation, and individual differences.",
       "locke_discipline_nuance": "Locke opposes routine corporal punishment but retains an exception for obstinacy/rebellion in §§78–86.",
       "locke_froebel_source_gap": "The Locke–Froebel comparison Skill has empty R/I sections. Froebel §9 has been located, but Hailmann's bracketed explanation must be separated from Froebel's own text.",
       "locke_skinner_source_gap": "The Locke–Skinner comparison Skill has empty R/I sections. Skinner's relevant primary text chapters VI, XII, XV, and XXVI have been identified.",
-      "conceptual_clarification": "Skinner does not deny self-control; he gives it a behavioral account in which controlling responses alter variables affecting controlled responses."
+      "conceptual_clarification": "Skinner does not deny self-control; he gives it a behavioral account in which controlling responses alter variables affecting controlled responses.",
+      "froebel_periods": {
+        "status": "high_priority_source_attribution_and_internal_consistency_issue",
+        "detail": "The current four-period age bands 0–3, 3–7, 7–14, 14–21 were not located as a complete scheme in the specified 1826 Froebel source. §22 explicitly says a person does not become a boy/youth merely by reaching a certain age; stages are fulfilled through the requirements of mind, feelings, and body. The 1887 edition's editor preface discusses infancy and boyhood, and the source scope does not support attributing a full youth period 14–21 directly to this volume.",
+        "report": "audit/sources/froebel-development-periods-recheck.md"
+      }
     },
     "next_steps": [
       "Obtain/inspect the exact Locke Finnish EPUB and English 1693 scan to verify all section-level correspondences.",
       "Inspect the 1887 Hailmann Froebel edition page by page and separate translator notes from Froebel text.",
       "Add explicit R/I source anchors to cross-book comparison cards only after author approval.",
-      "Expand primary-source checks to the other sample books."
+      "Expand primary-source checks to the other sample books.",
+      "Trace the origin of the 0–3 / 3–7 / 7–14 / 14–21 four-period scheme; do not attribute it to Froebel until the exact source is identified.",
+      "Revise the Froebel developmental-stage Skill's R and E sections after author approval so age is a contextual reference, not a hard stage classifier."
     ]
   }
 }
