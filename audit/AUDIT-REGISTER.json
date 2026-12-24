@@ -5,7 +5,7 @@
   "audit_standard": "audit/AUDIT-STANDARD.md",
   "scorecard": "audit/AUDIT-SCORECARD.md",
   "roadmap": "audit/AUDIT-ROADMAP.md",
-  "status": "setup_in_progress",
+  "status": "baseline_completed_content_audit_pending",
   "baseline_note": "Inventory counts reflect the previously verified repository scan; content-level audit has not started.",
   "totals": {
     "domain_repositories": 15,
@@ -213,12 +213,12 @@
     {
       "id": "P0",
       "name": "制度准备",
-      "status": "in_progress"
+      "status": "completed"
     },
     {
       "id": "P1",
       "name": "全库数据基线",
-      "status": "not_started"
+      "status": "completed"
     },
     {
       "id": "P2",
@@ -257,6 +257,25 @@
       "date": "2026-12-24",
       "action": "Initialized audit register from previously verified repository inventory.",
       "note": "No Skill content has yet been judged or modified."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Completed structural inventory of all 15 repositories and generated file manifest.",
+      "note": "14,305 SKILL.md files counted; all counts match prior register; no empty or sub-500-byte files; no recursive tree truncation. Content audit remains pending."
     }
-  ]
+  ],
+  "inventory": {
+    "repository_summary": "audit/inventory/repository-inventory.json",
+    "skill_manifest": "audit/inventory/skill-inventory.json",
+    "actual_skill_files": 14305,
+    "count_mismatches": 0,
+    "empty_skill_files": 0,
+    "under_500_bytes": 0,
+    "recursive_tree_truncated_repositories": 0,
+    "root_document_presence": "15/15 repositories contain README.md, FRAMEWORK.md, SKILL-INDEX.md",
+    "structural_notes": [
+      "Repository layouts differ; some use books/.../skills/..., some use skills/..., and science is mixed.",
+      "Structural checks do not establish content correctness or source reliability."
+    ]
+  }
 }
