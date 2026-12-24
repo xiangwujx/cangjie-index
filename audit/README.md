@@ -72,3 +72,5 @@
 - [政治权力正当性原典段落与版本链复核](tests/POLITICAL-LEGITIMACY-PRIMARY-TEXT-AND-EDITION-VERIFICATION-E1-2026-12-25.md)
 - [洛克《政府论》英文文本底本与写作年代来源复核](sources/LOCKE-SECOND-TREATISE-EDITION-PROVENANCE-REVIEW-2026-12-25.md)
 - [孟德斯鸠权力分配Skill修订草案](remediation/political-philosophy/cangjie-montesquieu-liberty-separation-of-powers.REMEDIATION-DRAFT.md)
+
+- [洛克《政府论》1690初版与1764 Hollis版抽样对校](sources/LOCKE-1690-1764-TARGETED-COLLATION-2026-12-25.md)
