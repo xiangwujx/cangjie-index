@@ -1,18 +1,18 @@
 ---
 name: cangjie-lincoln-formula
 description: |
-  当分析“民有、民治、民享”或人民主权表述时使用。分别解释权力归属与来源、治理主体与授权方式、政府目的与受益对象，防止三个维度混为一谈。
+  当分析“government of the people, by the people, for the people”或人民主权表述时使用。辨析of/by/for的语义歧义、历史语境和制度含义；不要把三个短语机械映射为固定制度维度。
 source_book: Giovanni Sartori, The Theory of Democracy Revisited (1987)
-source_chapter: Chapter 2, The Lincoln Formula, p.34
+source_chapter: Chapter 2, §2.5, pp.34–35
 tags: [sartori, lincoln, popular-sovereignty, democracy]
 related_skills: [cangjie-limited-majority, cangjie-vertical-democracy]
 ---
 
-# 林肯公式：分清民有、民治与民享
+# 林肯公式：拆解语义歧义与制度含义
 
 ## R — 原著依据（P）
 
-萨托利第二章§2.5（p.34–35）专门分析林肯的“government of the people, by the people, for the people”。他的结论不是给三个介词各分配一个固定、互不重叠的政治维度，而是指出这句话在语义上存在不对称：
+萨托利第二章§2.5（pp.34–35）专门分析林肯的“government of the people, by the people, for the people”。他的结论不是给三个介词各分配一个固定、互不重叠的政治维度，而是指出这句话在语义上存在不对称：
 
 - **of the people**：介词of既可能指行动主体，也可能指行动对象，因此可被理解为人民自治、人民被治理、政府权力来自人民、政府由人民选出或受人民指导等。
 - **by the people**：by the people本身过于含混，必须进一步说明人民通过何种方式参与或治理。
@@ -31,6 +31,12 @@ related_skills: [cangjie-limited-majority, cangjie-vertical-democracy]
 - 他指出“为人民”可能被非民主政权同样宣称；“人民的政府”也存在语法歧义。
 - 因而林肯公式具有强烈修辞和规范意义，却不足以单独定义民主。
 
+## A2 — 迁移场景（T）
+
+适用于政治演讲、宪法话语、政策目标、人民主权论证和民主制度说明。用于历史引文时，须注明引文原文和译本，不把分析者的解释伪装成林肯原句的唯一含义。
+
+## E — 操作流程（O/T）
+
 1. **保留原句**：确认使用的是林肯原文、译文还是二手转述。
 2. **分析of**：列出它可能表示人民自治、人民作为被治理对象、权力来源于人民、人民选出政府或人民指导政府等解释。
 3. **分析by**：明确“人民通过什么方式治理”，区分直接参与、代表授权、选举和其他机制；不得把含混处直接当成已解决的定义。
@@ -40,19 +46,10 @@ related_skills: [cangjie-limited-majority, cangjie-vertical-democracy]
 
 **产出**：of/by/for语义歧义表、历史语境说明和独立的制度判定依据。
 
-undefined
-
-## A2 — 迁移场景（T）
-
-适用于政治演讲、宪法话语、政策目标、人民主权论证和民主制度说明。用于历史引文时，须注明引文原文和译本，不把分析者的三分解释伪装成林肯原句。
-
-## E — 操作流程（O/T）
-
-undefined
-
 ## B — 边界与误用防护
 
-- 不把of翻译成“为谁”，以免与for混淆。
-- 不把“民有”自动推导为人民直接治理，也不把“民享”自动推导为民主授权。
-- 林肯公式的三分解释属于概念分析；中文表达随译本而异，须保留版本信息。
-- 本卡E段为现代分析流程（O/T），不是林肯或萨托利原文给出的操作步骤。
+- 不把of直接固定为“权力归属”，因为萨托利明确指出of有主语和宾语等多种解释。
+- 不把by直接固定为某一种参与制度；必须说明人民如何治理。
+- 不把for人民当作民主的充分条件。
+- 林肯公式不能替代完整的民主制度定义。
+- 本卡E段为现代概念分析流程（O/T），不是林肯或萨托利原文给出的操作步骤。
