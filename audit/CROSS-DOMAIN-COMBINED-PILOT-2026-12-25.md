@@ -462,3 +462,19 @@ A05、A08、A09定点复核结果见 [复核记录](rechecks/A05-A08-A09-RECHECK
 本轮不新增Skill缺陷登记；新增强制改进要求：事件、作者经历、文本写作、出版、后世接受分轴；声称思想影响须证明传播链；声明政治理论适用尺度；官方机构时间线仍需交叉核验。发现UK Parliament一条1640—1660时间线把1642年8月升旗与“in February”并列，内部矛盾；精确日期以English Heritage和National Army Museum交叉核验的1642年8月22日为准。
 
 本轮为E1定向历史桌面验证，不是完整档案研究或独立专家评审；原始学科仓库未修改。
+
+## 二十七、政治权力正当性原典与版本链复核
+
+新增报告：
+- audit/tests/POLITICAL-LEGITIMACY-PRIMARY-TEXT-AND-EDITION-VERIFICATION-E1-2026-12-25.md
+- audit/sources/LOCKE-SECOND-TREATISE-EDITION-PROVENANCE-REVIEW-2026-12-25.md
+- audit/remediation/political-philosophy/cangjie-montesquieu-liberty-separation-of-powers.REMEDIATION-DRAFT.md
+
+本轮直接核验霍布斯《利维坦》XIV、XVIII、XXI；洛克《政府论》下篇§§149、155、168、211—243；孟德斯鸠《论法的精神》XI.6。核心结论：
+1. **霍布斯**：XIV区分自然权利与自然法；XVIII解释“每个人与每个人”的相互授权；XXI保留臣民不可转让的身体自卫自由，并把服从义务的持续与保护能力联系起来。个人自卫权、保护能力与洛克式人民集体更换立法机关的权力不可混同。
+2. **洛克**：§149信托违约、§155行政机关阻止立法机关、§168无地上裁判者时诉诸上天、§§211—219政府解体类型、§§240—243人民判断与权力回归是不同论证环节，不能压成笼统的反抗权。用户Library英文文本称据1764 Hollis版重排，但Gutenberg #7370当前说明其电子文本据C. B. Macpherson 1980版数字化；直接版本传承关系待核，登记SRC-0019。写作年代应表述为正文早于出版、具体起草和修订过程有争议；序言与出版语境明确回应威廉王朝。
+3. **孟德斯鸠**：XI.6开头区分三种职能，但后文又把司法权置于特殊位置，转向贵族院与人民代表机构构成的复合立法权、君主阻止权及政治平衡。原Skill将其压缩为三权分立公式，登记METH-0005并准备修订稿。当前直接核验的是1777年Garnier版转录；1748年初版扫描已定位但尚未逐页校勘。
+
+版本边界：霍布斯Gutenberg电子文本基于Pelican Classics（据初版编制），Wikisource说明为1651年第一印次转录，Smithsonian 1651年原版扫描馆藏已定位；洛克用户文件与Gutenberg数字化链需进一步校勘；孟德斯鸠1777年文本已读，1748年原版仍待逐页核对。
+
+本轮将问题登记从47项增至49项（新增METH-0005、SRC-0019）。所有整改仍只在中央审计仓库；原始学科仓库不写回。
