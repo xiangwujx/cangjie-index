@@ -23,6 +23,7 @@
 - [METH-0002：历史史料性质按研究问题判定](remediation/cross-domain/METH-0002-history-source-classification.REMEDIATION-DRAFT.md)
 - [EXEC-0007：洛克《政府论》第二篇五张跨书卡补齐执行步骤](remediation/cross-domain/EXEC-0007-locke-second-treatise-crossbook-execution.REMEDIATION-DRAFT.md)
 - [CONFLICT-0004：思想史语境与哲学论证双轨审查](remediation/cross-domain/CONFLICT-0004-intellectual-history-philosophical-argument-dual-track.REMEDIATION-DRAFT.md)
+- [EXEC-0005：学习契合度三轴测量边界](remediation/cross-domain/EXEC-0005-learning-fit-measurement-boundary.REMEDIATION-DRAFT.md)
 
 ## 审计报告目录
 - `inventory/`：仓库与Skill清单
