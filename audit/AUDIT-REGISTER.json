@@ -270,9 +270,9 @@
       "category": "same_slug_candidates",
       "title": "67 cross-repository same-slug candidate groups",
       "risk_level": "low",
-      "status": "open",
+      "status": "investigating",
       "evidence": "Normalized Skill directory slug matches across repositories.",
-      "disposition": "Content comparison required; same name is not proof of methodological duplication."
+      "disposition": "Three content samples reviewed: same slug produced two distinct methods and one upper-level principle overlap; retain separately and record cross-domain relationships. Remaining candidates require review."
     },
     {
       "id": "DOC-0001",
@@ -307,6 +307,11 @@
       "date": "2026-12-24",
       "action": "Reviewed the 17 exact Kant Skill mirrors and found a science-library index count inconsistency.",
       "note": "Likely intentional dual-domain mirror; science SKILL-INDEX.md declares 16/12 while listing 13 original + 4 cross-book Skills (17 total). No original files changed."
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Reviewed three same-slug candidate groups at content level.",
+      "note": "Nine-step-loop and map-not-territory are distinct methods; evidence-grading shares an upper-level evidence-strength principle but uses different domain-specific evidence rules. No merge recommended."
     }
   ],
   "inventory": {
@@ -332,6 +337,7 @@
     "report": "audit/duplicates/initial-scan-report.md",
     "machine_results": "audit/duplicates/exact-duplicate-candidates.json",
     "interpretation": "All exact groups are mirrored between philosophy and science repositories and concern Kant's Critique of Judgment. Intentionality and canonical source are pending review; no original files changed.",
-    "exact_groups_interpretation": "All 17 exact pairs are mirrored Kant Critique of Judgment Skills in philosophy and science repositories. The book README and framework are identical in both repositories and both root indexes include the book; likely intentional dual-domain mirror. Canonical-source and synchronization policy remain to be confirmed."
+    "exact_groups_interpretation": "All 17 exact pairs are mirrored Kant Critique of Judgment Skills in philosophy and science repositories. The book README and framework are identical in both repositories and both root indexes include the book; likely intentional dual-domain mirror. Canonical-source and synchronization policy remain to be confirmed.",
+    "sample_content_review": "audit/duplicates/content-review-samples.md"
   }
 }
