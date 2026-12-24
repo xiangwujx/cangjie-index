@@ -68,3 +68,7 @@
 - [政治权力正当性三类制度情境E0执行测试](tests/POLITICAL-LEGITIMACY-THREE-INSTITUTIONAL-SCENARIOS-E0-2026-12-25.md)
 
 - [政治权力正当性英国历史案例E1验证](tests/POLITICAL-LEGITIMACY-BRITISH-HISTORICAL-CASES-E1-2026-12-25.md)
+
+- [政治权力正当性原典段落与版本链复核](tests/POLITICAL-LEGITIMACY-PRIMARY-TEXT-AND-EDITION-VERIFICATION-E1-2026-12-25.md)
+- [洛克《政府论》英文文本底本与写作年代来源复核](sources/LOCKE-SECOND-TREATISE-EDITION-PROVENANCE-REVIEW-2026-12-25.md)
+- [孟德斯鸠权力分配Skill修订草案](remediation/political-philosophy/cangjie-montesquieu-liberty-separation-of-powers.REMEDIATION-DRAFT.md)
