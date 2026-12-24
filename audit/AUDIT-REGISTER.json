@@ -748,6 +748,30 @@
       "status": "accepted",
       "evidence": "Directly compared skills/cangjie-m220-habit-flywheel/SKILL.md and skills/cangjie-m010-habit-loop-three-parts/SKILL.md. Both operationalize cue/线索、routine/惯常行为、reward/奖赏. James Skill additionally covers habit formation phases, energy audit, and social habit/flywheel; Duhigg Skill focuses on reconstructing and replacing an individual habit loop. Also reviewed Dewey's cangjie-m142-habit-interest-reason and Covey's cangjie-m025-habit-three-elements; both concern different constructs (motivation/internalization and knowledge-skill-desire prerequisites), not direct duplicates.",
       "disposition": "Classify as partial containment/high semantic overlap, not an exact or direct duplicate. Do not merge or delete. Add reciprocal links and distinguish James's macro/stage/social scope from Duhigg's micro cue-routine-reward analysis. See audit/duplicates/semantic-overlap-pilot-habits-and-causality-2026-12-25.md."
+    },
+    {
+      "id": "DUP-0007",
+      "category": "method_overlap",
+      "title": "Two statistics Skills on correlation-versus-causation substantially overlap but differ in diagnostic coverage",
+      "repositories": [
+        "xiangwujx/cangjie-math-stat-skills"
+      ],
+      "risk_level": "low",
+      "status": "accepted",
+      "evidence": "Directly compared books/p004-mo-gui-shu-xue-da-shu-ju/skills/cangjie-correlation-causation-direction/SKILL.md and books/p043-shu-xue-si-wei/skills/cangjie-correlation-not-cause/SKILL.md. Both check confounding/third variables and reverse causation and restrict conclusions to association absent a credible design. The former adds Berkson/sample-selection bias and mechanism articulation; the latter adds common-trend checks and is a lighter three-question entry point.",
+      "disposition": "Classify as high semantic overlap/partial containment, not exact duplication. Retain both as full four-check and lightweight three-question variants; add reciprocal links and clarify that experimental designs still require validity checks. Do not merge or delete. See audit/duplicates/semantic-method-interface-pilot-causality-emergence-2026-12-25.md."
+    },
+    {
+      "id": "EXEC-0008",
+      "category": "causal_identification_validity",
+      "title": "American Monetary History natural-experiment Skill treats institutional changes as exogenous shocks and relies on insufficient before-after checks",
+      "repositories": [
+        "xiangwujx/cangjie-economics-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted",
+      "evidence": "Directly read books/p070-mei-guo-huo-bi-shi/skills/cangjie-mh-natural-experiment/SKILL.md. It describes institutional changes as external shocks and recommends pre/post comparison plus a placebo indicator; A2 analogizes individual training/tool changes to a low-cost natural experiment. A policy change alone does not establish exogeneity or a valid assignment mechanism; a single pre/post comparison and placebo indicator do not establish causal identification.",
+      "disposition": "Revise as a candidate quasi-experiment workflow: define treatment/outcome/estimand; reconstruct assignment mechanism; map concurrent shocks and timing; select design-specific identification assumptions (RD, DiD, IV, synthetic control as appropriate); conduct diagnostics and sensitivity checks; downgrade to descriptive historical comparison when assumptions are not credible. Remediation draft: audit/remediation/cross-domain/EXEC-0008-natural-experiment-identification-boundary.REMEDIATION-DRAFT.md. Original Skill unchanged pending independent review."
     }
   ],
   "change_log": [
@@ -925,6 +949,10 @@
     {
       "date": "2026-12-25",
       "change": "Added DUP-0006 semantic-overlap finding for James/Duhigg habit Skills; recorded four-domain habit and causal attribution cluster review; no source Skills merged or modified."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added DUP-0007 for overlapping statistics correlation-causation Skills and EXEC-0008 for natural-experiment identification overclaim; added five-domain semantic/method interface report and remediation draft. No domain Skills modified."
     }
   ],
   "inventory": {
@@ -1026,7 +1054,9 @@
     "latest_batch": "audit/duplicates/content-review-batch-7.md",
     "reconciliation_note": "The initial 67 same-slug groups comprise 17 byte-identical mirror groups and 50 non-byte-identical groups. All 50 non-identical groups have now received content-level comparison across seven batches; the 17 identical groups were separately assessed in the SHA-based scan. All 67 initial candidates are accounted for. No original Skills were modified.",
     "semantic_overlap_pilot": "audit/duplicates/semantic-overlap-pilot-habits-and-causality-2026-12-25.md",
-    "semantic_overlap_pilot_scope": "Direct content review of 11 Skills across education, psychology, management, and thought-communication repositories. James/Duhigg habit-loop pair classified as partial containment; Dewey/Covey cards are related but non-duplicate. Causal attribution cards are functionally complementary with interface risks; no direct merge candidates."
+    "semantic_overlap_pilot_scope": "Direct content review of 11 Skills across education, psychology, management, and thought-communication repositories. James/Duhigg habit-loop pair classified as partial containment; Dewey/Covey cards are related but non-duplicate. Causal attribution cards are functionally complementary with interface risks; no direct merge candidates.",
+    "semantic_method_interface_pilot": "audit/duplicates/semantic-method-interface-pilot-causality-emergence-2026-12-25.md",
+    "semantic_method_interface_scope": "Direct content review of 13 Skills across mathematics/statistics, economics/finance, philosophy, science thought, and systems engineering. Statistics correlation-causation pair classified as partial containment. Mill causal methods are complementary to modern causal identification. Emergence/system Skills operate at different conceptual and operational levels; no direct merge candidate."
   },
   "source_audit": {
     "status": "initial_sample_completed",
