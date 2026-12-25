@@ -1210,3 +1210,19 @@ m168 I段“全部纵向数据来自n=1的男性个案”若严格限定为“�
 - 已对22张修改文件进行关键语句抽查；32张原始基线文件在分支建立前完成SHA完整性核验。
 - 尚未完成独立复核、原书页码补核、触发/输入/输出行为测试和完整CI回归；不能把Draft PR称为已通过审查。
 - PR合并前必须完成本报告第23节CK列出的关闭条件。
+
+## 二十六、Draft PR建立后的main分支保护复核（2026-12-25）
+
+本轮在两个Draft PR建立后，重新从各仓库的`main`分支读取全部22张已整改卡，并与审计基线SHA逐一比较：
+
+- education：18/18 SHA与审计基线一致；
+- psychology：4/4 SHA与审计基线一致；
+- 合计：**22/22 main分支文件未改变**。
+
+这确认了整改只存在于隔离分支和Draft PR中，没有合并或直接改写用户的主分支。
+
+当前分支/PR关系：
+- education：`audit-remediation/conflict-0003-2026-12-25` → Draft PR #1；
+- psychology：`audit-remediation/conflict-0003-2026-12-25` → Draft PR #1。
+
+本检查只证明main分支保护有效、整改变更已隔离；不代表PR内容已通过独立审查或Skill运行测试。CONFLICT-0003继续保持`in_progress`。
