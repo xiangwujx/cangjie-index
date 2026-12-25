@@ -1213,3 +1213,57 @@ Volpilhac-Auger在手稿专题中明确指出：
 | “1748”网络PDF | 含后期读法，不能作初版见证 | 已标记来源风险 |
 | 1748 Da 157 | “presque toujours” | OCR已核；关键处待页图复核 |
 | 1748/1749 A/B的Tacitus两段 | 均无 | Laboulaye异文装置确认 |
+
+
+## 2026-12-25续审二十三：1748标签的教学转录与网络文本的版本归属复核
+
+### 1. 新发现的第二份“1748”标签文本也包含后期增补
+
+波尔多大学2026—2027学年宪法课教学PDF将XI.6标为《论法的精神》1748年文本：
+https://moodle.u-bordeaux.fr/pluginfile.php/2143127/mod_resource/content/2/TD%20n%C2%B06%20-%20La%20se%CC%81paration%20des%20pouvoirs%202026-2027.pdf
+
+但其XI.6正文包含：
+- “Et cet affaiblissement aura une cause bien fatale...”
+- Tacitus《日耳曼尼亚志》及“Ce beau système a été trouvé dans les bois”段落。
+
+这两段被Laboulaye 1877异文装置明确标为1748年A和1749年四开本B均无。故该教学PDF的“1748”是作品出版年份/文本来源标签，不能证明其逐字采用1748初版。PDF没有给出底本馆藏号、具体印次或校勘说明；应归类为“教学节录，底本未明，含后期读法”，不能用作1748见证。
+
+此外，PDF开篇作“On appelle cette dernière la puissance de juger”，而1748 Da 157 OCR转录和MJP网络文本所见形式存在差别（后者作“On appellera”）。在未核验扫描页之前，只能登记为转录差异，不能据此断定哪一读法属于具体印本。
+
+### 2. MJP网络文本同样不是已证实的1748见证
+
+法国佩皮尼昂大学MJP网站的“De la constitution d'Angleterre”全文也收录上述军队弱化段和Tacitus段：
+https://mjp.univ-perp.fr/textes/montesquieu.htm
+
+页面仅标明其为《论法的精神》XI.6，没有提供该文本的印本底本、馆藏号或校勘原则。因此：
+- 可用作章节全文检索和主题研究；
+- 不可用作1748年初版或某个特定版本的独立见证；
+- 其“prégady”“quaranties???”等异常形式亦提示该网页转录存在OCR/录入或字符处理问题，关键读法须回到印本页图。
+
+### 3. 本轮确认的来源审计规则
+
+至少两份网络/教学文本出现同一错误归属风险：标题或课程材料标注“1748”，正文却含有已被校勘装置证明不见于1748 A及1749 B的后期段落。
+
+因此，后续数据库须将下列字段分开：
+- work_date：作品初版年份；
+- witness_date：实际底本印本年份；
+- witness_format：开本/版本形态；
+- copy_identifier：具体馆藏号或实物识别信息；
+- transcription_source：网络转录或教学材料；
+- collation_status：是否与原件扫描逐字核验。
+
+不能再以work_date替代witness_date。
+
+### 4. 当前异文边界
+
+| 读法 | 1748 A | 1749 B（四开本） | 后期传播文本 |
+|---|---|---|---|
+| “presque toujours” | 有 | 有 | 后期正文改为“toujours” |
+| 军队削弱政府段 | 无 | 无 | 有 |
+| Tacitus/日耳曼森林段 | 无 | 无 | 有 |
+
+表中A/B读法依据Laboulaye 1877校勘装置；1748 Da 157 OCR独立支持“presque toujours”。具体后期首次出现的年份仍未确定。
+
+### 5. 状态
+
+本轮新增的是来源归属审计，不是新增一份经验证的印本见证。XI.6手稿具体叶码仍未确定；NAF 12833 f.156—274仅为第十一卷整体范围。
