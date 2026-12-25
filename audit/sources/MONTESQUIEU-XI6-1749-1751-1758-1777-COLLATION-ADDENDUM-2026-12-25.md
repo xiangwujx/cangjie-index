@@ -696,3 +696,75 @@ Kalliope记录入口：https://kalliope.staatsbibliothek-berlin.de/de/findingaid
 - 不能据现有材料把两个段落的首次印行时间严格定为1758年。
 
 下一步需要通过持有实物的图书馆申请扫描/数字化，或从可访问的电子阅读器逐页导出原始页面，再进行文本校勘。OCR、书目元数据和其他年份的版本均不能替代该见证。
+
+
+## 二十三、发现1757年Nourse四卷本：必须前移“1758首次出现”的检验节点
+
+### 23.1 BnF正式书目确认1757年版本
+
+BnF正式书目记录：
+https://catalogue.bnf.fr/ark:/12148/cb309703602
+
+著录为：
+- 题名：De l'esprit des loix. Nouvelle édition revue, corrigée & considérablement augmentée par l'auteur；
+- 出版地：Londres；
+- 年份：1757；
+- 卷数：4卷，十二开本；
+- 记录号：FRBNF30970360；
+- 第一卷数字对象：NUMM-6243591（Gallica ark bpt6k62435918）。
+
+因此，1757年存在一个独立于1758年身后全集版的法文印本。它早于1758年，且书目题名声称“经作者修订、纠正并大幅增补”；但孟德斯鸠已于1755年去世，题名上的作者修订声明不能单独证明此版每一处文字均由作者生前核定。
+
+### 23.2 Louis Vian 1872年书目区分1757与1758两个版本节点
+
+Louis Vian《Montesquieu. Bibliographie de ses œuvres》（巴黎，1872）第IV、VII部分分别著录：
+- 1757：Londres，4卷，十二开本；
+- 1758：Amsterdam et Leipzig，Arkstée et Merkus，3卷，四开本。
+
+对1758年版，Vian另作说明：
+该版由Richer依据家族提供的手稿及作者本人提出的修改出版；由Moreau（孟德斯鸠旧秘书）印刷并校正印张。
+
+原文页面：https://fr.wikisource.org/wiki/Montesquieu._Bibliographie_de_ses_%C5%93uvres/1872 ，约第671—675行。
+
+这意味着1757版与1758版不能合并为同一版本节点，也不能以1758版的身后编辑说明自动解释1757版的文本来源。
+
+### 23.3 1757年第一卷的在线原件入口
+
+BnF将1757年第一卷列为可在线阅读的数字化文本：
+https://gallica.bnf.fr/ark:/12148/bpt6k62435918
+
+Gallica对象号：bpt6k62435918；第一卷题名页与正文页面应以该对象影像为准。当前网页读取环境未能直接打开Gallica页面，因此本节**不声称已核验1757年XI.6两个目标段落是否存在**。
+
+已有学术论文引用该1757年第一卷第320页作为XI.6“De la Constitution d'Angleterre”正文位置的证据：
+https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/71/77/30/2019717730/2019717730.pdf#page=147
+但该论文的引文仅证明该页属于XI.6语境，不能证明两个目标段落是否包含在1757年版中。
+
+### 23.4 对核心时间线的修正
+
+此前把1758年视作目前最早确认的增补段落印本，表述需要收紧为：
+- 1758年身后全集版：两个段落已确认存在；
+- 1757年Nourse四卷本：已确认版本存在，XI.6两段状态尚未核验；
+- 因此，不能再把1758年作为未经限定的“最早出现年份”；
+- 1757年XI.6成为当前优先级最高的印本核验对象之一。
+
+### 23.5 另行澄清1749年Google Books 398页对象
+
+Google Books对象eHEHAAAAQAAJ的书目元数据明确标注：
+- Chez Barillot & fils；
+- 1749；
+- 398页；
+- 原始馆藏来源Oxford University；
+- 目录将XI.6“De la Constitution d'Angleterre”定位于印刷页153。
+
+入口：https://books.google.com/books?id=eHEHAAAAQAAJ
+
+该对象是1749年见证，不是1753年见证。它与1753年Google Play对象7D6W8oEbWmsC必须分开登记。由于当前网页读取仅能看到Google Books目录和元数据，尚未读取该对象XI.6正文，不能仅凭目录页码将其目标段落状态标为有或无。
+
+### 23.6 当前待核优先级调整
+
+1. 1757年Nourse第一卷XI.6（Gallica bpt6k62435918）：先核两个目标段落。
+2. 1753年Barrillot三卷本第一卷XI.6：继续寻找可读原件。
+3. 1749年Google Books对象eHEHAAAAQAAJ：取得印刷页153正文，确认其具体版式与两个目标段落状态。
+4. NAF 12836 f.260—261：继续取得影像或完整转录。
+
+以上四项必须分别记录，不得用同年或相近年份版本互相替代。
