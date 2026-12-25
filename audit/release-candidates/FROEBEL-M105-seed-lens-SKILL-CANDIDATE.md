@@ -4,7 +4,7 @@ description: |
   当你需要审视教育方案隐含的学习者观，判断是否尊重已有经验、能动性、个体差异和环境条件时使用。
   “种子”仅作为解释性隐喻，不用于推断固定潜能或自然成熟年龄。
 source_book: 《人的教育》及《Das Samenkorn und das Kind. Ein Vergleich》（收录于《Friedrich Fröbels gesammelte pädagogische Schriften》第二卷） Friedrich Fröbel
-source_chapter: 《人的教育》§§1—4；另参《Das Samenkorn und das Kind. Ein Vergleich》，第二卷第47页起（1862/1874汇编本）；后者并非1826年《人的教育》章节
+source_chapter: 《人的教育》§§1—4（1826德文原版印刷页2—5）；另参《Das Samenkorn und das Kind. Ein Vergleich》，Lange编《Friedrich Fröbels gesammelte pädagogische Schriften》第二卷第47页起（1862/1874汇编本）；后者并非1826年《人的教育》章节
 tags: [inner-development, child-view, agency, educational-assumptions]
 related_skills: [cangjie-m105-gardener-model, cangjie-m105-self-activity-audit, cangjie-m105-developmental-stages]
 ---
@@ -19,11 +19,11 @@ Hailmann 1887英译本§1—§2论述万物源于神圣统一并展开其本质�
 
 “种子与儿童”的类比并非1826年《人的教育》中的章节。福禄贝尔另有短文《Das Samenkorn und das Kind. Ein Vergleich》（《种子与儿童：一个比较》），在Wichard Lange编《Friedrich Fröbels gesammelte pädagogische Schriften》第二卷中列于第47页起；该卷有1862年版及1874年第二版。Klaus Giel的研究据该文第47页引述福禄贝尔关于照料种子、使其生命与本质不受阻碍地展开的文字，并将其解释为反对把儿童当作可任意塑造的黏土。
 
-因此，种子类比有福禄贝尔本人文本依据，但其来源必须标注为另一篇短文，不能混写成《人的教育》§1—4的原文。当前核验通过书目、篇名和二手研究引文定位，尚未逐字比对1862/1874原版第47页图像；具体引文仍标为待原页复核。
+因此，种子类比有福禄贝尔本人文本依据，但其来源必须标注为另一篇短文，不能混写成《人的教育》§1—4的原文。Klaus Giel在《Fichte und Fröbel》中明确引用Lange编本第二卷第47页的原句：“Wir pflegen es ... daß es sein Leben, sein Wesen in Gestalten ungehindert, selbst- und freithätig ... vor uns entfalte”。这使引文达到T3（二手研究中的逐字引文定位），但本轮尚未直接核对1862/1874原版第47页图像，不能升级为原版页图已校。
 
 ## I — 方法论骨架（S）
 
-“种子”隐喻可以启发教育者检查是否尊重学习者已有经验、主动性和发展差异；它不能证明每个人具有预定且固定的潜能蓝图，也不能证明某项能力必然自然显现。
+“种子”隐喻可以启发教育者检查是否尊重学习者已有经验、主动性和发展差异，但必须严格区分植物与人的发展。Klaus Giel指出，种子的植物发展是“免于外力干预”的自由（Frei-von）：植物的本质先于其展开；人的发展则不同，人的理性和力量并非出生时已经完成，必须通过自由、自我活动并克服外部障碍逐步形成。不能把植物的自然展开机制直接套用于儿童，也不能由种子隐喻推出固定潜能蓝图。
 
 教育结果同时受个体条件、学习经历、社会环境、资源、教学质量和偶然因素影响。隐喻适合启发反思，不能替代经验调查。
 
@@ -31,7 +31,9 @@ Hailmann 1887英译本§1—§2论述万物源于神圣统一并展开其本质�
 
 - §1—§2：神圣统一、万物本质展开。
 - §2—§4：教育、人的自我意识和自我决定。
-- “种子与儿童”的比较是福禄贝尔另一篇短文的主题；“儿童是种子”“教师是园丁”仍是概括性表达，不得伪装成该文逐字引文。
+- “种子与儿童”的比较是福禄贝尔另一篇短文的主题；其逐字引文目前由Giel研究转引Lange编本第二卷第47页，原版页图尚未核验。
+- Giel进一步区分植物的“免于干预”式自然发展与人的自由、自我活动式生成；不得把两种发展机制等同。
+- “儿童是种子”“教师是园丁”仍是概括性表达，不得伪装成该文逐字引文。
 
 ## A2 — 触发场景
 
@@ -67,7 +69,8 @@ Hailmann 1887英译本§1—§2论述万物源于神圣统一并展开其本质�
 
 ## 审计信息
 
-- P层：《人的教育》§§1—4；另篇《种子与儿童：一个比较》第二卷第47页起，原版页图待复核。
+- P层：《人的教育》§§1—4（德文原版pp.2—5）；另篇《种子与儿童：一个比较》第二卷第47页起，Giel研究已转引原句，Lange原版页图待复核。
+- 重要解释边界：植物发展与人的发展不可等同；见Giel, pp.109—111。
 - S层：种子隐喻与学习者发展观的解释性联系。
 - S层：“种子/空瓶”对照及潜能观审查。
 - O层：教育假设与环境条件检查。
