@@ -1118,6 +1118,10 @@
     {
       "date": "2026-12-25",
       "change": "Corrected the edition taxonomy using Vian and Montesquieu's 8 April 1750 letter: the 1750 Paris/Huart base and 1751 Geneva/Barrillot title-page witness are separate entries; the 1750 three emissions do not automatically include the 1751 witness. Added BnF evidence on the authorial correction workflow and printer's errors."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added 1749D-12° three-volume in-12 false-imprint Paris/Durand witness, separate from official 1749PHM in-4°, author-revised 1749G in-8°, 1750PHM in-12°, and 1751G-B in-12°. Added authorization/imprint classification requirement."
     }
   ],
   "inventory": {
@@ -1756,9 +1760,21 @@
             "pagination": "XXIV-356 + XVI-358 + XII-442 pages",
             "identity": "BnF FRBNF331041366; Geneva/Barrillot, 1749; ZB Zürich 25.645 / e-rara VLID 21504241 is a digitized matching witness",
             "role": "Separate revised edition; XI.6 not yet collated"
+          },
+          {
+            "siglum": "1749D-12°",
+            "format": "3 volumes in-12",
+            "pagination": "Tome I [4]-XXIV-466-100; Tome II [24]-376-101; Tome III [18]-453 (=457) pages",
+            "identity": "Nominal Geneva/Barrillot & fils, 1749; bibliographical catalogues attribute actual Paris printing/publication to Durand under a false imprint; includes Roman succession-law researches, map and table.",
+            "role": "Separate counterfeit/false-imprint witness; XI.6 not collated; do not merge with 1749PHM in-4°, 1749G in-8°, 1750PHM in-12°, or 1751G-B in-12°.",
+            "sources": [
+              "https://www.my.arenbergauctions.com/fr/catalogue/detail/908",
+              "https://www.bibliorare.com/wp-content/uploads/catalogue/pdf/Grd_Palais_HD_int%5B1%5D.pdf",
+              "https://www.mercaba.es/ilustracion/cartas_II_de_montesquieu.pdf"
+            ]
           }
         ],
-        "conclusion": "Do not transfer Laboulaye B readings from 1749 in-4° to the distinct 1749 in-8° witness.",
+        "conclusion": "1749 must not be treated as a single edition year. At minimum distinguish 49PHM in-4° official corrected edition; 1749G in-8° with author-claimed substantial changes; 1749D-12° Paris/Durand false-imprint three-volume in-12 counterfeit; and other separately catalogued 1749/undated witnesses. Laboulaye B applies only to 49PHM in-4°.",
         "sources": [
           "https://catalogue.bnf.fr/ark:/12148/cb309703575",
           "https://catalogue.bnf.fr/ark:/12148/cb331041366",
