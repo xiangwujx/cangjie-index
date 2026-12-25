@@ -292,3 +292,66 @@ ETH-Bibliothek Zürich / e-rara目录发现一套1751年三卷本：
 此外，1749年ZB Zürich 25.645三卷八开本数字记录VLID 21504241明确列有Plain Text和ALTO下载项。e-rara官方API说明全文下载格式为 `/[domain]/download/ftpack/plain/[VLID]` 或 `alto/[VLID]`，PDF为 `/download/pdf/[VLID].pdf`。本轮已确认下载机制和馆藏文件入口，但网页工具未能返回1749年全文字节，XI.6直接校勘仍待完成。
 
 因此，版本时间线不应再写成简单的“1748→1749→1750→1757/58→1777”直线。应加入1749 in-4、1749 in-8、1750 in-12、1751 ETH三卷本、1753见证等分支，并在确认印次/文本状态后再建立谱系。
+
+
+## 2026-12-25续审六：1751年版的六部分结构及XI.6精确定位
+
+### 1. 1751年版正文结构已从馆藏目录直接确认
+
+ETH-Bibliothek Zürich / e-rara，Rar 6321，VLID 8273980 的分卷目录不仅确认该本为三卷本，还直接显示了六个“Partie”层级及其所辖各书：
+
+| 1751年部分 | 所辖各书 |
+|---|---|
+| Première partie | I—VIII |
+| Deuxième partie | IX—XIII |
+| Troisième partie | XIV—XIX |
+| Quatrième partie | XX—XXIII |
+| Cinquième partie | XXIV—XXVI |
+| Sixième partie | XXVII—XXXI |
+
+馆藏目录还将XI.6所在的Livre XI明确置于第一卷的Deuxième partie之下。Livre XI在该卷的印刷页码从297页起，e-rara数字对象的PDF结构索引定位为第336页附近（此为数字文件页序定位，不应与印刷页码混为一谈）。
+
+来源：
+- ETH/e-rara 1751馆藏记录：https://www.e-rara.ch/zut/content/titleinfo/8273980
+- 分卷结构与Livre XI目录：https://www.e-rara.ch/zut/content/structure/8273980
+- 检索结果明确列出Livre XI及其所在Deuxième partie：https://www.e-rara.ch/search/quick?facets=place%3D%22A+Gen%C3%A8ve%22+and+alpha.title1%3D%22d%22&query=Pierre+Dens
+
+### 2. 六部分划分的作者归属证据
+
+Jérémy Naïm与David Roulier 2021年论文《La table des matières dans les textes savants》专门讨论《论法的精神》的目录与结构，指出：
+- 孟德斯鸠曾决定把全书划分为六个部分；
+- 1748年初版校订者Jacob Vernet没有落实作者这一要求；
+- 孟德斯鸠在1751年版中事后补上了这项结构安排；
+- 后续十八世纪版本没有继续保留这一部分层级。
+
+论文进一步说明：这六部分的分界并不重置全书各书的连续编号；它们没有独立标题，1751年目录甚至以全书总标题代替部分标题。由此可见，这一结构更接近作者对全书宏观论证的分组，而非为读者定位而增加的普通目录索引。
+
+来源：Jérémy Naïm & David Roulier, 2021，正文行329—357：
+https://www.fabula.org/pdf/colloques-7280.pdf
+
+### 3. 对版本演变研究的意义
+
+这项发现应列为“结构性作者修订”，与XI.6中“presque toujours”改为“toujours”等局部文字异文分开记录。
+
+它提示：
+1. 1748—1751之间的修订不只发生在句子层面，也涉及全书论证层级的显化；
+2. 1751年版不能仅凭题名页和三卷开本归入普通重印，必须检查其正文结构和版面组织；
+3. 后续版本删除六部分标识，不能反推作者放弃了这一结构；还需查明删除发生于哪一版、由谁决定；
+4. 目录层级虽然通常可能由出版者负责，但本例有论文所引作者意图及1751年结构实物作为支持，不能将其简单视为出版商自行编排。
+
+### 4. 1751年XI.6文本校勘状态
+
+当前已确认：
+- XI.6位于1751年本Livre XI；
+- Livre XI属于Deuxième partie；
+- Livre XI印刷页起始为297页；
+- e-rara目录将Livre XI数字页序定位于PDF第336页附近。
+
+当前尚未确认：
+- XI.6在1751年本的准确印刷起页；
+- “presque toujours”或“toujours”的实际读法；
+- 两段关于政府弱化与Tacitus的增补是否已经出现；
+- 1751年正文是否与1750年ENS/Marciana底本、1753年本存在实质差异。
+
+e-rara的结构记录可访问，但本轮网页接口未能打开该本PDF或全文下载端点。因此不把目录定位误写成正文校勘。下一步应以PDF第336页附近为起点，检查Livre XI连续页图，并在Livre XI内定位Chapitre VI。
+
