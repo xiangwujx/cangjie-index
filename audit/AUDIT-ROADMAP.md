@@ -650,3 +650,14 @@ CONFLICT-0003保持in_progress。Piaget独立Skill仍未定位，不能把当前
 来源：Cambridge Companion样本信息、公开1952英文版扫描件和Brainerd阶段理论批评论文已列入审计报告。扫描件尚未逐页校勘，外部二手来源不替代原著核对。
 
 CONFLICT-0003保持in_progress。下一步对Piaget三部原著指定版本逐卡校勘，核对六个感知运动阶段、成熟—训练、四因素模型、再发明与平衡化的原著页码和准确译词。
+
+
+## 四十二、皮亚杰原著阶段连续性与Baillargeon 1987实验定点核验（2026-12-25）
+
+新增审计报告见 `audit/sources/CONFLICT-0003-DEVELOPMENTAL-MODELS-PARTIAL-REVIEW-2026-12-25.md` 第八节。
+
+- Piaget 1952英译本《The Origins of Intelligence in Children》目录确认六个感知运动阶段；原著印刷页323、383明确强调新阶段不取消旧阶段行为模式，阶段间存在连续性。已补入m270阶段卡，防止被读成互不相容的硬台阶。
+- Baillargeon 1987论文已核对：4½个月婴儿，以及快速习惯化的3½个月婴儿，对不可能事件注视更久。m270违背预期卡已纠正样本条件与旋转屏幕范式描述，并限制结论强度。
+- 本次为关键段落和单篇论文定点核验，不等于Piaget全书、整个婴儿认知研究或CONFLICT-0003全部完成。
+
+CONFLICT-0003保持in_progress。继续校核Piaget其他阶段卡及跨文化、任务依赖和阶段解释力证据。
