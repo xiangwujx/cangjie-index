@@ -253,3 +253,17 @@
 核验结果：七份草稿均具备P/S/O/T分层、边界说明、来源状态提示和发布门槛。原始卡中确认的执行依赖包括gift-sequence→developmental-stages、gardener-model→developmental-stages、self-activity-audit→gardener-model、play-as-work→gift-sequence；first-garden和seed-lens与developmental-stages存在关联。提案已取消年龄四期作为强制执行前置条件，并重新界定相关Skill的关系。
 
 此处完成的是提案结构和依赖关系检查，不代表原著来源核验或实际教学效果验证。当前仍缺原蒸馏解析稿、指定德文底本逐条定位、独立复核和真实任务对照。问题 `DEP-0001` 保持 `remediation`，原始教育库未修改。
+
+
+## 十四、福禄贝尔英文译本页码核验补充（2026-12-25）
+
+本轮利用Google Books可检索的Hailmann 1887年版文本摘录，新增专项报告：
+
+`audit/sources/FROEBEL-M105-HAILMANN-1887-PLAY-SELF-ACTIVITY-CHECK-2026-12-25.md`
+
+新增核验结果：
+- 游戏论：Hailmann英译本第55页可定位到“Play is the purest, most spiritual activity of man at this stage”。英文译文有页码依据；原Skill所列德文句属于回译式表达，尚未由德文底本核实，且删去“at this stage”可能损失语境。
+- 自我活动：第4页可定位“the self-active application of this knowledge”；第11页可定位“free selfactivity and self-determination”。这支持自我活动概念的重要性，但不支持“所有讲授都应取消”或“自我活动是唯一道路”等强结论。
+- 已更新play-as-work和self-activity-audit两份审计草稿，并将证据路径加入SRC-0006。
+
+本次只核验Hailmann 1887英译本的有限页码，不等于德文原著校勘，也不等于七卡家族来源审计完成。SRC-0006继续保持accepted，DEP-0001继续保持remediation；原始教育库未修改。
