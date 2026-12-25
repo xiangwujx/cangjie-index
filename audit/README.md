@@ -118,3 +118,5 @@
 - [METH-0006来源核验补充：三张优先Skill的作者归属与版本边界](remediation/cross-domain/METH-0006-SOURCE-VERIFICATION-ADDENDUM-2026-12-25.md)
 
 - [METH-0007：因果、反馈、决策与校准四类方法簇跨学科边界审查](conflicts/METH-0007-causality-feedback-decision-calibration-cross-domain-review-2026-12-25.md)
+
+- [METH-0007实施级整改草案：因果卡边界修订与跨学科术语治理](remediation/cross-domain/METH-0007-CAUSALITY-TERMINOLOGY-IMPLEMENTATION-DRAFT-2026-12-25.md)
