@@ -1030,3 +1030,52 @@ Volpilhac-Auger在手稿专题中明确指出：
 | 2008年手稿全集转录 | 首次完整转录已确认 | 用作2024版的交叉参照 |
 | 转录规范 | 已核读 | 关键异文回看图像，不把规范化拼写算作作者改动 |
 | 1748年送印稿 | 未存 | 保留1747年手稿与1748印本之间的证据空白 |
+
+
+## 2026-12-25续审二十：XI.6所在BnF手稿物理卷册已准确定位为NAF 12835
+
+### 1. 本轮解决的定位问题
+
+此前已经确认BnF《论法的精神》工作手稿分为NAF 12832—12836五个物理卷册，但尚未可靠确定XI.6具体属于哪一册。本轮通过ENS/孟德斯鸠研究团队的“Documents pour l'étude et la recherche”目录，定位到“Le livre XI de L'Esprit des lois (manuscrit)”，其对应的Gallica手稿入口明确标为：
+
+- BnF，NAF 12835；
+- Gallica ARK：https://gallica.bnf.fr/ark:/12148/btv1b60000384
+- ENS资源目录条目：2011年9月25日，Catherine Volpilhac-Auger主持的第十一卷手稿转录、注释与评论项目。
+
+这解决了此前链接映射可能错位的问题：**XI.6应从NAF 12835卷册中查找，不应再把NAF 12833或其他卷册作为默认对象。**
+
+### 2. 证据链
+
+- ENS资源目录将“Le livre XI de L'Esprit des lois (manuscrit)”与Gallica NAF 12835直接并列，属于章节级资源目录与物理卷册之间的明确对应。
+- 《Dictionnaire Montesquieu》确认BnF工作手稿馆藏号为NAF 12832—12836，并说明XI.6在现存工作手稿中已呈现为接近印本的形态，抄写年代在1734—1739年之间。
+- 2024年“Montesquieu. Bibliothèque & éditions”电子批判版说明，已按页呈现BnF手稿数字图像，并在每章开头链接1748年初版对应位置，转录中标示与初版的具体差异。
+
+### 3. 仍未完成的精确定位
+
+本轮已确认**物理卷册号NAF 12835**，但尚未取得XI.6在该卷中的具体叶码（foliation）及2024电子批判版该章的可读逐页转录。ENS旧版章节页article874在当前网页读取环境中返回访问错误；不能据此推测叶码。
+
+下一步应以NAF 12835的Gallica数字对象为主，结合2024电子批判版章节目录、2008年《全集》第三卷手稿转录页码及原始图像，确定：
+1. XI.6起止叶码；
+2. 章题、正文、边注和删改各自所在叶；
+3. 该章抄写者及纸张信息；
+4. 与1748年初版逐段对应的位置。
+
+### 4. 对前一轮结论的修正
+
+此前报告只列出五卷Gallica入口，尚未确认XI.6具体卷册。现将状态更新为：
+
+| 项目 | 当前结论 | 证据状态 |
+|---|---|---|
+| XI.6所在物理卷册 | NAF 12835 | 已由ENS第十一卷手稿项目目录直接确认 |
+| Gallica数字对象 | btv1b60000384 | 已确认 |
+| XI.6具体叶码 | 未确定 | 待逐页核查 |
+| 2024电子版XI.6逐页转录 | 项目功能已确认，具体章节内容尚未读取 | 待访问/核读 |
+| 手稿抄写年代 | 1734—1739年 | Volpilhac-Auger研究结论 |
+| 手稿与印本关系 | 手稿中已接近印本形态 | 学术研究结论，尚待本项目逐句复核 |
+
+### 5. 来源
+
+- ENS, “Documents pour l'étude et la recherche”，其中“Le livre XI de L'Esprit des lois (manuscrit)”条目明确关联Gallica NAF 12835：https://montesquieu.ens-lyon.fr/spip.php?rubrique31
+- BnF Gallica, NAF 12835：https://gallica.bnf.fr/ark:/12148/btv1b60000384
+- Catherine Volpilhac-Auger, “L'Esprit des lois (manuscrit),” Dictionnaire Montesquieu：https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr/
+- Université de Lyon / COMOD, “Montesquieu. Bibliothèque et éditions”（2024）：https://comod.universite-lyon.fr/montesquieu-bibliotheque-et-editions-358571.kjsp
