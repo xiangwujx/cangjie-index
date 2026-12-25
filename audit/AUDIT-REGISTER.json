@@ -242,13 +242,13 @@
       "id": "P5",
       "name": "执行有效性测试",
       "status": "in_progress",
-      "note": "One three-condition desk simulation completed at E0; independent blind evaluation and real-world pilot remain pending."
+      "note": "One three-condition desk simulation completed at E0; independent blind evaluation and real-world pilot remain pending. 2026-12-26: Kohlberg m85/m86 completed an E0 known-answer desk test against five published examples from Kohlberg 1984; all five reasoning-structure classifications matched the published examples. This is not formal MJI administration, official scoring, blinded independent scoring, or inter-rater reliability. Volume I/II manual review and trained independent raters remain pending."
     },
     {
       "id": "P6",
       "name": "整改与复核",
       "status": "in_progress",
-      "note": "Sartori ten-card cluster: first-round primary-text collation and internal adversarial review complete; independent review pending. Wolff An Introduction to Political Philosophy ten-card cluster: first-round audit and ten RIA++ remediation drafts prepared; fourth-edition full-text/page-level verification and independent review pending. Wendt Social Theory of International Politics eleven-card cluster: first-round original-text review, proposition evidence index, and eleven RIA++ remediation drafts completed; independent review pending. Aristotle Politics ten-card cluster: first-round Bekker-level collation, ten RIA++ remediation drafts, and source evidence index completed; Wu Shoupeng translation page-level verification and independent review pending. Berlin Four Essays on Liberty / Liberty ten-card cluster: edition audit, OUP source verification, ten RIA++ remediation drafts, and proposition/edition evidence index completed; independent review pending. Berlin expanded Liberty nine-card cluster: OUP contents/abstract audit, nine RIA++ remediation drafts, and authorship/edition evidence index completed; cross-cluster overlap with the prior Four Essays cluster recorded; independent review pending. Thucydides Peloponnesian War eleven-card cluster: first-round Greek/English text collation, eleven RIA++ remediation drafts, and book-chapter-section evidence index completed; specified Chinese translation and independent review pending. Strauss-Cropsey History of Political Philosophy nine-card cluster: publisher/intro/authorship audit and nine RIA++ drafts completed; p011 broken index reference also logged as INV-0001; independent review pending. Strauss Natural Right and History ten-card cluster: chapter-level audit and ten RIA++ drafts completed; primary scan only covers through about p.195, so full Chapter V and Chapter VI Rousseau/Burke verification remain pending; independent review pending. Clausewitz On War ten-card cluster: primary text/edition review, ten RIA++ drafts, and Sunzi Skill-level comparison completed; specified Chinese translation and independent review pending. 2026-12-25: additional evidence/relation reports added to total index; no original subject-repository Skills modified. Locke/Froebel/Bruner/Sweller/Sousa remediation drafts and DUP-0003/4/5 shared-core proposals remain pending; all require versioned changes and independent review."
+      "note": "Sartori ten-card cluster: first-round primary-text collation and internal adversarial review complete; independent review pending. Wolff An Introduction to Political Philosophy ten-card cluster: first-round audit and ten RIA++ remediation drafts prepared; fourth-edition full-text/page-level verification and independent review pending. Wendt Social Theory of International Politics eleven-card cluster: first-round original-text review, proposition evidence index, and eleven RIA++ remediation drafts completed; independent review pending. Aristotle Politics ten-card cluster: first-round Bekker-level collation, ten RIA++ remediation drafts, and source evidence index completed; Wu Shoupeng translation page-level verification and independent review pending. Berlin Four Essays on Liberty / Liberty ten-card cluster: edition audit, OUP source verification, ten RIA++ remediation drafts, and proposition/edition evidence index completed; independent review pending. Berlin expanded Liberty nine-card cluster: OUP contents/abstract audit, nine RIA++ remediation drafts, and authorship/edition evidence index completed; cross-cluster overlap with the prior Four Essays cluster recorded; independent review pending. Thucydides Peloponnesian War eleven-card cluster: first-round Greek/English text collation, eleven RIA++ remediation drafts, and book-chapter-section evidence index completed; specified Chinese translation and independent review pending. Strauss-Cropsey History of Political Philosophy nine-card cluster: publisher/intro/authorship audit and nine RIA++ drafts completed; p011 broken index reference also logged as INV-0001; independent review pending. Strauss Natural Right and History ten-card cluster: chapter-level audit and ten RIA++ drafts completed; primary scan only covers through about p.195, so full Chapter V and Chapter VI Rousseau/Burke verification remain pending; independent review pending. Clausewitz On War ten-card cluster: primary text/edition review, ten RIA++ drafts, and Sunzi Skill-level comparison completed; specified Chinese translation and independent review pending. 2026-12-25: additional evidence/relation reports added to total index; no original subject-repository Skills modified. Locke/Froebel/Bruner/Sweller/Sousa remediation drafts and DUP-0003/4/5 shared-core proposals remain pending; all require versioned changes and independent review. 2026-12-26: education PR #1 independently rechecked at current head 3bfd6be37417f8edef5b0f435cc67ac93a30bc87; remains Draft/not merge-ready. Added blockers for m168 27/270 and Smith/Hall 1,247 source regressions, m132 R mislabel, m154 stage trigger conflict, m119 deleted-GRASPS dangling reference, stale catalog/index, and MJI Form A/B/C validation restriction. Original education repository main remains unmodified."
     },
     {
       "id": "P7",
@@ -829,6 +829,122 @@
         }
       ],
       "last_rechecked": "2026-12-25: all seven original m105 Skills deleted; m105 indexes removed; cross-repository search for six remaining IDs returned zero external hits; six candidates remain audit-only."
+    },
+    {
+      "id": "EDU-DEP-0001",
+      "category": "dangling_cross_skill_dependency",
+      "title": "Deleted GRASPS Skill remains referenced by WHERETO planning card",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Main commit 1f144f07419a664ab849b72c0d8efdcd3c87b172 deleted cangjie-m119-grasps-task-designer because it claimed seven elements but listed six. Current main and PR #1 head 3bfd6be37417f8edef5b0f435cc67ac93a30bc87 still contain the reference in skills/cangjie-m119-whereto-planning/SKILL.md.",
+      "disposition": "Remove the dangling reference or replace it only with an independently reviewed valid Skill. Do not restore the deleted card merely to satisfy the reference.",
+      "report_paths": [
+        "audit/remediation/EDU-PR1-INDEPENDENT-REVIEW-2026-12-26.md",
+        "audit/remediation/EDU-PR1-REGRESSION-RECHECK-2026-12-26.md"
+      ],
+      "last_rechecked": "2026-12-26"
+    },
+    {
+      "id": "EDU-INV-0001",
+      "category": "stale_catalog_and_index",
+      "title": "Deleted GRASPS and nine-window Skill IDs remain in education catalog and index",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "Two Skill files were intentionally deleted from main: cangjie-m119-grasps-task-designer and cangjie-m168-nine-window-observation. The local catalog still declares 895 Skills while the tree contains 893; root SKILL-INDEX header still declares 903. PR #1's 20 changed files do not include catalog.json, SKILL-INDEX.md or README.md.",
+      "disposition": "After dependency cleanup, regenerate catalog, SKILL-INDEX and README counts from actual files; run file-existence and reference-integrity checks.",
+      "report_paths": [
+        "audit/remediation/EDU-PR1-INDEPENDENT-REVIEW-2026-12-26.md",
+        "audit/remediation/EDU-PR1-REGRESSION-RECHECK-2026-12-26.md"
+      ],
+      "last_rechecked": "2026-12-26"
+    },
+    {
+      "id": "EDU-PR-0001",
+      "category": "remediation_branch_regression",
+      "title": "Education PR #1 current head is not merge-ready",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Current PR head 3bfd6be37417f8edef5b0f435cc67ac93a30bc87, base 00b14f882e462fe1db7ff41ed91cd27d3267a4df, ahead 56/behind 1, 20 files changed, Draft. Current branch still contains unresolved m168 27/270 and Smith/Hall 1,247 claims, m132 R mislabels parsing text as original, m154 uses stage-diagnostic triggers despite prohibiting stage labels, m119 retains deleted GRASPS reference, and catalog/index remain stale.",
+      "disposition": "Keep Draft. Fix all blockers, reconcile the branch with the current main deletion, rerun independent review and static dependency checks. Do not merge.",
+      "report_paths": [
+        "audit/remediation/EDU-PR1-INDEPENDENT-REVIEW-2026-12-26.md",
+        "audit/remediation/EDU-PR1-REGRESSION-RECHECK-2026-12-26.md"
+      ],
+      "last_rechecked": "2026-12-26"
+    },
+    {
+      "id": "EDU-SRC-0001",
+      "category": "source_number_regression",
+      "title": "Chen Heqin m168 cards retain unresolved or unsupported numerical claims",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Current PR head still presents the Smith/Hall 1,247-questionnaire claim as fact despite the prior source recheck finding no reliable primary page or original study. It also retains the 27-day/270-day observation conflict, while the latest audit record treats 27 as a likely transcription error and 270 as a later-source report pending original-page collation.",
+      "disposition": "Remove unsupported Smith/Hall attribution and 1,247 figure. Do not present 27 days as settled; state the later 270-day report with its source grade or leave the duration unresolved until original page-image verification.",
+      "report_paths": [
+        "audit/remediation/EDU-PR1-REGRESSION-RECHECK-2026-12-26.md"
+      ],
+      "last_rechecked": "2026-12-26"
+    },
+    {
+      "id": "EDU-SRC-0002",
+      "category": "source_misattribution",
+      "title": "m132 developmental locator labels parsing-manuscript wording as original text",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "Current PR head's R section labels a sentence '原文·短句' while the same citation says it is taken from the parsing text sections 9.2 and 2.3, not verified Flavell original wording.",
+      "disposition": "Relabel as parsing-manuscript paraphrase or distiller synthesis; remove direct-quote markers until original page and wording are verified.",
+      "report_paths": [
+        "audit/remediation/EDU-PR1-REGRESSION-RECHECK-2026-12-26.md"
+      ],
+      "last_rechecked": "2026-12-26"
+    },
+    {
+      "id": "EDU-LOG-0001",
+      "category": "internal_trigger_boundary_conflict",
+      "title": "m154 development-climate-fit retains stage-label trigger despite boundary prohibition",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "Current PR head still asks '他发展到哪个阶段' and asks users to judge the meaning of feedback across '不同发展阶段', while the boundary and completion criteria prohibit assigning stage labels.",
+      "disposition": "Replace stage language with task capability, prior knowledge, participation conditions, and support needs; retest trigger and boundary consistency.",
+      "report_paths": [
+        "audit/remediation/EDU-PR1-REGRESSION-RECHECK-2026-12-26.md"
+      ],
+      "last_rechecked": "2026-12-26"
+    },
+    {
+      "id": "EDU-MJI-0001",
+      "category": "formal_measurement_boundary",
+      "title": "MJI card must state validated Form A/B/C combinations",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "Colby & Kohlberg 1987 Volume II preface states that reliability and validity evidence applies to the exact three-dilemma combinations in standard Forms A, B and C; arbitrary mixtures or shortened forms are not thereby validated. The current m85-dilemma-interview card distinguishes informal dialogue from MJI but does not fully state this restriction.",
+      "disposition": "Add complete-form restriction and require Volume I/II, trained scorers, and documented scoring procedure before any formal MJI claim.",
+      "report_paths": [
+        "audit/conflicts/CONFLICT-0003-MJI-KNOWN-ANSWER-DESK-TEST-2026-12-26.md",
+        "audit/remediation/EDU-PR1-REGRESSION-RECHECK-2026-12-26.md"
+      ],
+      "last_rechecked": "2026-12-26"
     }
   ],
   "change_log": [
@@ -1033,6 +1149,11 @@
       "date": "2026-12-25",
       "action": "Refined Herbart four-stage genealogy after checking a specialist history-of-philosophy entry.",
       "note": "Confirmed Ziller's analysis/synthesis split and Rein's five-step formulation; retained Kairov's connection as unresolved. Updated the formal-stages card to distinguish Herbart's four steps from later Herbartian developments."
+    },
+    {
+      "date": "2026-12-26",
+      "action": "Completed Kohlberg MJI-related E0 known-answer desk test and independently reviewed current education PR #1 head.",
+      "note": "Five published examples from Kohlberg 1984 were used to test reasoning-structure distinctions. PR #1 current head is 3bfd6be; it remains Draft and not merge-ready. Added issue records EDU-DEP-0001, EDU-INV-0001, EDU-PR-0001, EDU-SRC-0001, EDU-SRC-0002, EDU-LOG-0001, and EDU-MJI-0001. No original education Skill files were modified."
     }
   ],
   "inventory": {
@@ -1639,7 +1760,7 @@
     "original_skill_mutation_policy": "No deletion, merge, or overwrite in domain repositories without evidence-backed remediation, versioned change, and independent review."
   },
   "last_recheck": "2026-12-25: completed static trigger/negative-misuse review of all ten Kohlberg m85/m86 Skills; formal MJI simulation, blinded double-scoring, and inter-rater reliability tests remain pending.",
-  "lastRecheck": "2026-12-25: all seven m105 replacement drafts created and family consistency report completed; source verification, independent review, and regression testing remain open.",
+  "lastRecheck": "2026-12-26: completed E0 known-answer desk test of Kohlberg m85/m86 using five published examples; independently reviewed current education PR #1 head 3bfd6be; PR remains Draft and not merge-ready due m168 source-number regressions, m132 source mislabel, m154 trigger-boundary conflict, m119 dangling GRASPS reference, stale indexes, and incomplete MJI Form A/B/C restriction. Formal MJI, trained independent double scoring, and inter-rater reliability remain pending.",
   "chen_heqin_1925_source_recheck": {
     "status": "in_progress_primary_text_recheck",
     "findings": {
@@ -1818,5 +1939,69 @@
       "Four-category reason index, five-step conflict process, three-line reading, and four-lens critique are distiller operationalizations, not Kohlberg's original procedures."
     ],
     "limits": "No real MJI administration, blinded double-scoring, or inter-rater reliability experiment performed."
+  },
+  "kohlberg_mji_known_answer_e0": {
+    "date": "2026-12-26",
+    "status": "completed_e0_known_answer_desk_test",
+    "test_cases": 5,
+    "passed": 5,
+    "cases": [
+      "Joe age 10: law as external punishment (Stage 1)",
+      "Joe age 17: law as social system (Stage 4)",
+      "Joe age 24: rights prior to law (postconventional / Stage 5 orientation)",
+      "Andy: interpersonal relationship and role expectation (Stage 3)",
+      "Tommy: life-value wording without mature life/property reasoning (Stage 1)"
+    ],
+    "scope": "Published examples from Kohlberg 1984 used as known-answer desk tests of reasoning-structure extraction; not formal MJI administration or official scoring.",
+    "limitation": "Colby & Kohlberg Volume I/II full manuals and independent trained raters are not available in the accessible Library; formal MJI, blinded double scoring and inter-rater reliability remain pending.",
+    "source_refs": [
+      "Kohlberg 1984, Moral Stages and Moralization, pp.171-193",
+      "Colby & Kohlberg 1987, The Measurement of Moral Judgment, Volume II, preface"
+    ],
+    "report_path": "audit/conflicts/CONFLICT-0003-MJI-KNOWN-ANSWER-DESK-TEST-2026-12-26.md"
+  },
+  "edu_pr1_current_head_recheck": {
+    "date": "2026-12-26",
+    "pr_number": 1,
+    "state": "open",
+    "draft": true,
+    "head_sha": "3bfd6be37417f8edef5b0f435cc67ac93a30bc87",
+    "base_sha": "00b14f882e462fe1db7ff41ed91cd27d3267a4df",
+    "ahead_by": 56,
+    "behind_by": 1,
+    "changed_files": 20,
+    "merge_ready": false,
+    "blockers": [
+      "m168 27/270 observation-period conflict",
+      "m168 Smith/Hall 1,247 claim unsupported and reappearing",
+      "m132 parsing-manuscript text mislabeled as original",
+      "m154 stage-label trigger contradicts boundary",
+      "m119 dangling GRASPS reference after main deletion",
+      "catalog/SKILL-INDEX/README stale after two intentional deletions",
+      "m85 MJI Form A/B/C validation restriction incomplete"
+    ],
+    "report_paths": [
+      "audit/remediation/EDU-PR1-INDEPENDENT-REVIEW-2026-12-26.md",
+      "audit/remediation/EDU-PR1-REGRESSION-RECHECK-2026-12-26.md"
+    ]
+  },
+  "edu_deleted_skill_reference_recheck": {
+    "date": "2026-12-26",
+    "intentionally_deleted": [
+      "cangjie-m119-grasps-task-designer",
+      "cangjie-m168-nine-window-observation"
+    ],
+    "deletion_basis": [
+      "GRASPS card claimed seven elements but listed six",
+      "nine-window card claimed nine channels but listed eight"
+    ],
+    "remaining_dependencies": [
+      "cangjie-m119-whereto-planning still references deleted GRASPS Skill"
+    ],
+    "pr_branch_fixes": [
+      "four m168 Skills remove references to deleted nine-window Skill"
+    ],
+    "index_state": "catalog.json and SKILL-INDEX.md still retain deleted IDs; regenerate after dependency cleanup",
+    "report_path": "audit/remediation/EDU-PR1-REGRESSION-RECHECK-2026-12-26.md"
   }
 }
