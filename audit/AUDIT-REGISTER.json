@@ -1023,6 +1023,11 @@
       "date": "2026-12-25",
       "action": "Extended CONFLICT-0003 to the Piaget m159/m160/m161/m270 clusters.",
       "note": "Corrected the m270 sample description (Piaget's own three children, one family); marked analysis-draft quotations and constructed examples; removed unsupported global mathematics-education claims; separated post-Piaget violation-of-expectation research; corrected equilibration-as-validity-guarantee overreach. Primary edition collation remains open."
+    },
+    {
+      "date": "2026-12-25",
+      "action": "Completed targeted primary-text checks for Piaget's six sensorimotor stages and verified Baillargeon 1987 object-permanence experiment.",
+      "note": "Piaget 1952 English edition contents and pp.323/383 confirm stage continuity and superposition rather than hard discontinuous steps. Baillargeon 1987 paper details corrected: 4.5-month-olds and fast-habituating 3.5-month-olds showed longer looking at impossible events. Whole-book and wider literature review remain open."
     }
   ],
   "inventory": {
@@ -1196,7 +1201,9 @@
         "赫尔巴特四个教学形式关节属于教学过程分析对象，不属于儿童年龄发展阶段；后世五段教学法谱系不得在缺少独立史料时归为赫尔巴特本人。",
         "Piaget婴儿期研究的纵向观察对象是其自己的三个孩子，属于同一家庭个案，不是三个家庭；个案样本不等于群体常模。",
         "Piaget六个感知运动阶段属于理论模型；阶段顺序主张、任务表现、年龄范围和跨文化普遍性必须分别评价。",
-        "经验／框架／价值三类争议分流是蒸馏者分析框架，不是Piaget原著分类。"
+        "经验／框架／价值三类争议分流是蒸馏者分析框架，不是Piaget原著分类。",
+        "Piaget《儿童智力的起源》原著说明新阶段不取消旧阶段行为模式，而是在旧模式上叠加，并强调阶段行为模式间连续性；阶段不能处理成互不相容的硬台阶。",
+        "Baillargeon 1987实验结果须保留样本条件：4½个月组与快速习惯化的3½个月组对不可能事件注视更久，不能概括为所有3½个月婴儿均出现该效应。"
       ],
       "stage_model_risks": [
         "福禄贝尔四期卡承认经验基础不足，却在执行步骤要求按精确年龄段归类，存在内部一致性风险。",
@@ -1212,7 +1219,8 @@
         "m161把守恒、可逆性、观点采择组合为标准化三探针，实际是蒸馏者操作化；已明确标注。",
         "m161将“先操作后符号成为全球数学教材普遍设计”写成全球教育史事实，缺少跨国课程史证据，已删除。",
         "m160将平衡化说成有效性/真理担保，混淆认知发展机制与逻辑、认识论正当性，已纠正。",
-        "m270将皮亚杰之后的违背预期范式作为后续研究使用，但具体1987研究的作者、样本年龄与范式尚未核对。"
+        "m270将皮亚杰之后的违背预期范式作为后续研究使用，但具体1987研究的作者、样本年龄与范式尚未核对。",
+        "m270违背预期卡原把Baillargeon 1987结果简写成所有3½个月婴儿均有注视偏好，并模糊了旋转屏幕遮挡范式；已按论文原摘要与全文修正。"
       ],
       "froebel_internal_consistency": [
         "The Skill's R/E sections present exact age bands and require assignment to one of four age bins, while the cited original §22 says stages depend on living through developmental requirements of mind, feeling, and body, not merely reaching a certain age.",
@@ -1238,7 +1246,9 @@
       "三部Piaget原著与原始解析稿未在Library检索结果中定位；《儿童智力的起源》公开扫描件已找到但尚未逐页校勘。",
       "Piaget m161七卡的R段原依赖解析稿，已改标为转述/操作化；原著页码与关键译词仍待核验。",
       "Piaget m270若干卡的章节锚点来自解析稿，原版逐页核验未完成；外部学术来源不能替代指定版本核对。",
-      "Brainerd阶段理论批评和Cambridge Companion样本信息用于外部校正，不作为Piaget原著证据。"
+      "Brainerd阶段理论批评和Cambridge Companion样本信息用于外部校正，不作为Piaget原著证据。",
+      "Piaget《儿童智力的起源》仅完成1952英译本目录及印刷页323、383等关键段落定点校勘，未完成全书逐页审计。",
+      "Baillargeon 1987实验已核对摘要与全文关键段落；其对客体表征的理论解释仍需与后续研究区分，不能据单篇实验裁决全部阶段模型。"
     ],
     "next_steps": [
       "补齐比较卡原著锚点",
@@ -1259,7 +1269,9 @@
       "核对Piaget《儿童智力的起源》六个感知运动阶段的原著定义、阶段界限和各子阶段证据。",
       "核查m270违背预期卡引用的1987年研究原始论文、作者、样本年龄、任务范式与争议。",
       "核对m161四因素框架、成熟—训练命题、再发明引文及动作—表象—符号阶梯的原著版本和译词。",
-      "独立评估Piaget阶段模型的任务依赖、领域差异、连续性证据与解释力争议，避免把理论主张写成已确立普遍定律。"
+      "独立评估Piaget阶段模型的任务依赖、领域差异、连续性证据与解释力争议，避免把理论主张写成已确立普遍定律。",
+      "继续按Piaget《儿童智力的起源》原著章节校勘m270三个循环反应、客体永久性、手段—目的与第六阶段心理组合卡。",
+      "核对Baillargeon 1987之后关于注视范式、习惯化、婴儿注意状态及客体表征的争议文献，避免以单篇研究替代领域共识。"
     ],
     "source_recheck": "audit/sources/locke-crossbook-source-recheck.md",
     "pilot_topic_2": "发现学习、指导教学、自主支持与奖惩",
@@ -1297,6 +1309,11 @@
         "source": "Brainerd, The stage question in cognitive-developmental theory",
         "url": "https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/stage-question-in-cognitivedevelopmental-theory/B7747E2F87B11C95965FAFDD77330B08",
         "use": "用于标记阶段理论解释力争议；不是Piaget原著。"
+      },
+      {
+        "source": "Baillargeon (1987), Object Permanence in 3½- and 4½-Month-Old Infants",
+        "url": "https://doi.org/10.1037/0012-1649.23.5.655",
+        "use": "核对样本年龄、快速习惯化条件、旋转屏幕可能/不可能事件范式及结论边界。"
       }
     ]
   },
@@ -1515,6 +1532,6 @@
     },
     "original_skill_mutation_policy": "No deletion, merge, or overwrite in domain repositories without evidence-backed remediation, versioned change, and independent review."
   },
-  "last_recheck": "2026-12-25: continued CONFLICT-0003 across Chen Heqin, Herbart, and Piaget; corrected source labels, sample description, operationalization boundaries, and overextended claims. Original-source page collation remains open.",
+  "last_recheck": "2026-12-25: continued CONFLICT-0003; targeted Piaget primary-text collation and Baillargeon 1987 paper verification completed for specified passages/claims. Broader source and independent review remain open.",
   "lastRecheck": "2026-12-25: all seven m105 replacement drafts created and family consistency report completed; source verification, independent review, and regression testing remain open."
 }
