@@ -2029,7 +2029,8 @@
           "https://montesquieu.ens-lyon.fr/spip.php?article890",
           "https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr/"
         ]
-      }
+      },
+      "montesquieu_xi6_manuscript_volume": "The ENS research-resource directory explicitly maps the manuscript transcription/commentary for Book XI to BnF NAF 12835 (Gallica ARK btv1b60000384). This resolves the physical-volume identification. Exact XI.6 folio range and page-level transcription remain unverified; do not infer them from the volume mapping."
     },
     "next_steps": [
       "Obtain/inspect the exact Locke Finnish EPUB and English 1693 scan to verify all section-level correspondences.",
