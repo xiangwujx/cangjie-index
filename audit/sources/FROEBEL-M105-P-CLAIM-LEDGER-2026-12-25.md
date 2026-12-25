@@ -46,6 +46,7 @@
 | self-activity-audit | §9自由自我活动、自我决定和规定性干预的正当理由 | T1 | 印刷页11—12 | 对照德文底本 |
 | self-activity-audit | §9后方括号“whole self / all-sided activity” | T2 | Hailmann译者注，不是Fröbel正文 | 引用必须标注译者 |
 | self-activity-audit | §12要求适应个体性质和需要、取得合作 | T1 | 印刷页13—14 | 对照德文底本 |
+| self-activity-audit | §40成人在日常劳动中引导儿童观察、参与并自行发现 | T1 | 印刷页84—86；提供具体指导与不提前替代儿童发现的结合实例 | 对照德文底本；勿泛化为反讲解规则 |
 
 ## 汇总结论
 
