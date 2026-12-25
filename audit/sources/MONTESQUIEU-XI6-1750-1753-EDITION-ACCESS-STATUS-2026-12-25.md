@@ -247,3 +247,46 @@ https://www.e-rara.ch/i3f/v20/21504241/manifest
 - 1749 in-8°三卷本：原始数字对象、OCR/ALTO入口已定位，正文校勘待做。
 - 1757 Gallica：仍未获得可读XI.6连续文本。
 - 1750 Marciana：仍未获得XI.6原件。
+
+
+## 2026-12-25续审：发现1751年作者校订版数字馆藏，版本时间线出现新问题
+
+### 1. 1751年三卷本的馆藏记录
+
+ETH-Bibliothek Zürich / e-rara记录：
+- 题名页出版信息：A Genève, chez Barrillot & fils, MDCCLI [1751]；
+- 题名页版本声明：`Nouvelle édition, corrigée par l'auteur, et augmentée d'une table des matières, et d'une carte géographique`；
+- 馆藏号：ETH-Bibliothek Zürich, Rar 6321；
+- 形态：3 tomes，17 cm；
+- DOI：https://doi.org/10.3931/e-rara-25862；
+- 目录记录VLID：8273980；
+- 记录列有全书PDF、Plain Text、ALTO下载项；分卷结构可见Tome premier、Tome second、Tome troisième。
+
+来源：
+https://www.e-rara.ch/zut/content/titleinfo/8273980
+
+该记录是新的候选见证，尤其值得检查XI.6。它的题名页自称作者校订，出版年标为1751；但ENS批判版所采用的版本谱系把1750年称为作者生前最后出版的版本。因此两者之间存在需要解释的书目/印次问题：1751年本究竟是新排版、新版、重印，还是目录日期/题名页信息与批判版版本分类之间存在不同口径？在核对实体卷首、印刷特征和正文之前，不将它直接认定为比1750更晚的作者新修订状态。
+
+### 2. 1749年三卷本的文本下载机制已确认
+
+e-rara官方API说明明确：若标题记录有全文，Plain Text和ALTO可通过以下模式下载：
+- `https://www.e-rara.ch/[domain]/download/ftpack/plain/[VLID]`
+- `https://www.e-rara.ch/[domain]/download/ftpack/alto/[VLID]`
+
+PDF模式：
+- `https://www.e-rara.ch/download/pdf/[VLID].pdf`
+
+来源：https://www.e-rara.ch/wiki/apiinfo
+
+1749年ZB Zürich 25.645的标题VLID为21504241；其标题记录明确列有Text 1.52 MB、ALTO 34.83 MB、整套PDF和三个分卷PDF。由此确认原始文本文件确实有下载入口，但本轮网页打开接口未成功返回全文字节或可检索文本；因此仍未完成XI.6正文提取。
+
+### 3. 当前时间线约束
+
+- 1749官方四开本49PHM：Laboulaye装置提供A/B三处读法，直接XI.6对读待完成。
+- 1749三卷八开本ZB Zürich 25.645：全文下载入口明确，XI.6正文待提取。
+- 1750 ENS/Marciana三卷十二开本：仍是批判版采用的作者生前最后出版基准，原件XI.6待取得。
+- 1751 ETH Rar 6321三卷本：新增候选见证，需核实出版状态及XI.6；暂不据题名页单独推翻批判版的1750版本分类。
+- 1753 Geneva/Barrillot：待核实XI.6-bearing volume.
+- 1757—1758身后版：仍需直接对读XI.6。
+
+本轮最重要的发现不是一个已确认异文，而是一个版本史问题：1751年题名页自称作者校订，且有可下载全文的数字馆藏。必须把它纳入版本谱系核查，避免把1750简单当作所有后续生前文本的终点。
