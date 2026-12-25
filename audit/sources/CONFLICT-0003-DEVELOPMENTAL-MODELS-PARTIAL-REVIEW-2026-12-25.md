@@ -1059,3 +1059,11 @@ m168 I段“全部纵向数据来自n=1的男性个案”若严格限定为“�
 | m282-neuroconstructivism-multi-level | 多层研究纲领，不是阶段模型；来源需补Westermann等2007 | 中 | 与阶段序列分开，补原始理论来源 |
 
 本轮只更新审计报告与登记，没有修改原始Skill。跨库对象矩阵继续保持：儿童发展阶段、教学形式阶段、课程开发流程、规范性人生阶段、神经建构主义多层机制分别归类，不能因名称中都有“发展/阶段”而合并。
+
+
+### CG. m132教材版本与source_chapter字段补充校正
+
+1. 《认知发展》第4版的准确书目为John H. Flavell、Patricia H. Miller、Scott A. Miller合著，Prentice Hall，2002，ISBN 0137915756。当前m132-indicator-audit、m132-developmental-locator、m132-paradigm-selector、m132-cognitive-diagnosis-loop均只列前两位作者；应统一补Scott A. Miller。
+2. m132-developmental-locator在“作者的盲点/时代局限”中写“第4版（2001）”，应改为2002；若所用实物版本版权页显示2001，应明确区分版权年与出版发行年，不得混写。
+3. 四张m132卡的source_chapter字段如“2.4现实价值”“六·第三步”“9.1六个终身可用思维模型”等，属于蒸馏解析稿的章节锚点，不是《认知发展》原书的章节编号。字段应改名或补注“解析稿定位”；若要证明Flavell教材原文，必须另给原书实际章、节、页码。
+4. 本轮Library检索没有找到《认知发展》第4版原书文件；因此已核实的是书目元数据和Baillargeon 1987原始研究，不应声称已完成Flavell教材相关章节逐页校勘。该书正文证据仍需原书扫描/纸本页码补核。
