@@ -1638,7 +1638,7 @@
     },
     "original_skill_mutation_policy": "No deletion, merge, or overwrite in domain repositories without evidence-backed remediation, versioned change, and independent review."
   },
-  "last_recheck": "2026-12-25: verified 1954 Construction of Reality in the Child ch.1 object-concept stages IV-VI at printed pp.44, 66, 79; updated m270 object-permanence-means-end-coin to distinguish these from 1952 means-end coordination.",
+  "last_recheck": "2026-12-25: corrected m85-just-community source to Kohlberg 1985 Moral Education: Theory and Application, pp.27-87; rebuilt m85-moral-critical-four as a multi-source distiller framework (Gilligan, Habermas, Snarey, Lickona), removing the false Rest/stage-6 claim.",
   "lastRecheck": "2026-12-25: all seven m105 replacement drafts created and family consistency report completed; source verification, independent review, and regression testing remain open.",
   "chen_heqin_1925_source_recheck": {
     "status": "in_progress_primary_text_recheck",
@@ -1742,5 +1742,19 @@
     "report": "audit/sources/CONFLICT-0003-DEVELOPMENTAL-MODELS-PARTIAL-REVIEW-2026-12-25.md",
     "report_section": "45",
     "distinction": "Keep separate from 1952 Origins of Intelligence Stage IV means-end coordination; shared stage numbering does not make criteria interchangeable."
+  },
+  "kohlberg_just_community_and_critique_cards": {
+    "status": "source_reattribution_revised",
+    "findings": {
+      "just_community": "Primary source corrected to Kohlberg 1985 chapter in Moral Education: Theory and Application, pp.27-87; Cambridge Cluster School pp.44-56; Scarsdale pp.57-59. Distiller paraphrases and organizational transfer examples no longer labeled as direct quotation or original cases.",
+      "four_critique": "Four-lens taxonomy is distiller-created, not Kohlberg's framework. Reattributed to Gilligan 1982, Habermas 1990 English translation, Snarey 1985 cross-cultural review, and Lickona 1991. Removed claim that Rest 1999 proves stage 6 is rarely/never reached."
+    },
+    "modified_skills": [
+      "skills/cangjie-m85-just-community/SKILL.md",
+      "skills/cangjie-m85-moral-critical-four/SKILL.md"
+    ],
+    "report": "audit/sources/CONFLICT-0003-DEVELOPMENTAL-MODELS-PARTIAL-REVIEW-2026-12-25.md",
+    "report_section": "46",
+    "limits": "Source-attribution correction completed; further page-level collation of Kohlberg 1985 chapter and independent reviewer check remain."
   }
 }
