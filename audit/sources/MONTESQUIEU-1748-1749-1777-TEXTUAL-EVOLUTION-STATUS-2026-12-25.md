@@ -1127,3 +1127,25 @@ Volpilhac-Auger在手稿专题中明确指出：
 ### 5. 对报告状态的处理
 
 本节取代续审二十中“XI.6所在物理卷册为NAF 12835”的结论。续审二十保留作为审计轨迹，但其定位结论标记为已撤回。后续引用以本节为准。
+
+
+### 续审二十一补证：NAF 12833的第十一卷范围由BnF数字图像元数据进一步确认
+
+随后检索到BnF来源的NAF 12833逐页数字图像记录。Commons所载原始图像元数据明确说明，该册包含：
+- Livre VII：f.1—42；
+- Livre VIII及后续卷册材料；
+- Livre XI：f.156—274。
+
+这比ENS页面上标签与链接目标不一致的目录记录更直接。Commons页面同时注明图像源自BnF Département des Manuscrits，馆藏号NAF 12833，Gallica ARK为btv1b60000369。
+
+因此，当前可以把定位结论提升为：
+- XI.6所在物理册：NAF 12833；
+- 第十一卷在该册中的叶码范围：f.156—274；
+- XI.6在第十一卷内部的具体起止叶码：尚未查明。
+
+注意：f.156—274是整部第十一卷的范围，绝不是第六章的范围。下一步需要从f.156开始检查章题与章节分界，不能用数字图像序号（例如520/566）替代手稿叶码。
+
+补充来源：
+- BnF原始图像元数据镜像（NAF 12833，图像序号325/566）：https://commons.wikimedia.org/wiki/File:Montesquieu._De_l%27Esprit_des_Lois._NAF_12833_-_btv1b60000369_(325_of_566).jpg
+- 同一册另一页图像元数据（图像序号502/566）：https://commons.wikimedia.org/wiki/File:Montesquieu._De_l%27Esprit_des_Lois._NAF_12833_-_btv1b60000369_(502_of_566).jpg
+- BnF Gallica原始对象：https://gallica.bnf.fr/ark:/12148/btv1b60000369
