@@ -2,7 +2,7 @@
 
 > **统一总目录：** [MASTER-INDEX.md](MASTER-INDEX.md)（15 个学科仓库、14,305 张 Skill、跨学科任务路由、统一调用流程与本轮审查边界）。
 
-十五个学科库，14305 张可执行方法论卡，取自「名著简牍」解析稿的逐本蒸馏。每张卡是一个独立目录里的 `SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）与边界，可单独复制使用，不依赖任何外部文件。
+十五个学科库，14288 张可执行方法论卡，取自「名著简牍」解析稿的逐本蒸馏。每张卡是一个独立目录里的 `SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）与边界，可单独复制使用，不依赖任何外部文件。
 
 ## 总表
 
@@ -14,17 +14,17 @@
 | 4 | 管理与组织行为 | 管理、组织、战略、决策 | 27 | 518 | [cangjie-management-skills](https://github.com/xiangwujx/cangjie-management-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-management-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-management-skills/blob/main/SKILL-INDEX.md) |
 | 5 | 教育学 | 学习科学、课程、教学、评价 | 129 | 903 | [cangjie-edu-skills](https://github.com/xiangwujx/cangjie-edu-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-edu-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-edu-skills/blob/main/SKILL-INDEX.md) |
 | 6 | 美学与艺术学 | 美学、艺术史、艺术批评 | 120 | 1080 | [cangjie-aesthetics-skills](https://github.com/xiangwujx/cangjie-aesthetics-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-aesthetics-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-aesthetics-skills/blob/main/SKILL-INDEX.md) |
-| 7 | 数学与统计学 | 数学、统计、概率、建模 | 56 | 600 | [cangjie-math-stat-skills](https://github.com/xiangwujx/cangjie-math-stat-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-math-stat-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-math-stat-skills/blob/main/SKILL-INDEX.md) |
-| 8 | 政治学与国际关系 | 政治理论、比较政治、国际关系 | 56 | 547 | [cangjie-politics-ir-skills](https://github.com/xiangwujx/cangjie-politics-ir-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-politics-ir-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-politics-ir-skills/blob/main/SKILL-INDEX.md) |
+| 7 | 数学与统计学 | 数学、统计、概率、建模 | 56 | 599 | [cangjie-math-stat-skills](https://github.com/xiangwujx/cangjie-math-stat-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-math-stat-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-math-stat-skills/blob/main/SKILL-INDEX.md) |
+| 8 | 政治学与国际关系 | 政治理论、比较政治、国际关系 | 56 | 546 | [cangjie-politics-ir-skills](https://github.com/xiangwujx/cangjie-politics-ir-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-politics-ir-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-politics-ir-skills/blob/main/SKILL-INDEX.md) |
 | 9 | 经济学与金融 | 经济思想、微观宏观、金融 | 118 | 1639 | [cangjie-economics-skills](https://github.com/xiangwujx/cangjie-economics-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-economics-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-economics-skills/blob/main/SKILL-INDEX.md) |
 | 10 | 社会学与人类学 | 社会理论、田野、法学 | 103 | 902 | [cangjie-socio-anthro-skills](https://github.com/xiangwujx/cangjie-socio-anthro-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-socio-anthro-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-socio-anthro-skills/blob/main/SKILL-INDEX.md) |
-| 11 | 生命健康与医学 | 临床、公卫、营养、农业 | 75 | 658 | [cangjie-med-health-skills](https://github.com/xiangwujx/cangjie-med-health-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-med-health-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-med-health-skills/blob/main/SKILL-INDEX.md) |
+| 11 | 生命健康与医学 | 临床、公卫、营养、农业 | 75 | 656 | [cangjie-med-health-skills](https://github.com/xiangwujx/cangjie-med-health-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-med-health-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-med-health-skills/blob/main/SKILL-INDEX.md) |
 | 12 | 科学思想与自然哲学 | 科学史、自然哲学、地球环境 | 91 | 816 | [cangjie-science-skills](https://github.com/xiangwujx/cangjie-science-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-science-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-science-skills/blob/main/SKILL-INDEX.md) |
 | 13 | 历史学与文学 | 史学、文学、考古与文化遗产 | 92 | 649 | [cangjie-history-literature-skills](https://github.com/xiangwujx/cangjie-history-literature-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-history-literature-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-history-literature-skills/blob/main/SKILL-INDEX.md) |
 | 14 | 计算机与信息科学 | 计算机、软件工程、数据科学 | 48 | 384 | [cangjie-computer-information-skills](https://github.com/xiangwujx/cangjie-computer-information-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-computer-information-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-computer-information-skills/blob/main/SKILL-INDEX.md) |
 | 15 | 系统与工程 | 系统科学、复杂性、工程技术 | 43 | 346 | [cangjie-systems-engineering-skills](https://github.com/xiangwujx/cangjie-systems-engineering-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-systems-engineering-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-systems-engineering-skills/blob/main/SKILL-INDEX.md) |
 
-合计 **1381 册 / 14305 张**。
+合计 **1381 册 / 14288 张**。
 
 ## 统一规范
 
