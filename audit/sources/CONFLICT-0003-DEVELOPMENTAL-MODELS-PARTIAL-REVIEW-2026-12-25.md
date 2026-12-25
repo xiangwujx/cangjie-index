@@ -1408,3 +1408,14 @@ m168原卡还列出：
 - GitHub PR的`mergeable`元数据在刷新时曾返回false，更新说明后又返回true；该字段存在异步计算波动，不作为审计通过条件。当前不执行合并。
 - 最新head的GitHub Actions pull_request runs为空，combined status checks为空；没有CI通过证据。
 - 本轮m168的270天纠错、568人后续《全集》页码锚点，以及删除Smith-Hall/1247无来源归属，均已进入该head。main分支仍未改动这18张目标卡。
+
+
+## 三十九、移除理论—案例Skill中的残余Smith-Hall名称（2026-12-25）
+
+在最终关键词复查中，发现`m168-theory-case-conclusion`虽已将Smith-Hall问卷归属标为未核，但仍保留了作者姓名。为避免未核归属继续进入可执行Skill，已将其改为一般表述：“该章所涉外部问卷研究的作者归属、样本量及初版页码尚未核实”。
+
+复查结果：
+- `m168-continuous-observation-diary`：不再含Smith、Hall或1247。
+- `m168-theory-case-conclusion`：不再含Smith、Hall或1247。
+- 两卡保留“外部问卷研究归属与样本量未核”的边界说明。
+- 教育学库PR #1最新head为`f02b16919070afe8141e77ec3f5a21f740b060be`；比较main为ahead 37、behind 1；最新head无workflow runs和status checks。PR仍Open/Draft，未合并。
