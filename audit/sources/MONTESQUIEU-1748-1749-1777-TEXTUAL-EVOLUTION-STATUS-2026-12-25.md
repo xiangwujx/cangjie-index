@@ -748,3 +748,59 @@ François Gebelin编《Correspondance de Montesquieu》，tome II，Bordeaux, 19
 - Arenberg对1750年Huart三卷十二开本及50PH-3具体cartons的著录：https://my.arenbergauctions.com/download/152457506349.pdf
 - ENS批判版关于1750版基础文本、三种tirages研究及版本符号的说明：https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
 - 孟德斯鸠1750年版为其生前最后出版版及作者修订的机构说明：https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu
+
+
+## 2026-12-25续审十五：Jacob Vernet对1748年文本的越权编辑，改变了1749—1753年版本史的解释
+
+本轮核读Catherine Volpilhac-Auger撰写的《Dictionnaire Montesquieu》“Vernet, Jacob”词条，获得了比单纯印本书目更重要的编辑史证据。
+
+### 1. Vernet不只是作者的传递者和校样监督者
+
+Vernet受托监督1747—1748年日内瓦印刷，负责向Barrillot传递孟德斯鸠陆续寄来的修订与增补，并阅读作者本人从未亲自核过的校样。研究者指出，Vernet还可能自行修改他认为不准确或不妥当的表达。
+
+已知具体案例：1747年11月13日Vernet来信承认，《致缪斯的祈祷》（Invocation aux Muses）是他认为不合适而自行删除；孟德斯鸠最初对此提出强烈抗议，后来才接受Vernet的理由。此例说明出版过程中的编辑介入并非抽象可能，而有具体通信记录。
+
+### 2. 1749—1753年作者修订的一个重要目的，是修复Vernet编辑造成的问题
+
+Volpilhac-Auger据其2011年专著指出，孟德斯鸠在随后两年大量提交修改，有些涉及重要内容，有些纯属文体调整，并把修订清单寄给所有重印《论法的精神》的书商；同时要求自己信任、偏好的巴黎Huart与Moreau从印刷一开始就编制全书目录。
+
+该研究据此把1749—1753年版本描述为对Vernet编辑活动的一种“修复”（réparation）。但研究者也提醒，孟德斯鸠生前并没有撤回Vernet作出的所有决定。
+
+因此，1749—1753年的变化不能一概称为“作者思想发展”。其中可能包括：
+- 恢复被编辑者删除的内容；
+- 撤销或改写编辑者自行润色的措辞；
+- 作者主动进行的思想增补；
+- 作者主动进行的文体调整；
+- 对印刷错误和早期勘误的修复。
+
+### 3. 对1750与1753的文本地位作进一步限定
+
+ENS《孟德斯鸠全集》编辑原则说明：
+- 1750PHM是作者生前最后出版的版本，也是作者修订后的基础文本；
+- 1753G包含可用来确认作者修正的读法；
+- 《孟德斯鸠词典》说明《全集》所用《论法的精神》基础文本，是1748初版经作者1750—1753年间指示修正后的文本；
+- 1757—1758PHM是身后版，依据作者未完成的修订稿，由其子主持、秘书可能协助编订。
+
+因此，“1750年版是生前最后出版版”与“1753年版含作者修订、可用于确认”两点应同时保留；1753不能因为晚于1750就自动取代1750作为基础文本。
+
+### 4. 新发现的原始修订档案
+
+《Dictionnaire Montesquieu》为《论法的精神》相关修订材料列出：
+- Fondation Bodmer藏《Cahier de corrections》，一册225页，其中87页实际使用，含大量孟德斯鸠亲笔页；
+- 波尔多市立图书馆La Brède档案Ms 2506/6，f.25，另存一张修订页；
+- BnF NAF 14365为《波斯人信札》的修订笔记，不应与《论法的精神》的修订笔记混淆。
+
+这些档案为今后把“印本异文”追溯到“作者手稿指令”提供了关键材料。下一阶段应争取取得Bodmer修订册的目录、数字图像或学术转录，并将其中可定位的改动与XI.6、XIX、XXVI、XXX—XXXI各章印本读法逐项关联。
+
+### 5. XI.6在线文本的新入口
+
+已定位ENS网站的XI.6英文文本PDF（8页），可用于段落定位和结构参照；它不是1748、1750、1753各印本的法文外交式转录，故不能用它代替版本校勘。原始入口：
+https://montesquieu.ens-lyon.fr/IMG/article_PDF/XI-6-On-the-English-Constitution_a2730.pdf
+
+### 来源与依据
+- Catherine Volpilhac-Auger, “Vernet, Jacob”, Dictionnaire Montesquieu（词条含Vernet删去《致缪斯的祈祷》、自行改动措辞、1749—1753年作者修复及参考文献）：https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376400070/fr
+- 英文词条及参考书目：https://dictionnaire-montesquieu.ens-lyon.fr/en/article/1376400070/en/
+- Dictionnaire Montesquieu，版本编辑原则： https://dictionnaire-montesquieu.ens-lyon.fr/fr/presentation/
+- ENS批判版Livre VII的版本符号、1750与1753文本地位说明：https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
+- BnF La Brède手稿说明：https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu
+- 《论法的精神》手稿与Dossier目录、在线资源说明：https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr
