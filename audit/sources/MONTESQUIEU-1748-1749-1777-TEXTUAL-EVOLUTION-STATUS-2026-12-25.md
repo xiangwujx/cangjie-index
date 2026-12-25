@@ -724,3 +724,27 @@ François Gebelin编《Correspondance de Montesquieu》，tome II，Bordeaux, 19
 - 编者注：行9765—9775，区分Vernet组织的日内瓦勘误与孟德斯鸠编定、Mme de Tencin在巴黎印行的勘误。
 
 数字文本：https://www.mercaba.es/ilustracion/cartas_II_de_montesquieu.pdf
+
+
+## 2026-12-25续审十四：1750年Huart版的三个发行状态具有累积异文
+
+本轮找到Arenberg对1750年Huart三卷十二开本一册的具体著录，引用C. P. Courtney的分类，将其标为“50PH-3”，即1750年版三个发行状态之一。该册的状态特征包括：
+- 第一卷第5页有替换印张（carton）：读作“elles n’ont point de lois positives”，与原读法“elles ont des lois positives”相反；
+- 第一卷第10页没有相应替换印张，目录描述指出该处应恢复“dans le rapport qu’ont ceux qui gouvernent avec ceux qui sont gouvernés”；
+- 第二卷Livre II第二章关于Gênes的修正已经出现；
+- 目录说明1750版三个发行状态包含累积异文。
+
+这给1750版内部状态提供了可核验的具体版面标志。后续copy-level collation应先以这些已知cartons为定位点，逐册记录：
+1. 该页是否替换；
+2. 替换印张与原印张的签名、纸张、字距、行末；
+3. 同一印本中是否混合不同修订阶段；
+4. 其他章（包括XI.6）是否同步呈现累积异文。
+
+### 对1750/1751边界的进一步限定
+
+以上三种发行状态是1750年Paris/Huart版（名义Geneva/Barrillot）的印刷发行史。1751年Barrillot题名页本仍须单列。不能因为1751年本分页与1750年版相同，就把1751并入50PH-1/2/3。是否复用了1750年印张，仍须对签名、行末、纸张和正文逐册核对。
+
+来源：
+- Arenberg对1750年Huart三卷十二开本及50PH-3具体cartons的著录：https://my.arenbergauctions.com/download/152457506349.pdf
+- ENS批判版关于1750版基础文本、三种tirages研究及版本符号的说明：https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
+- 孟德斯鸠1750年版为其生前最后出版版及作者修订的机构说明：https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu
