@@ -1079,3 +1079,51 @@ Volpilhac-Auger在手稿专题中明确指出：
 - BnF Gallica, NAF 12835：https://gallica.bnf.fr/ark:/12148/btv1b60000384
 - Catherine Volpilhac-Auger, “L'Esprit des lois (manuscrit),” Dictionnaire Montesquieu：https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr/
 - Université de Lyon / COMOD, “Montesquieu. Bibliothèque et éditions”（2024）：https://comod.universite-lyon.fr/montesquieu-bibliotheque-et-editions-358571.kjsp
+
+
+## 2026-12-25续审二十一：撤回NAF 12835定位，确认XI.6所在手稿卷为NAF 12833
+
+### 1. 对上一轮定位的纠错
+
+上一轮依据ENS“Documents pour l'étude et la recherche”目录中第十一卷手稿条目旁的Gallica链接标签，将XI.6定位到NAF 12835。进一步检查发现，该目录标签与链接目标不一致：点击标注为NAF 12835的链接，实际跳转到Gallica对象NAF 12833（ARK btv1b60000369），且定位到该卷的f.318图像。因此，不能把目录显示文字直接当作馆藏对象身份。
+
+### 2. 新的直接证据：NAF 12833包含第十一卷
+
+本轮找到BnF手稿数字图像在Wikimedia Commons的记录，其对象标题为“Montesquieu. De l'Esprit des Lois. NAF 12833”，图像来源明确标注：
+- BnF NAF 12833；
+- Gallica ARK btv1b60000369；
+- 该册包含《论法的精神》第七至第十一卷；
+- 第十一卷对应该册的页码范围156—274。
+
+该证据直接支持：**XI.6所在的手稿卷册是NAF 12833，而非此前报告所写的NAF 12835。**
+
+来源：
+- Commons对象记录及BnF来源信息：https://commons.wikimedia.org/wiki/File:Montesquieu._De_l%27Esprit_des_Lois._NAF_12833_-_btv1b60000369_(520_of_566).jpg
+- Gallica NAF 12833：https://gallica.bnf.fr/ark:/12148/btv1b60000369
+- ENS目录中第十一卷手稿条目（需注意其链接目标错配）：https://montesquieu.ens-lyon.fr/spip.php?rubrique31
+
+### 3. 当前精度与未决事项
+
+| 项目 | 当前结论 | 证据状态 |
+|---|---|---|
+| XI.6所在物理卷册 | NAF 12833 | 已由BnF来源的数字图像记录确认第十一卷在该册 |
+| XI.6所在书卷范围 | Livre XI，册内页码156—274 | 已确认 |
+| XI.6具体叶码/页码 | 尚未确定 | 需在第十一卷范围内定位章题及正文 |
+| NAF 12835 | 不再作为XI.6所在卷册 | 此前定位撤回；其f.113v—114已知图像属于Livre XIX |
+| ENS目录链接 | 显示标签NAF 12835，但点击后实际目标NAF 12833 | 已发现目录元数据/超链接不一致 |
+| 2024电子版逐页转录 | 项目功能确认，XI.6具体内容尚未取得 | 待访问和核读 |
+
+### 4. 校勘执行要求
+
+下一步直接在NAF 12833第十一卷页码156—274范围内定位“Chapitre VI / De la constitution d'Angleterre”，并记录：
+1. 章题所在叶及前后叶；
+2. XI.6正文的起止叶码；
+3. 每页图像序号与纸面叶码的映射；
+4. 是否有作者亲笔增补、删改、页边注；
+5. 与1748年初版对应段落的逐句差异。
+
+在取得实际页图之前，不将“册内页码156—274”误写为XI.6叶码，也不推定第318叶就是该章所在位置。
+
+### 5. 对报告状态的处理
+
+本节取代续审二十中“XI.6所在物理卷册为NAF 12835”的结论。续审二十保留作为审计轨迹，但其定位结论标记为已撤回。后续引用以本节为准。
