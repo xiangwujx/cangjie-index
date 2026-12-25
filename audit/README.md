@@ -111,3 +111,4 @@
 - [SRC-0004补充核验：福禄贝尔发展分期、年龄区间与Skill作者加工边界](remediation/cross-domain/SRC-0004-PRIMARY-SOURCE-AND-ATTRIBUTION-ADDENDUM-2026-12-25.md)
 - [SRC-0003补充核验：德雷克斯原典、Kohn措辞与STEP项目证据边界](remediation/cross-domain/SRC-0003-PRIMARY-SOURCE-AND-CLAIM-BOUNDARY-ADDENDUM-2026-12-25.md)
 - [T-EDU-001 v1.1 Skill条件预注册与执行门槛](effectiveness/EDU-EFFECTIVENESS-PILOT-01-PRE-REGISTRATION-V1.1-2026-12-25.md)
+- [METH-0006：风险、概率、不确定性与预测的跨学科方法冲突审查](conflicts/METH-0006-risk-probability-uncertainty-prediction-cross-domain-review-2026-12-25.md)
