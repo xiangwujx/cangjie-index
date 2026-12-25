@@ -6,7 +6,9 @@
 
 ## P — 原著依据
 
-Google Books所列Hailmann 1887英译本第55页有句：“Play is the purest, most spiritual activity of man at this stage”。“at this stage”是必要限定，不能删去后泛化为所有年龄、所有学习场景的普遍命题。该段论述处于儿童发展阶段的具体语境，不能直接推出“游戏是普遍最有效教学法”或“任何游戏都能促进发展”。德文原句仍待底本校勘。
+Google Books所列Hailmann 1887英译本第55页有句：“Play is the purest, most spiritual activity of man at this stage”。同页§80还称游戏是“这一时期”儿童发展的最高阶段表现。“at this stage”是必要限定，不能删去后泛化为所有年龄、所有学习场景的普遍命题。
+
+同一译本§45（印刷页112—113）又把男孩时期描述为学习占主导、家长和教师的训练/教学成为重要工作，并明确说该时期“instruction predominates”。因此福禄贝尔的框架包含阶段性变化：儿童早期游戏具有核心地位，后续阶段教学和有目的学习逐渐占主导。不能据第55页推导出反讲授或游戏在所有阶段都优于教学。德文原句仍待底本校勘。
 
 因此：保留英文原句及版本页码；德文回译句“Das Spiel ist die reinsteste, geistigste Tätigkeit des Menschen”在取得德文底本前标为unverified。“游戏是儿童的劳动与生活”“游戏是自我活动的王冠”等表达仍须分别核对，不能拼接成一条引文。
 
@@ -34,6 +36,7 @@ Google Books所列Hailmann 1887英译本第55页有句：“Play is the purest, 
 
 - 安全、健康和基本照护要求优先。
 - 不把所有活动都游戏化；明确技能训练和必要练习有其位置。
+- 不把儿童早期游戏论泛化为男孩时期或全部教育阶段的唯一教学原则；§45明确赋予后续阶段的教学以主导地位。
 - 不把游戏的自主性误解为没有规则、没有结构或没有成人责任。
 - 不以“无目的”为理由忽视参与者体验、排斥或伤害。
 - 不强迫儿童参与成人设计的“自由游戏”。
