@@ -104,3 +104,6 @@
 - [孟德斯鸠1748年XI.6全文OCR与1777年版对照](sources/MONTESQUIEU-1748-XI6-E-RARA-OCR-AND-1777-COLLATION-2026-12-25.md)
 
 - [SRC-0001：杜威、贝尔纳、罗斯曼与瓦瑟曼原典版本及段落锚点补核](sources/SRC-0001-PRIMARY-SOURCE-ANCHOR-RECHECK-2026-12-25.md)
+
+- [SRC-0003：德雷克斯四张教育Skill实施级整改与回归测试](remediation/cross-domain/SRC-0003-IMPLEMENTATION-READY-PATCH-AND-REGRESSION-2026-12-25.md)
+- [SRC-0004：福禄贝尔m105七张Skill实施级整改与回归测试](remediation/cross-domain/SRC-0004-IMPLEMENTATION-READY-PATCH-AND-REGRESSION-2026-12-25.md)
