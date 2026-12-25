@@ -524,7 +524,8 @@
         "audit/sources/FROEBEL-M105-PHILOSOPHY-TO-METHOD-LOGIC-AUDIT-2026-12-25.md",
         "audit/sources/FROEBEL-M105-RIA-RELEASE-CANDIDATE-CHECK-2026-12-25.md",
         "audit/sources/FROEBEL-M105-PRIMARY-TEXT-ANCHOR-REVIEW-2026-12-25.md",
-        "audit/sources/FROEBEL-M105-P-CLAIM-LEDGER-2026-12-25.md"
+        "audit/sources/FROEBEL-M105-P-CLAIM-LEDGER-2026-12-25.md",
+        "audit/sources/FROEBEL-M105-SEVEN-CANDIDATE-DISPOSITION-2026-12-25.md"
       ],
       "last_rechecked": "2026-12-25: D1 evidence verified by OCR; page-image collation attempted but inaccessible."
     },
@@ -726,7 +727,7 @@
         "audit/sources/FROEBEL-M105-PRIMARY-TEXT-ANCHOR-REVIEW-2026-12-25.md",
         "audit/sources/FROEBEL-M105-P-CLAIM-LEDGER-2026-12-25.md"
       ],
-      "disposition": "Seven RIA++-structured candidates are available for independent review. Next: independent source-attribution review, page/edition validation, and task-based regression testing. Only after approval should a source-repository PR be considered.",
+      "disposition": "Six RIA++-structured candidates remain for independent review. The gift-sequence candidate was rejected and deleted from the audit candidate directory because the source does not support a distinct Froebel-attributable sequence method; its generic material-selection procedure does not justify a Froebel-specific Skill. Original education-repository files remain unchanged. Next: independent source-attribution review, page/edition validation, and task-based regression testing for the six remaining candidates.",
       "target_date": null,
       "remediation_owner": null,
       "modified_version": null,
@@ -783,11 +784,6 @@
         {
           "repository": "xiangwujx/cangjie-index",
           "path": "audit/release-candidates/FROEBEL-M105-gardener-model-SKILL-CANDIDATE.md",
-          "purpose": "RIA++-structured audit candidate; not published to source repository"
-        },
-        {
-          "repository": "xiangwujx/cangjie-index",
-          "path": "audit/release-candidates/FROEBEL-M105-gift-sequence-SKILL-CANDIDATE.md",
           "purpose": "RIA++-structured audit candidate; not published to source repository"
         },
         {
