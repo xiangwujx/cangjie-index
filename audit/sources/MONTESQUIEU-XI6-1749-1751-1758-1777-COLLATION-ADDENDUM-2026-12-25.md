@@ -768,3 +768,76 @@ Google Books对象eHEHAAAAQAAJ的书目元数据明确标注：
 4. NAF 12836 f.260—261：继续取得影像或完整转录。
 
 以上四项必须分别记录，不得用同年或相近年份版本互相替代。
+
+
+## 二十四、1757年Nourse版的书目身份深化，以及手稿学的新约束
+
+### 24.1 1757年Nourse版不是1758年身后全集版的简单别名
+
+BnF正式书目将1757年版本单独著录为：
+- Londres, [s.n.], 1757；
+- 4卷，十二开本；
+- 题名为《De l'esprit des loix》，副题仍称“Nouvelle édition revue, corrigée & considérablement augmentée par l'auteur”；
+- 第一卷前置d'Alembert撰写的《孟德斯鸠颂》及《论法的精神分析》，全书末尾附《论法的精神辩护》与《Lysimaque》。
+
+BnF记录：https://catalogue.bnf.fr/ark:/12148/cb309703602
+
+Louis Vian 1872年书目在“Œuvres complètes”下将其列为1757年伦敦Nourse四卷十二开本，随后另列1758年Amsterdam/Leipzig Arkstée et Merkus三卷四开本，并明确说明1758版由Richer依据家族提供的手稿及作者提出的修改编订，Moreau负责印刷和校样。
+
+Vian原文：https://fr.wikisource.org/wiki/Page:Vian_-_Montesquieu._Bibliographie_de_ses_%C5%93uvres%2C_1872.djvu/28
+
+两版必须作为不同物理见证分别校勘。1757版的题名页“augmentée par l'auteur”是出版物自我声明；孟德斯鸠1755年已去世，不能单凭此声明证明1757年版每一处增补都经作者生前确认。
+
+### 24.2 1757年四卷本的实体结构获得第二来源支持
+
+古书商目录对完整四卷本提供逐卷页数：
+- T.1：CXVII + 430页；
+- T.2：XXIV + 362页；
+- T.3：XXIV + 440页；
+- T.4：XII + 599页；
+并记载两幅Robert de Vaugondy地图及d'Alembert的前置文字。
+
+来源：https://www.ancienne-librairie.paris/theme/Sciences%2Bhumaines?page=2
+
+这属于实物书目描述，不能替代XI.6逐字文本。此前报告将1757年Gallica数字对象与“第一卷”对应，仍须进一步核实其卷册对应关系；不应直接假定XI.6就在该数字对象内。
+
+### 24.3 ENS研究对XI.6手稿状态给出重要约束
+
+Catherine Volpilhac-Auger在《L'Esprit des lois (manuscrit)》中指出：
+- 现存主手稿涵盖1739年至1747年1月的长期写作过程，但有一个重要例外：著名的“De la constitution d'Angleterre”即XI.6，属于更早的文本层；
+- XI.6“从一开始就呈现出后来印本的形态”；
+- 该章抄写时间在1734—1739年，研究者据此认为它是在孟德斯鸠英国之行归来后形成的。
+
+原文：https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/en/
+
+这条证据应与此前直接核对NAF 12833相关影像的观察并列使用。其含义是：现存XI.6手稿主体早已形成，两个目标段落并未出现在该手稿连续文本中；若它们确属作者后续增补，必须来自另一份后续修订材料、清稿或散页，而不能简单说成现存主手稿中可见的逐步扩写。
+
+但“手稿主体早期形成”并不等于“作者后来没有修订”；也不证明增补必由编辑者伪造。
+
+### 24.4 波尔多Ms 2506成为新的手稿检索入口，但尚无目标段落命中
+
+ENS研究明确指出，孟德斯鸠《论法的精神》相关的波尔多Ms 2506档案由多个不同日期从主手稿中抽出的章节、工作卡片组成；有时巴黎主手稿的句子会在波尔多档案中续接。
+
+数字入口：https://bibliotheque.bordeaux.fr/in/faces/imageReader.xhtml?id=h::BordeauxS_Ms2506_JPEG
+
+2024年“Montesquieu. Bibliothèque & éditions”新数字校勘工程说明，其工作包含：
+- 逐页呈现BnF主手稿影像与转录；
+- 标出抄写者、纸张和年代信息；
+- 标注未进入印本的段落；
+- 配套整理波尔多Ms 2506被弃置章节及工作卡片。
+
+项目介绍：https://comod.universite-lyon.fr/montesquieu-bibliotheque-et-editions-358571.kjsp
+
+截至本轮，尚未直接读取Ms 2506目录全文或原件影像，不能声称两个目标段落已在该档案中找到。它是新的高价值检索入口，而非已经取得的正面证据。
+
+### 24.5 对作者归属判断的调整
+
+综合现有证据：
+1. XI.6主体在1734—1739年已形成，并在现存主手稿中呈现出接近印本的形态；
+2. 两个目标段落不见于现存主手稿的相关连续页；
+3. Laboulaye明确指出两种1748年版与1749年四开本没有这两段；
+4. 1749年三卷八开本、1751年ETH本也已直接核实缺文；
+5. 1757年Nourse四卷版的段落状态仍待核；1758年身后版已确认有文；
+6. 波尔多Ms 2506可能保存主手稿中被抽出的材料，但尚未发现目标段落。
+
+因此，当前最合理的研究模型仍是“晚期修订材料/清稿—版本编辑与排印”的可能链条，但必须保持开放：1757年版究竟先于1758年版出现这两段，还是两版共享某个未见底稿，尚未解决。对作者归属的最终判断必须依赖1757年XI.6原页、1758年版编辑档案以及Ms 2506相关材料的进一步核验。
