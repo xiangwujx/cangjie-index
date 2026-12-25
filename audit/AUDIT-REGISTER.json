@@ -1638,7 +1638,7 @@
     },
     "original_skill_mutation_policy": "No deletion, merge, or overwrite in domain repositories without evidence-backed remediation, versioned change, and independent review."
   },
-  "last_recheck": "2026-12-25: completed content-level independent review of all six m270 Piaget Skills; two additional cards revised to qualify unverified research-history claim and clarify analysis-framework attribution. Psychology PR #1 now expected to cover six files; runtime tests remain pending.",
+  "last_recheck": "2026-12-25: static scenario testing of six Piaget m270 Skills found and corrected two adult-stage misuse trigger conflicts in stage/calendar and circular-reaction cards. Runtime tests remain pending.",
   "lastRecheck": "2026-12-25: all seven m105 replacement drafts created and family consistency report completed; source verification, independent review, and regression testing remain open.",
   "chen_heqin_1925_source_recheck": {
     "status": "in_progress_primary_text_recheck",
@@ -1719,6 +1719,15 @@
       "skills/cangjie-m270-capability-vs-performance/SKILL.md",
       "skills/cangjie-m270-three-controversy-sorting/SKILL.md"
     ],
-    "limitations": "Content-level review only; trigger/input/output and cross-Skill regression tests pending; 1954 source page collation pending."
+    "limitations": "Content-level review only; trigger/input/output and cross-Skill regression tests pending; 1954 source page collation pending.",
+    "static_scenario_test": {
+      "status": "static_review_pass_after_correction",
+      "findings": [
+        "Removed adult/newcomer stage classification triggers from three-level-circular-reaction.",
+        "Clarified stage-is-structure-not-calendar only checks age-threshold misuse in adult hiring/product contexts; it does not apply infant stages to adults/products.",
+        "Positive and negative trigger scenarios were reviewed across all six cards."
+      ],
+      "limits": "Static scenario review only; runtime execution and cross-Skill regression remain pending."
+    }
   }
 }
