@@ -6,7 +6,7 @@ description: |
 source_book: 《人的教育》 Friedrich Fröbel
 source_chapter: Hailmann英译本：§4（印刷页4）、§7（印刷页7—8）、§9（印刷页11—12）、§12（印刷页13—14）、§40（Hailmann英译本印刷页84—86；1826德文原版相关论述印刷页100—108）；1826德文原版：§7相关段落印刷页10—11、§8葡萄藤类比印刷页12—13、§9介入条件印刷页14—17、教育双向性论述印刷页20—21；页图待视觉校核
 tags: [self-activity, learner-agency, teaching-audit, metacognition]
-related_skills: [cangjie-m105-seed-lens, cangjie-m105-gardener-model, cangjie-m105-play-as-work, cangjie-m105-gift-sequence]
+related_skills: [cangjie-m105-seed-lens, cangjie-m105-gardener-model, cangjie-m105-play-as-work]
 ---
 
 # 自我活动观察与教学复盘
