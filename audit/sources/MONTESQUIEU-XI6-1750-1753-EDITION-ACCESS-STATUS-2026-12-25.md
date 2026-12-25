@@ -402,3 +402,18 @@ ENS研究者Catherine Volpilhac-Auger依据Niccolini与Cerati通信确认：
 来源：
 - https://montesquieu.ens-lyon.fr/IMG/article_PDF/Correspondance-du-president-de-Brosses-et-de-l-abbe-marquis_a3221.pdf
 - https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
+
+
+## 新证据：1750年三卷in-12有三个发行状态，1751本关系未定
+
+Arenberg Auctions对一套1750年三卷in-12明确称其属于该版三个发行状态之一；分页为447、427、609页。Dodecade称1750年本是第一种in-12，并将其列为1748年in-4之后的第三版。1751年ETH Rar 6321及另一书商著录的三卷本分页同为447、427、609页。
+
+因此1751年本可能是1750年印张的后续发行、换题名页、沿用相同版式的重新印刷，或存在正文修订的再版。分页相同不足以判定。须比较签名、行末、版面断行、题名页、纸张与正文异文。
+
+1750年ENS/Marciana 207.D.182-184仍是作者生前最后出版基础文本的批判版选择；1751年本应作为单独物理见证保留，直到copy-level collation完成。六部分结构确实存在于1751题名页见证，并由Laboulaye明确说明据1751年三卷in-12排印；其存在不受发行状态问题影响，变化的是精确时间归属。
+
+来源：
+- https://www.my.arenbergauctions.com/catalogue/detail/907
+- https://dodecade.com/Event/LotDetails/16505083/MONTESQUIEU-De-lEsprit-des-Loix-1750-1%C3%A9re-in12-avec-carte
+- https://edition-originale.com/en/works/antique-books-1455-1820-2/philosophy-4/montesquieu-de-l-esprit-des-loix-1751-58305
+- https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
