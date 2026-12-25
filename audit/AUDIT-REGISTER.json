@@ -536,8 +536,8 @@
       ],
       "risk_level": "medium",
       "status": "in_progress",
-      "evidence": "A common Grade 5 equivalent-fractions task was compared under no-Skill baseline, Sweller single-Skill, and a multi-Skill combination. Provisional rubric scores were 65, 81, and 90, respectively. This was a model self-evaluation and desk simulation only.",
-      "disposition": "Treat as hypothesis-generating. Require independent blind teacher review and classroom measures before claiming effectiveness."
+      "evidence": "A common Grade 5 equivalent-fractions task was compared under no-Skill baseline, Sweller single-Skill, and a multi-Skill combination. Provisional rubric scores were 65, 81, and 90, respectively. This was a model self-evaluation and desk simulation only. Additional m105 family test: seven RIA++ candidates passed an E0 tabletop regression set; report audit/sources/FROEBEL-M105-RIA-CANDIDATE-TABLETOP-REGRESSION-2026-12-25.md. No runtime test, independent teacher review, or classroom data were collected.",
+      "disposition": "Treat all desk simulations as hypothesis-generating E0 evidence. Require independent blind review and real classroom measures before claiming effectiveness."
     },
     {
       "id": "SRC-0007",
@@ -693,7 +693,7 @@
       ],
       "risk_level": "high",
       "status": "remediation",
-      "evidence": "2026-12-25 direct read of current Skill files confirms developmental-stages E-1 requires assigning a learner to 0–3/3–7/7–14/14–21 age bins and E-4 moves items to the next age stage. gift-sequence E-1 calls developmental-stages; gardener-model E-4 calls developmental-stages. This propagates the unverified age scheme beyond the primary card. Seven exact Skill file paths and blob SHAs are recorded in audit/sources/FROEBEL-M105-SEVEN-CARD-DEPENDENCY-RECHECK-2026-12-25.md. 2026-12-25: three proposed replacement drafts have been created in the audit repository only; none of the original cangjie-edu-skills files has been changed. The drafts remove the unverified fixed-age dependency from their execution flows and mark unresolved source claims partial. Four additional audit-only replacement drafts were created on 2026-12-25 for self-activity-audit, seed-lens, play-as-work, and first-garden. The seven-card family now has draft proposals for all seven cards. No source Skill has been modified; primary-source verification and independent review remain open. A family-wide consistency check of all seven drafts and the original execution dependencies was completed and recorded in audit/sources/FROEBEL-M105-SEVEN-DRAFT-CONSISTENCY-REVIEW-2026-12-25.md. It confirms structural presence of P/S/O/T, boundaries, and publication gates in all seven proposals; it does not establish primary-source accuracy or practical effectiveness. Second-pass logic review completed: distinguished §9/§12 intervention conditions, Hailmann's bracketed translator annotation, §8 grapevine-pruning analogy, and §80/§45 phase distinction. Seven full RIA++ release candidates were created under audit/release-candidates; all contain frontmatter fields name/description/source_book/source_chapter/tags/related_skills and R/I/A1/A2/E/B, internal references resolve within m105, and all seven original education-repository blobs remain unchanged. This is static format validation only; no independent content review or classroom efficacy test yet.",
+      "evidence": "2026-12-25 direct read of current Skill files confirms developmental-stages E-1 requires assigning a learner to 0–3/3–7/7–14/14–21 age bins and E-4 moves items to the next age stage. gift-sequence E-1 calls developmental-stages; gardener-model E-4 calls developmental-stages. This propagates the unverified age scheme beyond the primary card. Seven exact Skill file paths and blob SHAs are recorded in audit/sources/FROEBEL-M105-SEVEN-CARD-DEPENDENCY-RECHECK-2026-12-25.md. 2026-12-25: three proposed replacement drafts have been created in the audit repository only; none of the original cangjie-edu-skills files has been changed. The drafts remove the unverified fixed-age dependency from their execution flows and mark unresolved source claims partial. Four additional audit-only replacement drafts were created on 2026-12-25 for self-activity-audit, seed-lens, play-as-work, and first-garden. The seven-card family now has draft proposals for all seven cards. No source Skill has been modified; primary-source verification and independent review remain open. A family-wide consistency check of all seven drafts and the original execution dependencies was completed and recorded in audit/sources/FROEBEL-M105-SEVEN-DRAFT-CONSISTENCY-REVIEW-2026-12-25.md. It confirms structural presence of P/S/O/T, boundaries, and publication gates in all seven proposals; it does not establish primary-source accuracy or practical effectiveness. Second-pass logic review completed: distinguished §9/§12 intervention conditions, Hailmann's bracketed translator annotation, §8 grapevine-pruning analogy, and §80/§45 phase distinction. Seven full RIA++ release candidates were created under audit/release-candidates; all contain frontmatter fields name/description/source_book/source_chapter/tags/related_skills and R/I/A1/A2/E/B, internal references resolve within m105, and all seven original education-repository blobs remain unchanged. This is static format validation only; no independent content review or classroom efficacy test yet. Seven RIA++ candidates also passed an E0 tabletop regression set covering readiness without age bins, non-maternal caregiving networks, necessary safety intervention, task-dependent material sequencing, play conflict, fixed-potential assumptions, and direct safety instruction. Cross-card static checks passed. This does not constitute real runtime, independent teacher review, or classroom effectiveness evidence.",
       "affected_skill_refs": [
         {
           "skill_id": "cangjie-m105-developmental-stages",
@@ -719,7 +719,8 @@
         "audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md",
         "audit/sources/FROEBEL-M105-SEVEN-DRAFT-CONSISTENCY-REVIEW-2026-12-25.md",
         "audit/sources/FROEBEL-M105-RIA-RELEASE-CANDIDATE-CHECK-2026-12-25.md",
-        "audit/sources/FROEBEL-M105-PHILOSOPHY-TO-METHOD-LOGIC-AUDIT-2026-12-25.md"
+        "audit/sources/FROEBEL-M105-PHILOSOPHY-TO-METHOD-LOGIC-AUDIT-2026-12-25.md",
+        "audit/sources/FROEBEL-M105-RIA-CANDIDATE-TABLETOP-REGRESSION-2026-12-25.md"
       ],
       "disposition": "Seven RIA++-structured candidates are available for independent review. Next: independent source-attribution review, page/edition validation, and task-based regression testing. Only after approval should a source-repository PR be considered.",
       "target_date": null,
@@ -801,7 +802,7 @@
           "purpose": "RIA++-structured audit candidate; not published to source repository"
         }
       ],
-      "last_rechecked": "2026-12-25: RIA++ structure check passed for all seven candidates; originals unchanged."
+      "last_rechecked": "2026-12-25: E0 tabletop regression completed for all seven RIA++ candidates; no source-repo changes."
     }
   ],
   "change_log": [
