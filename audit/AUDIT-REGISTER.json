@@ -468,8 +468,8 @@
       ],
       "risk_level": "medium",
       "status": "in_progress",
-      "evidence": "A common Grade 5 equivalent-fractions task was compared under no-Skill baseline, Sweller single-Skill, and a multi-Skill combination. Provisional rubric scores were 65, 81, and 90, respectively. This was a model self-evaluation and desk simulation only. 2026-12-25 measurement-validity recheck of T-EDU-001 found a construct wording error: protocol calls changed whole size with same fraction notation a 'non-equivalent' case, conflating fraction value with actual quantity. C2 output itself distinguishes ratio and actual quantity, so protocol and output are inconsistent. Also rubric lacks intermediate score anchors, results omit prompt/model/version/output-length/time controls, five-Skill C2 lacks ablation, and no delayed retention measure. See audit/effectiveness/EDU-EFFECTIVENESS-PILOT-01-MEASUREMENT-VALIDITY-RECHECK-2026-12-25.md.",
-      "disposition": "Treat as hypothesis-generating. Require independent blind teacher review and classroom measures before claiming effectiveness. Before any E1/E2/E3 follow-up, correct task wording to separately test fraction value and actual quantity; add behaviorally anchored rubric levels; record full prompts, model and Skill versions, output lengths and times; test minimal vs full Skill combinations; add delayed retention and transfer measures. Current 65/81/90 remain E0 exploratory self-ratings only, not evidence of learning-effect improvement."
+      "evidence": "A common Grade 5 equivalent-fractions task was compared under no-Skill baseline, Sweller single-Skill, and a multi-Skill combination. Provisional rubric scores were 65, 81, and 90, respectively. This was a model self-evaluation and desk simulation only. 2026-12-25 measurement-validity recheck of T-EDU-001 found a construct wording error: protocol calls changed whole size with same fraction notation a 'non-equivalent' case, conflating fraction value with actual quantity. C2 output itself distinguishes ratio and actual quantity, so protocol and output are inconsistent. Also rubric lacks intermediate score anchors, results omit prompt/model/version/output-length/time controls, five-Skill C2 lacks ablation, and no delayed retention measure. See audit/effectiveness/EDU-EFFECTIVENESS-PILOT-01-MEASUREMENT-VALIDITY-RECHECK-2026-12-25.md. Revised protocol v1.1 created on 2026-12-25: separates fraction value/proportion from actual quantity using A/B/C contrasts; adds 0–4 behavioral anchors, score caps for construct errors, minimal-combination ablation, full reproducibility metadata, independent blind review, and immediate/delayed/transfer measures. See audit/effectiveness/EDU-EFFECTIVENESS-PILOT-01-PROTOCOL-V1.1-REVISED-2026-12-25.md.",
+      "disposition": "Keep 65/81/90 as E0 historical self-ratings only. Use revised protocol v1.1 for all new runs. Re-generate C0/C1/C2 under controlled identical inputs; perform minimal-combination ablation and independent blind review before any E1 claim; use immediate, 1–2 week delayed, and transfer measures for later E2/E3 work. No claim of learning-effect improvement is supported yet."
     },
     {
       "id": "SRC-0007",
@@ -2230,18 +2230,20 @@
   },
   "effectiveness": {
     "status": "in_progress",
-    "protocol": "audit/effectiveness/EDU-EFFECTIVENESS-PILOT-01-PROTOCOL.md",
+    "protocol": "audit/effectiveness/EDU-EFFECTIVENESS-PILOT-01-PROTOCOL-V1.1-REVISED-2026-12-25.md",
     "completed_tests": [
       "audit/effectiveness/EDU-EFFECTIVENESS-PILOT-01-DESKTOP-RESULTS.md"
     ],
     "limitations": [
-      "First three-condition comparison is a model-generated desk simulation, not independent blind evaluation or classroom evidence.",
-      "Scores 65/81/90 are provisional rubric self-scores and must not be interpreted as learning outcome effect sizes."
+      "Original 65/81/90 scores are E0 model self-ratings and remain historical only.",
+      "Revised v1.1 protocol is drafted but C0/C1/C2 have not been rerun; independent blind review and classroom evidence are pending.",
+      "Source verification status of component Skills is audited separately and must not be inferred from execution-test performance."
     ],
     "next_steps": [
-      "Obtain independent teacher blind ratings for C0/C1/C2 lesson plans.",
-      "Run a small classroom pilot and measure explanation, representation, transfer, retention, and teacher preparation cost.",
-      "Test another domain (e.g. student inquiry writing or mathematical problem solving) to see whether gains generalize."
+      "Re-run C0/C1/C2 with identical prompts and logged model/Skill versions; retain full outputs.",
+      "Run minimal-combination ablation to identify each Skill's marginal contribution.",
+      "Obtain at least two independent blind ratings with mathematics and classroom feasibility checks.",
+      "Only after E1, conduct controlled and classroom follow-up with immediate, delayed retention, transfer, and teacher-cost measures."
     ]
   },
   "templates": {
