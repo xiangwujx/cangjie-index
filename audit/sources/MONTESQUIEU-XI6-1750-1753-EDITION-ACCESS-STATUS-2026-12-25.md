@@ -312,3 +312,21 @@ Jérémy Naïm与David Roulier 2021年论文指出，六部分划分源于孟德
 - Naïm & Roulier, 2021：https://www.fabula.org/pdf/colloques-7280.pdf
 
 这构成一项已证实的结构性修订，但仍不能回答1751年XI.6正文中的具体异文。尚待核对：“presque toujours/toujours”、政府弱化段、Tacitus段。PDF和全文下载端点本轮仍未能由网页接口打开；不得将结构目录当作正文校勘。
+
+
+## 1750/1751年三卷十二开本：版本身份限制
+
+进一步核对ENS批判版说明与书目资料后，1751 ETH Rar 6321不应直接视为独立于1750年的新版本。
+
+ENS批判版以1750年三卷十二开本为作者生前最后出版的基础文本，同时明确提醒该版存在不同印刷状态（tirages），相关印次研究仍需参照Postigliola与Courtney。Vian 1872年书目也将无日期的三卷十二开本与1751年三卷十二开本分别著录；Tournai神学院图书馆所藏第三卷则明确标1750年，另有1751年三卷本实物著录称第三卷题名页为1750年。
+
+因此ETH Rar 6321暂定为“1750/1751年三卷十二开本候选印刷状态”，不判定为独立新版本，也不判定为简单重印。其六部分结构确实存在于标1751的数字见证，但若该见证属于1750年版的后续印刷/发行状态，则结构修订应归属于具体印刷状态，而不能仅凭题名页年份推断时间先后。
+
+下一步须逐卷核对题名页年份、卷首材料、目录、地图、印张签名和正文，再与ENS所用Marciana 207.D.182-184底本比较。1751 XI.6正文仍未读取，故其“presque toujours/toujours”及两段增补状态均未知。
+
+来源：
+- ENS批判版：https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
+- Vian 1872：https://fr.wikisource.org/wiki/Montesquieu._Bibliographie_de_ses_%C5%93uvres/1872
+- Tournai 1750 Tome III：https://bibliotheque.seminaire-tournai.be/index.php?lvl=notice_display&id=37291
+- ETH Rar 6321：https://www.e-rara.ch/zut/content/titleinfo/8273980
+- 1751题名页、卷三1750的藏本著录：https://www.bibliorare.com/wp-content/uploads/catalogue/pdf/Bordeaux-25-05-18-cat.pdf
