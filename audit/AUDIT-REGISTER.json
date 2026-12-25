@@ -1013,6 +1013,11 @@
       "date": "2026-12-25",
       "action": "Added source attribution review for seed metaphor, family education, and gifts/occupations.",
       "note": "Updated seed-lens, first-garden, and gift-sequence audit drafts. Distinguishes Fröbel's locatable unfolding doctrine from the unlocated seed slogan; family experience from unverified 'mother as first educator'; and Hailmann's editorial taxonomy from Fröbel's own formulations."
+    },
+    {
+      "date": "2026-12-25",
+      "action": "Extended CONFLICT-0003 review to Chen Heqin's single-case developmental sequence and Herbart's formal teaching stages.",
+      "note": "Revised m168 to prevent n=1 evidence being stated as universal proof; revised m137-four-stage to remove unsupported 'first/global model' claims, label the French Revolution lesson as a constructed example, and mark the later five-step genealogy for independent verification. Both cards remain source-verification pending; CONFLICT-0003 stays in_progress."
     }
   ],
   "inventory": {
@@ -1143,7 +1148,9 @@
       "洛克：理性自制、习惯与德性教育",
       "斯金纳：行为后果与强化",
       "班杜拉：社会标准内化与自我调节",
-      "裴斯泰洛齐：学习者自我活动"
+      "裴斯泰洛齐：学习者自我活动",
+      "陈鹤琴：单一个案纵向观察、发展次序假说与群体常模边界",
+      "赫尔巴特：教学形式阶段与后世教学步骤/制度化教学法的历史区分"
     ],
     "findings": {
       "explanatory_level_tension": [
@@ -1178,7 +1185,9 @@
       ],
       "development_stage_taxonomy": [
         "阶段、年龄分期、发展程序、领域发展轨迹、教学过程阶段、年龄—任务适配和发展机制/研究纲领是不同对象，不能仅凭“阶段”同名混用。",
-        "福禄贝尔四期是哲学—发展分期，皮亚杰是认知结构阶段，加德纳审查领域映射，陈鹤琴是个案纵向程序，赫尔巴特是教学过程关节，数学脑发育卡是年龄群体教学适配，神经建构主义是多层发展机制框架。"
+        "福禄贝尔四期是哲学—发展分期，皮亚杰是认知结构阶段，加德纳审查领域映射，陈鹤琴是个案纵向程序，赫尔巴特是教学过程关节，数学脑发育卡是年龄群体教学适配，神经建构主义是多层发展机制框架。",
+        "陈鹤琴m168定位为单一个案纵向观察与假说生成，不可将个案顺序直接表述为普遍发展规律；现代里程碑研究须单独标注来源。",
+        "赫尔巴特四个教学形式关节属于教学过程分析对象，不属于儿童年龄发展阶段；后世五段教学法谱系不得在缺少独立史料时归为赫尔巴特本人。"
       ],
       "stage_model_risks": [
         "福禄贝尔四期卡承认经验基础不足，却在执行步骤要求按精确年龄段归类，存在内部一致性风险。",
@@ -1187,7 +1196,9 @@
         "从脑发育相关性直接推出具体教学禁令存在推论鸿沟。",
         "赫尔巴特教学形式阶段不属于儿童发展阶段。",
         "Primary-source recheck of Froebel §22 directly rejects age alone as the criterion for entering a developmental stage; the Skill's precise 0–3/3–7/7–14/14–21 age bins are not verified in the cited work, and the 14–21 youth period exceeds the scope stated for this volume.",
-        "Sousa's second edition explicitly discusses preschool mathematics instruction and frames teaching suggestions as research-informed options; the Skill must not turn age bands into a blanket prohibition on early mathematical learning or symbols."
+        "Sousa's second edition explicitly discusses preschool mathematics instruction and frames teaching suggestions as research-informed options; the Skill must not turn age bands into a blanket prohibition on early mathematical learning or symbols.",
+        "陈鹤琴m168原卡将n=1个案写成“证明身心发展遵循可描述的先后次序”，与自身样本边界冲突；已改为支持提出假说，不足以证明群体规律。",
+        "赫尔巴特m137四阶段卡将“世界上第一个教学模式”、齐勒五段、凯洛夫五环节及全球标准模板写成确定历史事实，缺少一手史料链；已降级为待核。"
       ],
       "froebel_internal_consistency": [
         "The Skill's R/E sections present exact age bands and require assignment to one of four age bins, while the cited original §22 says stages depend on living through developmental requirements of mind, feeling, and body, not merely reaching a certain age.",
@@ -1206,7 +1217,10 @@
       "The Froebel Hailmann translation contains bracketed translator/editor explanations; these must not be attributed to Froebel without checking the German original.",
       "布鲁纳、斯威勒和班杜拉的解析稿文件未在本轮扫描仓库中找到；外部原著/学术来源可核对部分主张，但不能替代指定版本逐页核验。",
       "德雷克斯Skill将“奖惩是同一枚硬币”标为原文，指定版本逐字核验尚未完成。",
-      "布鲁纳关于外在奖励与内在兴趣的表述应避免概括为任何外部奖励都必然侵蚀内在动机。"
+      "布鲁纳关于外在奖励与内在兴趣的表述应避免概括为任何外部奖励都必然侵蚀内在动机。",
+      "陈鹤琴《儿童心理之研究》原版页图未逐字校勘；808天记录和具体章节锚点目前仅由Skill所依赖的解析稿提供。",
+      "赫尔巴特《普通教育学》四阶段术语与版本页码未完成原版校勘；Ziller/Rein/Kairov教学步骤谱系未完成独立教学史核验。",
+      "Piaget独立Skill尚未在已检索的教育库候选文件名中定位，需扩大内容级检索，不能据此断言全库不存在。"
     ],
     "next_steps": [
       "补齐比较卡原著锚点",
@@ -1217,14 +1231,20 @@
       "逐字核验德雷克斯“奖惩是同一枚硬币”是否为原文。",
       "开展第三个方法冲突试点：发展阶段理论与任务/经验适配，检验阶段模型的适用边界。",
       "对福禄贝尔四期卡和数学脑发育分学段卡进行逐句证据与操作边界复核。",
-      "区分陈鹤琴个案观察、现代里程碑研究和群体常模证据。",
       "对皮亚杰与加德纳的领域映射原则形成通用审查 Skill 草案，先放审计库供作者确认。",
       "Trace and verify the historical source of the four age bands in the Froebel Skill; prioritize this as a high-risk source-attribution correction.",
-      "Inspect the cited chapters of Sousa's second edition for exact evidence about number sense, symbolic representation, and instructional sequence before proposing a revised Skill."
+      "Inspect the cited chapters of Sousa's second edition for exact evidence about number sense, symbolic representation, and instructional sequence before proposing a revised Skill.",
+      "对陈鹤琴m168修改稿进行原版页图逐字校勘，确认808天记录、动作发展章节及“心理程序”表述。",
+      "对赫尔巴特四阶段术语和后世教学步骤谱系进行原著与教学史来源双线核验。",
+      "扩大Piaget相关Skill内容检索，定位可能以其他书目/作者卡形式出现的独立阶段模型。"
     ],
     "source_recheck": "audit/sources/locke-crossbook-source-recheck.md",
     "pilot_topic_2": "发现学习、指导教学、自主支持与奖惩",
-    "pilot_topic_3": "发展阶段、发展程序与领域适配"
+    "pilot_topic_3": "发展阶段、发展程序与领域适配",
+    "last_reviewed_cards": [
+      "xiangwujx/cangjie-edu-skills:skills/cangjie-m168-developmental-sequence-mapping/SKILL.md",
+      "xiangwujx/cangjie-edu-skills:skills/cangjie-m137-four-stage-cognition/SKILL.md"
+    ]
   },
   "sources": {
     "status": "in_progress",
@@ -1441,6 +1461,6 @@
     },
     "original_skill_mutation_policy": "No deletion, merge, or overwrite in domain repositories without evidence-backed remediation, versioned change, and independent review."
   },
-  "last_recheck": "2026-12-25: completed targeted source rechecks SRC-0002 through SRC-0006; completed issue-level comparisons DUP-0003, DUP-0004, DUP-0005 and terminology review TERM-0001; updated roadmap and register. No original subject-repository Skill files modified.",
+  "last_recheck": "2026-12-25: continued CONFLICT-0003; revised Chen Heqin m168 and Herbart m137 four-stage Skill cards, updated source boundaries and unresolved primary-text checks. No closure claimed.",
   "lastRecheck": "2026-12-25: all seven m105 replacement drafts created and family consistency report completed; source verification, independent review, and regression testing remain open."
 }
