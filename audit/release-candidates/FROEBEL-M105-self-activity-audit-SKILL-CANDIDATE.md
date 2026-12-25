@@ -64,7 +64,6 @@ Hailmann英译本第4页§4将教育实践表述为对教育知识的自由、�
 - composes-with: `cangjie-m105-seed-lens`（审视学习者观前提）
 - composes-with: `cangjie-m105-gardener-model`（决定支持强度）
 - composes-with: `cangjie-m105-play-as-work`（观察游戏中的自主活动）
-- composes-with: `cangjie-m105-gift-sequence`（检查材料是否支持参与）
 
 ## 审计信息
 
