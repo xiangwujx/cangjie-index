@@ -1067,3 +1067,19 @@ m168 I段“全部纵向数据来自n=1的男性个案”若严格限定为“�
 2. m132-developmental-locator在“作者的盲点/时代局限”中写“第4版（2001）”，应改为2002；若所用实物版本版权页显示2001，应明确区分版权年与出版发行年，不得混写。
 3. 四张m132卡的source_chapter字段如“2.4现实价值”“六·第三步”“9.1六个终身可用思维模型”等，属于蒸馏解析稿的章节锚点，不是《认知发展》原书的章节编号。字段应改名或补注“解析稿定位”；若要证明Flavell教材原文，必须另给原书实际章、节、页码。
 4. 本轮Library检索没有找到《认知发展》第4版原书文件；因此已核实的是书目元数据和Baillargeon 1987原始研究，不应声称已完成Flavell教材相关章节逐页校勘。该书正文证据仍需原书扫描/纸本页码补核。
+
+
+### CH. Flavell发展年龄点的原始研究校准
+
+为避免m132-developmental-locator将“3—4个月”“4—5岁”变成脱离任务的裸年龄，本轮补核Flavell团队的原始研究：
+
+1. Flavell, Flavell & Green（1983）“Development of the Appearance-Reality Distinction”，3—5岁儿童，任务涉及颜色、大小、形状、对象身份、对象是否存在及动作身份。研究发现，3岁儿童已经表现出部分正确的外观—现实区分能力，但错误仍频繁，且错误类型随任务而异；能力随年龄增长。不能将3岁概括为完全没有能力。
+2. Flavell, Green & Flavell（1986）七项研究显示，许多3岁儿童对外观—现实区分理解有限，连简单任务也常失败；6—7岁儿童已能完成简单任务，但仍难以反思并明确谈论“看起来/实际上”等概念。这里至少要区分任务表现与对概念的显性言说能力。
+3. Flavell（1993）综述认为，错误信念理解与外观—现实区分都在3岁至4—5岁之间发展，并在个体中呈并行发展；这是两类相关但不同的构念，不能合并成一个“心理理论4—5岁成熟”的单一年龄点。
+4. 因此m132发展定位器的年龄条目必须写成“具体任务、年龄区间、样本和测量条件”，不能把不同构念、不同任务和不同能力层级压成同一发展里程碑。
+5. 本轮已核的是研究摘要/全文扫描和书目元数据；Flavell 2002教材相关章节页码仍因原书未在用户Library中找到而待核。教材转述与这些原始研究之间的引用链仍须补齐。
+
+原始研究：
+- Flavell, J. H., Flavell, E. R., & Green, F. L. (1983). Development of the Appearance-Reality Distinction. Cognitive Psychology, 15(1), 95–120. DOI 10.1016/0010-0285(83)90005-1.
+- Flavell, J. H., Green, F. L., & Flavell, E. R. (1986). Development of Children's Knowledge About the Appearance-Reality Distinction. Monographs of the Society for Research in Child Development, 51(1), 1–87. PMID 3807927.
+- Flavell, J. H. (1993). The Development of Children's Understanding of False Belief and the Appearance-Reality Distinction. International Journal of Psychology, 28(5), 595–604. DOI 10.1080/00207599308246944.
