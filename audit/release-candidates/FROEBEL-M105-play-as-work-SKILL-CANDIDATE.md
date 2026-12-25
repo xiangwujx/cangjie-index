@@ -4,7 +4,7 @@ description: |
   当你需要设计、观察或复盘儿童游戏，判断活动是否保留参与者的自主目标、选择空间和探索过程时使用。
   不把游戏原则泛化为所有年龄、所有任务的唯一教学方式。
 source_book: 《人的教育》 Friedrich Fröbel
-source_chapter: §§45、80；Hailmann英译本，1887
+source_chapter: §§45（印刷页94）、80（印刷页55）；Hailmann英译本，1887
 tags: [play, self-activity, early-childhood, autonomy, observation]
 related_skills: [cangjie-m105-self-activity-audit, cangjie-m105-gift-sequence, cangjie-m105-developmental-stages]
 ---
@@ -13,9 +13,9 @@ related_skills: [cangjie-m105-self-activity-audit, cangjie-m105-gift-sequence, c
 
 ## R — 原文依据（P）
 
-Hailmann 1887英译本第55页§80称游戏是“这一时期”儿童发展的重要表现，并称其为“这一阶段”人最纯粹、最具精神性的活动。原句含“at this stage”，不能删去阶段限定。
+Hailmann 1887英译本§80（印刷页55）称游戏是“这一时期”儿童发展的重要表现，并称其为“这一阶段”人最纯粹、最具精神性的活动。原句含“at this stage”，不能删去阶段限定。
 
-同一译本§45（印刷页112—113）把男孩时期描述为学习占主导、教学活动占主导的阶段。因此福禄贝尔的框架包含阶段性变化，不能从儿童早期游戏论推出所有阶段都应以游戏为主。
+同一译本§45（印刷页94）把男孩时期描述为学习占主导、教学活动占主导的阶段。因此福禄贝尔的框架包含阶段性变化，不能从儿童早期游戏论推出所有阶段都应以游戏为主。
 
 ## I — 方法论骨架（S）
 
@@ -25,8 +25,8 @@ Hailmann 1887英译本第55页§80称游戏是“这一时期”儿童发展的�
 
 ## A1 — 原著中的讨论
 
-- §80：儿童早期游戏的精神与发展意义。
-- §45：后续阶段学习和教学占主导。
+- §80（印刷页55）：儿童时期游戏的精神与发展意义。
+- §45（印刷页94）：男孩时期学习和教学占主导。
 - 两处文本共同说明游戏与教学在不同阶段具有不同位置，不支持普遍反讲授。
 
 ## A2 — 触发场景
