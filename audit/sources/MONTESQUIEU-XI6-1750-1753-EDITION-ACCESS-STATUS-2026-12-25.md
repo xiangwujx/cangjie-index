@@ -439,3 +439,15 @@ BnF对La Brède手稿的说明还确认：现存工作稿只到1747年1月，孟
 - https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
 - https://www.my.arenbergauctions.com/catalogue/detail/907
 - https://edition-originale.com/en/works/antique-books-1455-1820-2/philosophy-4/montesquieu-de-l-esprit-des-loix-1751-58305
+
+
+## 新增1749年三卷in-12仿印本见证
+
+Arenberg目录发现1749年另一种三卷in-12本，题名页名义Geneva/Barrillot，实际由Paris/Durand在虚假地址下印行，三卷分页约为466-100、376-101、453（=457）页，含罗马继承法研究、地图和目录。该本与1749年官方in-4°、1749年作者修订in-8°、1750年Paris/Huart in-12°及1751年Geneva/Barrillot in-12°均不同。
+
+本项目应新增独立见证节点：**1749D-12°（Paris/Durand false imprint）**。在没有取得XI.6正文前，不推定其读法。版本身份字段应区分作者监督/授权、出版者重印、仿印/假地址、身后编订、未决。
+
+来源：
+- https://www.my.arenbergauctions.com/fr/catalogue/detail/908
+- https://www.bibliorare.com/wp-content/uploads/catalogue/pdf/Grd_Palais_HD_int%5B1%5D.pdf
+- https://www.mercaba.es/ilustracion/cartas_II_de_montesquieu.pdf
