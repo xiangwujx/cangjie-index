@@ -2030,7 +2030,8 @@
           "https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr/"
         ]
       },
-      "montesquieu_xi6_manuscript_volume": "Confirmed BnF NAF 12833 contains Book XI at ff.156-274. Chapter-specific folio range remains unresolved; f.130-133 Chapitre 6 in the same inventory belongs to Book X and must not be confused with XI.6. A web PDF labeled Montesquieu (1748) contains later readings ('toujours' and the two military/Tacitus additions) contradicted by 1748 Da 157 OCR and Laboulaye's A/B apparatus; classify that transcription as unverified/contaminated, not a 1748 witness."
+      "montesquieu_xi6_manuscript_volume": "Confirmed BnF NAF 12833 contains Book XI at ff.156-274. Chapter-specific folio range remains unresolved; f.130-133 Chapitre 6 in the same inventory belongs to Book X and must not be confused with XI.6. A web PDF labeled Montesquieu (1748) contains later readings ('toujours' and the two military/Tacitus additions) contradicted by 1748 Da 157 OCR and Laboulaye's A/B apparatus; classify that transcription as unverified/contaminated, not a 1748 witness.",
+      "montesquieu_xi6_transcription_risk": "Second 1748-labeled source (University of Bordeaux 2026-27 teaching PDF) and MJP webpage both include the military-government weakening and Tacitus/Germanic woods paragraphs absent from 1748 A and 1749 in-4 B per Laboulaye's apparatus. Neither source supplies a specific print witness/copy identifier; classify as later-reading transcriptions with unverified witness attribution, not independent 1748 witnesses. Separate work_date from witness_date and transcription_source."
     },
     "next_steps": [
       "Obtain/inspect the exact Locke Finnish EPUB and English 1693 scan to verify all section-level correspondences.",
