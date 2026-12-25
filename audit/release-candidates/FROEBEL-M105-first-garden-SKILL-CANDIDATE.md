@@ -27,6 +27,7 @@ related_skills: [cangjie-m105-gardener-model, cangjie-m105-play-as-work, cangjie
 
 ## A1 — 原著中的讨论
 
+- §17：父母责任与儿童命运。
 - §21：儿童最初的共同体感。
 - §§28—33：家庭环境与父母照护，尤其§33的母职表述。
 - §40、§48—49：儿童与家庭劳动、成人生活的关系。
