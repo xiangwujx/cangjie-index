@@ -58,7 +58,6 @@ related_skills: [cangjie-m105-self-activity-audit, cangjie-m105-developmental-st
 ## 相关 skills
 
 - composes-with: `cangjie-m105-self-activity-audit`（观察参与者是否真实活动）
-- composes-with: `cangjie-m105-gift-sequence`（材料与游戏自主性）
 - composes-with: `cangjie-m105-developmental-stages`（阶段性活动重点）
 
 ## 审计信息
