@@ -9,6 +9,7 @@
 - [审计总登记](AUDIT-REGISTER.json)
 
 - [DUP-0003 满意化阈值方法跨库近重复复核](duplicates/DUP-0003-SATISFICING-THRESHOLD-CROSS-REPO-REVIEW-2026-12-25.md)
+- [DUP-0004 / DUP-0005：P值解释与生成语法方法跨库复核](duplicates/DUP-0004-0005-PVALUE-GRAMMAR-CROSS-REPO-REVIEW-2026-12-25.md)
 
 ## 可复用模板
 - [单张Skill审计记录](templates/SKILL-CARD-AUDIT-TEMPLATE.md)
