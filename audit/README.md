@@ -8,6 +8,8 @@
 - [审计路线图](AUDIT-ROADMAP.md)
 - [审计总登记](AUDIT-REGISTER.json)
 
+- [DUP-0003 满意化阈值方法跨库近重复复核](duplicates/DUP-0003-SATISFICING-THRESHOLD-CROSS-REPO-REVIEW-2026-12-25.md)
+
 ## 可复用模板
 - [单张Skill审计记录](templates/SKILL-CARD-AUDIT-TEMPLATE.md)
 - [来源证据登记](templates/SOURCE-EVIDENCE-REGISTER-TEMPLATE.md)
