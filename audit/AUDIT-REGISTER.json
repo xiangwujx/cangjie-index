@@ -1126,6 +1126,10 @@
     {
       "date": "2026-12-25",
       "change": "Added direct contemporary correspondence (Vernet, 31 Jan 1749; Mme de Tencin, 10 Jan 1749) proving simultaneous preparation of the 1749 quarto and three-volume octavo, multiple errata streams, and printer-initiated minor corrections."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added copy-level textual and physical markers for the three cumulative issue states of 1750PHM (50PH-1/2/3), including cartons at Tome I pp.5 and 10 and the Gênes correction in Tome II Livre II. Explicitly separated these from the 1751 Barrillot witness."
     }
   ],
   "inventory": {
@@ -1856,6 +1860,23 @@
           "1749D-in12"
         ],
         "source_quality": "Primary contemporary correspondence as transcribed in the 1914 critical correspondence edition; page-image verification of the autograph is a separate task."
+      },
+      "montesquieu_1750_issue_states": {
+        "status": "three_cumulative_issue_states_partially_identified_by_copy_level_catalogue",
+        "edition": "1750PHM in-12°, nominal Geneva/Barrillot, actually Paris/Huart and Moreau",
+        "exemplar_state": "50PH-3",
+        "physical_textual_markers": [
+          "Tome I p.5 carton reads 'elles n’ont point de lois positives' rather than 'elles ont des lois positives'",
+          "Tome I p.10 lacks the carton restoring 'dans le rapport qu’ont ceux qui gouvernent avec ceux qui sont gouvernés'",
+          "Tome II, Livre II, chapter II includes correction concerning Gênes"
+        ],
+        "significance": "The three 1750 issue states contain cumulative variants. These are physical-copy identifiers and can guide copy-level collation, but they are not evidence about XI.6 unless that chapter is collated directly.",
+        "boundary": "These three issue states belong to 1750PHM. Do not automatically include the separately title-page-dated 1751G-B witness among them merely because pagination matches.",
+        "sources": [
+          "https://my.arenbergauctions.com/download/152457506349.pdf",
+          "https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf",
+          "https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu"
+        ]
       }
     },
     "next_steps": [
