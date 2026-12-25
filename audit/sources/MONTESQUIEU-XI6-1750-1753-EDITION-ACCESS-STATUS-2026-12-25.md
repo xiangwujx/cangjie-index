@@ -462,3 +462,17 @@ Vernet同时说明两种版本使用作者寄来的勘误，并由印刷商纠�
 这证明1749年官方四开本和八开本是同时筹备的两个独立开本见证，且文本修正有作者勘误、Vernet传播和印刷商自行纠错等多个来源。1749D-12°巴黎Durand假地址仿印本仍须独立处理；不能将1749四开本读法外推到其他开本。
 
 数字文本：https://www.mercaba.es/ilustracion/cartas_II_de_montesquieu.pdf
+
+
+## 1750PHM in-12°：三个发行状态的实物识别标志
+
+Arenberg目录将其所售1750年三卷十二开本标为50PH-3（1750年版三个发行状态之一），并提供以下可直接用于逐册核对的标志：
+- Tome I p.5有替换印张，读“elles n’ont point de lois positives”，而另一状态读“elles ont des lois positives”；
+- Tome I p.10未换印张，目录指出应恢复“dans le rapport qu’ont ceux qui gouvernent avec ceux qui sont gouvernés”；
+- Tome II Livre II第二章关于Gênes的修正已经出现；
+- 三个发行状态的异文具有累积关系。
+
+这些标志属于1750年Paris/Huart版（名义Geneva/Barrillot），不适用于1751年Barrillot题名页本。1751本分页相同仍不能证明与50PH-1/2/3共享印张。下一轮copy-level collation应记录cartons、印张签名、纸张、行末及XI.6异文。
+
+来源：https://my.arenbergauctions.com/download/152457506349.pdf
+ENS版本说明：https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
