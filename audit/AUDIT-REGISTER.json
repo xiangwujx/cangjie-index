@@ -1638,7 +1638,7 @@
     },
     "original_skill_mutation_policy": "No deletion, merge, or overwrite in domain repositories without evidence-backed remediation, versioned change, and independent review."
   },
-  "last_recheck": "2026-12-25: line-by-line recheck corrected residual Kohlberg m85/m86 claims on single-response stage inference, anti-labeling attribution, ZPD analogy, Stage 6 measurement, informal three-question interview, and four-category index validity.",
+  "last_recheck": "2026-12-25: verified Kohlberg 1984 pp.46-47 90% intuitive-scoring agreement only for trained/experienced scorers; formal MJI three stories/six issues; Snarey 1985 45 studies/27 cultural areas (38 cross-sectional, 7 longitudinal), with sequence support and important cultural/measurement limits.",
   "lastRecheck": "2026-12-25: all seven m105 replacement drafts created and family consistency report completed; source verification, independent review, and regression testing remain open.",
   "chen_heqin_1925_source_recheck": {
     "status": "in_progress_primary_text_recheck",
@@ -1781,5 +1781,29 @@
       "skills/cangjie-m86-three-line-reading/SKILL.md",
       "skills/cangjie-m86-three-line-reading/SKILL.md"
     ]
+  },
+  "kohlberg_scoring_and_cross_cultural_recheck": {
+    "status": "source_boundaries_verified",
+    "scoring": {
+      "intuitive_issue_scoring": "Kohlberg 1984 pp.46-47: approximately 90% interrater agreement only among thoroughly trained or experienced scorers; requires personal teaching and supervised experience.",
+      "standard_mji": "Three stories, six issues; Colby & Kohlberg 1987 Vol I theory/research validation, Vol II standard issue scoring manual; not replaceable by three informal questions.",
+      "stage6": "Not independently scored in later standard scoring; potential Stage 6 responses treated as Stage 5; this limits empirical scoring but does not falsify philosophical claim or prove nobody reaches it."
+    },
+    "cross_cultural": {
+      "source": "Snarey 1985, Psychological Bulletin 97(2), 202-232.",
+      "studies": 45,
+      "cultural_areas": 27,
+      "cross_sectional": 38,
+      "longitudinal": 7,
+      "result": "Invariant sequence broadly supported; range/general applicability and postconventional-stage coverage have important limitations; cultural adaptation and native-language interviews matter."
+    },
+    "modified_skills": [
+      "skills/cangjie-m85-stage-diagnosis-lens/SKILL.md",
+      "skills/cangjie-m86-stage-not-label/SKILL.md",
+      "skills/cangjie-m85-dilemma-interview/SKILL.md",
+      "skills/cangjie-m85-reversibility-test/SKILL.md"
+    ],
+    "report": "audit/sources/CONFLICT-0003-DEVELOPMENTAL-MODELS-PARTIAL-REVIEW-2026-12-25.md",
+    "report_section": "48"
   }
 }
