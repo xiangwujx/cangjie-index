@@ -1399,3 +1399,12 @@ m168原卡还列出：
 - 从`m168-theory-case-conclusion`中删除Smith与Hall问卷研究的确定性归属；第十一章改以好奇心/好问心及270天观察的后续《全集》页码引文描述。
 - 审计报告仍保留该数字作为被删除的错误候选记录，便于追踪原始来源；在出现可核原文前，不得恢复。
 - 两项修改已进入教育学库隔离分支，仍属于Draft PR #1，未合并。
+
+
+## 三十八、Smith-Hall删除修订后的PR状态（2026-12-25）
+
+- 教育学库PR #1最新head：`1d8dbfe332e64425715926165bc48a5e68db803e`；18个文件；Open/Draft。
+- 与main比较：diverged，ahead 36、behind 1。main新增的唯一提交仍为删除`m119-grasps-task-designer`，与PR目标文件不重叠。
+- GitHub PR的`mergeable`元数据在刷新时曾返回false，更新说明后又返回true；该字段存在异步计算波动，不作为审计通过条件。当前不执行合并。
+- 最新head的GitHub Actions pull_request runs为空，combined status checks为空；没有CI通过证据。
+- 本轮m168的270天纠错、568人后续《全集》页码锚点，以及删除Smith-Hall/1247无来源归属，均已进入该head。main分支仍未改动这18张目标卡。
