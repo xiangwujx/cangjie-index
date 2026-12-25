@@ -842,3 +842,62 @@ https://montesquieu.ens-lyon.fr/IMG/article_PDF/XI-6-On-the-English-Constitution
 - “On Political Liberty: Montesquieu’s Missing Manuscript,” Political Theory（SAGE），讨论英国宪制手稿的日期争论、其并入《论法的精神》工作稿及两者差异：https://journals.sagepub.com/doi/10.1177/0090591710394088
 - 《孟德斯鸠词典》关于手稿与《论法的精神》文本档案的说明：https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr
 - BnF关于《论法的精神》现存工作稿、抄清和出版流程的说明：https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu
+
+
+
+## 2026-12-25续审十七：XI.6现存工作手稿的状态与年代得到更精确限定
+
+### 1. 新增权威手稿研究证据
+
+本轮核读Catherine Volpilhac-Auger《Dictionnaire Montesquieu》“L'Esprit des lois (manuscrit)”条目。该研究对XI.6的手稿状态给出直接判断：
+
+- BnF现存《论法的精神》工作手稿共约1500叶，呈现1739年至1747年1月间的长期写作、校订、增补和重组过程。
+- 这份手稿并不包含全书所有部分：第二十六卷缺失；第二十八、二十九卷仅存零星片段；第三十、三十一卷是在1748年印刷接近完成前匆忙写成。
+- XI.6“De la Constitution d'Angleterre”是一个显著例外：研究者指出，该章在现存手稿中已经呈现出与印本基本相同的形态，其抄写时间在1734—1739年之间。
+- 研究者因此认为，该章可视为孟德斯鸠英国之行之后形成的文本；但这并不等于1734年这一精确写作年份已被证明。
+- 手稿研究同时指出，XI.6及第十七卷第六章的部分材料，属于早于现存工作手稿主体写作时期的文本层。
+
+### 2. 对此前“独立手稿—并入工作稿”叙述的修正
+
+此前报告根据《On Political Liberty: Montesquieu's Missing Manuscript》及相关研究，将XI.6的生成史概括为“独立英国宪制手稿—并入《论法的精神》工作稿—印本修订”。这一框架仍可保留，但必须补充一项直接证据：现存BnF工作手稿中确实保存了XI.6，而且权威手稿研究认为该章在该手稿中已经接近印本形态。
+
+因此，不能再笼统地说“XI.6手稿已经遗失”或“现存工作手稿不含XI.6”。更准确的表述是：
+1. XI.6有一段早于全书主体写作的独立生成史；其最初独立文本与政治自由论述的关系，仍须结合专门研究判断。
+2. 现存BnF工作手稿保存了该章的早期文本状态；其抄写年代被研究者限定在1734—1739年。
+3. 研究者认为该手稿章文从一开始就已接近后来印本，但这不意味着独立稿、工作稿和印本之间不存在局部调整。
+4. 1748年印刷校样未存，作者在1747年1月至印刷完成期间仍可能继续修改；故工作手稿与1748印本之间仍须保留一个未完全可见的修订区间。
+
+### 3. 对版本演变研究的意义
+
+XI.6的主要制度论证很可能在1748年初版之前已基本定型。后续版本研究的重点应进一步收窄到：
+- 1747年以后至1748年印刷期间是否发生局部作者修改；
+- Vernet校样编辑是否影响XI.6具体措辞；
+- 1748—1753年印本异文中，哪些属于作者修订、排印纠错或编辑者修复；
+- 1757—1758年身后版是否把作者未完成的修订材料带入XI.6。
+
+这也意味着，不能因为1748—1777的主要制度结构稳定，就推断孟德斯鸠从1730年代起从未修订该章；目前可支持的结论只是：现存工作手稿中的该章已相当接近印本文本。
+
+### 4. 本轮发现的数字化研究入口与档案边界
+
+- ENS/Université de Lyon 2024年“Montesquieu. Bibliothèque et éditions”项目说明：BnF手稿已有数字化资源，并提供按页呈现的新版学术编辑入口；该项目同时说明波尔多Ms 2506档案当时仍标注为“即将上线”，故不能假定Ms 2506/6 f.25已有可直接访问的数字图像。
+- 《Dictionnaire Montesquieu》列明Fondation Bodmer《Cahier de corrections》为一册225页、87页使用、含大量亲笔页；本轮检索未找到能确认与该修订册对应的完整公开数字图像或可核验转录。
+- 同一词条确认波尔多Ms 2506/6 f.25是一张修订页，但当前公开目录入口尚未提供该叶的可读图像或正文。故两项修订档案仍列为“已确认存在、内容未直接核读”。
+
+### 5. 来源与证据
+
+- Catherine Volpilhac-Auger, “L'Esprit des lois (manuscrit),” Dictionnaire Montesquieu：关于现存手稿的卷册缺失、1739—1747年写作层、XI.6在1734—1739年间抄写且接近印本形态，见第17—20、25—32、37—38行及后续手稿讨论。https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr/
+- Université de Lyon / COMOD, “Montesquieu. Bibliothèque et éditions”（2024-10-30）：说明BnF手稿数字化、按页学术编辑与波尔多Ms 2506档案上线状态。https://comod.universite-lyon.fr/montesquieu-bibliotheque-et-editions-358571.kjsp
+- 《Dictionnaire Montesquieu》手稿与档案目录：BnF NAF 12832—12836、波尔多Ms 2506及相关批判版入口。https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr/
+- Fondation Martin Bodmer藏品介绍：说明其藏品检索与数字化资源入口，但未据此确认《Cahier de corrections》已公开数字化。https://fondationbodmer.ch/en/the-collections/
+
+### 6. 证据状态更新
+
+| 项目 | 状态 | 限制 |
+|---|---|---|
+| BnF现存工作手稿包含XI.6 | 学术研究明确确认 | 本轮尚未逐叶复核手稿图像 |
+| XI.6手稿抄写年代 | 1734—1739年，权威研究判断 | 不等于独立初稿精确创作日期 |
+| 手稿章文与印本关系 | 研究者称“从一开始即接近印本” | 仍需逐句核对工作手稿与1748印本 |
+| Bodmer《Cahier de corrections》 | 馆藏存在已确认 | 尚未取得该册图像/转录 |
+| Bordeaux Ms 2506/6 f.25 | 档案存在已确认 | 尚未核读该叶内容 |
+| 1747—1748印刷前最后修改 | 可能存在 | 送印稿和校样未保存，无法完整复原 |
+
