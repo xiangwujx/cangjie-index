@@ -192,3 +192,33 @@ BnF目录记录FRBNF30970360确认：
 - 要区分作者修订与编者编订，必须与手稿、1750/1753生前印本及1757版逐句对读。
 
 目前可靠的时间边界仍是：1749官方四开本之后、1758版之前。1757是待直接核验的关键节点，尚非已确认节点。
+
+
+## 1772 Nourse版XI.6页码与原件页面定位
+
+Wikisource的1772 Nourse第一卷书目页明确标注：
+- Livre XI：印刷页188–229；
+- XI.6《De la constitution d'Angleterre》：印刷页191；
+- XI.7：印刷页204。
+
+来源：
+https://fr.wikisource.org/wiki/Livre:Montesquieu_-_Esprit_des_Lois_-_Tome_1.djvu
+目录与页码定位见该页面Livre XI目录。
+
+1772 Nourse版Livre XI全文转录：
+https://fr.wikisource.org/wiki/De_l’esprit_des_lois_(éd._Nourse)/Livre_11
+
+文本核对：
+- 两段新增文字均在1772年文本中；
+- `presque toujours`已作`toujours`；
+- 该版文本转录仍标记“À valider”，因此内容可用于定位和初步比较，关键字形及标点仍须回到djvu页图。
+
+注意：1772年晚于1757—1758身后版，只能作为传播史控制见证，不会缩短新增文字的首次出现区间。
+
+## 1757 Gallica直接访问状态
+
+已再次尝试通过BnF目录记录FRBNF30970360及Gallica ARK `bpt6k62435918`访问1757年第一卷。当前网页检索和打开接口未能返回该数字对象的可读OCR或连续页图。此处仍保持“馆藏扫描入口已定位、XI.6直接校勘未完成”的状态，不将目录信息误写为文本证据。
+
+## 本轮可确认的额外事实
+
+1772版的页码可作为后续图像核查锚点：优先检查印刷页191起的XI.6连续页，尤其军队与Tacitus段落所在的章节后半部。该锚点只适用于1772 Nourse版，不能套用于1757版。
