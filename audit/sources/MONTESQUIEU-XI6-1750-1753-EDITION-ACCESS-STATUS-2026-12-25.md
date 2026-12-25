@@ -113,3 +113,58 @@ https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
 - 两段增补是否在1753年版首次出现。
 
 因此，下一步应优先取得ENS批判版所据1750年Marciana本的XI.6页图/转录，再核1753年第一卷。 
+
+
+## 新增对照见证：1772年Nourse版
+
+本轮取得Wikisource对1772年Nourse版第一卷（Internet Archive扫描件）的完整Livre XI转录：
+- 书目页：`Livre:Montesquieu - Esprit des Lois - Tome 1.djvu`
+- 明确元数据：Nourse，伦敦，1772，Internet Archive来源。
+- Livre XI全文：https://fr.wikisource.org/wiki/De_l’esprit_des_lois_(éd._Nourse)/Livre_11
+
+核对结果：
+1. 两段后期增补均存在：
+   - “Et cet affaiblissement aura une cause bien fatale…”
+   - “Si l’on veut lire l’admirable ouvrage de Tacite…”
+2. 该版在关于执行权处理短暂事务的段落中，读作 `toujours sur des choses momentanées`。
+3. 1772版Livre XI的文本可作为1777之前的传播控制见证，但它晚于1757—1758身后版，不能缩小两段增补的首次出现年份。
+4. Wikisource页面标注文本尚待校验（À valider），因此它是基于扫描件的可检索转录；关键读法应回到页面图像复核，不能当作完成外交式转录。
+
+本轮找到的1772年Nourse扫描文件说明：
+https://fr.wikisource.org/wiki/Fichier:Montesquieu_-_Esprit_des_Lois_-_Tome_1.djvu
+来源Internet Archive：`montesquieu01montuoft`。
+
+## 版本形态的新增拆分
+
+### 1749年八开本
+
+BnF记录FRBNF39370423（ARK `ark:/12148/cb39370423b`）标识另一种1749年三卷八开本，题名页称“Nouvelle edition revüe & corrigée, avec des changemens considérables donnés par l'auteur”。其现存BnF合订馆藏缺第一卷，仅有第二、三卷。
+
+这与此前确认的1749官方四开本49PHM不是同一物理版本。Laboulaye的B明确指1749年in-4，因此其异文结论不能自动覆盖此八开本。
+
+### 1750年十二开本与八开本
+
+ENS批判版明确采用1750年三卷十二开本（Marciana 207.D.182-184）作为基础文本，称其为作者生前最后出版的版本。
+
+此外，目录和馆藏资料显示1750年另有三卷八开本：
+- 三卷，页数约447、427、609；
+- 书商目录称其为同年对第二修订版的重印；
+- 其印刷状态及与1750年十二开本的关系，需要独立核验。
+
+因此“1750版”也不能作为单一见证使用。后续必须记录开本、卷册、印刷状态、馆藏来源和底本关系。
+
+## 本轮证据结论
+
+- 1772 Nourse：两段增补存在，`toujours`存在。
+- 1750十二开本：文本状态尚未取得；ENS提供了明确底本身份和馆藏号。
+- 1750八开本：存在独立印本，正文状态未校。
+- 1753 Genève/Barrillot：仍需取得第一卷。
+- 1749八开本：已确认存在，但XI.6读法未校。
+- 两段增补首次出现的时间仍不能从现有材料确定；边界仍为1749官方四开本之后、1758文本之前。
+
+## 下一步优先级调整
+
+1. 先获取1750十二开本Marciana底本207.D.182-184的Livre XI扫描或ENS校勘装置中Livre XI的变体。
+2. 查找1753三卷本第一卷；如无数字本，优先追踪公开馆藏扫描。
+3. 单独核对1749三卷八开本第一卷，不能将官方四开本的读法代入。
+4. 最后比较1757—1758PHM与1777，确认1777是否沿袭1758或存在后续排印变化。
