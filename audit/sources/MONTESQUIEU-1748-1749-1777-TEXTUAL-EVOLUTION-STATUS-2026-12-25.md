@@ -428,3 +428,79 @@ Naïm与Roulier 2021年论文指出，孟德斯鸠在“1751年版”中补入�
 - 不等于作者在1751年对全部正文作了重写；
 - 不应把后世读者整理出的六个主题标签当作原书正式部分标题；
 - 仍需与手稿及作者通信中的计划对照，才能进一步确认其形成过程。
+
+
+## 2026-12-25续审八：拆分1749年两种修订本，并重新分类1751年十二开本
+
+### 1. 1749年必须建立两个独立版本见证
+
+本轮核对BnF目录、ZB Zürich e-rara和Vian 1872年书目后，确认此前报告对“1749年版”的简称过宽，必须拆分：
+
+**49PHM：1749年四开本（in-4°）**
+- BnF FRBNF30970357；
+- 两部分合一册，XXIV-326-[2]页 + XIV-398页；
+- 题名页名义出版地/出版者：Genève, Barrillot et fils；
+- BnF根据C. P. Courtney说明：实际于1749年5月在巴黎由Huart出版；修订过程由Mme de Tencin监督，François-Vincent Toussaint校订；
+- ENS批判版明确将其作为“第一种由孟德斯鸠修订的版本”列为49PHM。
+
+**1749G-8°：三卷八开本（in-8°）**
+- BnF FRBNF331041366；
+- 三卷，XXIV-356 + XVI-358 + XII-442页；
+- 题名页：Genève, Barrillot et fils, 1749；
+- 题名页称“Nouvelle édition, revue et corrigée, avec des changements considérables donnés par l’Auteur”；
+- ZB Zürich藏本25.645（e-rara VLID 21504241）与该形态相符，三卷，数字馆藏提供全文Text、ALTO和PDF下载入口。
+
+这两种见证的版式、卷数、分页和编辑/出版过程均不同。Laboulaye 1877年校勘装置中的B，按其定义是1749年in-4°，不能自动套用到1749年in-8°。因此，先前“1748与1749一致”的异文结论只适用于1748年A与1749年四开本B；1749年八开本尚未直接校勘。
+
+来源：
+- BnF 1749 in-4°：https://catalogue.bnf.fr/ark:/12148/cb309703575
+- BnF 1749 in-8°：https://catalogue.bnf.fr/ark:/12148/cb331041366
+- ZB Zürich 1749 in-8°数字本：https://www.e-rara.ch/zuz/content/titleinfo/21504241
+- Vian 1872版本目录：https://fr.wikisource.org/wiki/Page:Vian_-_Montesquieu._Bibliographie_de_ses_%C5%93uvres,_1872.djvu/22
+- ENS批判版版本说明：https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
+
+### 2. 1751年版应作为独立的第三版候选见证，而非笼统并入1750印次
+
+1751年ETH Rar 6321：
+- 题名页标MDCCLI；
+- 三卷十二开本，馆藏记录17 cm；
+- 书商对另一完整实物的著录为9.5 × 16.5 cm，明确称其为Barrillot同一出版者1748年初版之后的“第三版in-12”；
+- 三卷分页著录为I：(4) xxviij, 447页；II：(4) xxiij, 427页；III：(4) xxiv, 609页；
+- 题名页声明“Nouvelle édition, corrigée par l'auteur”，并称增补目录和地图。
+
+Vian 1872年书目分别列出1749年三卷八开本、两种无日期的三卷十二开本，以及1751年三卷十二开本；这进一步说明不能将不同形态合并为同一个“1750/1751状态”。
+
+当前较稳妥分类：
+- 1750年ENS/Marciana底本：作者生前最后出版的基础文本（ENS的版本定义）；
+- 1751年ETH Rar 6321：题名页标1751的三卷十二开本，书目上应单列为候选第三版见证；
+- 两者之间是否存在改印、重排、沿用印张或发行关系，尚待逐卷版式和正文校勘，不能仅凭页数或出版年份判断。
+
+来源：
+- ETH Rar 6321：https://www.e-rara.ch/zut/content/titleinfo/8273980
+- 1751年完整实物书商著录（第三版in-12及分页）：https://edition-originale.com/en/works/antique-books-1455-1820-2/philosophy-4/montesquieu-de-l-esprit-des-loix-1751-58305
+- Vian 1872：https://fr.wikisource.org/wiki/Page:Vian_-_Montesquieu._Bibliographie_de_ses_%C5%93uvres,_1872.djvu/22
+- ENS 1750底本说明：https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
+
+### 3. 六部分结构的实物见证与文本意义
+
+Laboulaye 1877年版在卷首明确说明：其六部分结构“据1751年三卷十二开本”排印。其Livre I页面脚注也直接说明采用1751年in-12版的六部分划分。
+
+这提供了独立于e-rara目录的第二个证据：1751年in-12版的六部分层级确实存在于当时的版本见证，并被Laboulaye用于恢复全书结构。Naïm与Roulier关于该结构作者意图的研究与此相互印证。
+
+但Laboulaye的后世排印不能代替1751年原本的逐页图像校验；它证明的是其校勘底本所采用的结构，而非每一份1751年存本均无差异。
+
+来源：
+- Laboulaye 1877，Livre I卷首及脚注：https://fr.wikisource.org/wiki/Page:Montesquieu_-_%C5%92uvres_compl%C3%A8tes,_éd._Laboulaye,_t3.djvu/181
+- Naïm & Roulier 2021：https://www.fabula.org/pdf/colloques-7280.pdf
+
+### 4. XI.6异文结论的边界再次收紧
+
+- 1748年A两种状态：OCR与Laboulaye装置支持“presque toujours”；
+- 1749年in-4° B：Laboulaye装置支持“presque toujours”，且没有政府弱化段与Tacitus段；
+- 1749年in-8°：未直接读取XI.6，不能归入A/B一致结论；
+- 1750年Marciana底本：XI.6未直接读取；
+- 1751年in-12：XI.6未直接读取；
+- 1753年Barrillot第一卷：已定位数字记录，正文未取得；
+- 1757—1758身后版：后期文本包含两段增补，但首次出现时间和编辑介入仍需进一步核验。
+
+后续异文表必须将1749年四开本和八开本列为两列，不再使用无格式说明的“1749版”。
