@@ -469,7 +469,7 @@
       ],
       "risk_level": "high",
       "status": "accepted",
-      "evidence": "Six m105 Skills were reviewed. Their cited 《人的教育》.md analysis manuscript is not present in the scanned GitHub tree. The four exact age bands are unverified in the primary source; the five-step preschool design procedure is a cross-chapter operational synthesis; several slogans and management transfers are not direct author quotations. 2026-12-25: the 1887 Hailmann edition identity and translator/editor layer were independently reconfirmed through the Library of Congress record. The seven-card count is reaffirmed; the missing analysis manuscript remains missing.",
+      "evidence": "Six m105 Skills were reviewed. Their cited 《人的教育》.md analysis manuscript is not present in the scanned GitHub tree. The four exact age bands are unverified in the primary source; the five-step preschool design procedure is a cross-chapter operational synthesis; several slogans and management transfers are not direct author quotations. 2026-12-25: the 1887 Hailmann edition identity and translator/editor layer were independently reconfirmed through the Library of Congress record. The seven-card count is reaffirmed; the missing analysis manuscript remains missing. Additional primary-text check: Hailmann 1887 English translation locates the play statement on p.55 and self-active wording on pp.4 and 11. This verifies the cited English concepts only; the Skill's German back-translation, stronger claims ('only road', anti-lecture rule), and other family claims remain unverified or partial.",
       "disposition": "Confirmed family-level provenance-layer mixing across seven reviewed Skills. Apply P/S/O/T labels and split original text, synthesis, operationalization, and transfer. See audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md. 2026-12-25: require P/S/O/T separation across all seven cards; edition identification does not count as full source verification. See audit/sources/FROEBEL-M105-PRIMARY-RECHECK-2026-12-25.md.",
       "affected_skill_refs": [
         {
@@ -518,9 +518,10 @@
       "report_paths": [
         "audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md",
         "audit/sources/FROEBEL-M105-PRIMARY-RECHECK-2026-12-25.md",
-        "audit/sources/FROEBEL-M105-SEVEN-CARD-DEPENDENCY-RECHECK-2026-12-25.md"
+        "audit/sources/FROEBEL-M105-SEVEN-CARD-DEPENDENCY-RECHECK-2026-12-25.md",
+        "audit/sources/FROEBEL-M105-HAILMANN-1887-PLAY-SELF-ACTIVITY-CHECK-2026-12-25.md"
       ],
-      "last_rechecked": "2026-12-25"
+      "last_rechecked": "2026-12-25: added Hailmann 1887 page checks for play (p.55) and self-activity (pp.4, 11); broader source audit remains open."
     },
     {
       "id": "EFF-0001",
@@ -932,6 +933,11 @@
       "date": "2026-12-25",
       "action": "Completed family-wide consistency check of seven Froebel m105 replacement drafts.",
       "note": "Verified all seven drafts contain P/S/O/T sections, boundaries, source-status cautions, and publication gates; mapped original execution dependencies and recorded how the proposals remove mandatory reliance on the unverified age-stage Skill. DEP-0001 remains remediation."
+    },
+    {
+      "date": "2026-12-25",
+      "action": "Added page-level Hailmann 1887 evidence for play and self-activity claims.",
+      "note": "Updated SRC-0006 with a focused primary-text check. Revised two audit drafts; original education Skills remain unchanged."
     }
   ],
   "inventory": {
