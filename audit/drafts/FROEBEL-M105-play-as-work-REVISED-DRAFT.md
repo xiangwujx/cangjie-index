@@ -6,9 +6,9 @@
 
 ## P — 原著依据
 
-当前卡片所引德文句“Das Spiel ist die reinsteste, geistigste Tätigkeit des Menschen”属于常见征引，但卡片自身注明篇次为推断。未核实可靠德文版本、具体段落及上下文前，不应将其呈现为定位完整的直接引文。
+已在 Hailmann 1887 英译本第55页核实到对应英文表述：“Play is the purest, most spiritual activity of man at this stage”。该句在此版本中有明确页码，可作为P级英文译文引文；但这并不能证明卡片所写德文句式是原著逐字原文，也不能证明“at this stage”可以删去而不损失语境。
 
-福禄贝尔对游戏的重视可以作为本卡的理论主题；“游戏是儿童的劳动与生活”“游戏是自我活动的王冠”等表达仍须分别核对原文，不得将不同文本、译本或后人概括拼接成一条引文。当前状态：partial。
+因此：保留英文原句及版本页码；德文回译句“Das Spiel ist die reinsteste, geistigste Tätigkeit des Menschen”在取得德文底本前标为unverified。“游戏是儿童的劳动与生活”“游戏是自我活动的王冠”等表达仍须分别核对，不能拼接成一条引文。
 
 ## S — 方法论综合
 
