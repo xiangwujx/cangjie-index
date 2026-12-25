@@ -451,3 +451,14 @@ Arenberg目录发现1749年另一种三卷in-12本，题名页名义Geneva/Barri
 - https://www.my.arenbergauctions.com/fr/catalogue/detail/908
 - https://www.bibliorare.com/wp-content/uploads/catalogue/pdf/Grd_Palais_HD_int%5B1%5D.pdf
 - https://www.mercaba.es/ilustracion/cartas_II_de_montesquieu.pdf
+
+
+## 一手通信证据：1749年四开本与八开本同时筹备
+
+《Correspondance de Montesquieu》第二卷，Jacob Vernet致孟德斯鸠，日内瓦，1749年1月31日（Letter 410，数字文本行11248—11447）明确说书商“同时”制作两种较小字体版本：单卷四开本与三卷八开本。编者脚注将其分别对应1749年Barrillot四开本和题名页宣称作者作重大修改的1749年三卷八开本。
+
+Vernet同时说明两种版本使用作者寄来的勘误，并由印刷商纠正其他轻微错误；作者仍可继续提交更全面修正。Letter 403（Mme de Tencin，1749年1月10日）及编者注还显示，存在Vernet组织的日内瓦勘误单，以及孟德斯鸠本人编定、由Tencin在巴黎印制500份免费分发的勘误单。
+
+这证明1749年官方四开本和八开本是同时筹备的两个独立开本见证，且文本修正有作者勘误、Vernet传播和印刷商自行纠错等多个来源。1749D-12°巴黎Durand假地址仿印本仍须独立处理；不能将1749四开本读法外推到其他开本。
+
+数字文本：https://www.mercaba.es/ilustracion/cartas_II_de_montesquieu.pdf
