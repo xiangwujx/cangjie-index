@@ -330,3 +330,25 @@ ENS批判版以1750年三卷十二开本为作者生前最后出版的基础文�
 - Tournai 1750 Tome III：https://bibliotheque.seminaire-tournai.be/index.php?lvl=notice_display&id=37291
 - ETH Rar 6321：https://www.e-rara.ch/zut/content/titleinfo/8273980
 - 1751题名页、卷三1750的藏本著录：https://www.bibliorare.com/wp-content/uploads/catalogue/pdf/Bordeaux-25-05-18-cat.pdf
+
+
+## 新增1753年第一卷数字馆藏入口：XI.6所在卷已定位
+
+本轮找到1753年Geneva/Barrillot三卷本的第一卷数字记录：
+- Google Books / Google Play记录标题：*De l'esprit des loix...*, Volume 1；
+- 出版者：chez Barrillot & fils；
+- 标示出版时间：1753年1月；
+- 卷册长度：398页；
+- Google Books记录ID：7D6W8oEbWmsC；
+- 页面：https://play.google.com/store/books/details/Montesquieu_De_l_esprit_des_loix_ou_du_rapport_que?id=7D6W8oEbWmsC
+
+该卷是本项目应继续检查的Livre XI所在卷；此前已定位的1753年Volume III（Google Books ID HyzjtFz5MOUC）从Livre XXV起，不能用于XI.6校勘。现已把检索目标从“寻找1753年全本”收窄为“读取1753年Volume 1中的Livre XI”。
+
+限制：
+- 本轮Google Play记录提供卷册身份、出版者、年份和页数，但网页接口未能打开该书全文页面；
+- 尚未取得1753年第一卷XI.6连续OCR或扫描页；
+- 因此这只是原始数字卷册入口定位，不是1753年正文校勘。
+
+相关旁证：
+- Voltaire / Ferney藏书目录记录1753年Barrillot三卷本，题名页称“Nouvelle édition, revue & corrigée, avec des changemens considérables donnés par l'auteur”：https://c18.net/vll/vll_fiche.php?id_vo_vll=5429
+- ENS批判版说明将53G（Genève, Barrillot, 1753）列为含孟德斯鸠修正、可用于确认的后续见证：https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
