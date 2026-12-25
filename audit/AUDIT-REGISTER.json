@@ -2089,7 +2089,29 @@
           "evidence": "Wikimedia Commons file NAF 12833 (163 of 566) is a digital sequence identifier.",
           "distinction": "It must not be conflated with the manuscript folio reference NAF 12833 f.163 cited in Volpilhac-Auger 2004.",
           "status": "No validated mapping from Commons sequence number to manuscript folio has yet been established."
-        }
+        },
+        "interpretive_note": "ENS commentary on the manuscript's title-making process describes successive corrections as negotiation among enunciative strategies, with increasing concision balancing stylistic demands, clarity, and fidelity to the object. This supports analysis of title changes as rhetorical/stylistic work, not merely cosmetic shortening.",
+        "supporting_source": "https://montesquieu.ens-lyon.fr/IMG/article_PDF/Le-livre-IV-de-L-Esprit-des-lois-manuscrit_a899.pdf"
+      },
+      "montesquieu_xi6_punctuation_collation": {
+        "status": "secondary_study_verified_with_witness_format_unresolved",
+        "scholar": "Jean-Pierre Seguin",
+        "work": "Points, phrases et style dans L'Esprit des lois",
+        "source": "Revue Montesquieu, no. 3",
+        "verified": [
+          "Compares the first eight paragraphs of XI.6 in a 1749 edition, a 1757 edition, and R. Derathé's modern edition.",
+          "No difference in full stops among the three texts in the compared passage; paragraphs three and four have identical punctuation.",
+          "1749 paragraph 7 uses a comma after 'modéré'; 1757 uses a semicolon.",
+          "1757 adds commas in paragraph 8 and changes punctuation in paragraphs 2 and 6.",
+          "Overall 1757 punctuation is more explicit/dense in the compared passage, but the author notes counterexamples elsewhere and warns against mechanical chronological generalization."
+        ],
+        "witness": {
+          "stated_imprint": "Genève, Barrillot et Fils, 1749",
+          "shelfmark": "BnF *E 214",
+          "format": "Not identified in the cited footnote; must not be equated automatically with Laboulaye's B (1749 in-4°)."
+        },
+        "interpretation_boundary": "Punctuation variation is a print-form/reading-effect issue, not evidence of a change in Montesquieu's political theory. For the posthumous 1757-1758 edition, agency is unresolved unless supported by autograph corrections or instructions.",
+        "source_url": "https://montesquieu.ens-lyon.fr/IMG/pdf/RM03_Seguin_79-98.pdf"
       }
     },
     "next_steps": [
