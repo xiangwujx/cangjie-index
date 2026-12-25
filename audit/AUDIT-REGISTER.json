@@ -1018,6 +1018,11 @@
       "date": "2026-12-25",
       "action": "Extended CONFLICT-0003 review to Chen Heqin's single-case developmental sequence and Herbart's formal teaching stages.",
       "note": "Revised m168 to prevent n=1 evidence being stated as universal proof; revised m137-four-stage to remove unsupported 'first/global model' claims, label the French Revolution lesson as a constructed example, and mark the later five-step genealogy for independent verification. Both cards remain source-verification pending; CONFLICT-0003 stays in_progress."
+    },
+    {
+      "date": "2026-12-25",
+      "action": "Extended CONFLICT-0003 to the Piaget m159/m160/m161/m270 clusters.",
+      "note": "Corrected the m270 sample description (Piaget's own three children, one family); marked analysis-draft quotations and constructed examples; removed unsupported global mathematics-education claims; separated post-Piaget violation-of-expectation research; corrected equilibration-as-validity-guarantee overreach. Primary edition collation remains open."
     }
   ],
   "inventory": {
@@ -1150,7 +1155,8 @@
       "班杜拉：社会标准内化与自我调节",
       "裴斯泰洛齐：学习者自我活动",
       "陈鹤琴：单一个案纵向观察、发展次序假说与群体常模边界",
-      "赫尔巴特：教学形式阶段与后世教学步骤/制度化教学法的历史区分"
+      "赫尔巴特：教学形式阶段与后世教学步骤/制度化教学法的历史区分",
+      "Piaget：婴儿期六个感知运动阶段、认知结构、成熟—训练、活动与再发明、平衡化机制"
     ],
     "findings": {
       "explanatory_level_tension": [
@@ -1187,7 +1193,10 @@
         "阶段、年龄分期、发展程序、领域发展轨迹、教学过程阶段、年龄—任务适配和发展机制/研究纲领是不同对象，不能仅凭“阶段”同名混用。",
         "福禄贝尔四期是哲学—发展分期，皮亚杰是认知结构阶段，加德纳审查领域映射，陈鹤琴是个案纵向程序，赫尔巴特是教学过程关节，数学脑发育卡是年龄群体教学适配，神经建构主义是多层发展机制框架。",
         "陈鹤琴m168定位为单一个案纵向观察与假说生成，不可将个案顺序直接表述为普遍发展规律；现代里程碑研究须单独标注来源。",
-        "赫尔巴特四个教学形式关节属于教学过程分析对象，不属于儿童年龄发展阶段；后世五段教学法谱系不得在缺少独立史料时归为赫尔巴特本人。"
+        "赫尔巴特四个教学形式关节属于教学过程分析对象，不属于儿童年龄发展阶段；后世五段教学法谱系不得在缺少独立史料时归为赫尔巴特本人。",
+        "Piaget婴儿期研究的纵向观察对象是其自己的三个孩子，属于同一家庭个案，不是三个家庭；个案样本不等于群体常模。",
+        "Piaget六个感知运动阶段属于理论模型；阶段顺序主张、任务表现、年龄范围和跨文化普遍性必须分别评价。",
+        "经验／框架／价值三类争议分流是蒸馏者分析框架，不是Piaget原著分类。"
       ],
       "stage_model_risks": [
         "福禄贝尔四期卡承认经验基础不足，却在执行步骤要求按精确年龄段归类，存在内部一致性风险。",
@@ -1198,7 +1207,12 @@
         "Primary-source recheck of Froebel §22 directly rejects age alone as the criterion for entering a developmental stage; the Skill's precise 0–3/3–7/7–14/14–21 age bins are not verified in the cited work, and the 14–21 youth period exceeds the scope stated for this volume.",
         "Sousa's second edition explicitly discusses preschool mathematics instruction and frames teaching suggestions as research-informed options; the Skill must not turn age bands into a blanket prohibition on early mathematical learning or symbols.",
         "陈鹤琴m168原卡将n=1个案写成“证明身心发展遵循可描述的先后次序”，与自身样本边界冲突；已改为支持提出假说，不足以证明群体规律。",
-        "赫尔巴特m137四阶段卡将“世界上第一个教学模式”、齐勒五段、凯洛夫五环节及全球标准模板写成确定历史事实，缺少一手史料链；已降级为待核。"
+        "赫尔巴特m137四阶段卡将“世界上第一个教学模式”、齐勒五段、凯洛夫五环节及全球标准模板写成确定历史事实，缺少一手史料链；已降级为待核。",
+        "m270原把Piaget三个孩子误写为三个家庭，已纠正为同一家庭的三个孩子。",
+        "m161把守恒、可逆性、观点采择组合为标准化三探针，实际是蒸馏者操作化；已明确标注。",
+        "m161将“先操作后符号成为全球数学教材普遍设计”写成全球教育史事实，缺少跨国课程史证据，已删除。",
+        "m160将平衡化说成有效性/真理担保，混淆认知发展机制与逻辑、认识论正当性，已纠正。",
+        "m270将皮亚杰之后的违背预期范式作为后续研究使用，但具体1987研究的作者、样本年龄与范式尚未核对。"
       ],
       "froebel_internal_consistency": [
         "The Skill's R/E sections present exact age bands and require assignment to one of four age bins, while the cited original §22 says stages depend on living through developmental requirements of mind, feeling, and body, not merely reaching a certain age.",
@@ -1220,7 +1234,11 @@
       "布鲁纳关于外在奖励与内在兴趣的表述应避免概括为任何外部奖励都必然侵蚀内在动机。",
       "陈鹤琴《儿童心理之研究》原版页图未逐字校勘；808天记录和具体章节锚点目前仅由Skill所依赖的解析稿提供。",
       "赫尔巴特《普通教育学》四阶段术语与版本页码未完成原版校勘；Ziller/Rein/Kairov教学步骤谱系未完成独立教学史核验。",
-      "Piaget独立Skill尚未在已检索的教育库候选文件名中定位，需扩大内容级检索，不能据此断言全库不存在。"
+      "Piaget独立Skill尚未在已检索的教育库候选文件名中定位，需扩大内容级检索，不能据此断言全库不存在。",
+      "三部Piaget原著与原始解析稿未在Library检索结果中定位；《儿童智力的起源》公开扫描件已找到但尚未逐页校勘。",
+      "Piaget m161七卡的R段原依赖解析稿，已改标为转述/操作化；原著页码与关键译词仍待核验。",
+      "Piaget m270若干卡的章节锚点来自解析稿，原版逐页核验未完成；外部学术来源不能替代指定版本核对。",
+      "Brainerd阶段理论批评和Cambridge Companion样本信息用于外部校正，不作为Piaget原著证据。"
     ],
     "next_steps": [
       "补齐比较卡原著锚点",
@@ -1236,14 +1254,50 @@
       "Inspect the cited chapters of Sousa's second edition for exact evidence about number sense, symbolic representation, and instructional sequence before proposing a revised Skill.",
       "对陈鹤琴m168修改稿进行原版页图逐字校勘，确认808天记录、动作发展章节及“心理程序”表述。",
       "对赫尔巴特四阶段术语和后世教学步骤谱系进行原著与教学史来源双线核验。",
-      "扩大Piaget相关Skill内容检索，定位可能以其他书目/作者卡形式出现的独立阶段模型。"
+      "扩大Piaget相关Skill内容检索，定位可能以其他书目/作者卡形式出现的独立阶段模型。",
+      "取得或确认三部Piaget原著的指定版本/原始解析稿，逐卡核对m159、m160、m161、m270的R段、A1案例和页码。",
+      "核对Piaget《儿童智力的起源》六个感知运动阶段的原著定义、阶段界限和各子阶段证据。",
+      "核查m270违背预期卡引用的1987年研究原始论文、作者、样本年龄、任务范式与争议。",
+      "核对m161四因素框架、成熟—训练命题、再发明引文及动作—表象—符号阶梯的原著版本和译词。",
+      "独立评估Piaget阶段模型的任务依赖、领域差异、连续性证据与解释力争议，避免把理论主张写成已确立普遍定律。"
     ],
     "source_recheck": "audit/sources/locke-crossbook-source-recheck.md",
     "pilot_topic_2": "发现学习、指导教学、自主支持与奖惩",
     "pilot_topic_3": "发展阶段、发展程序与领域适配",
     "last_reviewed_cards": [
       "xiangwujx/cangjie-edu-skills:skills/cangjie-m168-developmental-sequence-mapping/SKILL.md",
-      "xiangwujx/cangjie-edu-skills:skills/cangjie-m137-four-stage-cognition/SKILL.md"
+      "xiangwujx/cangjie-edu-skills:skills/cangjie-m137-four-stage-cognition/SKILL.md",
+      "xiangwujx/cangjie-edu-skills:skills/cangjie-m161-maturity-training-match/SKILL.md",
+      "xiangwujx/cangjie-edu-skills:skills/cangjie-m161-structure-diagnosis/SKILL.md",
+      "xiangwujx/cangjie-edu-skills:skills/cangjie-m161-action-symbol-ladder/SKILL.md",
+      "xiangwujx/cangjie-edu-skills:skills/cangjie-m161-reinvention-principle/SKILL.md",
+      "xiangwujx/cangjie-edu-skills:skills/cangjie-m161-image-vs-operation/SKILL.md",
+      "xiangwujx/cangjie-edu-skills:skills/cangjie-m161-disequilibrium-engine/SKILL.md",
+      "xiangwujx/cangjie-edu-skills:skills/cangjie-m161-four-factor-attribution/SKILL.md",
+      "xiangwujx/cangjie-edu-skills:skills/cangjie-m160-equilibration-engine/SKILL.md",
+      "xiangwujx/cangjie-psych-skills:skills/cangjie-m270-stage-is-structure-not-calendar/SKILL.md",
+      "xiangwujx/cangjie-psych-skills:skills/cangjie-m270-three-level-circular-reaction/SKILL.md",
+      "xiangwujx/cangjie-psych-skills:skills/cangjie-m270-object-permanence-means-end-coin/SKILL.md",
+      "xiangwujx/cangjie-psych-skills:skills/cangjie-m270-violation-of-expectation-check/SKILL.md",
+      "xiangwujx/cangjie-psych-skills:skills/cangjie-m270-capability-vs-performance/SKILL.md",
+      "xiangwujx/cangjie-psych-skills:skills/cangjie-m270-three-controversy-sorting/SKILL.md"
+    ],
+    "piaget_review_sources": [
+      {
+        "source": "Cambridge Companion to Piaget, Infancy",
+        "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-piaget/infancy/AB60C91477E764A37AA7C6DA5E5CB30E",
+        "use": "校正Piaget婴儿研究样本为其自己的三个孩子；二手学术来源，不替代原著校勘。"
+      },
+      {
+        "source": "Piaget, The Origins of Intelligence in Children (1952 scan)",
+        "url": "https://sites.pitt.edu/~strauss/origins_r.pdf",
+        "use": "已定位公开扫描件，尚未逐页校勘。"
+      },
+      {
+        "source": "Brainerd, The stage question in cognitive-developmental theory",
+        "url": "https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/stage-question-in-cognitivedevelopmental-theory/B7747E2F87B11C95965FAFDD77330B08",
+        "use": "用于标记阶段理论解释力争议；不是Piaget原著。"
+      }
     ]
   },
   "sources": {
@@ -1461,6 +1515,6 @@
     },
     "original_skill_mutation_policy": "No deletion, merge, or overwrite in domain repositories without evidence-backed remediation, versioned change, and independent review."
   },
-  "last_recheck": "2026-12-25: continued CONFLICT-0003; revised Chen Heqin m168 and Herbart m137 four-stage Skill cards, updated source boundaries and unresolved primary-text checks. No closure claimed.",
+  "last_recheck": "2026-12-25: continued CONFLICT-0003 across Chen Heqin, Herbart, and Piaget; corrected source labels, sample description, operationalization boundaries, and overextended claims. Original-source page collation remains open.",
   "lastRecheck": "2026-12-25: all seven m105 replacement drafts created and family consistency report completed; source verification, independent review, and regression testing remain open."
 }
