@@ -504,3 +504,27 @@ Laboulaye 1877年版在卷首明确说明：其六部分结构“据1751年三�
 - 1757—1758身后版：后期文本包含两段增补，但首次出现时间和编辑介入仍需进一步核验。
 
 后续异文表必须将1749年四开本和八开本列为两列，不再使用无格式说明的“1749版”。
+
+
+## 2026-12-25续审九：1757/1758身后版的实际出版时间
+
+本轮取得Catherine Volpilhac-Auger在ENS Montesquieu网站发表的研究说明，利用Niccolini与Cerati通信重新核对1757/1758版本的出版时间：
+
+1. Cerati于1757年12月22日写信，称一部增补、修订后的《论法的精神》“正在准备”，并询问其真正来源及新增内容是否来自作者本人。这说明当时新版本仍处于消息传播/筹备阶段。
+2. Cerati于1758年5月31日写信，称一位巴黎朋友在5月15日来信告知新版“数日前已经出版”。
+3. Volpilhac-Auger据此确认：题名页标1757年的十二开本，实际上没有早于1758年四开本出版；1757年日期不能直接作为实际发行时间。
+4. 1758年四开本由Paris的Huart与Moreau出版，题名页使用虚构的Amsterdam/Leipsick地址；1757年十二开本则使用虚构的Londres地址。两者属于孟德斯鸠去世后依据其未完成修订稿整理的版本链。
+5. ENS批判版进一步说明，这些身后版由孟德斯鸠之子Jean-Baptiste de Secondat主持，可能有秘书Laurence Fitz-Patrick协助；所据为作者未完成的修订材料。不能将题名页“par l'auteur”理解为作者在1757或1758年亲自完成修订。
+
+时间判断的边界：
+- 可以确认1757年12月新版本仍在筹备，至1758年5月下旬已有新版出版；
+- 可以确认标1757的十二开本没有早于1758四开本出版；
+- 目前不据此推断1757十二开本与1758四开本之间每一处异文的具体编辑责任；
+- XI.6两段新增文字在后期见证中出现，但究竟来自作者未完成稿、家属/秘书整理，还是排印过程中的编辑介入，仍须逐条核对手稿与两个身后版本。
+
+来源：
+- Catherine Volpilhac-Auger, ENS, “Correspondance du président de Brosses et de l'abbé marquis Niccolini : présentation et remarques”，尤其Cerati 1757-12-22、1758-05-31两封信及作者说明：
+  https://montesquieu.ens-lyon.fr/IMG/article_PDF/Correspondance-du-president-de-Brosses-et-de-l-abbe-marquis_a3221.pdf
+- ENS批判版Livre VII版本说明，关于1757—1758PHM身后版的编订责任：
+  https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
+- Volpilhac-Auger等，《Un auteur en quête d’éditeurs ? Histoire éditoriale de l’œuvre de Montesquieu (1748-1964)》，2011，第168—180页（1757/1758出版史）。
