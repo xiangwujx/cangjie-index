@@ -702,13 +702,13 @@
           "skill_id": "cangjie-m105-developmental-stages",
           "repository": "xiangwujx/cangjie-edu-skills",
           "path": "skills/cangjie-m105-developmental-stages/SKILL.md",
-          "blob_sha": "158a4e6cd46c1a321e32e1c86eff64fea897fccf"
+          "blob_sha": "f98b4cd65ce415f4a4d95ec1964f7469e142dfd7"
         },
         {
           "skill_id": "cangjie-m105-gardener-model",
           "repository": "xiangwujx/cangjie-edu-skills",
           "path": "skills/cangjie-m105-gardener-model/SKILL.md",
-          "blob_sha": "ff2f9efcca4111853019d4f05ea0d1b070c29b91"
+          "blob_sha": "be8eb8629dde10b7ff76158eb96669b02a33fa30"
         }
       ],
       "report_paths": [
@@ -798,7 +798,7 @@
           "purpose": "RIA++-structured audit candidate; not published to source repository"
         }
       ],
-      "last_rechecked": "2026-12-25: gift-sequence candidate and original Skill deleted; dependent references/indexes cleaned; verify six remaining candidates and original references."
+      "last_rechecked": "2026-12-25: original gift-sequence Skill absent (404); catalog count six; all six remaining original m105 Skills, README, SKILL-INDEX and catalog contain no dangling gift-sequence references; all six audit candidates contain no dangling gift-sequence references."
     }
   ],
   "change_log": [
