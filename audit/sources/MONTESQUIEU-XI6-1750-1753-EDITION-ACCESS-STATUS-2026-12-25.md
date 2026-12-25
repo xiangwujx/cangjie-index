@@ -386,3 +386,19 @@ Laboulaye 1877年卷首明确称其六部分划分据1751年三卷in-12版排印
 ## XI.6校勘范围限制
 
 1748 A与1749 in-4° B的早期读法可以依据Laboulaye装置比较；1749 in-8°、1750 Marciana、1751 in-12和1753 Volume I均未取得XI.6连续正文。异文表必须把1749 in-4°与in-8°分列，不能再用笼统的“1749版”。
+
+
+## 1757/1758身后版：实际发行时间证据
+
+ENS研究者Catherine Volpilhac-Auger依据Niccolini与Cerati通信确认：
+- Cerati 1757年12月22日仍将新版描述为正在准备/即将出版；
+- Cerati 1758年5月31日来信称，巴黎友人5月15日来信告知新版已于数日前出版；
+- 因此题名页标1757的十二开本实际上没有早于1758年四开本出版；
+- 1758四开本由Paris/Huart与Moreau出版（题名页虚构地址Amsterdam/Leipsick）；1757十二开本题名页使用虚构地址Londres；
+- ENS批判版称两种均为身后版本，依据孟德斯鸠未完成的修订稿，由其子Jean-Baptiste de Secondat主持，可能由秘书Laurence Fitz-Patrick协助。
+
+因此“1757”只能作为题名页年份，不可直接当作实际出版日期。两种身后版的文本差异也不能未经手稿对照就全部归于孟德斯鸠本人。
+
+来源：
+- https://montesquieu.ens-lyon.fr/IMG/article_PDF/Correspondance-du-president-de-Brosses-et-de-l-abbe-marquis_a3221.pdf
+- https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
