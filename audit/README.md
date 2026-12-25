@@ -116,3 +116,5 @@
 - [METH-0006：三张高优先级Skill修订草案与16项回归测试](remediation/cross-domain/METH-0006-THREE-SKILLS-IMPLEMENTATION-DRAFT-AND-REGRESSION-2026-12-25.md)
 
 - [METH-0006来源核验补充：三张优先Skill的作者归属与版本边界](remediation/cross-domain/METH-0006-SOURCE-VERIFICATION-ADDENDUM-2026-12-25.md)
+
+- [METH-0007：因果、反馈、决策与校准四类方法簇跨学科边界审查](conflicts/METH-0007-causality-feedback-decision-calibration-cross-domain-review-2026-12-25.md)
