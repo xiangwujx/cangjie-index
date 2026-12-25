@@ -352,3 +352,37 @@ ENS批判版以1750年三卷十二开本为作者生前最后出版的基础文�
 相关旁证：
 - Voltaire / Ferney藏书目录记录1753年Barrillot三卷本，题名页称“Nouvelle édition, revue & corrigée, avec des changemens considérables donnés par l'auteur”：https://c18.net/vll/vll_fiche.php?id_vo_vll=5429
 - ENS批判版说明将53G（Genève, Barrillot, 1753）列为含孟德斯鸠修正、可用于确认的后续见证：https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
+
+
+## 版本见证边界修正：1749年四开本与八开本必须分列
+
+1749年存在两种不同修订本：
+
+1. **49PHM，1749年in-4°**：BnF FRBNF30970357，两部分合一册，XXIV-326-[2] + XIV-398页。名义地址Geneva/Barrillot，实际由Paris/Huart于1749年5月出版；修订由Mme de Tencin监督、François-Vincent Toussaint校订。ENS批判版称其为第一种经孟德斯鸠修订的版本。Laboulaye装置中的B即此见证。
+2. **1749G-8°，三卷in-8°**：BnF FRBNF331041366，XXIV-356 + XVI-358 + XII-442页；题名页称作者给予重大修改。ZB Zürich 25.645 / e-rara VLID 21504241为可下载数字见证。
+
+两者不可混同。Laboulaye的B读法不能套用到1749 in-8°。后者XI.6仍待直接校勘。
+
+来源：
+- https://catalogue.bnf.fr/ark:/12148/cb309703575
+- https://catalogue.bnf.fr/ark:/12148/cb331041366
+- https://www.e-rara.ch/zuz/content/titleinfo/21504241
+- https://fr.wikisource.org/wiki/Page:Vian_-_Montesquieu._Bibliographie_de_ses_%C5%93uvres,_1872.djvu/22
+
+## 1751年in-12版：单列候选第三版见证
+
+ETH Rar 6321题名页标1751，三卷in-12。另一完整实物书商目录将其称为Barrillot第三版in-12，著录三卷页数分别为447、427、609页。Vian 1872也将1751年三卷in-12与1749年in-8、无日期in-12见证分开列出。
+
+故1751年本应作为独立书目见证单列；其与ENS采用的1750年Marciana三卷in-12底本之间是否重排、沿用印张或不同发行状态，仍待版式和正文比对。不能仅凭页数相同或出版年份直接归并。
+
+Laboulaye 1877年卷首明确称其六部分划分据1751年三卷in-12版排印；其Livre I卷首脚注也有同样说明。这为六部分结构提供了另一条版本学证据。
+
+来源：
+- https://www.e-rara.ch/zut/content/titleinfo/8273980
+- https://edition-originale.com/en/works/antique-books-1455-1820-2/philosophy-4/montesquieu-de-l-esprit-des-loix-1751-58305
+- https://fr.wikisource.org/wiki/Page:Vian_-_Montesquieu._Bibliographie_de_ses_%C5%93uvres,_1872.djvu/22
+- https://fr.wikisource.org/wiki/Page:Montesquieu_-_%C5%92uvres_compl%C3%A8tes,_éd._Laboulaye,_t3.djvu/181
+
+## XI.6校勘范围限制
+
+1748 A与1749 in-4° B的早期读法可以依据Laboulaye装置比较；1749 in-8°、1750 Marciana、1751 in-12和1753 Volume I均未取得XI.6连续正文。异文表必须把1749 in-4°与in-8°分列，不能再用笼统的“1749版”。
