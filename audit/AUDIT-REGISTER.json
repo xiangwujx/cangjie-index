@@ -339,9 +339,13 @@
         "xiangwujx/cangjie-math-stat-skills"
       ],
       "risk_level": "medium",
-      "status": "open",
-      "evidence": "One Skill compares self-assessment with observed performance; the other compares stated probabilities with empirical frequencies. 2026-12-25 comparison of education m185-calibration-check and math-stat cangjie-overconfidence-interval confirms a D4 terminology collision: education means self-judgment versus observed performance/process evidence; forecasting means nominal interval confidence versus realized coverage. They share an upper-level judgment-outcome alignment idea but use different constructs, measures and evidence.",
-      "disposition": "Disambiguate display names and trigger metadata; keep both Skills. 2026-12-25: keep both; use domain-qualified labels '自我评估校准' and '预测区间校准'. Do not merge or cross-link as the same method. Add a separate umbrella concept only if needed. See audit/duplicates/TERM-0001-CALIBRATION-TERMINOLOGY-REVIEW-2026-12-25.md."
+      "status": "accepted",
+      "evidence": "One Skill compares self-assessment with observed performance; the other compares stated probabilities with empirical frequencies. 2026-12-25 comparison of education m185-calibration-check and math-stat cangjie-overconfidence-interval confirms a D4 terminology collision: education means self-judgment versus observed performance/process evidence; forecasting means nominal interval confidence versus realized coverage. They share an upper-level judgment-outcome alignment idea but use different constructs, measures and evidence. Direct readback on 2026-12-25 confirms different constructs: education m185 compares learner self-judgment with actual performance/process evidence and concerns metacognitive monitoring; math-stat forecast interval card compares nominal confidence with historical realized coverage/interval width and error cost. Their inputs, measures and execution steps differ. Both still have source-verification gaps, but those are separate from the terminology collision.",
+      "disposition": "Retain both. Use domain-qualified names and triggers: '自我评估校准' for education and '预测区间校准' for forecasting. Do not merge or cross-link as the same method. Source claims in each card remain separate follow-up verification work.",
+      "report_paths": [
+        "audit/duplicates/TERM-0001-CALIBRATION-TERMINOLOGY-REVIEW-2026-12-25.md"
+      ],
+      "last_rechecked": "2026-12-25: directly reread both cards; D4 terminology collision confirmed; distinct constructs and metrics; retain both."
     },
     {
       "id": "SRC-0001",
