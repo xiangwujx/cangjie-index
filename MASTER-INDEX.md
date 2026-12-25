@@ -9,7 +9,7 @@
 - **可访问仓库：16 个**
 - **学科 Skill 仓库：15 个**
 - **总索引仓库：1 个（本仓库）**
-- **Skill 卡：14,305 张**
+- **Skill 卡：14,288 张**
 - **书目数：1,381 册**（来自各库目录元数据；本次未逐册重新核算）
 - **统一卡片格式：RIA++：R / I / A1 / A2 / E / B**
 
@@ -34,7 +34,7 @@
 | 13 | 历史学与文学 | 史学、文学、考古与文化遗产 | 649 | 92 | [cangjie-history-literature-skills](https://github.com/xiangwujx/cangjie-history-literature-skills) | [框架](https://github.com/xiangwujx/cangjie-history-literature-skills/blob/main/FRAMEWORK.md) · [索引](https://github.com/xiangwujx/cangjie-history-literature-skills/blob/main/SKILL-INDEX.md) |
 | 14 | 计算机与信息科学 | 计算机、软件工程、数据科学 | 384 | 48 | [cangjie-computer-information-skills](https://github.com/xiangwujx/cangjie-computer-information-skills) | [框架](https://github.com/xiangwujx/cangjie-computer-information-skills/blob/main/FRAMEWORK.md) · [索引](https://github.com/xiangwujx/cangjie-computer-information-skills/blob/main/SKILL-INDEX.md) |
 | 15 | 系统与工程 | 系统科学、复杂性、工程技术 | 346 | 43 | [cangjie-systems-engineering-skills](https://github.com/xiangwujx/cangjie-systems-engineering-skills) | [框架](https://github.com/xiangwujx/cangjie-systems-engineering-skills/blob/main/FRAMEWORK.md) · [索引](https://github.com/xiangwujx/cangjie-systems-engineering-skills/blob/main/SKILL-INDEX.md) |
-| | **合计** | **15 个学科库** | **14,305** | **1,381** | | |
+| | **合计** | **15 个学科库** | **14,288** | **1,381** | | |
 
 *书目数采用各仓库现有 README / catalog 元数据口径；Skill 数按本次 GitHub 实际文件树重新计数。
 
@@ -104,13 +104,13 @@
 
 - 账户当前可访问 16 个仓库：15 个学科库和 1 个总索引库。
 - 15 个学科仓库的默认分支均为 `main`，递归文件树均完整返回（`truncated=false`）。
-- 15 个学科仓库均有独立 `SKILL.md` 文件，合计 14,305 张；与总索引 `catalog.json` 逐库登记数量一致。
+- 15 个学科仓库均有独立 `SKILL.md` 文件，合计 14,288 张；与总索引 `catalog.json` 逐库登记数量一致。
 - 统一索引中的 15 个学科库均已列出；总索引仓库本身不计入 Skill 卡数量。
 - 现有仓库采用两种目录布局，不能用单一固定路径规则遍历全部仓库。
 
 ### 本轮未声称完成
 
-本轮属于**仓库级结构审查与总目录建立**，不等于对 14,305 张 Skill 的正文逐张做质量审查。尚未逐张验证的事项包括：每张卡的原文出处准确性、推理有效性、执行步骤可操作性、边界完整性、跨库重复与冲突、相关 Skill 链接的全局一致性。后续应按学科或书目分批审计，并把审计结果回写到相应仓库。
+本轮属于**仓库级结构审查与总目录建立**，不等于对 14,288 张 Skill 的正文逐张做质量审查。尚未逐张验证的事项包括：每张卡的原文出处准确性、推理有效性、执行步骤可操作性、边界完整性、跨库重复与冲突、相关 Skill 链接的全局一致性。后续应按学科或书目分批审计，并把审计结果回写到相应仓库。
 
 ## 八、维护规则
 
