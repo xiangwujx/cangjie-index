@@ -1090,6 +1090,10 @@
     {
       "date": "2026-12-25",
       "change": "Completed targeted primary-text and edition-chain review for Hobbes Leviathan XIV/XVIII/XXI, Locke Second Treatise §§149/155/168/211–243, and Montesquieu Spirit of Laws XI.6. Added METH-0005 on Montesquieu's mixed legislative/political-balance structure and SRC-0019 on Locke e-text provenance. Prepared Montesquieu remediation draft and Locke provenance report. No source-domain Skill modified; first-edition full collation remains pending."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added direct 1751 ETH Rar 6321 six-part structure and Livre XI locator; distinguished authorial macro-structure from XI.6 verbal variants; refreshed Montesquieu evidence status and retained 1751 XI.6 body collation as pending."
     }
   ],
   "inventory": {
@@ -1347,9 +1351,11 @@
       "audit/sources/MONTESQUIEU-GALLICA-ARK-EDITION-IDENTITY-CROSSCHECK-2026-12-25.md",
       "audit/sources/MONTESQUIEU-1748-FIRST-EDITION-TITLE-PAGE-AND-XI6-LOCATOR-RECHECK-2026-12-25.md",
       "audit/sources/MONTESQUIEU-1748-XI6-E-RARA-OCR-AND-1777-COLLATION-2026-12-25.md",
-      "audit/sources/MONTESQUIEU-1748-XI6-E-RARA-OCR-AND-1777-COLLATION-2026-12-25.md"
+      "audit/sources/MONTESQUIEU-1748-XI6-E-RARA-OCR-AND-1777-COLLATION-2026-12-25.md",
+      "audit/sources/MONTESQUIEU-1748-1749-1777-TEXTUAL-EVOLUTION-STATUS-2026-12-25.md",
+      "audit/sources/MONTESQUIEU-XI6-1750-1753-EDITION-ACCESS-STATUS-2026-12-25.md"
     ],
-    "latest_recheck": "audit/sources/POLITICAL-LEGITIMACY-SOVEREIGNTY-CONSENT-CHECK-2026-12-25.md",
+    "latest_recheck": "audit/sources/MONTESQUIEU-1748-1749-1777-TEXTUAL-EVOLUTION-STATUS-2026-12-25.md",
     "findings": {
       "locke_habit_anchor_gap": "The Locke habit-formation Skill cites §§1–3 and 18–37 but omits §§64–66, the direct passages on repeated practice, few rules, sequential habit formation, and individual differences. Latest review confirms the gap; add §§64–66 and distinguish primary claims from the operational checklist.",
       "locke_discipline_nuance": "Locke opposes routine corporal punishment but retains an exception for obstinacy/rebellion in §§78–86. Latest review confirms the need to distinguish opposition to routine corporal punishment from the narrow exception for obstinacy.",
@@ -1516,16 +1522,20 @@
         ]
       },
       "montesquieu_1748_edition_state": {
-        "status": "1748_scan_catalogued_textual_history_verified_xi6_image_text_not_read",
+        "status": "1748_xi6_ocr_read_laboulaye_variants_verified_1751_structure_added_direct_scan_collation_pending",
         "verified": [
-          "1748 Geneva first-edition volume 1 metadata",
-          "BnF account of manuscript/print revision history",
-          "1748 first edition contained errors; 1749 official second edition corrected text"
+          "1748 Geneva first-edition volume 1 metadata and XI.6 printed page locator",
+          "1748 Da 157 OCR lines 3438-3591 retrieved; OCR supports presque toujours at the relevant sentence",
+          "Laboulaye 1877 apparatus identifies A as two 1748 editions and B as 1749 in-4; A/B share the early reading and lack the two later paragraphs",
+          "1751 ETH Rar 6321 record and structure list all six parts and place Livre XI in Deuxième partie",
+          "2021 Naïm and Roulier study attributes the six-part division to Montesquieu's authorial plan and reports it was inserted in 1751"
         ],
         "not_verified": [
-          "1748 first-edition XI.6 exact text",
-          "direct textual identity between 1748 and 1777",
-          "1749 vs 1748/1777 XI.6 variants"
+          "Diplomatic page-image collation of all XI.6 pages in 1748 Da 157",
+          "1751 XI.6 body text and exact readings",
+          "1750 Marciana and 1753 XI.6 direct collation",
+          "1749 in-8 XI.6 direct collation",
+          "1757-1758 XI.6 direct collation and editorial attribution of the two additions"
         ]
       },
       "locke_pg7370_provenance_correction": {
@@ -1597,45 +1607,57 @@
         "limitation": "No direct visual collation of printed pp.244-255"
       },
       "montesquieu_1748_xi6_full_ocr_1777_comparison": {
-        "status": "full_chapter_ocr_review_core_argument_stable_minor_variants_page_image_and_1749_pending",
+        "status": "1748_full_chapter_ocr_lines_3438_3591_compared_to_1777_text_core_structure_stable_image_collation_pending",
         "first_edition_copy": "Bibliothèque de Genève, e-rara, Da 157, Genève, chez Barrillot & Fils, [1748]",
         "ocr_lines": "3438-3591",
         "printed_pages": "244-260",
         "compared_with": "Garnier 1777 Wikisource Livre XI, Chapitre VI",
-        "core_matches": [
-          "three powers/functions",
-          "anti-concentration argument",
-          "judging power's temporary/invisible institutional form",
-          "two-part legislature: nobles and representatives",
-          "hereditary noble body",
-          "monarch's negative power",
-          "legislative scrutiny of execution",
-          "executive person protected; advisers accountable",
-          "mutual checks and concert",
-          "public finance and military control",
-          "corruption condition of institutional decline"
-        ],
         "variants": [
           {
-            "1748": "le Conseil",
-            "1777": "le grand conseil",
-            "note": "Venetian institution label; exact scan verification pending"
+            "1748": "la puissance exécutrice s’exerce presque toujours sur des choses momentanées",
+            "1777": "la puissance exécutrice s’exerce toujours sur des choses momentanées",
+            "note": "OCR read is consistent with Laboulaye apparatus; scan-page glyph verification pending."
           },
           {
-            "1748": "Quarcinties",
-            "1777": "quaranties",
-            "note": "Spelling/OCR possibility; scan verification pending"
+            "1748": "Qu’un citoyen ne puisse pas craindre un citoyen.",
+            "1777": "apparatus indicates this note belongs to early A/B layer",
+            "note": "Footnote layer; do not classify as main-text rewrite."
           },
           {
-            "1748": "partie du Corps législatif qui est composée de Nobles",
-            "1777": "partie du corps législatif, qui est composé de nobles",
-            "note": "Minor grammatical/capitalization/punctuation difference"
+            "1748/1749 in-4": "two paragraphs absent",
+            "1757/1758 and 1777": "two paragraphs present",
+            "note": "First appearance after 1749 in-4 and by 1758; exact first appearance unresolved."
           }
         ],
         "limitations": [
           "OCR text, not manual page-image diplomatic transcription",
-          "No 1749 official second edition comparison",
-          "OCR artifacts require image verification"
+          "No direct 1751 XI.6 body text",
+          "No direct 1750 Marciana or 1753 XI.6 comparison",
+          "1749 in-8 remains a separate uncollated witness"
+        ]
+      },
+      "montesquieu_1751_structural_division": {
+        "status": "six_part_structure_confirmed_from_1751_e_rara_catalogue_and_2021_study_xi6_body_unread",
+        "edition": "Montesquieu, De l'esprit des loix, Genève: Barrillot & fils, 1751; ETH-Bibliothek Zürich, Rar 6321; e-rara VLID 8273980",
+        "structure": {
+          "first_part": "Books I-VIII",
+          "second_part": "Books IX-XIII",
+          "third_part": "Books XIV-XIX",
+          "fourth_part": "Books XX-XXIII",
+          "fifth_part": "Books XXIV-XXVI",
+          "sixth_part": "Books XXVII-XXXI"
+        },
+        "xi6_locator": "Livre XI is in Deuxième partie, printed page 297 onward; e-rara structure index locates the Livre XI PDF segment around digital page 336.",
+        "interpretation": "Naïm and Roulier (2021) report Montesquieu intended six parts, Vernet did not implement them in 1748, and Montesquieu ensured their insertion in 1751; later eighteenth-century editions omitted them. Treat as structural authorial revision, distinct from ordinary TOC/editorial indexing.",
+        "pending": [
+          "Read 1751 XI.6 page images or full text",
+          "Compare 1751 structure and XI.6 readings against 1750 Marciana and 1753",
+          "Determine which later edition first drops the six-part divisions and whether this was an editorial decision"
+        ],
+        "sources": [
+          "https://www.e-rara.ch/zut/content/titleinfo/8273980",
+          "https://www.e-rara.ch/zut/content/structure/8273980",
+          "https://www.fabula.org/pdf/colloques-7280.pdf"
         ]
       }
     },
