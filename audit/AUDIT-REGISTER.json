@@ -390,8 +390,12 @@
       ],
       "risk_level": "medium",
       "status": "in_progress",
-      "evidence": "Pilot comparison of Locke, Skinner, Bandura, and Pestalozzi Skill cards identifies tensions in explanatory level, external control, self-regulation, learner agency, and discipline.",
-      "disposition": "Keep theories distinct; use task-specific combinations only with separate evidence standards. Resolve source gaps in the Locke cross-book comparison cards before treating their conclusions as source-grounded."
+      "evidence": "Directly reread the relevant source Skills in philosophy, education and psychology libraries. Severe defects confirmed and remediated: education m180 rewards-punishments-off falsely labels a composite paraphrase as an original quotation and makes unsupported claims about 200 cases and STEP becoming a global family standard; deleted with three dependent references and indexes cleaned (m180 7→6). Philosophy Locke–Skinner and Locke–Deci/Ryan cross-book cards had empty R and I sections and no grounded comparison; deleted, Locke education cross-book index 6→4 and project total 24→22, dependent references removed. Psychology m202 reinforcer-audit incorrectly placed the later Deci effect inside the Skinner source layer; corrected to parse paraphrase and later boundary note. Bandura self-regulation card and Ambrose self-regulated handover card retained but their primary-source evidence remains limited (parse paraphrase/B-level citation). Bandura era-firewall retained as attribution guard.",
+      "disposition": "Keep theoretical methods separate by explanatory object: Skinner = behavior-consequence mechanism; Bandura/Walters = social learning and self-regulation; Ambrose et al. = learner learning-process management and scaffold transfer; Locke = historically situated habit, reason and self-command education. Do not collapse them into a single external-control-to-autonomy continuum. Severe false-attribution and empty-method cards deleted; source-level verification remains open.",
+      "report_paths": [
+        "audit/sources/CONFLICT-0001-BEHAVIOR-SELF-REGULATION-AGENCY-REVIEW-2026-12-25.md"
+      ],
+      "last_rechecked": "2026-12-25: directly reread six relevant Skills; deleted one false-attribution m180 Skill and two incomplete Locke cross-book Skills; cleaned references and indexes; corrected m202 Deci-effect attribution; re-read report and register still leaves primary-source checks open."
     },
     {
       "id": "SRC-0002",
