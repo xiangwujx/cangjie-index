@@ -144,3 +144,69 @@ https://montesquieu.ens-lyon.fr/IMG/article_PDF/Correspondance-du-president-de-B
 - 1777 Garnier版：XI.6沿用1758已见的扩展文本。
 
 故当前可以证明的不是“1749—1777连续逐版增补”，而是几个文本状态的时间边界；1753年仍是决定“后两段最早出现时间”能否进一步收窄的关键缺口。
+
+
+## 九、1750与1753年见证：新增馆藏记录及证据边界
+
+### 9.1 1750年Edinburgh版（ENS代码50E）
+
+新增找到Wellcome Collection的正式馆藏记录：
+- 题名：De l'esprit des loix. Nouvelle edition, avec les dernieres corrections & illustrations de l'auteur。
+- 出版信息：Edinbourg [sic], chez G. Hamilton & J. Balfour, 1750。
+- 系列：Eighteenth Century Collections Online (ECCO)。
+- 馆藏页面：https://works.www.wellcomecollection.org/works/qfn38vxt
+- Wellcome记录明确标注“Full text available: 1750”。
+
+该记录证明1750年Edinburgh版有可供研究的ECCO全文资源，且其题名页声称包含作者最新修正与说明。但当前网页访问触发机器人验证，本轮未能读取XI.6正文。故1750年版在“版本存在与数字全文可用性”层面已确认，在“XI.6具体异文”层面仍为未核验。
+
+不可把1751 ETH版“toujours、无后两段”的文本状态直接倒推到1750版。还须注意，ENS代码50E的版本标年1750，而其相关出版史可能涉及1749年已印制/流通的时间问题；需按版本学研究区分题名年、印制时间与发行时间。
+
+### 9.2 1749年另有两卷八开本见证
+
+新增Eton College正式馆藏记录：
+- 题名：De l'esprit des loix. Tome premier [-second]。
+- 版本说明：Nouvelle edition faite sur les corrections de l'auteur。
+- 出版信息：A Geneve, chez Barrillot & fils, [1749?]。
+- 形态：2 volumes，八开本（8vo）。
+- 馆藏号：Fn.6.16 - Fn.6.17(01)。
+- 目录：https://catalog.etoncollege.com/B41852
+
+这与本报告此前直接读取的苏黎世1749年三卷八开本（17 cm）不是同一个书目描述。故1749年至少要进一步区分：
+- 1749年两卷八开本（Eton馆藏，标年带问号）；
+- 1749年三卷八开本（ZB Zürich 25.645，直接读取XI.6 OCR）；
+- 1749年两部分合一卷四开本（BnF/Courtney所述，由Mme de Tencin监督、Toussaint校订、Huart于巴黎印行）；
+- 其他题名页伪托日内瓦地址的巴黎印本。
+
+本轮没有读取Eton两卷本XI.6正文，不能将苏黎世三卷本异文移植到Eton本。
+
+### 9.3 1753年三卷本的书目形态进一步核实
+
+Starobinski基金馆藏目录逐卷记录1753年三卷本：
+- T.1：XXIV, 356 p.；20 cm；
+- T.2：XVI, 358 p.；20 cm；
+- T.3：XVI, 442, 80 p.；20 cm；
+- 同一Helveticat书目号：sz000696656。
+馆藏目录：https://ead.nb.admin.ch/html/starobinskid-01_D-01-S.html （条目D-01-S-B2-2.003/1—3）
+
+Google Books可直接读取1753年第三卷的完整书目元数据和目录，原始数字化来源为University of Luzern：https://books.google.com/books?id=HyzjtFz5MOUC 。但第三卷收书二十五卷及以后，不含XI.6。
+
+Google Play存在1753年第一卷电子书记录，398页，出版者Barrillot & fils：https://play.google.com/store/books/details/Montesquieu_De_l_esprit_des_loix_ou_du_rapport_que?id=7D6W8oEbWmsC 。该数字记录的398页计数与Starobinski实物目录356印刷页并不一致，可能是电子书页面计数或前置页计数；在未逐页比对前，不可据此认定是不同版，也不可把数字页码当作印刷页码。
+
+1753年第一卷对应XI.6所在卷册，但当前可访问网页只显示书目/电子书信息，没有可直接抽取的XI.6正文。因此，1753版具体异文仍未核验。书目存在、卷册结构和作者修订题名声明均已确认；正文逐字比对仍是开放任务。
+
+## 十、当前版本见证清单（按书目对象，不按年份合并）
+
+| 见证 | 形态/馆藏 | XI.6状态 |
+|---|---|---|
+| 1748 Geneva初版 | BnG Da 157，2卷；e-rara全文OCR | 已读取OCR，与1777对照 |
+| 1749 Geneva三卷八开本 | ZB Zürich 25.645 | 已读取；有Tacitus段、presque toujours、无后两段 |
+| 1749 Geneva两卷八开本 | Eton Fn.6.16—17 | 仅馆藏确认，正文待核 |
+| 1749 Geneva题名四开本、巴黎实际印刷 | BnF/Courtney书目链 | 仅书目确认，正文待核 |
+| 1749 Google Books 398页见证 | Oxford University原始数字化记录 | 目录可见XI.6页153；需确定其与上述具体印本的关系 |
+| 1750 Edinburgh（50E） | Wellcome/ECCO | 全文资源已确认，XI.6访问受限 |
+| 1751 Geneva三卷本 | ETH Rar 6321 | 已读取；toujours、Tacitus段、无后两段 |
+| 1753 Geneva三卷本（53G） | Starobinski/Helveticat；Google Play第一卷 | 书目和卷册确认，XI.6正文待核 |
+| 1758身后全集版 | BnF书目及全文转录 | 已读取XI.6；后两段已出现 |
+| 1777 Garnier | Wikisource转录 | 已读取XI.6；沿用1758段落结构 |
+
+审计纪律：本表的“见证”指可辨识的具体馆藏/数字对象。任何一个馆藏本都不因年份相同而自动代表该年全部印本；任何一个数字化文本也不因网页标年相同而自动等同于另一馆藏本。
