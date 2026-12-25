@@ -60,7 +60,6 @@ Hailmann英译本§22（印刷页28）明确反对把人生各发展阶段割裂
 
 - composes-with: `cangjie-m105-play-as-work`（比较阶段性活动重点）
 - composes-with: `cangjie-m105-self-activity-audit`（观察学习者参与）
-- composes-with: `cangjie-m105-gift-sequence`（按任务准备度配置材料）
 
 ## 审计信息
 
