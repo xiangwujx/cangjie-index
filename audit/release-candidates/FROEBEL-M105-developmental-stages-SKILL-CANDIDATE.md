@@ -6,7 +6,7 @@ description: |
 source_book: 《人的教育》 Friedrich Fröbel
 source_chapter: Hailmann英译本：§§22（印刷页28）、45（印刷页94）、80（印刷页55）；1826德文原版数字化文本：§22相关连续发展论述见印刷页25—27，§80游戏论述见印刷页69（OCR文本定位，页图待视觉校核）；§45相关德文原版论述见印刷页113—116（OCR定位，页图待视觉校核）
 tags: [development, continuity, readiness, learning-sequence, individual-differences]
-related_skills: [cangjie-m105-play-as-work, cangjie-m105-self-activity-audit, cangjie-m105-gift-sequence]
+related_skills: [cangjie-m105-play-as-work, cangjie-m105-self-activity-audit]
 ---
 
 # 发展连续性与学习准备度
