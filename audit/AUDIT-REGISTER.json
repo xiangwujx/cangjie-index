@@ -468,8 +468,8 @@
       ],
       "risk_level": "medium",
       "status": "in_progress",
-      "evidence": "A common Grade 5 equivalent-fractions task was compared under no-Skill baseline, Sweller single-Skill, and a multi-Skill combination. Provisional rubric scores were 65, 81, and 90, respectively. This was a model self-evaluation and desk simulation only.",
-      "disposition": "Treat as hypothesis-generating. Require independent blind teacher review and classroom measures before claiming effectiveness."
+      "evidence": "A common Grade 5 equivalent-fractions task was compared under no-Skill baseline, Sweller single-Skill, and a multi-Skill combination. Provisional rubric scores were 65, 81, and 90, respectively. This was a model self-evaluation and desk simulation only. 2026-12-25 measurement-validity recheck of T-EDU-001 found a construct wording error: protocol calls changed whole size with same fraction notation a 'non-equivalent' case, conflating fraction value with actual quantity. C2 output itself distinguishes ratio and actual quantity, so protocol and output are inconsistent. Also rubric lacks intermediate score anchors, results omit prompt/model/version/output-length/time controls, five-Skill C2 lacks ablation, and no delayed retention measure. See audit/effectiveness/EDU-EFFECTIVENESS-PILOT-01-MEASUREMENT-VALIDITY-RECHECK-2026-12-25.md.",
+      "disposition": "Treat as hypothesis-generating. Require independent blind teacher review and classroom measures before claiming effectiveness. Before any E1/E2/E3 follow-up, correct task wording to separately test fraction value and actual quantity; add behaviorally anchored rubric levels; record full prompts, model and Skill versions, output lengths and times; test minimal vs full Skill combinations; add delayed retention and transfer measures. Current 65/81/90 remain E0 exploratory self-ratings only, not evidence of learning-effect improvement."
     },
     {
       "id": "SRC-0007",
