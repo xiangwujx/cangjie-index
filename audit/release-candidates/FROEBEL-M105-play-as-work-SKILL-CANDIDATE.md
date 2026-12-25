@@ -6,7 +6,7 @@ description: |
 source_book: 《人的教育》 Friedrich Fröbel
 source_chapter: Hailmann英译本：§§45（印刷页94）、80（印刷页55）；1826德文原版：§80游戏段落印刷页69（数字化扫描OCR定位，页图待视觉校核）；§45相关德文原版论述见印刷页113—116（OCR定位，页图待视觉校核）
 tags: [play, self-activity, early-childhood, autonomy, observation]
-related_skills: [cangjie-m105-self-activity-audit, cangjie-m105-gift-sequence, cangjie-m105-developmental-stages]
+related_skills: [cangjie-m105-self-activity-audit, cangjie-m105-developmental-stages]
 ---
 
 # 游戏、自主活动与教育性介入
