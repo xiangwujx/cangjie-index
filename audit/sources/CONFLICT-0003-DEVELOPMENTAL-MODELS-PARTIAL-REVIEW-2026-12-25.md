@@ -326,7 +326,7 @@ CONFLICT-0003保持in_progress。Piaget原著完成了少量关键段落定点�
 - m85的I段仍写“柯尔伯格反复警告：诊断是理解的工具，不是归类的尺子”，但R段已经明确标为解析稿转述、原著页码待核。当前没有直接原著定位支撑“反复警告”及该句的作者归属，应降为“本Skill的应用边界/解析稿归纳”。
 - m85的E段“诊断结果不外传、不入库、不作评价依据”是本Skill的伦理与隐私操作规则，不能直接归为Kohlberg理论主张。可保留，但标为O（Skill作者操作化）。
 - m86仍把“定位而不定级”及“阶段是理由结构，年龄只是常见出现时间的统计描述”标成【原文】，却只给解析稿章节锚点、无原著页码与可核对逐字文本。必须降为“解析稿转述/操作化”；“不外传、不公开评级、不分班”的规则标为O，不得冒充Kohlberg原句。
-- m85 A1“海因茨两难的海量访谈”与原研究规模描述不匹配。Kohlberg (1975) 报告的纵向样本为75名男孩、追踪12年；“海量”应删除，改为明确研究设计与样本，不把多文化样本与纵向样本混为一组。
+- m85 A1“海因茨两难的海量访谈”与原研究规模描述不匹配。必须纠正前一版审计记录中的样本混淆：Kohlberg 1975年《Moral Education for a Society in Moral Transition》原文第48页（PDF第2页）写明，其验证研究之一是芝加哥地区50名男孩、初访年龄10—16岁、此后每三年复访；另有土耳其六年纵向研究及多个国家/地区的横断与纵向研究。75名美国男孩这一数字见于对Kohlberg 1968年研究的二手教学资料，不能移植到1975年这篇文章。m85 A1的“海量访谈”应删除；若要写样本，必须明确对应哪一篇研究、哪一组样本。
 - 跨文化普遍性：Boyes & Walker (1988) 的摘要一方面认为严格阶段模型的认知发展标准在不同文化中有支持，另一方面指出若干文化的重要道德概念可能被遗漏或误解。正确判定是“有支持、也有边界争议”，不应简化为“已证明普遍”或“完全不普遍”。
 
 ### AH. 本轮判定
@@ -343,3 +343,20 @@ CONFLICT-0003保持in_progress。Piaget原著完成了少量关键段落定点�
 - Flavell (1993), “The Development of Children's Understanding of False Belief and the Appearance-Reality Distinction”：https://doi.org/10.1080/00207599308246944
 - Baillargeon (1987), “Object Permanence in 3½- and 4½-Month-Old Infants”：https://doi.org/10.1037/0012-1649.23.5.655
 - Boyes & Walker (1988), “Implications of Cultural Diversity for the Universality Claims of Kohlberg’s Theory of Moral Reasoning”：https://doi.org/10.1159/000273203
+
+
+## 十二、柯尔伯格1975年原始文章的样本数纠错（2026-12-25）
+
+重新打开并逐行核对Kohlberg发表于《Educational Leadership》1975年10月的原文《Moral Education for a Society in Moral Transition》。原文第48页（PDF第2页）明确记载：
+- 20年研究中的芝加哥地区样本为50名男孩，来自中产与工人阶级家庭；
+- 初次访谈年龄为10—16岁；
+- 此后每三年复访；
+- 另有土耳其村庄与城市男孩的六年纵向研究；
+- 另有加拿大、英国、以色列、土耳其、台湾、尤卡坦、洪都拉斯、印度等地的横断或纵向研究。
+
+因此，前一版报告中“1975年研究为75名男孩”的表述错误，现已更正。75名男孩的数字来自其他研究/二手教学资料，不能移植到1975年这篇文章。m85 A1“海因茨两难的海量访谈”缺乏样本与研究设计定位，应删除“海量”，并将海因茨两难、研究样本、纵向验证研究分开描述。
+
+这一纠错也说明：同一作者、相近年代的不同研究不能只凭主题相似就合并样本；必须逐篇绑定标题、年份、样本、设计与原文页码。
+
+原始文献：
+- Kohlberg (1975), “Moral Education for a Society in Moral Transition,” Educational Leadership, October 1975, pp. 46–51. 原文PDF：https://files.ascd.org/staticfiles/ascd/pdf/journals/ed_lead/el_197510_kohlberg.pdf
