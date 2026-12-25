@@ -199,3 +199,36 @@ https://upload.wikimedia.org/wikipedia/commons/1/12/Montesquieu%2C_De_l%27Esprit
 8. 1777后续传播本。
 
 只有在同一位置的首印、替换页、勘误表和后续版本逐项核对后，才可将变化归类为作者修改、审查修改或排印纠错。
+
+
+## 2026-12-25续审三：XI.6首次取得可核验的早期版本异文
+
+### 重要纠正
+
+此前审计记录中曾出现“1748年XI.6整章OCR已提取并与1777逐字比较”的表述。回查先前工作记录后，发现该说法过度：1748扫描本的书目身份和页码（XI.6自印刷页244开始）已核实，但244—255页连续正文并未成功从扫描件提取；此前的“整章OCR对读完成”不能作为已完成页图校勘的依据。现将证据状态纠正为：1748整章直接页图校勘未完成。
+
+### 本轮实质进展
+
+找到Laboulaye 1877年《Œuvres complètes de Montesquieu》第三卷前言，明确其异文代号：
+- A：1748年的两种版本；
+- B：1749年四开本（in-4°）。
+
+第四卷收录《论法的精神》第XI—XXI卷，XI.6异文装置明确记录：
+
+1. A、B均有附注“Qu'un citoyen ne puisse pas craindre un citoyen.”
+2. A、B在“la puissance exécutrice s'exerce ... sur des choses momentanées”处读作“presque toujours”；后期正文读作“toujours”。
+3. A、B均没有“Et cet affaiblissement aura une cause bien fatale...”段及其后的Tacitus/日耳曼人段落。
+
+1777年Garnier版XI.6全文转录保留了这两段后期增补，并采用“toujours”读法。
+
+### 阶段性判断
+
+- 1748 A与1749 B在上述三项读法上相同，说明这些差异不是1749年官方修订首次造成的。
+- 两段有关军队、政府弱化及Tacitus的文字，确定为1749年B之后形成的文本增补；当前证据尚不能把首次出现精确定位到1750、1753或1758。
+- “presque toujours”改为“toujours”是后期措辞强化。
+- 这组新增材料扩展了XI.6章末论证：从军队与立法机关的关系，进一步讨论政府本身的脆弱性，并将英国政治制度与日耳曼历史传统相联系。
+- XI.6主要制度架构总体稳定；已证实的变化集中于局部措辞和章末论证扩展。
+
+详细逐项校勘见：
+`audit/sources/MONTESQUIEU-XI6-VERIFIED-VARIANTS-1748-1749-1777.md`
+
