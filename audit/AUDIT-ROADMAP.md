@@ -267,3 +267,20 @@
 - 已更新play-as-work和self-activity-audit两份审计草稿，并将证据路径加入SRC-0006。
 
 本次只核验Hailmann 1887英译本的有限页码，不等于德文原著校勘，也不等于七卡家族来源审计完成。SRC-0006继续保持accepted，DEP-0001继续保持remediation；原始教育库未修改。
+
+
+## 十五、种子隐喻、家庭教育与恩物体系来源归属复核（2026-12-25）
+
+新增专项报告：
+
+`audit/sources/FROEBEL-M105-SEED-FAMILY-AND-GIFTS-SOURCE-ATTRIBUTION-2026-12-25.md`
+
+本轮确认三项需要严格区分的来源层次：
+
+1. **种子隐喻**：Hailmann 1887英译本第2、4页可支持福禄贝尔关于“本质展开/内在法则”的哲学命题；本轮未找到“Der Same enthält die Pflanze”在《人的教育》中的原文页码。“儿童是种子、教师是园丁”暂列解释性隐喻，不列原文。
+2. **家庭教育**：第55、98页支持家庭经验及儿童模仿父母成人活动的重要性；尚不足以支持“母亲是第一个教育者”或“家庭与母亲是教育的第一个花园”为《人的教育》原句。1895年Mother-Play编订本另有编辑、译者角色，须与福禄贝尔原文分开。
+3. **恩物与作业**：Hailmann版本后部“School and the Family”及恩物/作业分类表属于译者/编者整理说明，其中明言恩物与作业的区分“though never clearly formulated by Froebel”。因此不能把该分类表及解释直接归为福禄贝尔本人完整提出的理论。五步流程继续标记为蒸馏者综合。
+
+已更新seed-lens、first-garden、gift-sequence三份审计修订稿，并在SRC-0006登记新报告路径。原始教育库仍未修改。
+
+本轮来源状态仅为Hailmann 1887英译本可检索文本层面的初步核验；德文底本逐句校勘、原版页图上下文检查、Mother-Play初版谱系、独立复核与实测仍未完成。
