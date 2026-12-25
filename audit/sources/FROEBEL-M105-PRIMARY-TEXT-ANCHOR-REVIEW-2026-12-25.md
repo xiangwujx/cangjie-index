@@ -249,3 +249,12 @@ Hailmann英译本中对应的§40段落位于印刷页84—86附近。当前德�
 - `audit/release-candidates/FROEBEL-M105-developmental-stages-SKILL-CANDIDATE.md`
 - `audit/release-candidates/FROEBEL-M105-play-as-work-SKILL-CANDIDATE.md`
 - `audit/sources/FROEBEL-M105-P-CLAIM-LEDGER-2026-12-25.md`
+
+
+## 十五、原版页图校勘尝试及限制（2026-12-25）
+
+本轮尝试对1826年德文原版扫描PDF中的关键页（印刷页10、12—17、20—21、69、100—108、113—116）进行页面截图核对，但当前网页读取通道对该PDF的截图请求均返回不可访问错误。虽然可检索OCR文本能够返回相应页码和段落内容，本轮无法声称已经人工核对原版页图。
+
+因此，前述所有德文原版页码和引文仍统一标记为D1（原版扫描OCR定位），不升级为D2（原版页图逐字校勘）。后续如能通过可访问的原版扫描文件或实体版本取得页面图像，再检查Fraktur字形、OCR误识、断行、标点和段落边界。
+
+当前最需要页图复核的页组：pp.10—17、20—21、24—25、69、100—108、113—116，以及Lange编本第二卷第47页。
