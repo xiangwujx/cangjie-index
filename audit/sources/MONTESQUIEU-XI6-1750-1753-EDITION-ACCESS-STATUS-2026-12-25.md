@@ -290,3 +290,25 @@ PDF模式：
 - 1757—1758身后版：仍需直接对读XI.6。
 
 本轮最重要的发现不是一个已确认异文，而是一个版本史问题：1751年题名页自称作者校订，且有可下载全文的数字馆藏。必须把它纳入版本谱系核查，避免把1750简单当作所有后续生前文本的终点。
+
+
+## 新增1751年版结构证据：六部分与XI.6定位
+
+ETH-Bibliothek Zürich / e-rara，Rar 6321，VLID 8273980的目录直接显示全书六部分分组：
+- 第一部分：Livre I—VIII；
+- 第二部分：Livre IX—XIII；
+- 第三部分：Livre XIV—XIX；
+- 第四部分：Livre XX—XXIII；
+- 第五部分：Livre XXIV—XXVI；
+- 第六部分：Livre XXVII—XXXI。
+
+Livre XI属于第二部分，印刷页从297页开始；馆藏结构目录将其数字PDF位置标为第336页附近。该定位为分卷结构索引，不能与印刷页码混同。
+
+Jérémy Naïm与David Roulier 2021年论文指出，六部分划分源于孟德斯鸠本人的结构意图：Jacob Vernet在1748年初版校订时没有落实；孟德斯鸠在1751年版中事后补入；后来的十八世纪版本没有保留。论文还指出，这些部分没有独立标题，且全书书目编号连续，因此应将其视为全书宏观结构的作者性分组，而非普通目录索引。
+
+来源：
+- e-rara馆藏记录：https://www.e-rara.ch/zut/content/titleinfo/8273980
+- e-rara分卷结构：https://www.e-rara.ch/zut/content/structure/8273980
+- Naïm & Roulier, 2021：https://www.fabula.org/pdf/colloques-7280.pdf
+
+这构成一项已证实的结构性修订，但仍不能回答1751年XI.6正文中的具体异文。尚待核对：“presque toujours/toujours”、政府弱化段、Tacitus段。PDF和全文下载端点本轮仍未能由网页接口打开；不得将结构目录当作正文校勘。
