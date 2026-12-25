@@ -313,9 +313,9 @@
         "xiangwujx/cangjie-computer-information-skills"
       ],
       "risk_level": "medium",
-      "status": "open",
-      "evidence": "Both explain conditional interpretation of p-values and warn against equating significance with truth; both recommend effect sizes/intervals.",
-      "disposition": "Consider shared statistical-inference core with domain examples and source-specific provenance."
+      "status": "accepted",
+      "evidence": "Both explain conditional interpretation of p-values and warn against equating significance with truth; both recommend effect sizes/intervals. Direct full-text review of both cards completed on 2026-12-25. Both cases are D3 partial overlap, not exact or highly equivalent duplicates. P-value cards share conditional interpretation and anti-threshold-dogmatism core but differ in domain configuration and steps; both source chains lack page-level verification and are covered by SRC-0001. Grammar cards share generative definition and undergeneration/overgeneration checks but differ in source work and transfer scope; operationalization must not be attributed directly to Chomsky. Four source cards and Git blob SHAs are recorded in audit/duplicates/DUP-0004-0005-PVALUE-GRAMMAR-CROSS-REPO-REVIEW-2026-12-25.md.",
+      "disposition": "Keep both cards. Recommend shared statistical-inference core plus epidemiology/statistics domain configurations; specify effect-size/interval reporting and test assumptions; strengthen source anchors before treating claims as source-verified. No merge/delete; original repositories unchanged. See the combined review report."
     },
     {
       "id": "TERM-0001",
@@ -353,9 +353,9 @@
         "xiangwujx/cangjie-computer-information-skills"
       ],
       "risk_level": "medium",
-      "status": "open",
-      "evidence": "Both Skills derive from Chomsky's generative definition of grammar as generating all and only grammatical sentences and use coverage/exclusion checks. One expands the method into legal-set definition, undergeneration/overgeneration tests, revision, and boundaries; the other provides a shorter formulation.",
-      "disposition": "Candidate for shared canonical core plus source-specific configurations. Compare line by line and seek author approval before changing either original Skill."
+      "status": "accepted",
+      "evidence": "Both Skills derive from Chomsky's generative definition of grammar as generating all and only grammatical sentences and use coverage/exclusion checks. One expands the method into legal-set definition, undergeneration/overgeneration tests, revision, and boundaries; the other provides a shorter formulation. Direct full-text review of both cards completed on 2026-12-25. Both cases are D3 partial overlap, not exact or highly equivalent duplicates. P-value cards share conditional interpretation and anti-threshold-dogmatism core but differ in domain configuration and steps; both source chains lack page-level verification and are covered by SRC-0001. Grammar cards share generative definition and undergeneration/overgeneration checks but differ in source work and transfer scope; operationalization must not be attributed directly to Chomsky. Four source cards and Git blob SHAs are recorded in audit/duplicates/DUP-0004-0005-PVALUE-GRAMMAR-CROSS-REPO-REVIEW-2026-12-25.md.",
+      "disposition": "Keep both cards. Recommend shared generative-definition core plus domain-specific configurations; label general rule-design steps as operationalization/transfer, not Chomsky's direct instructions; strengthen edition/page-level source anchors. No merge/delete; original repositories unchanged. See the combined review report."
     },
     {
       "id": "CONFLICT-0001",
