@@ -1638,7 +1638,7 @@
     },
     "original_skill_mutation_policy": "No deletion, merge, or overwrite in domain repositories without evidence-backed remediation, versioned change, and independent review."
   },
-  "last_recheck": "2026-12-25: verified Kohlberg 1984 pp.46-47 90% intuitive-scoring agreement only for trained/experienced scorers; formal MJI three stories/six issues; Snarey 1985 45 studies/27 cultural areas (38 cross-sectional, 7 longitudinal), with sequence support and important cultural/measurement limits.",
+  "last_recheck": "2026-12-25: completed static trigger/negative-misuse review of all ten Kohlberg m85/m86 Skills; formal MJI simulation, blinded double-scoring, and inter-rater reliability tests remain pending.",
   "lastRecheck": "2026-12-25: all seven m105 replacement drafts created and family consistency report completed; source verification, independent review, and regression testing remain open.",
   "chen_heqin_1925_source_recheck": {
     "status": "in_progress_primary_text_recheck",
@@ -1805,5 +1805,18 @@
     ],
     "report": "audit/sources/CONFLICT-0003-DEVELOPMENTAL-MODELS-PARTIAL-REVIEW-2026-12-25.md",
     "report_section": "48"
+  },
+  "kohlberg_m85_m86_static_test": {
+    "status": "static_scenario_review_complete_runtime_and_reliability_tests_pending",
+    "cards": 10,
+    "positive_trigger_and_negative_misuse_cases": "Documented in report section 49 for all ten m85/m86 Skills.",
+    "required_guards": [
+      "No stage determination from a single response.",
+      "Informal three-question prompts are not the standardized Moral Judgment Interview.",
+      "90% interrater agreement applies only to thoroughly trained or experienced intuitive scorers.",
+      "Stage 6 not being separately scored does not prove nobody reaches it or refute its philosophical argument.",
+      "Four-category reason index, five-step conflict process, three-line reading, and four-lens critique are distiller operationalizations, not Kohlberg's original procedures."
+    ],
+    "limits": "No real MJI administration, blinded double-scoring, or inter-rater reliability experiment performed."
   }
 }
