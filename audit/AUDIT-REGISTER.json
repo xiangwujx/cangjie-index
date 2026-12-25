@@ -322,9 +322,13 @@
         "xiangwujx/cangjie-computer-information-skills"
       ],
       "risk_level": "medium",
-      "status": "open",
-      "evidence": "Both explain conditional interpretation of p-values and warn against equating significance with truth; both recommend effect sizes/intervals. 2026-12-25 re-read both same-slug Skills: medical/Rothman and computer-information/Wasserman share the same P-value interpretation core (conditional on null, not probability of truth, not effect size, avoid binary threshold conclusions, use estimates/intervals) but have distinct domain applications and execution details. Both R sections lack precise page-level anchors; the medical card marks its chapter target unverified.",
-      "disposition": "Consider shared statistical-inference core with domain examples and source-specific provenance. 2026-12-25: D3 partial overlap; retain both, create shared P-value interpretation core with epidemiology and statistical-inference configurations. This is refinement of an already-counted same-slug candidate, not a new duplicate group. Add page-level sources and separate original-author claims from modern reporting guidance. See audit/duplicates/DUP-0004-PVALUE-CRITIQUE-COMPARISON-2026-12-25.md."
+      "status": "accepted",
+      "evidence": "Both explain conditional interpretation of p-values and warn against equating significance with truth; both recommend effect sizes/intervals. 2026-12-25 re-read both same-slug Skills: medical/Rothman and computer-information/Wasserman share the same P-value interpretation core (conditional on null, not probability of truth, not effect size, avoid binary threshold conclusions, use estimates/intervals) but have distinct domain applications and execution details. Both R sections lack precise page-level anchors; the medical card marks its chapter target unverified. Direct source-card reread on 2026-12-25: medical card R only states that the parse mentions a critical discussion of statistical inference, with exact chapter still unverified; computer-information card R relies on a compliance note that the book covers tests, p-values and intervals. Both explicitly label R as paraphrase/inference, not quotation. Thus D3 overlap is established at the distilled-card method layer; equivalence of the two authors' primary arguments is not established.",
+      "disposition": "Retain both source-specific cards; no deletion or merge. Treat D3 as card-level partial overlap only, not proof of identical authorial arguments. Keep source verification open in the cards' quality follow-up: medical source requires precise Rothman chapter/pages; computer-information source requires Wasserman edition/pages/formula anchors. Separate modern reporting guidance from author claims.",
+      "report_paths": [
+        "audit/duplicates/DUP-0004-PVALUE-CRITIQUE-COMPARISON-2026-12-25.md"
+      ],
+      "last_rechecked": "2026-12-25: directly reread both Skill files; confirmed method-level overlap and insufficient primary-source anchors; no severe defect requiring deletion."
     },
     {
       "id": "TERM-0001",
