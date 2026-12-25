@@ -326,9 +326,9 @@
         "xiangwujx/cangjie-math-stat-skills"
       ],
       "risk_level": "medium",
-      "status": "open",
-      "evidence": "One Skill compares self-assessment with observed performance; the other compares stated probabilities with empirical frequencies.",
-      "disposition": "Disambiguate display names and trigger metadata; keep both Skills."
+      "status": "accepted",
+      "evidence": "One Skill compares self-assessment with observed performance; the other compares stated probabilities with empirical frequencies. Direct full-text review identifies the education card as cangjie-m185-calibration-check (self-judgment vs actual performance/process evidence) and the math-statistics card as cangjie-calibration-check (probability forecasts vs empirical event frequencies). This is D4 terminology collision: shared abstract compare-judgment-to-observation structure, but different construct, unit of analysis, evidence and metric. Full comparison and provenance caveats recorded in audit/duplicates/TERM-0001-SELF-ASSESSMENT-VS-PROBABILITY-CALIBRATION-REVIEW-2026-12-25.md.",
+      "disposition": "Keep both Skills. Disambiguate display names and triggers as self-assessment calibration vs probability forecast calibration; avoid the bare trigger 'calibration'; add reciprocal terminology notes. Improve the education card's self-report/process-evidence comparison criteria and the probability card's binning/sample-size/dependence boundaries. No original repository edits; changes require separate approval."
     },
     {
       "id": "SRC-0001",
