@@ -76,3 +76,40 @@ Oldenburg数字馆藏发现另一种1749年Amsterdam/La Compagnie版：
 - 1749官方49PHM：BnF/Gallica NUMM-9761532中XI.6页图。
 
 取得后逐段记录印刷页码、拼写、标点、正文/脚注层级，并用Laboulaye装置和ENS批判版做交叉核验。
+
+
+## 版本边界的进一步校正（本轮后续检索）
+
+### 1749年不能统称为一个“修订版”
+
+BnF另有一条1749年三卷八开本记录（FRBNF331041366）：
+https://catalogue.bnf.fr/ark:/12148/cb331041366
+
+它与本研究已经识别的官方四开本（FRBNF30970357，2 parts in 1 vol., in-4）属于不同的物理版本形态。Laboulaye的校勘符号B明确指向“édition de 1749 in-4°”，因此本报告中“A/B均无两段新增”这一结论，严格说是针对1748年A组和1749年四开本B，不应泛化为所有1749年印本。
+
+### 1750年批判版基础文本的身份
+
+ENS《论法的精神》批判版Livre VII说明其基础文本为：
+- “Genève, Barrillot, 1750”（实际Paris, Huart et Moreau）；
+- 三卷十二开本；
+- 作者生前最后出版的版本；
+- 其校勘底本藏于威尼斯Marciana图书馆，馆藏号207.D.182-184。
+
+ENS说明页/批判版文件：
+https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
+
+这与Wellcome所藏的1750 Edinburgh/Balfour版不是同一书目身份。故后续获取1750文本时，优先级应调整为ENS所指向的“Geneva/Barrillot—实际Paris/Huart & Moreau”三卷十二开本及Marciana底本；Edinburgh/Balfour作为另一个1750见证保留，不得混用。
+
+### 当前结论的精确表述
+
+目前可证：
+- 1748年两种版本与1749年四开本B均无两段增补（依据Laboulaye装置）；
+- 1758文本和1777文本均有两段增补；
+- 首次出现仍在1749年四开本之后、1758年之前。
+
+尚不能证：
+- 1749年三卷八开本是否与四开本B在XI.6上完全一致；
+- 1750年最后生前版是否已经含两段增补；
+- 两段增补是否在1753年版首次出现。
+
+因此，下一步应优先取得ENS批判版所据1750年Marciana本的XI.6页图/转录，再核1753年第一卷。 
