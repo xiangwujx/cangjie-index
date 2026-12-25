@@ -116,3 +116,46 @@
 4. Flavell、Kohlberg相关来源核验继续按原计划推进。
 
 CONFLICT-0003保持in_progress。两张Skill已实际修改，但来源核验尚未完成。
+
+
+## 七、皮亚杰发展理论群追加审计（2026-12-25）
+
+### K. 样本描述纠错：m270《儿童智力的起源》
+
+心理学库m270的阶段卡原写“三个日内瓦中产家庭的孩子”，属于事实错误。皮亚杰婴儿期纵向研究观察的是他自己的三个孩子，属于同一家庭的个案材料，不是三个家庭。Cambridge Companion to Piaget 的“Infancy”章节明确记载三名儿童姓名及其为皮亚杰自己的孩子；本次已将m270-stage-is-structure-not-calendar中的样本表述修正，并将“六阶段固定顺序”降为皮亚杰理论模型主张，不等同于所有婴儿在所有任务上都呈现严格整齐的阶段序列。
+
+### L. 教育库m161《教育科学与儿童心理学》七卡
+
+逐卡回读并修正：
+- `maturity-training-match`：R段改为解析稿转述；守恒任务与分数教学示例标明来源性质；删除“全球数学教育转向先操作后符号”的无证据历史因果断言。
+- `structure-diagnosis`：将守恒、可逆性、观点采择三类探针明确标为蒸馏者组合的操作化线索，不再伪装成皮亚杰提出的标准化“三探针量表”；液体守恒任务不能单独证明儿童整体结构水平，也不能推出结构形成前的算术教学一概无效。
+- `action-symbol-ladder`：R段改为解析稿转述；分数教学示例标为蒸馏者构造；删除“先操作后符号成为全球数学教材普遍设计”的未经证明主张。
+- `reinvention-principle`：引文标为解析稿转述、原著页码待核；把“皮亚杰证明主动活动是认知发展的力学必然”降为理论论证，不再写成普遍因果定律；分数折剪示例标为构造案例。
+- `image-vs-operation`：R段和教学示例改标为解析稿转述/操作化，等待原著页码核验。
+- `disequilibrium-engine`：R段改标为解析稿操作化；分数案例标为构造示例；删除“守恒任务成为超前教学有害的可验证演示”这一过度推论。
+- `four-factor-attribution`：R段改标为解析稿归纳；分数教学个案标为构造示例。成熟、物理经验、社会经验、平衡化四因素框架暂予保留，原著页码待核。
+
+### M. 心理学库m270《儿童智力的起源》相关卡
+
+- `stage-is-structure-not-calendar`：更正样本为皮亚杰自己的三个孩子（同一家庭）；R段明确为解析稿整理，不是逐字原文；跨文化阶段顺序与年龄差异的概括列为待补独立研究。
+- `three-level-circular-reaction`、`object-permanence-means-end-coin`：R段改标为解析稿整理，原版页码尚未核验。
+- `violation-of-expectation-check`：明确违背预期范式属于皮亚杰之后的研究；1987年实验的作者、样本年龄、范式与结果待逐篇核对，不能与皮亚杰原著混写。
+- `capability-vs-performance`：将“能力—表现区分在当时尚未系统提出”标为待核研究史判断，不再当作确定事实。
+- `three-controversy-sorting`：经验／框架／价值三类分流明确标为蒸馏者从解析稿整理出的分析框架，不归为皮亚杰本人提出的分类法。
+
+### N. m160平衡化概念纠偏
+
+教育库 `cangjie-m160-equilibration-engine` 原把平衡化描述为“有效性担保”，并将认知结构变化类比为知识系统不是被证据推翻、而是被内部矛盾推动升级。此处跨越了理论解释与真理/有效性判断的边界。
+
+处置：已改为同化—顺应协调与结构重组机制；明确平衡化不自动证明结构内容为真，也不授予逻辑有效性；与库恩、拉卡托斯仅可作有限比较，不能认定为同一机制。月度观点对照练习标为蒸馏者构造的迁移示例。
+
+### O. 来源与证据限制
+
+本轮Library按三部皮亚杰书名检索，未找到可直接逐页校勘的原著文件或原始解析稿；检索结果主要为哲学框架文档。已定位到《儿童智力的起源》1952年英文版公开扫描件，但尚未逐页核对。本次样本事实参考Cambridge Companion to Piaget的“Infancy”章节；阶段理论解释力争议参考Brainerd关于认知发展阶段问题的经典论文。外部二手学术来源可用于校正样本与研究史，不能替代指定版本原著校勘。
+
+来源：
+- Cambridge Companion to Piaget, “Infancy”: https://www.cambridge.org/core/books/abs/cambridge-companion-to-piaget/infancy/AB60C91477E764A37AA7C6DA5E5CB30E
+- Piaget, The Origins of Intelligence in Children (1952 scan): https://sites.pitt.edu/~strauss/origins_r.pdf
+- Brainerd, “The stage question in cognitive-developmental theory”: https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/stage-question-in-cognitivedevelopmental-theory/B7747E2F87B11C95965FAFDD77330B08
+
+CONFLICT-0003继续保持in_progress。以上完成的是卡片级来源标注与概念边界整改，不等于Piaget原著已完成逐页校勘，也不等于阶段理论争议已裁决。
