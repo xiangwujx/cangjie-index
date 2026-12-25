@@ -65,7 +65,6 @@ related_skills: [cangjie-m105-seed-lens, cangjie-m105-self-activity-audit]
 
 - composes-with: `cangjie-m105-seed-lens`（审视发展观前提）
 - composes-with: `cangjie-m105-self-activity-audit`（检查学习者实际参与）
-- composes-with: `cangjie-m105-gift-sequence`（材料层面的条件支持）
 
 ## 审计信息
 
