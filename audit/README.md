@@ -107,3 +107,4 @@
 
 - [SRC-0003：德雷克斯四张教育Skill实施级整改与回归测试](remediation/cross-domain/SRC-0003-IMPLEMENTATION-READY-PATCH-AND-REGRESSION-2026-12-25.md)
 - [SRC-0004：福禄贝尔m105七张Skill实施级整改与回归测试](remediation/cross-domain/SRC-0004-IMPLEMENTATION-READY-PATCH-AND-REGRESSION-2026-12-25.md)
+- [SRC-0004补充核验：福禄贝尔发展分期、年龄区间与Skill作者加工边界](remediation/cross-domain/SRC-0004-PRIMARY-SOURCE-AND-ATTRIBUTION-ADDENDUM-2026-12-25.md)
