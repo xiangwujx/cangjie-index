@@ -804,3 +804,41 @@ https://montesquieu.ens-lyon.fr/IMG/article_PDF/XI-6-On-the-English-Constitution
 - ENS批判版Livre VII的版本符号、1750与1753文本地位说明：https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
 - BnF La Brède手稿说明：https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu
 - 《论法的精神》手稿与Dossier目录、在线资源说明：https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr
+
+
+## 2026-12-25续审十六：XI.6的版本史必须向前追溯到独立手稿，而非从1748年印本起算
+
+本轮检索到关于“英国宪制”手稿的学术研究，提示XI.6在进入《论法的精神》印本之前，已经存在独立的手稿生成阶段。
+
+### 1. 手稿先于《论法的精神》印本，并非为1748年出版临时写成
+
+研究者讨论认为，关于英国宪制的独立手稿形成于1730年代。Shackleton依据孟德斯鸠儿子与继承人的说法，主张写于1734年；Catherine Volpilhac-Auger对这一确切年份提出保留，认为更晚的写作时间仍有可能，但手稿肯定不晚于1739年完成。随后孟德斯鸠将该手稿插入《论法的精神》的对开页，并作了若干改动。
+
+因此，XI.6的文本史至少有三个层次：
+1. 独立的“英国宪制”手稿；
+2. 手稿并入《论法的精神》工作稿时的调整；
+3. 1748年以后各印本的修订、勘误与编辑传承。
+
+确切写作年份尚未完全解决，不应把1734写成无争议事实。
+
+### 2. 手稿阶段已有结构性重组
+
+该研究指出，XI.6并非孤立地产生于1748年，而是与孟德斯鸠此前关于政治自由的论述发生了重新整合。独立手稿并入全书时，作者作了少量改动；学者还指出，现存最终稿中的某些句子是后加的，用来把原先关于英国宪制的讨论与《论法的精神》中“政治自由”的整体论述联系起来。
+
+这意味着后续校勘不能只问“1748到1750改了什么”，还要区分：
+- 原独立手稿已有内容；
+- 并入全书时的结构性补接；
+- 1748印本之后的作者修订；
+- Vernet等编辑者介入；
+- 身后编订。
+
+### 3. 对研究范围的调整
+
+本项目的XI.6版本演变报告应新增“手稿前史”层，但不能将手稿变化与印本异文混在同一张表中。建议采用双轨结构：
+- **生成史轨道**：独立手稿 → 并入全书工作稿 → 1747年1月前后抄清稿；
+- **印刷传播轨道**：1748初版 → 1749不同开本/印本 → 1750PHM → 1753G → 1757—1758身后版 → 1777再版。
+
+### 来源
+- “On Political Liberty: Montesquieu’s Missing Manuscript,” Political Theory（SAGE），讨论英国宪制手稿的日期争论、其并入《论法的精神》工作稿及两者差异：https://journals.sagepub.com/doi/10.1177/0090591710394088
+- 《孟德斯鸠词典》关于手稿与《论法的精神》文本档案的说明：https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr
+- BnF关于《论法的精神》现存工作稿、抄清和出版流程的说明：https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu
