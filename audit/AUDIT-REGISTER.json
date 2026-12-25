@@ -919,10 +919,11 @@
         "xiangwujx/cangjie-politics-ir-skills"
       ],
       "risk_level": "medium",
-      "status": "accepted",
+      "status": "accepted_remediation_draft_prepared",
       "evidence": "Cross-domain sample review of 18 Skill cards across 9 repositories in four method clusters. No direct same-object/same-condition logical contradiction confirmed. Causality: intervention is overclaimed as the only causal identification route; longitudinal design is not sufficient by itself; chaos sensitivity does not nullify causal mechanisms. Feedback: learning feedback, process praise, control-loop feedback, delay, relevance feedback, and climate feedback share a broad return-information pattern but differ in object, state variables, purpose and time scale. Decision: Simon analyst workflow, Damasio individual cognitive-affective process, Savage loss-based statistical decision theory, and Schmitt exception/sovereignty theory are different analytical levels. Calibration: self-assessment calibration, probabilistic forecast calibration, calibration-vs-resolution, and within-core perceptual refinement are distinct constructs.",
-      "disposition": "Retain all original Skills; do not merge or delete. Create an audit-only terminology layer and revise over-absolute boundaries in the causal cards. Explicitly label feedback and calibration subtypes. Preserve decision-theory level distinctions and keep Schmitt's sovereignty analysis separate from operational decision procedures. The report is a sample pilot, not full-library completion. No source-domain Skill was modified.",
-      "report": "audit/conflicts/METH-0007-causality-feedback-decision-calibration-cross-domain-review-2026-12-25.md"
+      "disposition": "Retain all original Skills; do not merge or delete. Create an audit-only terminology layer and revise over-absolute boundaries in the causal cards. Explicitly label feedback and calibration subtypes. Preserve decision-theory level distinctions and keep Schmitt's sovereignty analysis separate from operational decision procedures. The report is a sample pilot, not full-library completion. No source-domain Skill was modified. An audit-only implementation draft now proposes exact boundary revisions for three causal Skills, subtype display names for feedback/decision/calibration, and 18 regression tests. The draft is not written to source repositories and tests have not been run.",
+      "report": "audit/conflicts/METH-0007-causality-feedback-decision-calibration-cross-domain-review-2026-12-25.md",
+      "remediation_draft": "audit/remediation/cross-domain/METH-0007-CAUSALITY-TERMINOLOGY-IMPLEMENTATION-DRAFT-2026-12-25.md"
     }
   ],
   "change_log": [
