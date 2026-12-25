@@ -140,3 +140,24 @@ https://academic.oup.com/reference/62336/reference-article-abstract/554153566
 
 文本定位（Hailmann译本可检索文本）：
 https://erepository.uonbi.ac.ke/server/api/core/bitstreams/e1cf6b75-53f1-40a6-b4d4-f6564ff3c55e/content
+
+
+## 十、原著锚点与页码纠正（2026-12-25补充）
+
+本轮直接检索同译本全文索引后，纠正此前页码误记：
+- §22发展连续性：印刷页28。
+- §45男孩时期学习与教学占主导：印刷页94，不是此前误记的112—113。
+- §80儿童时期游戏：印刷页55。
+- §8葡萄藤修剪：印刷页8—10。
+- §7被动跟随原则：印刷页7—8；其后方括号内“不能放任”的解释是Hailmann译者注。
+- §9规定性干预的两类正当理由：印刷页11；其后“whole self / all-sided activity”扩展定义是Hailmann译者注。
+- §12要求适应学习者性质和需要并取得合作：印刷页13—14。
+
+家庭教育的章节编号也作了校正：§55是男孩时期寻求统一的内容，不能当作家庭与儿童关系段落。家庭经验相关依据应优先使用§§21、28—33、40、48—49、80、86；其中§48之后关于母亲处于家庭中心的方括号长注属于Hailmann译者注，§33正文自身则确有母亲早期教育角色的历史性论述。
+
+种子隐喻另有Fröbel短文《Das Samenkorn und das Kind. Ein Vergleich》，列于Lange编《Friedrich Fröbels gesammelte pädagogische Schriften》第二卷第47页起（1862/1874版）；不能归入1826年《Die Menschenerziehung》§1—4。已在seed-lens候选稿中增列该独立来源，但原版页图尚未逐字复核。
+
+恩物与作业的系统表格及定义位于Hailmann译本后部编者材料。Hailmann说明1826年《人的教育》只包含后来体系的早期迹象，并称恩物/作业区分未由Fröbel清楚表述。不能把成熟体系倒置为1826年原著现成理论。
+
+完整锚点核验报告：
+`audit/sources/FROEBEL-M105-PRIMARY-TEXT-ANCHOR-REVIEW-2026-12-25.md`
