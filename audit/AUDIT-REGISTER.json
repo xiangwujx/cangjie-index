@@ -1102,6 +1102,10 @@
     {
       "date": "2026-12-25",
       "change": "Located the 1753 Barrillot Volume I digital record (398 pages, Google Books ID 7D6W8oEbWmsC), the relevant Livre XI-bearing volume; full text access and XI.6 collation remain pending."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Corrected the 1749 witness taxonomy: separated 49PHM in-4° from the distinct 1749 Geneva three-volume in-8°; Laboulaye B applies only to the in-4° witness. Reclassified the 1751 in-12 as a separately catalogued candidate third-edition witness, with its relation to ENS 1750 Marciana base still unresolved. Recorded Laboulaye's explicit attribution of six-part structure to 1751 in-12."
     }
   ],
   "inventory": {
@@ -1645,8 +1649,8 @@
         ]
       },
       "montesquieu_1751_structural_division": {
-        "status": "1750_1751_twelvemo_candidate_printing_state_six_part_structure_confirmed_xi6_body_unread",
-        "edition": "Montesquieu, De l'esprit des loix, three-volume duodecimo witness; ETH-Bibliothek Zürich, Rar 6321; title page dated 1751; exact relation to 1750 printings unresolved.",
+        "status": "1751_in12_candidate_third_edition_six_part_structure_confirmed_by_1751_catalogue_and_laboulaye",
+        "edition": "Montesquieu, De l'esprit des loix, 3 volumes in-12; ETH-Bibliothek Zürich Rar 6321, title page dated 1751. A separate bookseller's copy is catalogued as the third in-12 edition after 1748, with pagination 447, 427, 609.",
         "structure": {
           "first_part": "Books I-VIII",
           "second_part": "Books IX-XIII",
@@ -1656,7 +1660,7 @@
           "sixth_part": "Books XXVII-XXXI"
         },
         "xi6_locator": "Livre XI is in Deuxième partie, printed page 297 onward; e-rara structure index locates the Livre XI PDF segment around digital page 336.",
-        "interpretation": "The 1751-dated witness contains six parts. Naïm and Roulier (2021) attribute the six-part division to Montesquieu's plan and say it was inserted in the 1751-dated edition. ENS identifies the 1750 three-volume duodecimo as the last lifetime publication but warns that 1750 had multiple printings. Since a surviving 1751-set catalogue reports Tome III dated 1750, the 1751 witness may be a printing/issue state within the 1750-1751 duodecimo edition history; do not treat it as a proven independent edition.",
+        "interpretation": "Treat the 1751 in-12 as a separately catalogued candidate third-edition witness, not generically as a 1750/1751 printing state. Its exact relation to the ENS 1750 Marciana in-12 base witness (reimpression, reset, issue, or distinct edition state) remains unresolved pending copy-level collation. Laboulaye 1877 explicitly says its six-part division is reproduced from the 1751 three-volume in-12 edition.",
         "pending": [
           "Compare title pages of all three ETH Rar 6321 volumes, especially Tome III",
           "Compare preliminaries, maps, signatures, typography and text against ENS Marciana 207.D.182-184",
@@ -1665,12 +1669,13 @@
         ],
         "sources": [
           "https://www.e-rara.ch/zut/content/titleinfo/8273980",
-          "https://www.e-rara.ch/zut/content/structure/8273980",
-          "https://www.fabula.org/pdf/colloques-7280.pdf"
+          "https://edition-originale.com/en/works/antique-books-1455-1820-2/philosophy-4/montesquieu-de-l-esprit-des-loix-1751-58305",
+          "https://fr.wikisource.org/wiki/Page:Vian_-_Montesquieu._Bibliographie_de_ses_%C5%93uvres,_1872.djvu/22",
+          "https://fr.wikisource.org/wiki/Page:Montesquieu_-_%C5%92uvres_compl%C3%A8tes,_éd._Laboulaye,_t3.djvu/181"
         ]
       },
       "montesquieu_1750_1751_edition_state": {
-        "status": "unresolved_printing_state_not_proven_independent_edition",
+        "status": "1751_in12_separately_catalogued_candidate_third_edition_relationship_to_1750_marciana_base_unresolved",
         "verified": [
           "ENS critical edition uses the 1750 Geneva/Barrillot three-volume duodecimo as the last lifetime-published base text",
           "ENS explicitly notes different printings of the 1750 edition remain a bibliographical research issue",
@@ -1678,13 +1683,15 @@
           "Tournai catalogue identifies a Barrillot Tome III dated 1750",
           "A 1751-dated three-volume set has been catalogued with Tome III dated 1750"
         ],
-        "conclusion": "Treat ETH Rar 6321 as a 1750/1751 candidate printing or issue state until copy-level collation; neither independent new edition nor simple reprint is proven.",
+        "conclusion": "Do not collapse the 1751 in-12 witness into a generic 1750/1751 state. Vian lists the 1751 in-12 separately from 1749 octavo and undated in-12 witnesses; a bookseller catalogue calls the 1751 copy the third in-12 edition. Exact relation to ENS 1750 Marciana witness requires copy-level collation.",
         "sources": [
           "https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf",
           "https://www.e-rara.ch/zut/content/titleinfo/8273980",
           "https://bibliotheque.seminaire-tournai.be/index.php?lvl=notice_display&id=37291",
           "https://www.bibliorare.com/wp-content/uploads/catalogue/pdf/Bordeaux-25-05-18-cat.pdf",
-          "https://fr.wikisource.org/wiki/Montesquieu._Bibliographie_de_ses_%C5%93uvres/1872"
+          "https://fr.wikisource.org/wiki/Montesquieu._Bibliographie_de_ses_%C5%93uvres/1872",
+          "https://fr.wikisource.org/wiki/Page:Vian_-_Montesquieu._Bibliographie_de_ses_%C5%93uvres,_1872.djvu/22",
+          "https://edition-originale.com/en/works/antique-books-1455-1820-2/philosophy-4/montesquieu-de-l-esprit-des-loix-1751-58305"
         ]
       },
       "montesquieu_1753_volume1_locator": {
@@ -1704,6 +1711,32 @@
           "https://play.google.com/store/books/details/Montesquieu_De_l_esprit_des_loix_ou_du_rapport_que?id=7D6W8oEbWmsC",
           "https://c18.net/vll/vll_fiche.php?id_vo_vll=5429",
           "https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf"
+        ]
+      },
+      "montesquieu_1749_witness_split": {
+        "status": "two_distinct_1749_revised_witnesses_confirmed_xi6_octavo_not_collated",
+        "witnesses": [
+          {
+            "siglum": "49PHM",
+            "format": "in-4°, two parts in one volume",
+            "pagination": "XXIV-326-[2] + XIV-398 pages",
+            "identity": "BnF FRBNF30970357; nominal Geneva/Barrillot, actually Paris/Huart, May 1749; revision supervised by Mme de Tencin and corrected by François-Vincent Toussaint",
+            "role": "ENS critical-edition witness; Laboulaye 1877 apparatus B refers to this in-4° witness"
+          },
+          {
+            "siglum": "1749G-8°",
+            "format": "3 volumes in-8°",
+            "pagination": "XXIV-356 + XVI-358 + XII-442 pages",
+            "identity": "BnF FRBNF331041366; Geneva/Barrillot, 1749; ZB Zürich 25.645 / e-rara VLID 21504241 is a digitized matching witness",
+            "role": "Separate revised edition; XI.6 not yet collated"
+          }
+        ],
+        "conclusion": "Do not transfer Laboulaye B readings from 1749 in-4° to the distinct 1749 in-8° witness.",
+        "sources": [
+          "https://catalogue.bnf.fr/ark:/12148/cb309703575",
+          "https://catalogue.bnf.fr/ark:/12148/cb331041366",
+          "https://www.e-rara.ch/zuz/content/titleinfo/21504241",
+          "https://fr.wikisource.org/wiki/Page:Vian_-_Montesquieu._Bibliographie_de_ses_%C5%93uvres,_1872.djvu/22"
         ]
       }
     },
