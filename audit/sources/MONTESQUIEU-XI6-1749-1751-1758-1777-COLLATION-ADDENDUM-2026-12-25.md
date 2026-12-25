@@ -983,3 +983,52 @@ https://mjp.univ-perp.fr/textes/montesquieu.htm
 - 把手稿抄写年代与作者创作年代区分。
 
 这项校正不改变两个目标段落的版本状态，但提高了对XI.6手稿形成过程的描述精度。
+
+
+## 二十七、1757年同年异版的进一步拆分，以及Nourse数字转录的年份纠正
+
+### 27.1 1757年另有爱丁堡Hamilton与Balfour版，不能并入伦敦Nourse本
+
+本轮检索到Wellcome Collection一条独立馆藏记录：
+- 题名：*De l'esprit des loix*；
+- 出版信息：Edinbourg : G. Hamilton & J. Balfour, 1757；
+- 馆藏数字资源：Eighteenth Century Collections Online（ECCO）；
+- Wellcome明确标注“Full text available: 1757”；
+- 记录：https://works.www.wellcomecollection.org/works/etukwege
+
+这与BnF著录的伦敦Nourse四卷十二开本（1757）是两个不同的出版对象。至少在书目层面，1757年应拆分登记为：
+1. Londres, [s.n.], 1757，Nourse四卷十二开本（BnF四个Gallica数字卷册对象）；
+2. Edinbourg, G. Hamilton & J. Balfour, 1757（Wellcome/ECCO馆藏记录）。
+
+Wellcome页面证明第二种版本及全文资源存在，但当前网页访问环境不能打开其ECCO正文，故尚未核验其XI.6，更不能把Nourse本或1758身后全集版的段落状态移植到该版。
+
+### 27.2 1757年Nourse本的Gallica入口已确认，但正文访问仍失败
+
+BnF正式目录仍将伦敦Nourse本著录为1757年四卷十二开本，并列出四个独立数字卷册；第一卷为NUMM-6243591，Gallica标识bpt6k62435918：
+https://catalogue.bnf.fr/ark:/12148/cb309703602
+
+本轮重新尝试以下原始入口：
+- https://gallica.bnf.fr/ark:/12148/bpt6k62435918
+- https://gallica.bnf.fr/ark:/12148/bpt6k62435918.texteBrut
+
+网页读取均返回访问错误，未取得XI.6原页或OCR。因此，Nourse本仍是“具体数字卷册已定位、正文未核验”，不能报告两个目标段落有或无。
+
+### 27.3 Wikisource的Nourse文本必须标为1772年，不可误作1757年
+
+本轮打开Wikisource页面“De l’esprit des lois (éd. Nourse)/Livre 11”，页面元数据明确写明：
+- Nourse, 1772；
+- tome 1；
+- 印刷页188—229。
+
+页面正文包含两个目标段落，但它是1772年Nourse文本，不是1757年Nourse四卷本：
+https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois_(%C3%A9d._Nourse)/Livre_11
+
+因此，该页只能作为1772年后期传播见证，不能用于填补1757年Nourse本的文本状态。此前已核实的1772年Wikisource对象仍应单独列入时间轴；不能因为出版者同为Nourse而将不同年份版本合并。
+
+### 27.4 本轮结论与证据状态
+
+1. 1757年不是一个单一印本节点；至少存在伦敦Nourse本与爱丁堡Hamilton/Balfour本两条独立书目记录。
+2. 两种1757年版本的XI.6正文目前都没有在本轮取得可逐字校核的原始页面；其两个目标段落状态继续标记为“待核”。
+3. 1772年Wikisource Nourse文本明确有两个目标段落，但不能代表1757年Nourse本。
+4. 1758年身后全集版仍是目前已直接核验含有两段的最早印本见证；在1753年、1757年各独立印本未核之前，不把它表述为“首次刊印”。
+5. 本轮重新应用文本层审计纪律：馆藏书目、全文资源可用性、网页转录和历史印本正文分别记载；出版者相同或年份相同均不足以证明版次相同。
