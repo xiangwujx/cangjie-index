@@ -469,7 +469,7 @@
       ],
       "risk_level": "high",
       "status": "accepted",
-      "evidence": "Six m105 Skills were reviewed. Their cited 《人的教育》.md analysis manuscript is not present in the scanned GitHub tree. The four exact age bands are unverified in the primary source; the five-step preschool design procedure is a cross-chapter operational synthesis; several slogans and management transfers are not direct author quotations. 2026-12-25: the 1887 Hailmann edition identity and translator/editor layer were independently reconfirmed through the Library of Congress record. The seven-card count is reaffirmed; the missing analysis manuscript remains missing. Additional primary-text check: Hailmann 1887 English translation locates the play statement on p.55 and self-active wording on pp.4 and 11. This verifies the cited English concepts only; the Skill's German back-translation, stronger claims ('only road', anti-lecture rule), and other family claims remain unverified or partial. Additional source attribution check: Hailmann 1887 pp.2,4 support Fröbel's 'unfolding of essence/inner law' but the seed phrase 'Der Same enthält die Pflanze' was not located in this book; family experience is supported at pp.55 and 98, but 'mother as first educator/first garden' is not yet located as Fröbel's wording; the gifts/occupations distinction and synoptical table in the later 'School and the Family' section are Hailmann's editorial exposition, which itself says the distinction was never clearly formulated by Froebel. Three audit drafts updated accordingly. Further inference-chain audit: §8–§9 distinguish opposition to arbitrary/prescriptive interference from all teaching; §9 permits intervention on limited grounds; §12 requires prescriptions to fit the pupil's nature and secure cooperation. The bracketed extended definition of self-activity after §9 is Hailmann's translator note, not Froebel's body text. The §8 grapevine-pruning analogy supports attentive, non-arbitrary intervention; the §55 play sentence retains 'at this stage'. Modern educational-effect claims need independent evidence. The scanned text consulted for context is a later impression carrying 1897 copyright, not the 1887 first impression; 1887 page references were cross-checked against Google Books metadata/snippets. Additional phase comparison: §80 (p.55) presents play as central in 'this period'; §45 (pp.112–113) states instruction predominates in boyhood. The family drafts now preserve this qualitative stage distinction without inventing fixed age cutoffs.",
+      "evidence": "Six m105 Skills were reviewed. Their cited 《人的教育》.md analysis manuscript is not present in the scanned GitHub tree. The four exact age bands are unverified in the primary source; the five-step preschool design procedure is a cross-chapter operational synthesis; several slogans and management transfers are not direct author quotations. 2026-12-25: the 1887 Hailmann edition identity and translator/editor layer were independently reconfirmed through the Library of Congress record. The seven-card count is reaffirmed; the missing analysis manuscript remains missing. Additional primary-text check: Hailmann 1887 English translation locates the play statement on p.55 and self-active wording on pp.4 and 11. This verifies the cited English concepts only; the Skill's German back-translation, stronger claims ('only road', anti-lecture rule), and other family claims remain unverified or partial. Additional source attribution check: Hailmann 1887 pp.2,4 support Fröbel's 'unfolding of essence/inner law' but the seed phrase 'Der Same enthält die Pflanze' was not located in this book; family experience is supported at pp.55 and 98, but 'mother as first educator/first garden' is not yet located as Fröbel's wording; the gifts/occupations distinction and synoptical table in the later 'School and the Family' section are Hailmann's editorial exposition, which itself says the distinction was never clearly formulated by Froebel. Three audit drafts updated accordingly. Further inference-chain audit: §8–§9 distinguish opposition to arbitrary/prescriptive interference from all teaching; §9 permits intervention on limited grounds; §12 requires prescriptions to fit the pupil's nature and secure cooperation. The bracketed extended definition of self-activity after §9 is Hailmann's translator note, not Froebel's body text. The §8 grapevine-pruning analogy supports attentive, non-arbitrary intervention; the §55 play sentence retains 'at this stage'. Modern educational-effect claims need independent evidence. The scanned text consulted for context is a later impression carrying 1897 copyright, not the 1887 first impression; 1887 page references were cross-checked against Google Books metadata/snippets. Additional phase comparison: §80 (p.55) presents play as central in 'this period'; §45 (pp.112–113) states instruction predominates in boyhood. The family drafts now preserve this qualitative stage distinction without inventing fixed age cutoffs. Seven RIA++ candidates now encode source attribution and transfer boundaries while retaining repository's required six sections; static schema check passed, source verification remains partial.",
       "disposition": "Confirmed family-level provenance-layer mixing across seven reviewed Skills. Apply P/S/O/T labels and split original text, synthesis, operationalization, and transfer. See audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md. 2026-12-25: require P/S/O/T separation across all seven cards; edition identification does not count as full source verification. See audit/sources/FROEBEL-M105-PRIMARY-RECHECK-2026-12-25.md.",
       "affected_skill_refs": [
         {
@@ -521,7 +521,8 @@
         "audit/sources/FROEBEL-M105-SEVEN-CARD-DEPENDENCY-RECHECK-2026-12-25.md",
         "audit/sources/FROEBEL-M105-HAILMANN-1887-PLAY-SELF-ACTIVITY-CHECK-2026-12-25.md",
         "audit/sources/FROEBEL-M105-SEED-FAMILY-AND-GIFTS-SOURCE-ATTRIBUTION-2026-12-25.md",
-        "audit/sources/FROEBEL-M105-PHILOSOPHY-TO-METHOD-LOGIC-AUDIT-2026-12-25.md"
+        "audit/sources/FROEBEL-M105-PHILOSOPHY-TO-METHOD-LOGIC-AUDIT-2026-12-25.md",
+        "audit/sources/FROEBEL-M105-RIA-RELEASE-CANDIDATE-CHECK-2026-12-25.md"
       ],
       "last_rechecked": "2026-12-25: added §45/§80 phase comparison; developmental-stages and play-as-work drafts updated."
     },
@@ -692,7 +693,7 @@
       ],
       "risk_level": "high",
       "status": "remediation",
-      "evidence": "2026-12-25 direct read of current Skill files confirms developmental-stages E-1 requires assigning a learner to 0–3/3–7/7–14/14–21 age bins and E-4 moves items to the next age stage. gift-sequence E-1 calls developmental-stages; gardener-model E-4 calls developmental-stages. This propagates the unverified age scheme beyond the primary card. Seven exact Skill file paths and blob SHAs are recorded in audit/sources/FROEBEL-M105-SEVEN-CARD-DEPENDENCY-RECHECK-2026-12-25.md. 2026-12-25: three proposed replacement drafts have been created in the audit repository only; none of the original cangjie-edu-skills files has been changed. The drafts remove the unverified fixed-age dependency from their execution flows and mark unresolved source claims partial. Four additional audit-only replacement drafts were created on 2026-12-25 for self-activity-audit, seed-lens, play-as-work, and first-garden. The seven-card family now has draft proposals for all seven cards. No source Skill has been modified; primary-source verification and independent review remain open. A family-wide consistency check of all seven drafts and the original execution dependencies was completed and recorded in audit/sources/FROEBEL-M105-SEVEN-DRAFT-CONSISTENCY-REVIEW-2026-12-25.md. It confirms structural presence of P/S/O/T, boundaries, and publication gates in all seven proposals; it does not establish primary-source accuracy or practical effectiveness.",
+      "evidence": "2026-12-25 direct read of current Skill files confirms developmental-stages E-1 requires assigning a learner to 0–3/3–7/7–14/14–21 age bins and E-4 moves items to the next age stage. gift-sequence E-1 calls developmental-stages; gardener-model E-4 calls developmental-stages. This propagates the unverified age scheme beyond the primary card. Seven exact Skill file paths and blob SHAs are recorded in audit/sources/FROEBEL-M105-SEVEN-CARD-DEPENDENCY-RECHECK-2026-12-25.md. 2026-12-25: three proposed replacement drafts have been created in the audit repository only; none of the original cangjie-edu-skills files has been changed. The drafts remove the unverified fixed-age dependency from their execution flows and mark unresolved source claims partial. Four additional audit-only replacement drafts were created on 2026-12-25 for self-activity-audit, seed-lens, play-as-work, and first-garden. The seven-card family now has draft proposals for all seven cards. No source Skill has been modified; primary-source verification and independent review remain open. A family-wide consistency check of all seven drafts and the original execution dependencies was completed and recorded in audit/sources/FROEBEL-M105-SEVEN-DRAFT-CONSISTENCY-REVIEW-2026-12-25.md. It confirms structural presence of P/S/O/T, boundaries, and publication gates in all seven proposals; it does not establish primary-source accuracy or practical effectiveness. Second-pass logic review completed: distinguished §9/§12 intervention conditions, Hailmann's bracketed translator annotation, §8 grapevine-pruning analogy, and §80/§45 phase distinction. Seven full RIA++ release candidates were created under audit/release-candidates; all contain frontmatter fields name/description/source_book/source_chapter/tags/related_skills and R/I/A1/A2/E/B, internal references resolve within m105, and all seven original education-repository blobs remain unchanged. This is static format validation only; no independent content review or classroom efficacy test yet.",
       "affected_skill_refs": [
         {
           "skill_id": "cangjie-m105-developmental-stages",
@@ -716,9 +717,11 @@
       "report_paths": [
         "audit/sources/FROEBEL-M105-SEVEN-CARD-DEPENDENCY-RECHECK-2026-12-25.md",
         "audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md",
-        "audit/sources/FROEBEL-M105-SEVEN-DRAFT-CONSISTENCY-REVIEW-2026-12-25.md"
+        "audit/sources/FROEBEL-M105-SEVEN-DRAFT-CONSISTENCY-REVIEW-2026-12-25.md",
+        "audit/sources/FROEBEL-M105-RIA-RELEASE-CANDIDATE-CHECK-2026-12-25.md",
+        "audit/sources/FROEBEL-M105-PHILOSOPHY-TO-METHOD-LOGIC-AUDIT-2026-12-25.md"
       ],
-      "disposition": "All seven audit-only drafts are available for review. Next perform family-wide consistency, metadata/schema, cross-reference, and primary-source checks; then independent review and regression tests. Only after approval should source-repository changes be proposed.",
+      "disposition": "Seven RIA++-structured candidates are available for independent review. Next: independent source-attribution review, page/edition validation, and task-based regression testing. Only after approval should a source-repository PR be considered.",
       "target_date": null,
       "remediation_owner": null,
       "modified_version": null,
@@ -760,7 +763,45 @@
           "path": "audit/drafts/FROEBEL-M105-first-garden-REVISED-DRAFT.md",
           "purpose": "audit-only replacement draft; separate primary-source claims, synthesis, operationalization and modern transfer; remove unsupported categorical rules or historical claims."
         }
-      ]
+      ],
+      "release_candidate_refs": [
+        {
+          "repository": "xiangwujx/cangjie-index",
+          "path": "audit/release-candidates/FROEBEL-M105-developmental-stages-SKILL-CANDIDATE.md",
+          "purpose": "RIA++-structured audit candidate; not published to source repository"
+        },
+        {
+          "repository": "xiangwujx/cangjie-index",
+          "path": "audit/release-candidates/FROEBEL-M105-first-garden-SKILL-CANDIDATE.md",
+          "purpose": "RIA++-structured audit candidate; not published to source repository"
+        },
+        {
+          "repository": "xiangwujx/cangjie-index",
+          "path": "audit/release-candidates/FROEBEL-M105-gardener-model-SKILL-CANDIDATE.md",
+          "purpose": "RIA++-structured audit candidate; not published to source repository"
+        },
+        {
+          "repository": "xiangwujx/cangjie-index",
+          "path": "audit/release-candidates/FROEBEL-M105-gift-sequence-SKILL-CANDIDATE.md",
+          "purpose": "RIA++-structured audit candidate; not published to source repository"
+        },
+        {
+          "repository": "xiangwujx/cangjie-index",
+          "path": "audit/release-candidates/FROEBEL-M105-play-as-work-SKILL-CANDIDATE.md",
+          "purpose": "RIA++-structured audit candidate; not published to source repository"
+        },
+        {
+          "repository": "xiangwujx/cangjie-index",
+          "path": "audit/release-candidates/FROEBEL-M105-seed-lens-SKILL-CANDIDATE.md",
+          "purpose": "RIA++-structured audit candidate; not published to source repository"
+        },
+        {
+          "repository": "xiangwujx/cangjie-index",
+          "path": "audit/release-candidates/FROEBEL-M105-self-activity-audit-SKILL-CANDIDATE.md",
+          "purpose": "RIA++-structured audit candidate; not published to source repository"
+        }
+      ],
+      "last_rechecked": "2026-12-25: RIA++ structure check passed for all seven candidates; originals unchanged."
     }
   ],
   "change_log": [
