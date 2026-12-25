@@ -4,7 +4,7 @@ description: |
   当你要观察或复盘一节课、一次培训或一段亲子活动，判断学习者是否真正参与理解、判断、表达和行动时使用。
   不把身体活动等同于认知参与，也不把讲授一概视为被动。
 source_book: 《人的教育》 Friedrich Fröbel
-source_chapter: §§7—9、12；Hailmann英译本，1887
+source_chapter: §§7（印刷页7—8）、8（印刷页4）、9（印刷页11—12）、12（印刷页13—14）；Hailmann英译本，1887
 tags: [self-activity, learner-agency, teaching-audit, metacognition]
 related_skills: [cangjie-m105-seed-lens, cangjie-m105-gardener-model, cangjie-m105-play-as-work, cangjie-m105-gift-sequence]
 ---
@@ -13,9 +13,9 @@ related_skills: [cangjie-m105-seed-lens, cangjie-m105-gardener-model, cangjie-m1
 
 ## R — 原文依据（P）
 
-Hailmann英译本第4页§8将教育实践表述为对教育知识的自我活动式应用；§7提出最初教育应以被动跟随和守护保护为原则；§9正文强调自由的自我活动与自我决定，并将规定性干预的正当理由限定为两类。§9正文之后方括号中的“whole self / all-sided activity”扩展定义属于Hailmann译者注，不应作为福禄贝尔逐字原文。
+Hailmann英译本第4页§8将教育实践表述为对教育知识的自我活动式应用；§7（印刷页7—8）提出最初教育应以被动跟随和守护保护为原则；§9（印刷页11—12）正文强调自由的自我活动与自我决定，并将规定性干预的正当理由限定为两类。§9正文之后方括号中的“whole self / all-sided activity”扩展定义属于Hailmann译者注，不应作为福禄贝尔逐字原文。
 
-§12要求教育中的规定适应学习者性质和需要，并确保其合作。因此自我活动不能简化为反讲授、反示范或教师退出。
+§12（印刷页13—14）要求教育中的规定适应学习者性质和需要，并确保其合作。因此自我活动不能简化为反讲授、反示范或教师退出。
 
 ## I — 方法论骨架（S）
 
