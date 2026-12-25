@@ -222,3 +222,28 @@ https://fr.wikisource.org/wiki/De_l’esprit_des_lois_(éd._Nourse)/Livre_11
 ## 本轮可确认的额外事实
 
 1772版的页码可作为后续图像核查锚点：优先检查印刷页191起的XI.6连续页，尤其军队与Tacitus段落所在的章节后半部。该锚点只适用于1772 Nourse版，不能套用于1757版。
+
+
+## 2026-12-25续审：新增1748及1749数字文本入口
+
+### 1748 Da 157：OCR已实际取得
+e-rara数字对象页：
+https://www.e-rara.ch/gep_r/doi/10.3931/e-rara-86341
+OCR纯文本：
+https://www.e-rara.ch/gep_r/download/ftpack/plain/24517792
+ALTO-XML：对象页下载项提供。
+XI.6印刷页244起。OCR行3535可读到“la puissance exécutrice s’exerce presque toujours sur des choses momentanées”。这证明该馆藏1748见证直接支持“presque toujours”。OCR需防范长体字、断行和标点误识；关键异文仍须看页图。
+
+### 1749三卷八开本：数字对象已定位
+苏黎世中央图书馆25.645：
+https://www.e-rara.ch/doi/10.3931/e-rara-76348
+IIIF manifest：
+https://www.e-rara.ch/i3f/v20/21504241/manifest
+题名页称A Genève, Chez Barrillot & Fils, MDCCXLIX，并声明“Nouvelle Edition. Revüe & corrigée, avec des changements considérables donées par l'Auteur”；全套3 tomes，提供PDF、OCR和ALTO。
+它与BnF记录的1749 in-4°（2 parties in 1 vol.）形态不同，须作为独立文本见证。当前尚未提取该三卷本XI.6正文，不能套用Laboulaye的B（1749 in-4°）异文。
+
+### 本轮状态
+- 1748 OCR：可读，已定位XI.6连续文本。
+- 1749 in-8°三卷本：原始数字对象、OCR/ALTO入口已定位，正文校勘待做。
+- 1757 Gallica：仍未获得可读XI.6连续文本。
+- 1750 Marciana：仍未获得XI.6原件。
