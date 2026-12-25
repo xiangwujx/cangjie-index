@@ -1572,3 +1572,38 @@ CONFLICT-0003继续保持in_progress。
 - 阶段IV原文（印刷页44）：https://www.w.rexresearch1.com/PiagetChildPsychologyLibrary/ConstructionRealityChild.pdf#page=59
 - 阶段V原文（印刷页66）：https://www.w.rexresearch1.com/PiagetChildPsychologyLibrary/ConstructionRealityChild.pdf#page=81
 - 阶段VI原文（印刷页79）：https://www.w.rexresearch1.com/PiagetChildPsychologyLibrary/ConstructionRealityChild.pdf#page=99
+
+
+## 四十六、柯尔伯格公正团体与四路批判卡的来源归属纠错（2026-12-25）
+
+### 46.1 m85-just-community：原始来源卷册错误，解析稿话语被标成原文
+
+原卡把来源写成《道德教育的哲学》（1981年Vol. I），但“公正团体”核心原始章节可核书目为：
+- Lawrence Kohlberg (1985), “The Just Community Approach to Moral Education in Theory and Practice,” in M. W. Berkowitz & F. Oser (Eds.), *Moral Education: Theory and Application*, pp.27–87（部分书目列27–86）。
+- 该章目录包含剑桥集群学校案例（约pp.44–56）、斯卡斯代尔替代学校（约pp.57–59）、判断与行动（约pp.60–73）、公正团体评估（约pp.74–81）及对Habermas的回应（约p.82）。
+
+原卡把“民主治校即道德教育”“群体规范比说教更有力”标为【原文】，但其措辞来自2026年解析稿概括，不是已经核实的Kohlberg逐字引文。原卡还把“组织氛围审计”列为书中案例，实际是后续迁移，不是1985章中的原著案例。
+
+**处置：**已把source_book改为1985年章节；恢复剑桥、斯卡斯代尔两个原著案例；把组织/团队氛围审计归为O类迁移；将E步骤标为本Skill操作化；删除伪引文及“作者在书中警告”的错误标签。
+
+### 46.2 m85-moral-critical-four：四路批判是解析者综合，不是Kohlberg体系
+
+原卡将关怀、话语、实证、品格四路分别归于Gilligan、Habermas、Rest、Lickona，并称为“四位具名对手”。该说法存在三项严重问题：
+1. 四路分类并非Kohlberg原著分类，也不是四位作者共同提出的统一框架。
+2. “实证批判=Rest等1999证明阶段6几乎无人达到”错误。可核的主要跨文化综述之一是Snarey (1985)：45项研究、27个文化区域（38横断、7纵向），对阶段顺序提供总体支持，同时指出文化适配、后习俗阶段覆盖及评分范围限制。标准评分体系不再独立区分阶段5/6，不等于证明阶段6无人达到。
+3. Lickona (1991)的品格教育是强调认知、情感、习惯与行动的独立教育视角，不能直接称为对Kohlberg的实验反证。
+
+**处置：**已将该卡重写为多来源蒸馏者综合：Gilligan (1982)关怀视角；Habermas (1990英译本)商谈伦理；Snarey (1985)跨文化证据审查；Lickona (1991)品格教育。每一路标明其证据类型与批判范围；E步骤明确为本Skill操作化，不再冒充原著程序。
+
+### 46.3 版本化修改
+- m85-just-community：更新source_book、source_chapter、原著案例页码、原文标签和O类操作边界。
+- m85-moral-critical-four：重写为多来源框架，撤销“Rest证明阶段6无人达到”的断言，并把四路分类归还给解析者。
+- 教育学库PR #1的Kohlberg变更范围由8张扩展为10张；仍为Draft，未合并。
+
+来源：
+- Kohlberg (1985)公正团体章节目录及正文预览：https://api.pageplace.de/preview/DT0400.9781136560040_A29485501/preview-9781136560040_A29485501.pdf
+- Kohlberg (1985)章节书目记录：https://philpapers.org/rec/KOHTJC-2
+- Gilligan (1982)书目记录：https://iucat.iu.edu/iub/4027974
+- Habermas, *Moral Consciousness and Communicative Action*（1990英译本）出版社记录：https://www.wiley.com/en-us/shop/general-philosophy/moral-consciousness-and-communicative-action-p-9780745694122
+- Lickona (1991), *Educating for Character*书目记录：https://eric.ed.gov/?id=ED337451
+- Snarey (1985)跨文化综述：DOI 10.1037/0033-2909.97.2.202
