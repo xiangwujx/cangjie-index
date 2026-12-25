@@ -425,3 +425,17 @@ CONFLICT-0003保持in_progress。Piaget原著完成了少量关键段落定点�
 - “A Mathematics Education Ghost Story: Herbartianism and School Mathematics”：https://www2.merga.net.au/documents/RP322005.pdf
 - “The circulation of Johann Friedrich Herbart’s ideas in North American textbooks (1893–1920)”：https://www.scielo.br/j/ep/a/ZrpH6KWHKJB6qBZLPk39Cnx/?lang=en
 - Herbart, Outlines of Educational Doctrine, Project Gutenberg translation and historical commentary：https://www.gutenberg.org/files/44905/44905-h/44905-h.htm
+
+## 十五、原始仓库现状复核与限制调用项（2026-12-25）
+
+本轮重新从原始仓库读取最新文件，确认下列问题目前仍存在于原始Skill中，前述报告只是审计登记，尚未等于原始卡已整改：
+
+| 仓库/Skill | 当前文件SHA | 位置 | 现存问题 | 当前审计处置 |
+|---|---|---:|---|---|
+| psych / m270-three-level-circular-reaction | abeb8a863a0324e7964fc4d66e1ea0ce4e248a08 | E第3步，约第83行 | “定级：一/二/三级”与R段的三级循环反应属于感知运动第五阶段冲突 | 暂停阶段定级用途 |
+| psych / m270-stage-is-structure-not-calendar | af584335d78b7b4b30d5bc1cecb92a0803c5336a | E第5步，约第87行 | “三个月内有无推进”没有来源判据 | 仅可作O类观察窗，不能当理论标准 |
+| psych / m270-violation-of-expectation-check | 505977421d1db13e2197796adae1f7060bb45640 | E第2—6步 | 把研究范式压缩成通用实验设计，缺少样本、习惯化标准、刺激控制和编码可靠性 | 限制为范式解释，不可当可复现实验协议 |
+| edu / m154-development-climate-fit | f2993edd5c27c19ef6eb171f28fc1c2ae993136c | I约第25行；E第2步约第75行 | 要求判断“发展阶段”，却未提供阶段模型、测量任务或年龄依据 | 不得用于阶段诊断，改以任务能力/先备知识/支持需求描述 |
+| edu / m124-development-harmony-balance | 3bb49b27d82ffddee744a96956d2ee72b0a9f155 | E第4步约第80行 | 要求判定成长期/成熟期，但没有经验判据 | 只作规范性方案评估，不得作年龄或心理发展分期 |
+
+注意：原始Skill仓库本轮没有被修改。上述文件SHA用于后续版本差异核验；在独立复核与变更审查完成前，限制调用项不得作为阶段判断或个体定级工具。
