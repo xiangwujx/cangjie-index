@@ -1638,6 +1638,22 @@
     },
     "original_skill_mutation_policy": "No deletion, merge, or overwrite in domain repositories without evidence-backed remediation, versioned change, and independent review."
   },
-  "last_recheck": "2026-12-25: report sections 27–39 updated. Smith-Hall/1,247 claim fully removed from relevant Skills; 270-day and 568-child figures have later Complete Works citations with first-edition page gaps. Education PR latest head f02b16919070afe8141e77ec3f5a21f740b060be; no CI; Draft/unmerged. CONFLICT-0003 remains in_progress.",
-  "lastRecheck": "2026-12-25: all seven m105 replacement drafts created and family consistency report completed; source verification, independent review, and regression testing remain open."
+  "last_recheck": "2026-12-25: Chen Heqin lower-volume source recheck supersedes the earlier 270-day and Smith-Hall deletion decisions. 1933 reprint primary text confirms 27 days/357 questions, Smith & Hall 1895 questionnaire/1,247 answers, and 568-child knowledge test. 1925 first-edition page collation remains pending. Education PR head/CI status to be rechecked.",
+  "lastRecheck": "2026-12-25: all seven m105 replacement drafts created and family consistency report completed; source verification, independent review, and regression testing remain open.",
+  "chen_heqin_1925_source_recheck": {
+    "status": "in_progress_primary_text_recheck",
+    "findings": {
+      "nephews_observation": "1933 reprint lower vol., ch.11 printed pp.11-12: 27 days, 357 questions (A=238, B=119); later secondary source's 270 days conflicts. 1925 first-edition page comparison pending.",
+      "smith_hall_questionnaire": "1933 reprint lower vol., ch.11 printed pp.4-5: Smith and Hall, 1895 questionnaire, 1,247 answers received. This is an external study cited by Chen Heqin, not his own sample; 1925 first-edition page comparison pending.",
+      "knowledge_test": "1933 reprint lower vol., ch.14 printed pp.102-103: 568 children; grade totals 276+187+105=568. 1925 first-edition page comparison pending."
+    },
+    "report": "audit/sources/CONFLICT-0003-DEVELOPMENTAL-MODELS-PARTIAL-REVIEW-2026-12-25.md",
+    "report_section": "40",
+    "remediation_branch": "audit-remediation/conflict-0003-2026-12-25",
+    "modified_skills": [
+      "skills/cangjie-m168-continuous-observation-diary/SKILL.md",
+      "skills/cangjie-m168-theory-case-conclusion/SKILL.md"
+    ],
+    "limits": "The 1925 lower-volume scan metadata is verified, but page-level image collation against the 1925 copy is not yet complete. The directly readable page text used in this correction is from the 1933 reprint."
+  }
 }
