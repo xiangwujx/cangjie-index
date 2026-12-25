@@ -885,6 +885,21 @@
       "status": "accepted",
       "evidence": "Directly reviewed management cangjie-m007-scenario-not-forecast, cangjie-m007-scenario-implies-decision-matrix, cangjie-m007-three-to-four-scenarios and systems-engineering cangjie-s007-scenario-not-forecast. The two core cards share a D3 partial-overlap core (replace single-point future claims with multiple conditional futures), but differ between Schwartz strategic narrative planning and Meadows/World3 model-based scenario analysis. Identified boundary issues: management card's 'probability means forecast' criterion is too restrictive; systems card's BAU/CT/SW triad is distiller operationalization rather than a verified fixed Meadows triad; no-date/no-point-value rule is over-absolute. Four-card review report records evidence and disposition.",
       "disposition": "Keep all four Skills; do not merge or delete. Add reciprocal links between the two core cards; distinguish strategic narrative scenarios from system-model scenarios; label BAU/CT/SW as O-layer operationalization; qualify probability, dates, numeric ranges and scenario-count rules. No domain repository edits. See audit/duplicates/semantic-overlap-pilot-scenario-planning-2026-12-25.md."
+    },
+    {
+      "id": "METH-0006",
+      "category": "cross_domain_method_boundary",
+      "title": "Risk, probability, uncertainty and prediction Skills mix distinct epistemic, dynamical, psychological and decision-theoretic levels",
+      "repositories": [
+        "xiangwujx/cangjie-economics-skills",
+        "xiangwujx/cangjie-systems-engineering-skills",
+        "xiangwujx/cangjie-psych-skills",
+        "xiangwujx/cangjie-management-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "Directly reviewed Knight risk-vs-uncertainty, Bernstein risk-vs-uncertainty and risk-as-choice, information-economics Knight uncertainty, Prigogine probability-is-objective and unpredictability-is-real, Lorenz deterministic-not-predictable, distribution-before-risk, prediction-type-triage, Seligman predictability-vs-controllability, Schwartz predetermined-vs-uncertain and robust-over-optimal. No direct same-object/same-condition logical contradiction confirmed. Identified definition-level tension (Knight distinction vs practical continuum), object/interpretation difference (Knight economic uncertainty vs Prigogine probability in specified dynamical systems), level difference (determinism/predictability/controllability), and over-absolute operational rules: data absence conflated with principled unmeasurability; probabilizability treated as exclusion from robust decision; normal-tail/ heavy-tail binary overstates distribution diagnosis; sample size treated as sole classifier of prediction type. Full disposition and repair priorities in audit/conflicts/METH-0006-risk-probability-uncertainty-prediction-cross-domain-review-2026-12-25.md.",
+      "disposition": "Keep the reviewed Skills; no merge or deletion. Revise high-priority boundaries in information-economics Knight uncertainty, robust-over-optimal and distribution-before-risk; then qualify Prigogine probability claims and prediction-type classification. Preserve domain distinctions and combine methods when appropriate. No source-domain repository modified."
     }
   ],
   "change_log": [
@@ -1297,7 +1312,10 @@
     "pilot_scope": [
       "哲学",
       "教育学",
-      "心理学"
+      "心理学",
+      "经济学",
+      "系统工程",
+      "管理学"
     ],
     "pilot_topic": "习惯、奖惩、自我调节与学习者主动性",
     "reviewed_theoretical_positions": [
@@ -1358,7 +1376,35 @@
       "sousa_math_age_fit": [
         "Age groupings are instructional design baselines, not individual diagnosis or fixed developmental stage thresholds.",
         "The claim that advanced teaching damages number sense requires a narrower causal statement and direct evidence; distinguish meaningless rote symbol drills from meaningful symbolic representation."
-      ]
+      ],
+      "cross_domain_risk_probability_uncertainty": {
+        "direct_logical_contradiction_confirmed": false,
+        "definition_level_tension": [
+          "奈特风险/不确定性区分与现实证据状态连续光谱"
+        ],
+        "scope_and_object_differences": [
+          "奈特经济事件独特性与普利高津特定动力系统中的概率描述",
+          "确定性、可预测性、可控性分别属于动力学、预测和心理/控制层级"
+        ],
+        "complementary_methods": [
+          "概率风险模型",
+          "情景规划",
+          "压力测试",
+          "稳健决策",
+          "心理应对"
+        ],
+        "over_absolute_rules": [
+          "无数据直接归为原则上不可测",
+          "可概率化即不适用稳健决策",
+          "正态/重尾二分直接决定准备程度",
+          "样本量单独决定预测知识类型"
+        ],
+        "high_priority_remediation": [
+          "cangjie-info-knight-uncertainty",
+          "cangjie-m007-robust-over-optimal",
+          "cangjie-s021-distribution-before-risk"
+        ]
+      }
     },
     "limitations": [
       "洛克—福禄贝尔和洛克—斯金纳跨书比较卡的R、I段为空，不能作为原著证据",
@@ -1381,11 +1427,17 @@
       "区分陈鹤琴个案观察、现代里程碑研究和群体常模证据。",
       "对皮亚杰与加德纳的领域映射原则形成通用审查 Skill 草案，先放审计库供作者确认。",
       "Trace and verify the historical source of the four age bands in the Froebel Skill; prioritize this as a high-risk source-attribution correction.",
-      "Inspect the cited chapters of Sousa's second edition for exact evidence about number sense, symbolic representation, and instructional sequence before proposing a revised Skill."
+      "Inspect the cited chapters of Sousa's second edition for exact evidence about number sense, symbolic representation, and instructional sequence before proposing a revised Skill.",
+      "完成METH-0006高优先级Skill的原典/解析稿来源核验与逐条修订草案；先不写回学科仓库。",
+      "扩展其他学科中概率、因果、模型风险与稳健决策的交叉审查。"
     ],
     "source_recheck": "audit/sources/locke-crossbook-source-recheck.md",
     "pilot_topic_2": "发现学习、指导教学、自主支持与奖惩",
-    "pilot_topic_3": "发展阶段、发展程序与领域适配"
+    "pilot_topic_3": "发展阶段、发展程序与领域适配",
+    "pilot_topic_4": "风险、概率、不确定性、预测与决策",
+    "cross_domain_pilot_reports": [
+      "audit/conflicts/METH-0006-risk-probability-uncertainty-prediction-cross-domain-review-2026-12-25.md"
+    ]
   },
   "sources": {
     "status": "in_progress",
