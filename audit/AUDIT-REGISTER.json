@@ -1028,6 +1028,11 @@
       "date": "2026-12-25",
       "action": "Completed targeted primary-text checks for Piaget's six sensorimotor stages and verified Baillargeon 1987 object-permanence experiment.",
       "note": "Piaget 1952 English edition contents and pp.323/383 confirm stage continuity and superposition rather than hard discontinuous steps. Baillargeon 1987 paper details corrected: 4.5-month-olds and fast-habituating 3.5-month-olds showed longer looking at impossible events. Whole-book and wider literature review remain open."
+    },
+    {
+      "date": "2026-12-25",
+      "action": "Refined Herbart four-stage genealogy after checking a specialist history-of-philosophy entry.",
+      "note": "Confirmed Ziller's analysis/synthesis split and Rein's five-step formulation; retained Kairov's connection as unresolved. Updated the formal-stages card to distinguish Herbart's four steps from later Herbartian developments."
     }
   ],
   "inventory": {
@@ -1203,7 +1208,8 @@
         "Piaget六个感知运动阶段属于理论模型；阶段顺序主张、任务表现、年龄范围和跨文化普遍性必须分别评价。",
         "经验／框架／价值三类争议分流是蒸馏者分析框架，不是Piaget原著分类。",
         "Piaget《儿童智力的起源》原著说明新阶段不取消旧阶段行为模式，而是在旧模式上叠加，并强调阶段行为模式间连续性；阶段不能处理成互不相容的硬台阶。",
-        "Baillargeon 1987实验结果须保留样本条件：4½个月组与快速习惯化的3½个月组对不可能事件注视更久，不能概括为所有3½个月婴儿均出现该效应。"
+        "Baillargeon 1987实验结果须保留样本条件：4½个月组与快速习惯化的3½个月组对不可能事件注视更久，不能概括为所有3½个月婴儿均出现该效应。",
+        "赫尔巴特四关节与后世五步教学程序应分层：齐勒将“明了”细分为分析与综合；莱因形成准备、呈现、联想、概括、应用五步；“形式阶段”是后世概括术语，不宜直接说成赫尔巴特本人固定用语。"
       ],
       "stage_model_risks": [
         "福禄贝尔四期卡承认经验基础不足，却在执行步骤要求按精确年龄段归类，存在内部一致性风险。",
@@ -1314,6 +1320,13 @@
         "source": "Baillargeon (1987), Object Permanence in 3½- and 4½-Month-Old Infants",
         "url": "https://doi.org/10.1037/0012-1649.23.5.655",
         "use": "核对样本年龄、快速习惯化条件、旋转屏幕可能/不可能事件范式及结论边界。"
+      }
+    ],
+    "herbart_review_sources": [
+      {
+        "source": "Historisches Wörterbuch der Philosophie online, Formalstufen",
+        "url": "https://www.schwabeonline.ch/schwabe-xaveropp/elibrary/start.xav?start=%2F%2F%2A%5B%40attr_id%3D%27verw.formalstufen%27+and+%40outline_id%3D%27hwph_verw.formalstufen%27%5D",
+        "use": "校核Herbart四关节、Ziller分析/综合细分、Rein五步程序，以及Formalstufen作为后世概括术语的历史层次。"
       }
     ]
   },
