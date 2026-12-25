@@ -454,7 +454,7 @@
       "report_paths": [
         "audit/sources/CONFLICT-0003-DEVELOPMENTAL-MODELS-PARTIAL-REVIEW-2026-12-25.md"
       ],
-      "last_rechecked": "2026-12-25: m132 book metadata and Library availability checked; full textbook not located, so source-level page verification remains pending."
+      "last_rechecked": "2026-12-25: full audit continuation recorded in report sections 17–22 plus 22.CG. Covered Chen Heqin m168 family, Piaget m270 six cards, Kohlberg m85/m86, Flavell m132, Ambrose m154, Wang Guowei m124, Herbart m137, curriculum m151, and Johnson m282. m132 bibliography corrected; full Flavell textbook not located in Library, so its page-level checks remain pending. Original education/psych Skill files unchanged."
     },
     {
       "id": "SRC-0004",
@@ -1638,6 +1638,6 @@
     },
     "original_skill_mutation_policy": "No deletion, merge, or overwrite in domain repositories without evidence-backed remediation, versioned change, and independent review."
   },
-  "last_recheck": "2026-12-25: continued CONFLICT-0003; Chen Heqin m168, Piaget m270, Kohlberg m85/m86, and adjacent Flavell/Ambrose/Wang Guowei/Herbart/curriculum/neuroconstructivism audits recorded in report sections 17–22. Original Skills remain unchanged; versioned remediation and independent review remain pending.",
+  "last_recheck": "2026-12-25: continued CONFLICT-0003; report sections 17–22 and 22.CG validated on GitHub. Latest verified report SHA 76fd1c5a726044a84e1217207beaf2c9ab9ca147; register update covers Chen Heqin, Piaget, Kohlberg, Flavell, Ambrose, Wang Guowei, Herbart, curriculum development and neuroconstructivism. Original source Skills unchanged; source-level gaps and versioned remediation remain open.",
   "lastRecheck": "2026-12-25: all seven m105 replacement drafts created and family consistency report completed; source verification, independent review, and regression testing remain open."
 }
