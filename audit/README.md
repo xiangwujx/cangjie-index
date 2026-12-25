@@ -12,6 +12,11 @@
 - [DUP-0004 / DUP-0005：P值解释与生成语法方法跨库复核](duplicates/DUP-0004-0005-PVALUE-GRAMMAR-CROSS-REPO-REVIEW-2026-12-25.md)
 - [TERM-0001：自我评估校准与概率预测校准的术语碰撞审查](duplicates/TERM-0001-SELF-ASSESSMENT-VS-PROBABILITY-CALIBRATION-REVIEW-2026-12-25.md)
 
+## 方法冲突专题审查
+- [CONFLICT-0001：习惯、奖惩、自我调节与学习者主动性](conflicts/method-conflict-pilot-01-learning-agency-and-behavior.md)
+- [CONFLICT-0002：发现学习、指导教学、自主支持与奖惩](conflicts/method-conflict-pilot-02-discovery-guidance-autonomy.md)
+- [CONFLICT-0003：发展阶段、发展程序与领域适配](conflicts/method-conflict-pilot-03-developmental-stage-and-domain-fit.md)
+
 ## 可复用模板
 - [单张Skill审计记录](templates/SKILL-CARD-AUDIT-TEMPLATE.md)
 - [来源证据登记](templates/SOURCE-EVIDENCE-REGISTER-TEMPLATE.md)
