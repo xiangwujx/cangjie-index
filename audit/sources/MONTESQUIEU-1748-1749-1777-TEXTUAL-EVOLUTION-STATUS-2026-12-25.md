@@ -1656,3 +1656,51 @@ https://commons.wikimedia.org/wiki/File:Montesquieu._De_l%27Esprit_des_Lois._NAF
 ### 4. 本轮结论
 
 本轮没有取得f.163原始图像，但排除了一个高风险的编号误读：论文引用的纸面叶码f.163与Commons数字化图像163/566是两个不同编号体系。该限制已纳入后续图像校勘程序。
+
+
+## 2026-12-25续审三十二：XI.6标点异文的独立研究证据，以及1749见证身份的保留
+
+### 1. 新取得Jean-Pierre Seguin的逐段标点比较
+
+来源：Jean-Pierre Seguin, “Points, phrases et style dans L'Esprit des lois”, *Revue Montesquieu*, no. 3.
+PDF：
+https://montesquieu.ens-lyon.fr/IMG/pdf/RM03_Seguin_79-98.pdf
+
+该文专门比较Livre XI, chapitre 6开头八段的1749年本、1757年本和R. Derathé现代版。作者给出以下可核查结果：
+- 三种文本在句号使用上没有差异；
+- 第三、第四段标点完全一致；
+- 1749与1757在弱标点（逗号、分号、冒号）上有若干差异；
+- 第七段“Dans la plûpart des Royaumes de l’Europe le Gouvernement est modéré, parce que le Prince…”：1749用逗号，1757改用分号；
+- 第八段1757增加若干逗号；
+- 第二段“puissance de Juger, & l’autre...”在1757改为分号；
+- 第六段“ces trois pouvoirs, celui de faire...”在1757将逗号改为冒号。
+作者总体观察：1757版标点更密集，逗号和较强的分句标点增加；但文中也强调有反向变化，不能把标点变化机械解释为单向演进。
+- 作者注明其1749见证为日内瓦Barrillot et Fils本，BnF馆藏号*E 214。
+
+### 2. 版本归属限制：不可直接把Seguin的“1749”套入Laboulaye的B
+
+Laboulaye 1877年校勘装置中的B明确指1749年in-4°本；Seguin的脚注只给出出版信息和BnF馆藏号*E 214，当前取得的文本没有说明开本，也没有给出可核对的题名页/印张状态。
+
+因此当前只能记录为“Seguin所用1749见证（BnF *E 214）”，不能在未核对BnF目录实物记录前，直接断言它就是Laboulaye的B（1749 in-4°）。这也是本项目要保留copy-level识别的实例。
+
+### 3. 标点层与思想层必须分开
+
+Seguin研究的是印本标点及句子节奏，能帮助分析：
+- 论证层次如何通过逗号、分号、冒号被组织；
+- 不同印本如何改变读者对句间关系的感知；
+- 后期版本是否增加了句法边界的显著性。
+
+但标点差异本身不能证明孟德斯鸠修改了政治理论。尤其1757—1758为身后编订版，标点调整的责任主体可能包括继承人、秘书、编辑者、排字工。除非与作者亲笔手稿或修订指示对应，否则应归入“印本形式异文/编辑责任待定”，不得归入作者思想修订。
+
+### 4. 对XI.6校勘矩阵的新增字段
+
+在既有“词汇异文、增删、结构变化、编辑干预”之外，增加：
+- punctuation_type：标点变化类别；
+- reading_effect：对句法关系和论证节奏的可能影响；
+- witness_id：具体馆藏见证；
+- format_status：开本与印次是否核实；
+- agency_status：作者、秘书、编辑或排字环节是否可归责。
+
+### 5. 当前结论
+
+本轮首次取得一项针对XI.6开头八段的独立标点比较研究。它证明1749至1757之间存在可描述的标点变化，但不证明作者本人作了这些变化；同时由于1749见证开本尚未从该文脚注中核实，暂不与Laboulaye的B合并。
