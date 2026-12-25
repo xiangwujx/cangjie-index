@@ -153,3 +153,28 @@
 6. **继续冲突与执行效能审计**：扩展CONFLICT-0001至0003；EFF-0001仍需独立盲评与真实场景验证，不能把E0写成有效性证明。
 
 **本轮停止线保持不变：** 未经用户批准、版本化修订和独立复核，不修改、删除或合并15个学科库中的原始Skill。
+
+
+## 十、执行进度更新（2026-12-25，本轮）
+
+### 福禄贝尔 m105 七张卡的逐卡复核
+
+本轮重新读取教育库中七张当前 `SKILL.md`，固定文件路径与blob SHA，并形成：
+
+- `audit/sources/FROEBEL-M105-SEVEN-CARD-DEPENDENCY-RECHECK-2026-12-25.md`
+
+本轮新增确认：
+1. `developmental-stages` 将未获原著证实的0—3/3—7/7—14/14—21四期写入R段，并要求E步骤按年龄归类和延期安排。
+2. `gift-sequence` 的E-1直接调用 `developmental-stages`；`gardener-model` 的E-4也调用该卡。因此年龄分箱风险会跨卡传播。
+3. `gift-sequence` 的五步程序应标为跨章节综合/操作化；`gardener-model` 的团队管理语言应标为现代迁移；`first-garden`、`seed-lens`、`self-activity-audit`的复合短句仍需拆分原著命题与分析者综合；`play-as-work`的德文引文篇次仍未核实。
+4. 七张卡依赖的《人的教育》解析稿未在扫描仓库中找到；这属于可追溯性缺口，不直接证明观点错误。
+
+### 登记表治理改进
+
+- 新增 `DEP-0001`：记录年龄四期规则经由 `gift-sequence` 和 `gardener-model` 传播的高风险依赖。
+- 为 `SRC-0004`、`SRC-0006`试点加入结构化 `affected_skill_refs` 和 `report_paths`，包括仓库、文件路径与本轮blob SHA。
+- `GOV-0001`进一步明确：问题登记的缺陷是机器可读的结构化映射不足，不应表述成报告中完全没有文本路径。
+
+### 当前执行决定
+
+本轮只更新总控审计库；未修改教育库原始Skill。下一批先形成七卡的修订稿（只作为审计提案），优先处理 `developmental-stages`，并同步解除 `gift-sequence`、`gardener-model` 的未核实年龄依赖。完成后再由独立复核检查原文锚点、P/S/O/T分层、依赖关系和回归测试。没有指定底本或原解析稿时，保留partial/unverified，不虚构页码。
