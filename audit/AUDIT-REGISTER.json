@@ -1638,7 +1638,7 @@
     },
     "original_skill_mutation_policy": "No deletion, merge, or overwrite in domain repositories without evidence-backed remediation, versioned change, and independent review."
   },
-  "last_recheck": "2026-12-25: Chen Heqin lower-volume source recheck supersedes the earlier 270-day and Smith-Hall deletion decisions. 1933 reprint primary text confirms 27 days/357 questions, Smith & Hall 1895 questionnaire/1,247 answers, and 568-child knowledge test. 1925 first-edition page collation remains pending. Education PR head/CI status to be rechecked.",
+  "last_recheck": "2026-12-25: Added direct 1930 reprint anchors for photo 86 (upper vol. p.44) and the 808th day (upper vol. p.147); 1925 first-edition page collation remains pending.",
   "lastRecheck": "2026-12-25: all seven m105 replacement drafts created and family consistency report completed; source verification, independent review, and regression testing remain open.",
   "chen_heqin_1925_source_recheck": {
     "status": "in_progress_primary_text_recheck",
@@ -1655,5 +1655,16 @@
       "skills/cangjie-m168-theory-case-conclusion/SKILL.md"
     ],
     "limits": "The 1925 lower-volume scan metadata is verified, but page-level image collation against the 1925 copy is not yet complete. The directly readable page text used in this correction is from the 1933 reprint."
+  },
+  "chen_heqin_1930_reprint_recheck": {
+    "status": "partial_primary_text_verified",
+    "findings": {
+      "photo_86": "1930 reprint upper volume, printed p.44, photograph (86) directly visible.",
+      "day_808": "1930 reprint upper volume, printed p.147, explicitly records the 808th day and item 346."
+    },
+    "report": "audit/sources/CONFLICT-0003-DEVELOPMENTAL-MODELS-PARTIAL-REVIEW-2026-12-25.md",
+    "report_section": "41",
+    "source": "SSID-13649386; 1930 edition as listed in Wikimedia Commons SSID 1929-1930 catalog.",
+    "limits": "1925 first-edition corresponding pages remain to be collated. Do not transfer 1930 reprint pagination to the 1925 first edition."
   }
 }
