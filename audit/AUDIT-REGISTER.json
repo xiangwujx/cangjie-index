@@ -367,9 +367,9 @@
         "xiangwujx/cangjie-psych-skills"
       ],
       "risk_level": "medium",
-      "status": "in_progress",
-      "evidence": "Pilot comparison of Locke, Skinner, Bandura, and Pestalozzi Skill cards identifies tensions in explanatory level, external control, self-regulation, learner agency, and discipline.",
-      "disposition": "Keep theories distinct; use task-specific combinations only with separate evidence standards. Resolve source gaps in the Locke cross-book comparison cards before treating their conclusions as source-grounded."
+      "status": "accepted",
+      "evidence": "Cross-domain pilot report and addendum compare Locke, Skinner, Bandura, and Pestalozzi. Confirmed theoretical tensions in explanatory level, external control, self-regulation, learner agency, and discipline. Critical refinement: Skinner Chapter XV explicitly analyzes self-control as behavior of controlling responses modifying variables of controlled behavior; do not claim Skinner denies self-control. Locke §§64–66 directly address repeated practice, few rules, sequential habit formation, and individual differences; §§53–60 distinguish moral esteem from material rewards; §§78–86 preserve a corporal-punishment exception. Two Locke cross-book cards (Locke–Froebel and Locke–Skinner) have empty R/I sections and are not source-grounded comparisons. See audit/conflicts/method-conflict-pilot-01-learning-agency-and-behavior.md and method-conflict-pilot-01-addendum.md.",
+      "disposition": "Keep theories distinct. Classify conflict as explanatory-level/theoretical divergence plus conditional methodological compatibility, not a logical contradiction. Use behavior analysis for consequences, Bandura for adopted standards/self-regulation, Locke for normative aims and rational self-command, and Pestalozzi for learner activity only as separate analytic lenses. Do not combine into a single causal theory. Prioritize filling Locke cross-book R/I source anchors; preserve Locke's historical corporal-punishment exception while applying modern child-protection rules. No original repository edits."
     },
     {
       "id": "SRC-0002",
@@ -392,9 +392,9 @@
         "xiangwujx/cangjie-psych-skills"
       ],
       "risk_level": "medium",
-      "status": "in_progress",
-      "evidence": "Second pilot compared Bruner guided discovery, Sweller/Kirschner/Clark guidance critique, Dewey inquiry, Deci autonomy support, Dreikurs reward/punishment critique, and Bandura guided mastery. Primary and scholarly sources support a conditional guidance continuum; conceptual ambiguity remains around controlling rewards versus informational feedback.",
-      "disposition": "Use a guidance continuum conditioned on prior knowledge and task complexity; classify rewards/feedback by controlling function; preserve author attribution and separate clinical from classroom outcomes. Source manuscripts and some exact wording still require verification."
+      "status": "accepted",
+      "evidence": "Method-conflict pilot 02 compares Bruner guided discovery, Sweller/Kirschner/Clark guidance critique, Dewey inquiry, Deci autonomy support, Dreikurs reward critique, and Bandura guided mastery. Confirmed conditional tension between discovery and minimal guidance, complementarity between Dewey's inquiry analysis and Bruner's discovery design, and a genuine boundary dispute over controlling rewards vs informational feedback. The guidance effect depends on prior knowledge and task complexity. Source manuscripts for Bruner, Sweller analysis, and Bandura guided mastery remain absent from scanned repository; Dreikurs quotation attribution is separately under SRC-0003.",
+      "disposition": "Preserve theories and use a guidance continuum conditioned on prior knowledge/task complexity; classify rewards by controlling function rather than surface form; distinguish informational feedback, conditional reward, praise, natural and logical consequences. Keep clinical mastery outcomes separate from classroom learning outcomes. Do not describe the dispute as discovery vs instruction binary. See audit/conflicts/method-conflict-pilot-02-discovery-guidance-autonomy.md. No original repository edits."
     },
     {
       "id": "SRC-0003",
@@ -418,9 +418,9 @@
         "xiangwujx/cangjie-psych-skills"
       ],
       "risk_level": "medium",
-      "status": "in_progress",
-      "evidence": "Third pilot compared Froebel's four periods, Piagetian structural stages, Gardner's domain-specific development, Chen Heqin's single-child longitudinal sequence, Herbart's instructional phases, age-stage math teaching, and neuroconstructivism. Identified object-category confusion and internal tension in the Froebel Skill between weak empirical status and exact age-binning steps.",
-      "disposition": "Classify the object before applying a stage model; distinguish sequence from timing and individual evidence from group norms; treat age-stage guidance as probabilistic and reversible. Review the Froebel and math brain-development Skills for overly deterministic execution steps."
+      "status": "accepted",
+      "evidence": "Method-conflict pilot 03 distinguishes developmental structural stages, age periods, individual developmental sequences, domain-specific trajectories, instructional phases, age-task fit, and developmental mechanisms. Confirmed category errors when these are collapsed under 'stage'. Internal inconsistency found in Froebel m105: B section admits coarse philosophical age periods with weak empirical basis, while E section assigns precise age bands. This is independently supported by SRC-0004 recheck; math age-stage prescription risk is separately tracked in SRC-0005.",
+      "disposition": "Retain distinct models. Require object classification before applying any stage/sequence framework; distinguish order from age of attainment, individual records from group norms, and developmental mechanisms from descriptive stages. Froebel four-age bands must not be used as individual diagnostic or mandatory curriculum gates; mathematical age guidance must be probabilistic and reversible. See audit/conflicts/method-conflict-pilot-03-developmental-stage-and-domain-fit.md, SRC-0004 and SRC-0005. No original repository edits."
     },
     {
       "id": "SRC-0004",
