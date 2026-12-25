@@ -559,3 +559,53 @@ https://iiif.biblissima.fr/collections/manifest/190bcf1020090d28c681fc9baa5e8a3c
 - 1753年XI.6：尚未直接核验。
 
 因此，现阶段最严谨的表达仍是：两段在1751年已核验见证中尚不存在，在1758年身后版中已经存在；1753年是否已收入尚待核验。它们若为作者后续修订，属于现存NAF 12833军队段文本层之外的材料，但不能据此把写作年份精确限定为1743年之后的某一年。
+
+
+## 二十、排除一条误认的1753年全文线索：Wikisource《Tome 1》实际为1772年Nourse版
+
+### 20.1 页面正文与书目页交叉核对
+
+本轮检索发现Wikisource页面：
+https://fr.wikisource.org/wiki/Page:Montesquieu_-_Esprit_des_Lois_-_Tome_1.djvu/329
+
+该页确实包含两个目标段落：
+- “Que si, dans le cas où l'armée est gouvernée...”
+- “Et cet affoiblissement aura une cause bien fatale...”
+
+但进一步点击该页面的索引，Wikisource书目页明确著录：
+- 出版者：Nourse；
+- 出版地：London；
+- 年份：1772；
+- 卷册：tome 1；
+- 来源：Internet Archive。
+
+索引页：https://fr.wikisource.org/wiki/Livre:Montesquieu_-_Esprit_des_Lois_-_Tome_1.djvu
+
+因此，这份文本是**1772年伦敦Nourse版**，不是1753年Barrillot版。虽然正文有两个增补段落，但它只能作为1758年以后文本传播的旁证，不能用来填补1753年见证的空白。
+
+### 20.2 1753年版本的数字入口重新确认
+
+1753年第一卷的Google Play书目页仍可确认：
+- 题名为De l'esprit des loix；
+- 出版者Barrillot & fils；
+- 标年1753；
+- 398页。
+
+入口：https://play.google.com/store/books/details/Montesquieu_De_l_esprit_des_loix_ou_du_rapport_que?id=7D6W8oEbWmsC
+
+但该页面仅提供书目与电子书阅读入口，没有向本次网页读取提供可检索的XI.6逐字正文。Google Books所能直接读取的1753年第三卷目录只覆盖第二十五卷及以后，也不含第十一卷，不能用于判断目标段落。
+
+Starobinski基金藏书目录进一步确认1753年Barrillot三卷本的实体结构：第一卷XXIV, 356页；第二卷XVI, 358页；第三卷XVI, 442页。该目录确认版本身份与卷册，不提供XI.6正文。
+
+### 20.3 对版本时间线的影响
+
+- 1753年版：仍然是XI.6待核，不可标为有段或无段。
+- 1758年身后版：两个段落已经出现。
+- 1772年Nourse版：两个段落仍然存在。
+- 1777年Garnier版：两个段落仍然存在。
+
+这条新核对没有解决1753年缺口，但排除了一项容易发生的版本错配：不能因为某个电子页面题为“Tome 1”且正文含目标段落，就把它当作1753年第一卷。
+
+### 20.4 当前证据纪律
+
+本节按“页面正文核验＋同一索引页书目元数据核验”确认1772年身份。1753年Google Play页和Starobinski目录只作为版本存在、卷册结构的证据；在没有逐字XI.6正文前，不对其段落状态作任何判断。
