@@ -417,3 +417,25 @@ Arenberg Auctions对一套1750年三卷in-12明确称其属于该版三个发行
 - https://dodecade.com/Event/LotDetails/16505083/MONTESQUIEU-De-lEsprit-des-Loix-1750-1%C3%A9re-in12-avec-carte
 - https://edition-originale.com/en/works/antique-books-1455-1820-2/philosophy-4/montesquieu-de-l-esprit-des-loix-1751-58305
 - https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
+
+
+## 1750 Huart本与1751 Barrillot本：版本身份再校正
+
+Vian 1872年书目（IV节）及孟德斯鸠1750年4月8日致Grosley信表明，必须区分以下见证：
+
+1. **1750PHM in-12°**：名义Geneva/Barrillot，实际Paris/Huart与Moreau，三卷十二开本。孟德斯鸠在致Grosley信中称巴黎Huart三卷十二开本为“最准确”的版本。ENS以Marciana 207.D.182-184为该版本基础文本，并提醒有不同tirages。
+2. **s.d. G-B in-12°第一条**：Vian称其可能就是上述巴黎Huart最准确本，但题名页名义Geneva/Barrillot且无日期，尚待实物对应。
+3. **s.d. G-B in-12°第二条**：Vian另列的无日期三卷十二开本，身份未明。
+4. **1751G-B in-12°**：Vian另列、题名页标1751的Geneva/Barrillot三卷本；ETH Rar 6321为数字见证，另一实物目录称其为Barrillot第三版in-12。
+
+Arenberg所说1750年版的三个发行状态应归入1750年Paris/Huart版的印刷史；不能据此把1751年Barrillot题名页本合并进这三个状态。1751与1750分页均为447/427/609，只能说明分页相同，不足以证明同一印张或同一版次。
+
+BnF对La Brède手稿的说明还确认：现存工作稿只到1747年1月，孟德斯鸠不断向印刷商寄送改动，不在校样上逐项修订；1748初版存在大量错误，1749巴黎Huart/Moreau第二轮官方修订，1750、1753、1757—1758版既纠正错误也产生新错误。故后版异文必须区分作者思想修订、勘误、排印错误与编辑介入。
+
+来源：
+- https://fr.wikisource.org/wiki/Page:Vian_-_Montesquieu._Bibliographie_de_ses_%C5%93uvres,_1872.djvu/22
+- https://philo-labo.fr/fichiers/Montesquieu%20-%2018%20Lettres%20famili%C3%A8res.pdf
+- https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu
+- https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
+- https://www.my.arenbergauctions.com/catalogue/detail/907
+- https://edition-originale.com/en/works/antique-books-1455-1820-2/philosophy-4/montesquieu-de-l-esprit-des-loix-1751-58305
