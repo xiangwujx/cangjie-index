@@ -636,3 +636,41 @@ BnF对La Brède工作手稿的说明提供了一个关键原则：
 - ENS批判版Livre VII版本说明：https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
 - Arenberg 1750年Huart三卷十二开本及发行状态目录：https://www.my.arenbergauctions.com/catalogue/detail/907
 - 1751年Barrillot三卷十二开本实物目录：https://edition-originale.com/en/works/antique-books-1455-1820-2/philosophy-4/montesquieu-de-l-esprit-des-loix-1751-58305
+
+
+## 2026-12-25续审十二：1749年还存在不可忽略的三卷十二开本仿印本
+
+本轮检索到一项此前未纳入版本树的1749年三卷十二开本：
+
+- 题名页名义地址：Genève, Barrillot & fils, 1749；
+- 实际印刷/出版被书目研究指向Paris, Durand；
+- 三卷，分页约为I：[4]-XXIV-466-100；II：[24]-376-101；III：[18]-453（=457）；
+- 内容题名包含作者新增的罗马继承法研究，另有地图与目录；
+- Arenberg目录将其称为第一种in-12，指出其为巴黎Durand在虚假地址下印行，印刷由若干印刷商组成的联合体完成；
+- 目录并指出十八世纪版本间有大量异文，部分与作者分批寄出的勘误有关。
+
+这本1749年in-12不得与以下见证混同：
+1. 1749PHM in-4°：巴黎Huart/Moreau的官方修订版；
+2. 1749G in-8°：日内瓦Barrillot三卷八开本，题名页宣称作者作重大修改；
+3. 1749G-8°之外的三卷in-12仿印本：名义Geneva/Barrillot，实际Paris/Durand；
+4. 1750PHM in-12°：孟德斯鸠1750年致Grosley信所称巴黎Huart“最准确版”，ENS Marciana底本。
+
+Vian 1872年书目也分别列出1749年三卷in-8、无日期三卷in-12（其中一条可能对应巴黎Huart最准确版）、另一条无日期三卷in-12、1751年三卷in-12。说明十八世纪书目分类必须按格式、题名页、实际印刷者、分页和内容分支，不能只按“1749版”合并。
+
+### 新增的版本学方法要求
+
+每个印本见证应增加“授权/出版关系”字段：
+- author-supervised / author-authorized；
+- publisher or bookseller reprint；
+- counterfeit or false-imprint edition；
+- posthumous editorial edition；
+- unresolved.
+
+“题名页称作者修订”不自动等于作者授权；“名义出版地/出版者”也不必然等于实际印刷地/印刷者。需结合作者通信、印刷商、目录、印张与正文证据。
+
+来源：
+- 1749年Durand三卷in-12目录及印刷归属说明：https://www.my.arenbergauctions.com/fr/catalogue/detail/908
+- 同一拍卖目录PDF，关于巴黎Durand、假地址及版本异文：https://www.bibliorare.com/wp-content/uploads/catalogue/pdf/Grd_Palais_HD_int%5B1%5D.pdf
+- 孟德斯鸠通信中提及1749年in-4与in-8两种较小版同步印刷及作者勘误：https://www.mercaba.es/ilustracion/cartas_II_de_montesquieu.pdf
+- Vian 1872年书目：https://fr.wikisource.org/wiki/Page:Vian_-_Montesquieu._Bibliographie_de_ses_%C5%93uvres,_1872.djvu/22
+- BnF对1749年官方第二版修订的说明：https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu
