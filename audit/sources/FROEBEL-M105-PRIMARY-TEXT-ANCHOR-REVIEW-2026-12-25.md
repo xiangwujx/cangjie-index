@@ -233,3 +233,19 @@ Hailmann英译本中对应的§40段落位于印刷页84—86附近。当前德�
 - `audit/sources/FROEBEL-M105-P-CLAIM-LEDGER-2026-12-25.md`
 
 当前家庭教育文本锚点状态：§17相关段落pp.24—25、§40相关段落pp.100—108均达到D1（原版扫描OCR定位）；页图校勘和段落边界确认仍待完成。
+
+
+## 十四、男孩时期学习与教学的德文原版补核（2026-12-25）
+
+1826年德文原版扫描OCR印刷页113—116定位到与Hailmann英译本§45（印刷页94）对应的男孩时期论述：
+
+- 原文明确把男孩时期称为“学习的阶段”（Stufe des Lernens），并称其为“教学的时期”（Zeit des ... Unterrichtes）。
+- 原文说明男孩阶段的学习重点，是通过外部事物及其规律获得认识；“学校”不只指教室或正式学校，也包括有意识、有目的、有内在联系的知识传授，可以发生在家庭内外，由父亲、家庭成员或教师承担。
+- 原文同时将儿童期与男孩期联系为连续整体：婴儿期的共同感、儿童期的情感与心性发展，为男孩期的精神和意志活动提供基础。
+
+这为play-as-work和developmental-stages提供了德文原版层面的直接依据：福禄贝尔的框架确实区分儿童期游戏与男孩期学习/教学的主导地位，但并未把两者截然割裂。当前状态为D1（原版扫描OCR定位），页图及段落编号仍待视觉校核。
+
+已更新：
+- `audit/release-candidates/FROEBEL-M105-developmental-stages-SKILL-CANDIDATE.md`
+- `audit/release-candidates/FROEBEL-M105-play-as-work-SKILL-CANDIDATE.md`
+- `audit/sources/FROEBEL-M105-P-CLAIM-LEDGER-2026-12-25.md`
