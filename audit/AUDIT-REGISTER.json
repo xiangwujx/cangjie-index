@@ -432,7 +432,21 @@
       "risk_level": "high",
       "status": "accepted",
       "evidence": "Primary-source recheck of the 1826 work in the 1887 Hailmann translation found §22 explicitly rejects age alone as the criterion for becoming a boy or youth. The editor's preface describes the work as covering infancy and boyhood; the full 0–3/3–7/7–14/14–21 scheme and especially the 14–21 youth period were not located in this source. 2026-12-25: Library of Congress catalog independently confirms the 1887 Hailmann English translation of Menschenerziehung (first published 1826), with Hailmann as translator/annotator. The primary-source distinction remains: developmental stages are discussed, but the fixed 0–3/3–7/7–14/14–21 table has not been evidenced in this text; §22 rejects age alone as the criterion for stage attainment.",
-      "disposition": "Confirmed source-attribution risk. Remove author attribution for the four age bands; do not retain fixed age-bin prescriptions pending traceable source. See audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md. 2026-12-25: maintain high-risk restriction until fixed-age attribution is removed and age-bin instructions are rewritten. See audit/sources/FROEBEL-M105-PRIMARY-RECHECK-2026-12-25.md."
+      "disposition": "Confirmed source-attribution risk. Remove author attribution for the four age bands; do not retain fixed age-bin prescriptions pending traceable source. See audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md. 2026-12-25: maintain high-risk restriction until fixed-age attribution is removed and age-bin instructions are rewritten. See audit/sources/FROEBEL-M105-PRIMARY-RECHECK-2026-12-25.md.",
+      "affected_skill_refs": [
+        {
+          "skill_id": "cangjie-m105-developmental-stages",
+          "repository": "xiangwujx/cangjie-edu-skills",
+          "path": "skills/cangjie-m105-developmental-stages/SKILL.md",
+          "blob_sha": "158a4e6cd46c1a321e32e1c86eff64fea897fccf"
+        }
+      ],
+      "report_paths": [
+        "audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md",
+        "audit/sources/FROEBEL-M105-PRIMARY-RECHECK-2026-12-25.md",
+        "audit/sources/FROEBEL-M105-SEVEN-CARD-DEPENDENCY-RECHECK-2026-12-25.md"
+      ],
+      "last_rechecked": "2026-12-25"
     },
     {
       "id": "SRC-0005",
@@ -456,7 +470,57 @@
       "risk_level": "high",
       "status": "accepted",
       "evidence": "Six m105 Skills were reviewed. Their cited 《人的教育》.md analysis manuscript is not present in the scanned GitHub tree. The four exact age bands are unverified in the primary source; the five-step preschool design procedure is a cross-chapter operational synthesis; several slogans and management transfers are not direct author quotations. 2026-12-25: the 1887 Hailmann edition identity and translator/editor layer were independently reconfirmed through the Library of Congress record. The seven-card count is reaffirmed; the missing analysis manuscript remains missing.",
-      "disposition": "Confirmed family-level provenance-layer mixing across seven reviewed Skills. Apply P/S/O/T labels and split original text, synthesis, operationalization, and transfer. See audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md. 2026-12-25: require P/S/O/T separation across all seven cards; edition identification does not count as full source verification. See audit/sources/FROEBEL-M105-PRIMARY-RECHECK-2026-12-25.md."
+      "disposition": "Confirmed family-level provenance-layer mixing across seven reviewed Skills. Apply P/S/O/T labels and split original text, synthesis, operationalization, and transfer. See audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md. 2026-12-25: require P/S/O/T separation across all seven cards; edition identification does not count as full source verification. See audit/sources/FROEBEL-M105-PRIMARY-RECHECK-2026-12-25.md.",
+      "affected_skill_refs": [
+        {
+          "skill_id": "cangjie-m105-developmental-stages",
+          "repository": "xiangwujx/cangjie-edu-skills",
+          "path": "skills/cangjie-m105-developmental-stages/SKILL.md",
+          "blob_sha": "158a4e6cd46c1a321e32e1c86eff64fea897fccf"
+        },
+        {
+          "skill_id": "cangjie-m105-first-garden",
+          "repository": "xiangwujx/cangjie-edu-skills",
+          "path": "skills/cangjie-m105-first-garden/SKILL.md",
+          "blob_sha": "7943a11c9156bb9e90b6115358be66358d5e0b26"
+        },
+        {
+          "skill_id": "cangjie-m105-gardener-model",
+          "repository": "xiangwujx/cangjie-edu-skills",
+          "path": "skills/cangjie-m105-gardener-model/SKILL.md",
+          "blob_sha": "ff2f9efcca4111853019d4f05ea0d1b070c29b91"
+        },
+        {
+          "skill_id": "cangjie-m105-gift-sequence",
+          "repository": "xiangwujx/cangjie-edu-skills",
+          "path": "skills/cangjie-m105-gift-sequence/SKILL.md",
+          "blob_sha": "15f9ae6c538d6d86344f130ae922d093dd2e8b0f"
+        },
+        {
+          "skill_id": "cangjie-m105-play-as-work",
+          "repository": "xiangwujx/cangjie-edu-skills",
+          "path": "skills/cangjie-m105-play-as-work/SKILL.md",
+          "blob_sha": "9f96008e25c5b16994b5f7ca71cd774c9364dcf2"
+        },
+        {
+          "skill_id": "cangjie-m105-seed-lens",
+          "repository": "xiangwujx/cangjie-edu-skills",
+          "path": "skills/cangjie-m105-seed-lens/SKILL.md",
+          "blob_sha": "451bc4aca90db07cd00d5e3dd41dfe6907ea470d"
+        },
+        {
+          "skill_id": "cangjie-m105-self-activity-audit",
+          "repository": "xiangwujx/cangjie-edu-skills",
+          "path": "skills/cangjie-m105-self-activity-audit/SKILL.md",
+          "blob_sha": "2d277193fa3d269d22a6e035f6b8289d9f3bc929"
+        }
+      ],
+      "report_paths": [
+        "audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md",
+        "audit/sources/FROEBEL-M105-PRIMARY-RECHECK-2026-12-25.md",
+        "audit/sources/FROEBEL-M105-SEVEN-CARD-DEPENDENCY-RECHECK-2026-12-25.md"
+      ],
+      "last_rechecked": "2026-12-25"
     },
     {
       "id": "EFF-0001",
@@ -612,8 +676,50 @@
       ],
       "risk_level": "medium",
       "status": "open",
-      "evidence": "2026-12-25 schema check of all 28 issue_register entries: 28/28 omit stable Skill ID and exact repository file path; 28/28 also omit explicit remediation, responsible role, target date, modified version, reviewer, and closure basis. AUDIT-STANDARD.md §7 and the remediation template require issue-to-file traceability and closure evidence. Some detailed reports may contain portions of this information, but the central JSON has no report-path field to locate them reliably.",
-      "disposition": "Extend each issue entry with affected repository/path/blob SHA or a structured skill_refs array, a supporting report path, remediation owner/status, target date, modified version, independent reviewer, and closure evidence. Keep unknown fields explicitly null rather than inventing values."
+      "evidence": "2026-12-25 schema check of all 28 then-current issue_register entries found no dedicated machine-readable affected_skill_refs/path/blob_sha, report_paths, owner, target_date, modified_version, reviewer, or closure_basis fields. Some prose dispositions already embed file paths, so the gap is structured traceability rather than total absence of textual paths. A new seven-card Froebel recheck now demonstrates a workable structured affected_skill_refs pattern.",
+      "disposition": "Add structured affected_skill_refs (repository, path, blob SHA), report_paths, remediation owner/status, target date, modified version, independent reviewer, and closure evidence to issue records. Unknown values must remain null. Pilot structured refs on high-priority source issues before migrating the full register.",
+      "pilot_completed": "2026-12-25: structured affected_skill_refs and report_paths added to SRC-0004 and SRC-0006 using seven exact Froebel Skill paths and current blob SHAs."
+    },
+    {
+      "id": "DEP-0001",
+      "category": "cross_skill_dependency_risk",
+      "title": "Unverified Froebel four-period age scheme propagates through dependent execution steps",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted",
+      "evidence": "2026-12-25 direct read of current Skill files confirms developmental-stages E-1 requires assigning a learner to 0–3/3–7/7–14/14–21 age bins and E-4 moves items to the next age stage. gift-sequence E-1 calls developmental-stages; gardener-model E-4 calls developmental-stages. This propagates the unverified age scheme beyond the primary card. Seven exact Skill file paths and blob SHAs are recorded in audit/sources/FROEBEL-M105-SEVEN-CARD-DEPENDENCY-RECHECK-2026-12-25.md.",
+      "affected_skill_refs": [
+        {
+          "skill_id": "cangjie-m105-developmental-stages",
+          "repository": "xiangwujx/cangjie-edu-skills",
+          "path": "skills/cangjie-m105-developmental-stages/SKILL.md",
+          "blob_sha": "158a4e6cd46c1a321e32e1c86eff64fea897fccf"
+        },
+        {
+          "skill_id": "cangjie-m105-gardener-model",
+          "repository": "xiangwujx/cangjie-edu-skills",
+          "path": "skills/cangjie-m105-gardener-model/SKILL.md",
+          "blob_sha": "ff2f9efcca4111853019d4f05ea0d1b070c29b91"
+        },
+        {
+          "skill_id": "cangjie-m105-gift-sequence",
+          "repository": "xiangwujx/cangjie-edu-skills",
+          "path": "skills/cangjie-m105-gift-sequence/SKILL.md",
+          "blob_sha": "15f9ae6c538d6d86344f130ae922d093dd2e8b0f"
+        }
+      ],
+      "report_paths": [
+        "audit/sources/FROEBEL-M105-SEVEN-CARD-DEPENDENCY-RECHECK-2026-12-25.md",
+        "audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md"
+      ],
+      "disposition": "Treat developmental-stages as high-risk and restrict its age-bin instructions pending repair. In the same revision batch, remove age-bin dependencies from gift-sequence and gardener-model. Re-run dependency scan after revision; do not change original Skill files until the source and revision review gates are met.",
+      "target_date": null,
+      "remediation_owner": null,
+      "modified_version": null,
+      "reviewer": null,
+      "closure_basis": null
     }
   ],
   "change_log": [
@@ -768,6 +874,11 @@
       "date": "2026-12-25",
       "action": "Revalidated two index-integrity findings and added a governance traceability finding.",
       "note": "INV-0001 was a false positive: the audit tested a misspelled p011 slug; the correct directory and index exist. DOC-0001 was expanded to capture both book-level and root science-index arithmetic errors (actual 13 original + 4 cross-book = 17; README is correct). Added GOV-0001 after checking all 28 issue records against AUDIT-STANDARD §7 and the remediation template. No original subject-repository Skill files modified."
+    },
+    {
+      "date": "2026-12-25",
+      "action": "Completed direct seven-card Froebel m105 recheck and mapped current file versions and dependency propagation.",
+      "note": "Read all seven current SKILL.md files in cangjie-edu-skills and recorded exact blob SHAs in FROEBEL-M105-SEVEN-CARD-DEPENDENCY-RECHECK-2026-12-25.md. Confirmed developmental-stages age-bin instructions propagate through gift-sequence and gardener-model execution dependencies. Added DEP-0001; enriched SRC-0004 and SRC-0006 with machine-readable affected_skill_refs and report_paths. No original subject-repository Skill files modified."
     }
   ],
   "inventory": {
@@ -1197,5 +1308,5 @@
     "original_skill_mutation_policy": "No deletion, merge, or overwrite in domain repositories without evidence-backed remediation, versioned change, and independent review."
   },
   "last_recheck": "2026-12-25: completed targeted source rechecks SRC-0002 through SRC-0006; completed issue-level comparisons DUP-0003, DUP-0004, DUP-0005 and terminology review TERM-0001; updated roadmap and register. No original subject-repository Skill files modified.",
-  "lastRecheck": "2026-12-25: revalidated INV-0001 as a false positive caused by testing the wrong p011 path; expanded DOC-0001 with root and book-level Kant index count discrepancies; added GOV-0001 for missing issue-to-Skill path and remediation/review traceability. No original subject-repository Skill files modified."
+  "lastRecheck": "2026-12-25: directly re-read all seven Froebel m105 Skills; fixed current blob SHAs; confirmed developmental-stages age-bin execution dependency propagates through gift-sequence and gardener-model; added DEP-0001; piloted structured issue-to-file refs on SRC-0004/SRC-0006."
 }
