@@ -674,3 +674,53 @@ Vian 1872年书目也分别列出1749年三卷in-8、无日期三卷in-12（其�
 - 孟德斯鸠通信中提及1749年in-4与in-8两种较小版同步印刷及作者勘误：https://www.mercaba.es/ilustracion/cartas_II_de_montesquieu.pdf
 - Vian 1872年书目：https://fr.wikisource.org/wiki/Page:Vian_-_Montesquieu._Bibliographie_de_ses_%C5%93uvres,_1872.djvu/22
 - BnF对1749年官方第二版修订的说明：https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu
+
+
+## 2026-12-25续审十三：1749年版本生产过程出现作者通信的直接证据
+
+本轮直接核读《Correspondance de Montesquieu》第二卷中Jacob Vernet致孟德斯鸠的信（编号410，日内瓦，1749年1月31日）。这封信为1749年两种官方小开本的生产过程提供了同时代一手证据。
+
+### 1. 1749年四开本与八开本是同时筹备的两种小字本
+
+Vernet明确写道，书商“同时”安排两种较小字体的版本：
+- 一种做成单卷四开本；
+- 另一种做成三卷八开本。
+
+编者脚注将二者分别识别为：
+- 1749年Barrillot et fils四开本，题名为“Nouvelle édition revue et corrigée”；
+- 1749年Barrillot et fils三卷八开本，题名为“Nouvelle édition revue et corrigée, avec des changements considérables donnés par l'auteur”。
+
+因此，1749PHM in-4°与1749G in-8°并非简单的先后两版关系，而是作者修订期间同时筹备的两种不同开本/出版产品。其具体正文关系仍需逐章校勘。
+
+### 2. 勘误不是单一清单，也不是单一主体制作
+
+同一封信说明：
+- 作者寄来的勘误已用于两种新版本；
+- 印刷商同时纠正了其他已发现的轻微错误；
+- 作者仍可继续寄送更全面的修正，印刷商会尽可能采用，信中称可影响约四分之三的作品；
+- 1748年首印后，另有一批作者勘误正在流转。
+
+通信卷另一封1749年1月10日Mme de Tencin致孟德斯鸠的信说明，她决定在巴黎印制500份勘误单，免费分发；编者注又区分了日内瓦Jacob Vernet组织的勘误单与孟德斯鸠本人编定、由Mme de Tencin在巴黎印行的勘误单。
+
+由此，至少存在三种不同的修订/纠错来源：
+1. 孟德斯鸠本人编制或寄送的勘误；
+2. Jacob Vernet在日内瓦组织、传播的勘误；
+3. 印刷商自行发现并纠正的轻微错误。
+
+这直接证明不能将1749年印本的全部差异都视为作者的思想修订，也不能将“作者修订版”理解为作者逐页审定了全部印张。
+
+### 3. 对版本树的影响
+
+- 1749PHM in-4°与1749G in-8°应作为同时筹备、不同开本的两个独立见证保留。
+- 1749D-12°（巴黎Durand假地址三卷十二开本）仍是另一种仿印见证，不可并入上述两种官方版本。
+- 1749年四开本、八开本的题名页都宣称修订，但它们使用作者勘误的范围、时点和具体异文仍须以实物校勘确定。
+- 对XI.6而言，现阶段不能把1749年四开本的读法外推到1749年八开本或十二开本。
+
+### 4. 一手文献定位
+
+François Gebelin编《Correspondance de Montesquieu》，tome II，Bordeaux, 1914：
+- Letter 410, Jacob Vernet to Montesquieu, Genève, 31 January 1749：数字文本行11248—11447。特别是行11375—11439，说明两种小开本、勘误使用及印刷商自行纠错。
+- Letter 403, Mme de Tencin to Montesquieu, Paris, 10 January 1749：行9860—9907。说明她安排印制500份勘误单免费分发。
+- 编者注：行9765—9775，区分Vernet组织的日内瓦勘误与孟德斯鸠编定、Mme de Tencin在巴黎印行的勘误。
+
+数字文本：https://www.mercaba.es/ilustracion/cartas_II_de_montesquieu.pdf
