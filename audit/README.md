@@ -27,6 +27,7 @@
 ## 最新联合测试报告
 - [五组跨学科联合任务测试与问题登记衔接报告（2026-12-25）](CROSS-DOMAIN-COMBINED-PILOT-2026-12-25.md)
 - [T-EDU-001：等值分数桌面测试的测量效度复核](effectiveness/EDU-EFFECTIVENESS-PILOT-01-MEASUREMENT-VALIDITY-RECHECK-2026-12-25.md)
+- [T-EDU-001：执行效能测试协议修订版1.1](effectiveness/EDU-EFFECTIVENESS-PILOT-01-PROTOCOL-V1.1-REVISED-2026-12-25.md)
 - [审计进度口径核对记录（2026-12-25）](PROGRESS-STATUS-RECONCILIATION-2026-12-25.md)
 
 - [跨库语义近重复审查：习惯与因果归因两个方法簇](duplicates/semantic-overlap-pilot-habits-and-causality-2026-12-25.md)
