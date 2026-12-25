@@ -400,3 +400,42 @@ ENS批判版说明1757—1758PHM身后版由孟德斯鸠之子Jean-Baptiste de S
 要最终判定两个段落，需要继续寻找：1750/1753印本的校样与底稿、作者寄交家属或出版者的修订页、Jean-Baptiste de Secondat与Moreau/Fitz-Patrick的出版通信，以及1758版逐段校勘装置。
 
 本节结论等级：两个段落在现存NAF 12833军队段原件序列中缺席——直接影像核验；1758版根据作者未完成修订材料整理——专家出版史证据；两段具体作者归属——较强推定，仍待逐段手稿证据。
+
+## 十六、1877年Laboulaye校勘本的“A. B.”异文注：两个增补段落的早期版本缺文证据
+
+### 16.1 新发现的校勘注
+
+在Édouard Laboulaye编《Œuvres complètes de Montesquieu》第四卷（Garnier Frères，巴黎，1877；收《论法的精神》第XI—XXI卷）第22页，XI.6军队段出现两个目标段落。第一段后附编者注：
+
+> A. B. n'ont point ce paragraphe ni le suivant.
+
+意为：“A、B两个文本见证没有这一段及下一段。”
+
+可核验页面：
+- Wikisource逐页转录及页图入口：https://fr.wikisource.org/wiki/Page:Montesquieu_-_Œuvres_compl%C3%A8tes,_éd._Laboulaye,_t4.djvu/38
+- 该卷书目页：1877年、Édouard Laboulaye编、Garnier Frères出版，卷四收第XI—XXI卷：https://fr.wikisource.org/wiki/Livre:Montesquieu_-_Œuvres_compl%C3%A8tes,_éd._Laboulaye,_t4.djvu
+- Google Books书目记录同样标明1877年、Laboulaye编、Garnier Frères：https://books.google.com/books?id=YiagAAAAMAAJ
+
+### 16.2 必须纠正的年份与版本身份
+
+这条注释出自**1877年Laboulaye校勘本**，不是1777年Garnier版。二者相差整整一个世纪。它不能被记作“1777年版自己的脚注”，也不能与1777年XI.6正文见证混在一起。
+
+Laboulaye第四卷题名页明确写有“avec les variantes des premières éditions”；其校勘注中的“A. B.”显然属于早期版本见证的简称。结合该卷多处以“A. B.”标记早期文本异文，并另行注明1758年版新增内容，可以判断A、B指向早期印本系统；但在尚未找到Laboulaye对A、B代号的明确释义前，本记录不擅自把A、B分别固定为某一具体1748或1749印本。
+
+### 16.3 证据价值与边界
+
+这条注释的价值在于：它不是我们仅凭OCR或某一册印本缺文而作出的推断，而是十九世纪校勘者在比较早期版本后，明确记录两个段落不见于其A、B早期见证。它与本审计已直接读取的1749年三卷八开本、1751年ETH本缺文结果相互支持。
+
+但仍须遵守三项边界：
+1. “A. B.”的具体书目身份尚待核实；不能直接将A、B等同于某两个年份。
+2. Laboulaye是1877年的编辑者，其校勘注属于编者层，不是孟德斯鸠原文。
+3. 该注证明两个段落不在A、B所代表的早期文本中，不单独证明它们究竟由作者亲自写于哪一年，也不证明1753年版本必然缺文。
+
+### 16.4 当前版本学判断更新
+
+现在至少有三组相互独立程度不同的证据指向同一方向：
+- 直接印本核验：已读1749年三卷八开本与1751年ETH本，均无两段；
+- 1877年校勘装置：Laboulaye明确记载A、B无这两段；
+- 1758年身后版：两段已经出现，1777年版继续保留。
+
+因此，“两段属于1758年身后版所见的后期扩展文本层”已获得更强支持。其最早进入印本的时间仍只能暂定在1751年之后、1758年之前；1753年XI.6仍是关键待核见证。作者归属仍应表述为“很可能源自作者后续修订材料，由身后编辑整理刊入”，而非已经完成逐句手稿鉴定。
