@@ -1607,3 +1607,20 @@ CONFLICT-0003继续保持in_progress。
 - Habermas, *Moral Consciousness and Communicative Action*（1990英译本）出版社记录：https://www.wiley.com/en-us/shop/general-philosophy/moral-consciousness-and-communicative-action-p-9780745694122
 - Lickona (1991), *Educating for Character*书目记录：https://eric.ed.gov/?id=ED337451
 - Snarey (1985)跨文化综述：DOI 10.1037/0033-2909.97.2.202
+
+
+## 四十七、柯尔伯格八张已修订卡的残余断言回查（2026-12-25）
+
+对教育库隔离分支中此前已修订的八张m85/m86卡再次逐行回查，发现仍有若干旧表述未随前轮修订同步，现已纠正：
+
+1. **m85-stage-diagnosis-lens**：“理由结构就是他所在的阶段”过度简化，现改为理由结构是主要证据、单条理由只能形成初步假设；A1不再要求先给儿童定阶段。
+2. **m85-dilemma-interview**：B段仍残留“作者本人反对标签化”的宽泛归因，现改为原著支持“不把阶段构念当个人道德价值评分”；公开、不公开、分班与考核限制属于Skill的O类伦理规则。
+3. **m85-plus-one-dialogue**：I段仍把+1直接称为“最近发展区的道德版”，现改为教学结构上的类比，不等同于维果茨基理论；对阶段序列规范性的批评改为多种取向的理论比较，不再写成统一反对意见。
+4. **m85-reversibility-test**：B段仍写“阶段6经验上近乎无人稳定达到、作者晚年自认缺实例”，证据不足且混淆评分手册与作者自述；现改为标准化评分不再独立区分阶段5/6、潜在阶段6按阶段5评分，明确这不等于“无人达到”。
+5. **m86-reason-structure-extraction**：三连追问现明确标为O类初步理由澄清，不冒充标准MJI；四类索引的性别/文化效度不再作无依据断言。
+6. **m86-three-line-reading**：删除“作者自认缺稳定实例”的错误归因，改为标准化评分体系对阶段6的处理边界。
+
+### 复核结果
+- 10张m85/m86卡现均已在教育学隔离分支中修改。
+- 已检查新增与现有相关Skill引用，涉及的目标文件均可在仓库中解析。
+- 当前仍未完成对Colby—Kohlberg 1987评分手册所有评分细则的逐页复核，也未完成完整的MJI模拟评分和跨文化评分一致性复测。
