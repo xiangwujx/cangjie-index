@@ -490,3 +490,14 @@ P层证据台账已新增D2定义并记录当前没有条目达到D2。此限制
 详细记录：`audit/sources/FROEBEL-M105-ORIGINAL-SKILL-DELETE-2026-12-25.md`。
 
 本次删除针对该Skill，不等于删除福禄贝尔恩物史料或否定一般教具设计。剩余六张仍是审计候选，尚未通过独立复核和真实任务测试。
+
+
+## 二十八、福禄贝尔原始六卡审核分流（2026-12-25）
+
+新增报告：`audit/sources/FROEBEL-M105-ORIGINAL-SIX-CARD-TRIAGE-2026-12-25.md`
+
+原始七卡完成首轮分流：
+- `gift-sequence`：删除，已从教育库移除。
+- `developmental-stages`、`first-garden`、`gardener-model`、`play-as-work`、`seed-lens`、`self-activity-audit`：修改。六张卡的原著核心概念仍有文本依据，但原始版本存在年龄分期过度确定、作者原文与蒸馏概括混淆、历史关系过度推断、植物类比过度延伸或反讲授化等重大缺陷。对应候选稿已作纠正，但尚未覆盖原始库。
+
+依赖清理和索引更新已完成；m105从七张变为六张。候选稿仍未发布，来源页图校勘、独立复核和真实任务测试仍是开放门槛。
