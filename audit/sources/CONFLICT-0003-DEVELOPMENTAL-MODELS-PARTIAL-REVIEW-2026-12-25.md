@@ -1344,3 +1344,13 @@ m168原卡还列出：
 - PR仍为Draft、未合并。由于分支落后main一条提交，后续合并前仍须重新检查base/head差异及主分支目标文件SHA；本轮未执行rebase、merge或force-update。
 
 心理学库PR #1仍为Draft，4个文件，未合并。两个PR都没有完成运行时回归测试和独立复核。
+
+
+## 三十三、PR自动化检查状态（2026-12-25）
+
+已分别按两个PR当前head SHA查询GitHub Actions的`pull_request` workflow runs及commit combined status：
+
+- education PR #1，head `43f73b3c220e7c921426ffa3224248340e61337e`：workflow runs为空，combined status checks为空。
+- psychology PR #1，head `a19a994e122f5703942a68706b3799e2357b583c`：workflow runs为空，combined status checks为空。
+
+因此目前没有可供引用的自动化通过记录；这不等于CI通过。触发/输入/输出回归测试仍需人工或新增工作流完成。两个PR均保持Draft。
