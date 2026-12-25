@@ -242,3 +242,14 @@
 - `DEP-0001` 保持 remediation，不得标为 resolved/verified。
 
 下一阶段应进行七卡家族一致性检查：统一P/S/O/T标签、来源状态、触发条件、边界、相关Skill链接和版本元数据；然后逐条核对可访问的原著文本，最后进行独立复核和真实任务测试。七份草稿不等于七张正式Skill已经修订发布。
+
+
+## 十三、七卡家族一致性检查完成（2026-12-25）
+
+已完成七份修订稿的结构回读和原始调用关系映射，报告：
+
+`audit/sources/FROEBEL-M105-SEVEN-DRAFT-CONSISTENCY-REVIEW-2026-12-25.md`
+
+核验结果：七份草稿均具备P/S/O/T分层、边界说明、来源状态提示和发布门槛。原始卡中确认的执行依赖包括gift-sequence→developmental-stages、gardener-model→developmental-stages、self-activity-audit→gardener-model、play-as-work→gift-sequence；first-garden和seed-lens与developmental-stages存在关联。提案已取消年龄四期作为强制执行前置条件，并重新界定相关Skill的关系。
+
+此处完成的是提案结构和依赖关系检查，不代表原著来源核验或实际教学效果验证。当前仍缺原蒸馏解析稿、指定德文底本逐条定位、独立复核和真实任务对照。问题 `DEP-0001` 保持 `remediation`，原始教育库未修改。
