@@ -1149,3 +1149,67 @@ Volpilhac-Auger在手稿专题中明确指出：
 - BnF原始图像元数据镜像（NAF 12833，图像序号325/566）：https://commons.wikimedia.org/wiki/File:Montesquieu._De_l%27Esprit_des_Lois._NAF_12833_-_btv1b60000369_(325_of_566).jpg
 - 同一册另一页图像元数据（图像序号502/566）：https://commons.wikimedia.org/wiki/File:Montesquieu._De_l%27Esprit_des_Lois._NAF_12833_-_btv1b60000369_(502_of_566).jpg
 - BnF Gallica原始对象：https://gallica.bnf.fr/ark:/12148/btv1b60000369
+
+
+## 2026-12-25续审二十二：进一步核实NAF 12833的卷内结构，并发现一份“1748”网络转录混入后期读法
+
+### 1. NAF 12833的卷内结构证据
+
+本轮继续核读BnF来源的NAF 12833数字图像元数据。该册的馆藏说明明确列出：
+- 第七卷：f.1—42；
+- 第八卷：f.43—98；
+- 第九卷：f.99—114；
+- 第十卷：f.115—155；
+- 第十一卷：f.156—274。
+
+因此，XI.6所在的物理卷册及整卷叶码范围可以确定为：
+**BnF NAF 12833，Livre XI，f.156—274。**
+
+但Commons图像元数据目前只提供第十一卷的总范围，未列出Livre XI内部各章的逐章叶码。其列出的f.130—133 Chapitre 6属于Livre X，不得误认作XI.6。故XI.6具体起止叶码仍未确定。
+
+来源：
+- BnF NAF 12833数字图像记录（含整册内容说明）：https://commons.wikimedia.org/wiki/File:Montesquieu._De_l%27Esprit_des_Lois._NAF_12833_-_btv1b60000369_(050_of_566).jpg
+- BnF NAF 12833原始对象：https://gallica.bnf.fr/ark:/12148/btv1b60000369
+- BnF馆藏目录说明：https://archivesetmanuscrits.bnf.fr/ark:/12148/cc11816d/ca101
+
+### 2. 新发现的网络转录存在版本层混淆风险
+
+本轮检索到一份标题为“Montesquieu (1748), Livre XI, Chapitre VI”的网络PDF转录。该文本：
+- 在“puissance exécutrice”句中作“s’exerce toujours”；
+- 收录“Et cet affaiblissement aura une cause bien fatale...”；
+- 收录Tacitus及日耳曼森林段落。
+
+但这三处读法与本项目已经取得的1748年Da 157初版OCR及Laboulaye 1877异文装置不符：
+- Da 157的1748年初版OCR读“presque toujours”；
+- Laboulaye明确记录1748年A与1749年B读“Presque toujours”；
+- Laboulaye明确记录A、B均无军队—政府弱化段和Tacitus段。
+
+因此，这份网络PDF即使标题标注“1748”，也不能作为1748年原版见证。它至少混入了后期文本读法，可能是现代通行文本被错误地冠以初版年份，或转录者未按初版逐字校勘。没有可核验的版次、原件扫描和转录说明前，应将其列为“版本归属未证、文本受后期读法污染的二手转录”，不得用于确定1748读法。
+
+来源：
+- 网络PDF（标题标注Montesquieu 1748，但正文含后期读法）：https://cours.unjf.fr/file.php/64/Cours/04_item/files/00/02/23/88.pdf
+- 1748年Da 157原始OCR下载入口：https://www.e-rara.ch/gep_r/download/ftpack/plain/24517792
+- Laboulaye 1877年校勘本（XI.6及A/B异文）：https://seconda.rhga.ru/upload/iblock/172/Oeuvres_compl%D0%B8tes_de_Montesquieu_Tome_4.pdf
+
+### 3. 本轮新增的来源审计结论
+
+本项目必须把“文本页面标题上的年份”与“实际底本版本”分开。网络转录标注1748并不意味着其每一处读法来自1748初版。版本归属至少需要以下一种或多种证据：
+1. 明确馆藏号和具体印本；
+2. 题名页与出版信息；
+3. 对应原件扫描；
+4. 可复核的校勘说明；
+5. 与已知异文装置相容。
+
+未满足这些条件的网络转录只能用于检索、比对或定位，不能作为版本见证。
+
+### 4. 当前状态更新
+
+| 研究对象 | 当前结论 | 状态 |
+|---|---|---|
+| XI.6物理卷册 | NAF 12833 | 已确认 |
+| 第十一卷叶码范围 | f.156—274 | 已确认 |
+| XI.6具体叶码 | 未确定 | 待逐页图像定位 |
+| NAF 12833内f.130—133 | 属于Livre X Chapitre 6 | 已排除混淆 |
+| “1748”网络PDF | 含后期读法，不能作初版见证 | 已标记来源风险 |
+| 1748 Da 157 | “presque toujours” | OCR已核；关键处待页图复核 |
+| 1748/1749 A/B的Tacitus两段 | 均无 | Laboulaye异文装置确认 |
