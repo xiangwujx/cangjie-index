@@ -473,3 +473,20 @@ P层证据台账已新增D2定义并记录当前没有条目达到D2。此限制
 本次只删除总控审计库中的`gift-sequence`候选稿；教育库原始Skill未删除、未修改。登记表已更新为六张待复核候选稿，并附本次处置报告。
 
 后续审核继续采用直接处置原则：达到严重问题标准即删除，不以补充论证替代审核结论。其余候选稿仍须完成来源核验、独立复核和真实任务测试；在此之前不得发布。
+
+
+## 二十七、删除福禄贝尔 gift-sequence 原始Skill并清理依赖（2026-12-25）
+
+审核认定原始 `cangjie-m105-gift-sequence` 存在严重来源归属问题：将蒸馏文档中的五步流程、模型与概念表包装成《人的教育》原文；将后期整理的恩物/作业体系表述为原著已确立的严格序列；并包含缺乏依据的蒙台梭利、行为主义历史因果叙述。该卡的福禄贝尔专属方法身份不能成立，按审核标准删除。
+
+执行记录：
+- 删除教育库原始文件 `skills/cangjie-m105-gift-sequence/SKILL.md`。
+- 清理developmental-stages、gardener-model、play-as-work、self-activity-audit四张原始Skill中的失效引用。
+- 更新教育库`catalog.json`、`README.md`、`SKILL-INDEX.md`，m105由7张登记为6张。
+- 删除总控审计库中的对应候选稿。
+- 清理其余候选稿中的失效依赖。
+- 更新AUDIT-REGISTER.json及删除记录。
+
+详细记录：`audit/sources/FROEBEL-M105-ORIGINAL-SKILL-DELETE-2026-12-25.md`。
+
+本次删除针对该Skill，不等于删除福禄贝尔恩物史料或否定一般教具设计。剩余六张仍是审计候选，尚未通过独立复核和真实任务测试。
