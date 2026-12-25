@@ -1094,6 +1094,10 @@
     {
       "date": "2026-12-25",
       "change": "Added direct 1751 ETH Rar 6321 six-part structure and Livre XI locator; distinguished authorial macro-structure from XI.6 verbal variants; refreshed Montesquieu evidence status and retained 1751 XI.6 body collation as pending."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Refined the 1751 Montesquieu witness: six-part structure confirmed, but bibliographical evidence now requires treating ETH Rar 6321 as a candidate 1750/1751 duodecimo printing state, not a proven independent edition; XI.6 text remains unread."
     }
   ],
   "inventory": {
@@ -1637,8 +1641,8 @@
         ]
       },
       "montesquieu_1751_structural_division": {
-        "status": "six_part_structure_confirmed_from_1751_e_rara_catalogue_and_2021_study_xi6_body_unread",
-        "edition": "Montesquieu, De l'esprit des loix, Genève: Barrillot & fils, 1751; ETH-Bibliothek Zürich, Rar 6321; e-rara VLID 8273980",
+        "status": "1750_1751_twelvemo_candidate_printing_state_six_part_structure_confirmed_xi6_body_unread",
+        "edition": "Montesquieu, De l'esprit des loix, three-volume duodecimo witness; ETH-Bibliothek Zürich, Rar 6321; title page dated 1751; exact relation to 1750 printings unresolved.",
         "structure": {
           "first_part": "Books I-VIII",
           "second_part": "Books IX-XIII",
@@ -1648,16 +1652,35 @@
           "sixth_part": "Books XXVII-XXXI"
         },
         "xi6_locator": "Livre XI is in Deuxième partie, printed page 297 onward; e-rara structure index locates the Livre XI PDF segment around digital page 336.",
-        "interpretation": "Naïm and Roulier (2021) report Montesquieu intended six parts, Vernet did not implement them in 1748, and Montesquieu ensured their insertion in 1751; later eighteenth-century editions omitted them. Treat as structural authorial revision, distinct from ordinary TOC/editorial indexing.",
+        "interpretation": "The 1751-dated witness contains six parts. Naïm and Roulier (2021) attribute the six-part division to Montesquieu's plan and say it was inserted in the 1751-dated edition. ENS identifies the 1750 three-volume duodecimo as the last lifetime publication but warns that 1750 had multiple printings. Since a surviving 1751-set catalogue reports Tome III dated 1750, the 1751 witness may be a printing/issue state within the 1750-1751 duodecimo edition history; do not treat it as a proven independent edition.",
         "pending": [
-          "Read 1751 XI.6 page images or full text",
-          "Compare 1751 structure and XI.6 readings against 1750 Marciana and 1753",
-          "Determine which later edition first drops the six-part divisions and whether this was an editorial decision"
+          "Compare title pages of all three ETH Rar 6321 volumes, especially Tome III",
+          "Compare preliminaries, maps, signatures, typography and text against ENS Marciana 207.D.182-184",
+          "Establish whether six-part divisions belong to a distinct 1751 issue or a 1750 printing state",
+          "Read 1751 witness XI.6 and collate its verbal variants"
         ],
         "sources": [
           "https://www.e-rara.ch/zut/content/titleinfo/8273980",
           "https://www.e-rara.ch/zut/content/structure/8273980",
           "https://www.fabula.org/pdf/colloques-7280.pdf"
+        ]
+      },
+      "montesquieu_1750_1751_edition_state": {
+        "status": "unresolved_printing_state_not_proven_independent_edition",
+        "verified": [
+          "ENS critical edition uses the 1750 Geneva/Barrillot three-volume duodecimo as the last lifetime-published base text",
+          "ENS explicitly notes different printings of the 1750 edition remain a bibliographical research issue",
+          "ETH Rar 6321 is catalogued as 1751 and its first-volume structure includes six parts",
+          "Tournai catalogue identifies a Barrillot Tome III dated 1750",
+          "A 1751-dated three-volume set has been catalogued with Tome III dated 1750"
+        ],
+        "conclusion": "Treat ETH Rar 6321 as a 1750/1751 candidate printing or issue state until copy-level collation; neither independent new edition nor simple reprint is proven.",
+        "sources": [
+          "https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf",
+          "https://www.e-rara.ch/zut/content/titleinfo/8273980",
+          "https://bibliotheque.seminaire-tournai.be/index.php?lvl=notice_display&id=37291",
+          "https://www.bibliorare.com/wp-content/uploads/catalogue/pdf/Bordeaux-25-05-18-cat.pdf",
+          "https://fr.wikisource.org/wiki/Montesquieu._Bibliographie_de_ses_%C5%93uvres/1872"
         ]
       }
     },
