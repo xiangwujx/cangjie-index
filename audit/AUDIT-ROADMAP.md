@@ -304,3 +304,14 @@
 已更新四份审计修订稿：self-activity-audit、gardener-model、play-as-work、seed-lens；并将新报告登记至SRC-0006。原始教育库仍未修改。
 
 尚待德文底本逐句校勘、1887初印本页图比对、独立复核及真实教学任务效果测试。
+
+
+### 十六节补充：游戏与教学的阶段性关系
+
+进一步核对Hailmann译本发现：§80（印刷页55）将游戏定位为“这一时期”儿童发展的重要表现；§45（印刷页112—113）则明确说男孩时期教学占主导（instruction predominates）。这表明福禄贝尔的阶段框架并非全程反讲授或全程游戏化。
+
+已同步更新：
+- `audit/drafts/FROEBEL-M105-developmental-stages-REVISED-DRAFT.md`：补入§22、§80、§45的阶段关系，但不推定固定年龄区间。
+- `audit/drafts/FROEBEL-M105-play-as-work-REVISED-DRAFT.md`：保留第55页阶段限定，并以§45说明后续教学的主导地位。
+
+本补充继续属于译本层面的来源核验；德文底本校勘、独立复核和真实任务测试仍未完成。
