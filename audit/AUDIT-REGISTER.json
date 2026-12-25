@@ -288,8 +288,8 @@
       ],
       "risk_level": "low",
       "status": "accepted",
-      "evidence": "SKILL-INDEX.md declares 16 total and 12 original Skills, but its original-Skill table has 13 entries plus 4 cross-book entries; actual tree has 17 files; root README says 13 + 4.",
-      "disposition": "Correct index counts after user-approved source-repository maintenance; no Skill content change required."
+      "evidence": "2026-12-25 direct recheck: book-level books/kant-critique-of-judgement/SKILL-INDEX.md header declares 16 total (12 original + 4 cross-book), while its original-Skill table has 13 entries and its cross-book table has 4 (17 total). Root SKILL-INDEX.md declares 17 total but says 14 original + 4 cross-book (18 by arithmetic). The book README.md correctly states 17 total = 13 original + 4 cross-book. GitHub directory listing confirms 13 original Skill directories plus 4 cross-book Skill directories (17 total).",
+      "disposition": "Correct both index files after source-repository maintenance approval: book-level SKILL-INDEX.md should state 17 total / 13 original / 4 cross-book; root SKILL-INDEX.md should state 17 total / 13 original / 4 cross-book. README.md already matches the actual tree. No Skill content change required."
     },
     {
       "id": "DUP-0003",
@@ -575,9 +575,9 @@
         "xiangwujx/cangjie-politics-ir-skills"
       ],
       "risk_level": "medium",
-      "status": "confirmed_broken_reference_pending_repository_repair",
-      "evidence": "The root SKILL-INDEX references books/p011-gu-jin-zheng-zhi-xue/, but README.md and SKILL-INDEX.md under that path returned 404 and GitHub search found no matching files.",
-      "disposition": "Do not count p011 as audited or completed. Repair the index path or restore the missing project directory before reviewing its contents."
+      "status": "rejected",
+      "evidence": "2026-12-25 recheck found the root SKILL-INDEX.md points to books/p011-gu-jin-zheng-zhi-zhe-xue/SKILL-INDEX.md (with the segment 'zhe'); the exact directory and SKILL-INDEX.md both exist on main. The earlier 404 tested the misspelled path books/p011-gu-jin-zheng-zhi-xue (without 'zhe'), so the original broken-reference finding was a false positive caused by an audit-path transcription error.",
+      "disposition": "Reject false positive. No source-repository repair is required. Correct the audit note and preserve the verified path."
     },
     {
       "id": "SRC-0015",
@@ -602,6 +602,18 @@
       "status": "ten_drafts_prepared_first_round_primary_text_review_complete_translation_and_independent_review_pending",
       "evidence": "All ten Clausewitz Skill bodies and README were read. The named source manuscript was not found in the repository or Library search. Relevant chapters were checked against the ClausewitzStudies-hosted J. J. Graham 1873 translation and publication-history scholarship. Relevant Sunzi comparison Skills in p021 were also read; the Sunzi source manuscript was not found, so cross-book comparison remains at Skill-level rather than full primary-text level.",
       "disposition": "Ten RIA++ revised drafts prepared under audit/remediation/clausewitz/. Key corrections: war-policy relationship as purpose/means/feedback; absolute/real war anchor VIII.2; friction I.7; defense VI.1; center of gravity VI.27 and VIII.4; trinity I.1.28 with tendency/organization distinction; people's war VI.26; manuscript note and 1832–34 posthumous publication nuance; theory Book II Ch.2; Sunzi comparison no longer uses the simplistic avoid-war/decisive-battle binary. See audit/sources/CLAUSEWITZ-ON-WAR-TEN-SKILL-REVIEW-2026-12-24.md and audit/sources/CLAUSEWITZ-TEN-SKILLS-BOOK-CHAPTER-SECTION-EVIDENCE-INDEX-2026-12-24.md. Original subject-repository Skill files remain unchanged."
+    },
+    {
+      "id": "GOV-0001",
+      "category": "audit_register_completeness",
+      "title": "Central issue register does not directly map findings to Skill paths or remediation/review ownership",
+      "repositories": [
+        "xiangwujx/cangjie-index"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "2026-12-25 schema check of all 28 issue_register entries: 28/28 omit stable Skill ID and exact repository file path; 28/28 also omit explicit remediation, responsible role, target date, modified version, reviewer, and closure basis. AUDIT-STANDARD.md §7 and the remediation template require issue-to-file traceability and closure evidence. Some detailed reports may contain portions of this information, but the central JSON has no report-path field to locate them reliably.",
+      "disposition": "Extend each issue entry with affected repository/path/blob SHA or a structured skill_refs array, a supporting report path, remediation owner/status, target date, modified version, independent reviewer, and closure evidence. Keep unknown fields explicitly null rather than inventing values."
     }
   ],
   "change_log": [
@@ -751,6 +763,11 @@
         "audit/AUDIT-REGISTER.json"
       ],
       "verification": "Report created; register parsed before update; original political science Skills unchanged."
+    },
+    {
+      "date": "2026-12-25",
+      "action": "Revalidated two index-integrity findings and added a governance traceability finding.",
+      "note": "INV-0001 was a false positive: the audit tested a misspelled p011 slug; the correct directory and index exist. DOC-0001 was expanded to capture both book-level and root science-index arithmetic errors (actual 13 original + 4 cross-book = 17; README is correct). Added GOV-0001 after checking all 28 issue records against AUDIT-STANDARD §7 and the remediation template. No original subject-repository Skill files modified."
     }
   ],
   "inventory": {
@@ -1179,5 +1196,6 @@
     },
     "original_skill_mutation_policy": "No deletion, merge, or overwrite in domain repositories without evidence-backed remediation, versioned change, and independent review."
   },
-  "last_recheck": "2026-12-25: completed targeted source rechecks SRC-0002 through SRC-0006; completed issue-level comparisons DUP-0003, DUP-0004, DUP-0005 and terminology review TERM-0001; updated roadmap and register. No original subject-repository Skill files modified."
+  "last_recheck": "2026-12-25: completed targeted source rechecks SRC-0002 through SRC-0006; completed issue-level comparisons DUP-0003, DUP-0004, DUP-0005 and terminology review TERM-0001; updated roadmap and register. No original subject-repository Skill files modified.",
+  "lastRecheck": "2026-12-25: revalidated INV-0001 as a false positive caused by testing the wrong p011 path; expanded DOC-0001 with root and book-level Kant index count discrepancies; added GOV-0001 for missing issue-to-Skill path and remediation/review traceability. No original subject-repository Skill files modified."
 }
