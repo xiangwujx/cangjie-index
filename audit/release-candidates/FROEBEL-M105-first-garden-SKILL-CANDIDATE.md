@@ -72,7 +72,6 @@ related_skills: [cangjie-m105-gardener-model, cangjie-m105-play-as-work, cangjie
 
 - P层：§§21、28—33、40、48—49、80、86；Hailmann英译本可定位，译者注与正文已区分。
 - S层：“第一花园”解释框架。
-- S层：“第一花园”解释框架。
 - O层：照护网络与协作设计流程。
 - T层：现代家园共育、社区托育应用。
 - 状态：审计候选稿，未发布、未替换教育库原文件。
