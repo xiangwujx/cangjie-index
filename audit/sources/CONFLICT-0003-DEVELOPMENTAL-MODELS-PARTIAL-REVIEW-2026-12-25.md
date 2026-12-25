@@ -187,3 +187,68 @@ CONFLICT-0003继续保持in_progress。以上完成的是卡片级来源标注�
 - 论文全文公开副本：https://labs.psychology.illinois.edu/ICL/articles.old/baillargeon1987.pdf.pdf
 
 CONFLICT-0003保持in_progress。Piaget原著完成了少量关键段落定点校勘；其余m159/m160/m161/m270卡仍需按指定版本逐条核验。
+
+
+## 九、陈鹤琴、赫尔巴特、弗拉维尔与柯尔伯格来源线追加核验（2026-12-25）
+
+### R. 陈鹤琴《儿童心理之研究》与 m168 三卡
+
+- 已确认1925年《儿童心理之研究》上下册原版扫描件可访问：上册为商务印书馆上海版，1925年9月；下册亦有1925年扫描记录。
+- 商务印书馆重印本介绍、南京市档案馆与清华大学校史资料均记载：研究对象为长子陈一鸣，连续观察808天，使用文字与摄影记录。南京市档案馆公开转载的首日记录还载有出生时间与“生后2秒”观察细节。
+- 这组资料足以支持“陈一鸣个案、808天连续观察、文字与摄影记录”的事实基线；但本轮尚未对原版扫描逐页核读，不能把后来的机构介绍等同于原著逐页校勘。
+- m168-developmental-sequence-mapping对n=1边界的说明基本合格；其将个案归纳用于提出发展次序假说，未将其直接当群体常模。
+- m168-continuous-observation-diary仍有两处应删改的过度断言：“陈鹤琴从未声称一鸣即常模——书名中的‘之研究’正是这一审慎的体现”没有直接文献依据；书名不能证明作者对外推边界的明确立场。“照片本身就是发展心理学的证据”把原始观察材料与理论证据混为一谈，应改为“照片是可供分析的观察记录，不能单独证明发展规律”。
+- “808天、十余册记录、八十余/86张照片”等具体数量可作为待原版核对的书目事实；在逐页核验完成前，注明二手机构资料来源，不标为原著页码已核。
+- 处置：三卡保留；不支持群体常模或普遍年龄门槛。删除上述无证据的作者意图断言，降低照片证据的推论强度。原始学科仓库本轮未修改。
+
+参考：
+- 原版扫描上册：https://commons.wikimedia.org/wiki/File:CADAL11106872_%E5%85%92%E7%AB%A5%E5%BF%83%E7%90%86%E4%B9%8B%E7%A0%94%E7%A9%B6%C2%B7%E4%B8%8A%E5%86%8A.djvu
+- 原版扫描下册：https://commons.wikimedia.org/wiki/File:SSID-13649283_%E5%85%92%E7%AB%A5%E5%BF%83%E7%90%86%E4%B9%8B%E7%A0%94%E7%A9%B6_%E4%B8%8B.pdf
+- 商务印书馆版本说明：https://www.cp.com.cn/book/620a39f1-6.html
+- 南京市档案馆：https://dag.nanjing.gov.cn/dawh/dags/202110/t20211011_3153735.html
+- 清华大学校史馆：https://xsg.tsinghua.edu.cn/info/1004/1781.htm
+
+### S. 赫尔巴特《普通教育学》与 m137-four-stage-cognition
+
+- 《哲学史辞典》Formalstufen词条确认：四个教学关节为Klarheit、Assoziation、System、Methode；Formalstufen一词是后世对该教学阶段传统的称呼，赫尔巴特本人未使用该术语。
+- 该词条并明确区分：齐勒将Klarheit细分为分析与综合；莱因把后续五阶段表述为准备、呈现、联结、概括、应用。
+- 因而m137对“四关节来自赫尔巴特、五步程序属于后续发展”的核心区分成立。尚未完成指定中文译本及1806年德文原版逐页校勘。
+- 当前卡片A1仍称“麦克默里兄弟的警告被制度淹没”，没有在卡片中给出可追溯的一手史料链；删除该断言或补充准确出处。卡片B段存在字面“\\n”转义字符，属于格式缺陷，应清理。
+- 处置：核心理论保留；传播史与“制度淹没”判断不通过来源核验，限制作为史实使用。
+
+参考：
+- Historisches Wörterbuch der Philosophie, “Formalstufen”：https://www.schwabeonline.ch/schwabe-xaveropp/elibrary/start.xav?start=%2F%2F%2A%5B%40attr_id%3D%27verw.formalstufen%27+and+%40outline_id%3D%27hwph_verw.formalstufen%27%5D
+- 原著版本与四阶段引文的教学史摘录：https://www.uni-koeln.de/hf/konstrukt/reich_works/buecher/unterricht/reich_teil%20I.pdf
+
+### T. Flavell等《Cognitive Development》第四版与 m132-developmental-locator
+
+- 书目核对：第四版作者为John H. Flavell、Patricia H. Miller、Scott A. Miller三人；出版者Prentice Hall，版本记录为2002年。m132 frontmatter遗漏Scott A. Miller，属于书目元数据不完整。
+- Flavell 1993年论文直接讨论错误信念理解与外观—现实区分，摘要将相关发展概括为3岁至4—5岁区间；因此m132关于心理理论任务的年龄范围可作为研究概括，但不能写成每个儿童的固定门槛。
+- “客体概念3—4个月”必须绑定具体测量范式。注视时间/违背预期任务中对物理事件的预期，不等于已获得成熟、完整的客体永久性概念；不得把任务表现直接升级为整体概念能力。
+- m132现有卡已将年龄点降为待核参考，但A1仍保留“指标换成注视时间后提前到3—4个月”的简写，需注明具体研究、任务与推论争议。
+- 处置：保留，限制年龄点作为筛查或诊断依据；补齐三位作者和2002年版本信息，逐项核验其余时间点。
+
+参考：
+- WorldCat第四版书目：https://search.worldcat.org/title/45207853
+- Flavell (1993), “The Development of Children's Understanding of False Belief and the Appearance-Reality Distinction”：https://doi.org/10.1080/00207599308246944
+- Baillargeon (1987), “Object Permanence in 3½- and 4½-Month-Old Infants”：https://doi.org/10.1037/0012-1649.23.5.655
+
+### U. Kohlberg道德推理阶段与 m85/m86
+
+- m85的R段已标为解析稿转述，非逐字原文；这一处理正确。1975年Kohlberg本人发表的“The Child as a Moral Philosopher”报告其团队对同一组75名男孩进行12年纵向追踪，起始年龄10—16岁，并另涉及英国、加拿大、台湾、墨西哥、土耳其等文化研究。故m85 A1“海量访谈”措辞不准确，不能用来暗示样本规模巨大；应明确研究设计与样本。
+- m86仍把“定位而不定级”“阶段是理由结构，年龄只是常见出现时间的统计描述”放在R段并标为【原文】，但未提供原著页码或可核验逐字来源。当前证据只能确认这是解析稿中的归纳/操作化表述，不能作为Kohlberg原话。
+- m85/m86把“诊断只服务于下一步沟通，不得公开评级或贴标签”归为Kohlberg本人反复警告，当前缺少原著定位。该边界可以作为本Skill的审计者规范保留，但须标为O（操作化）或T（迁移），不得冒充作者主张。
+- Kohlberg阶段模型的跨文化普遍性仍有学术争议。1988年Boyes与Walker评估其普遍性主张时，一方面指出认知发展阶段标准在不同文化中有一定支持，另一方面也指出若干文化中的重要道德概念可能被遗漏或误解；不得将“跨文化普遍”写成无争议事实。
+- 处置：m85、m86保留但限制使用。m86 R段降为解析稿归纳；将反标签化规范标为审计者操作化；对阶段顺序、年龄关系、跨文化适用性分别标明理论主张与实证争议。
+
+参考：
+- Kohlberg (1975), “The Child as a Moral Philosopher”：https://files.ascd.org/staticfiles/ascd/pdf/journals/ed_lead/el_197510_kohlberg.pdf
+- Boyes & Walker (1988), “Implications of Cultural Diversity for the Universality Claims of Kohlberg’s Theory of Moral Reasoning”：https://doi.org/10.1159/000273203
+- Kohlberg (1981), The Philosophy of Moral Development书目与目录：https://external.dandelon.com/download/attachments/dandelon/ids/CH00115EF8E43B4A75057C12580730041503E.pdf
+
+### V. 本轮结论
+
+- 本轮未发现必须删除整张m168、m137、m132、m85或m86卡片的证据；发现的是若干需要删除/降级的具体断言和来源归属问题。
+- 高优先级修正：m168对陈鹤琴作者意图的无依据断言；m86将解析稿归纳标成作者原文；m85/m86将操作化反标签规范直接归于Kohlberg。
+- 中优先级修正：m132客体概念年龄与注视范式的概念边界；m137麦克默里兄弟的无来源传播史判断；m168照片作为“发展心理学证据”的过度推论。
+- 原始教育学、心理学Skill仓库本轮未修改。CONFLICT-0003继续保持in_progress，待指定版本逐页校勘、修订草案与独立复核。
