@@ -576,3 +576,63 @@ Dodecade目录将1750年本称为“第一种in-12”，并称其为1748年四�
 - Dodecade，1750年第一种十二开本、三卷分页及版本说明：https://dodecade.com/Event/LotDetails/16505083/MONTESQUIEU-De-lEsprit-des-Loix-1750-1%C3%A9re-in12-avec-carte
 - 1751年三卷本书商实物著录：https://edition-originale.com/en/works/antique-books-1455-1820-2/philosophy-4/montesquieu-de-l-esprit-des-loix-1751-58305
 - ENS批判版，1750年Marciana底本及不同tirages提示：https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
+
+
+## 2026-12-25续审十一：1750年Huart本与1751年Barrillot本必须重新区分
+
+### 1. 新证据纠正此前“1750/1751同一印刷状态”的过度合并
+
+重新逐行核对Louis Vian 1872年书目（第IV节，Wikisource页22）及孟德斯鸠1750年4月8日致Grosley信后，版本关系需要作出更清楚的区分：
+
+- Vian先列一套无日期的三卷in-12本，称其可能在巴黎、作者眼前印成，含Avertissement、校正、目录和地图；Vian认为它很可能就是孟德斯鸠在致Grosley信中称为“最准确”的巴黎Huart三卷十二开本。
+- 孟德斯鸠致Grosley信日期为1750年4月8日，原文明确称“la dernière édition imprimée en 3 vol. in-12, à Paris, chez Huart, libraire, rue Saint-Jacques, près la fontaine Saint-Séverin”，并称之为“最准确”的版本。
+- Vian随后另列一套无日期的Geneva/Barrillot三卷in-12本。
+- 再随后另列题名页标1751年的Geneva/Barrillot三卷in-12本。
+- 因此，1750年巴黎Huart“最准确版”、无日期Geneva/Barrillot三卷本、1751年Geneva/Barrillot三卷本，至少在Vian的书目分类中是三个分开的书目条目；不应将1751年本直接并入1750年Huart版的三个发行状态。
+- 1751年ETH Rar 6321的题名页确标1751，另有实物书商目录将其称作Barrillot第三版in-12。它应作为单独物理见证保留。
+
+### 2. 1750年三种发行状态证据的适用范围
+
+Arenberg目录将一套1750年Geneva[Paris]/Barrillot[Huart]三卷in-12本描述为1750年版三个发行状态之一，分页447/427/609；该目录并说明它实际是Paris/Huart出版、使用虚构Geneva地址。这个证据应归入1750年Huart版的印刷/发行史。
+
+1751年Barrillot题名页本也有447/427/609的分页，但分页相同只能说明版式/分页高度相似，不能证明它属于1750年Huart版三个发行状态。必须比较印张签名、版面断行、行末、纸张、题名页和正文异文，才能判定是否沿用印张或重新排印。
+
+### 3. 当前版本分类表（修订）
+
+| 见证 | 当前身份 | 证据与限制 |
+|---|---|---|
+| 1748G in-4° | 初版，至少两种印刷状态（cartons状态与无cartons的第二印刷状态） | Vian逐项列替换印张和第二印刷状态 |
+| 1749PHM in-4° | 第二种官方修订版 | BnF称1749年巴黎Huart/Moreau版经过第二轮作者修订；ENS siglum 49PHM |
+| 1749G in-8° | 日内瓦Barrillot三卷八开本 | 独立于49PHM；XI.6未直接校勘 |
+| 1750PHM in-12° | 巴黎Huart/Moreau三卷十二开本，名义Geneva/Barrillot；孟德斯鸠1750年致Grosley信称其为最准确版 | ENS Marciana 207.D.182-184基础文本；有不同发行状态 |
+| s.d. G-B in-12°（Vian第一条） | 无日期Geneva/Barrillot三卷十二开本，Vian推测对应巴黎Huart最准确本 | 可能与1750PHM相关，但具体印本关系需逐册核对 |
+| s.d. G-B in-12°（Vian第二条） | 另一无日期Geneva/Barrillot三卷十二开本 | Vian单独著录，身份待核 |
+| 1751G-B in-12° | 题名页标1751的Geneva/Barrillot三卷十二开本 | ETH Rar 6321；另有目录称第三版；与1750PHM是否沿用印张待核 |
+| 1753G in-? | Geneva/Barrillot 1753版 | ENS列为53G，含作者修正可作确认；第一卷数字入口已定位，XI.6正文未取 |
+| 1757—1758PHM | 身后版 | 由Jean-Baptiste de Secondat主持，依据作者未完成修订稿；实际出版时间不等于题名页1757 |
+
+### 4. 更重要的文本生成机制：作者修订与印刷错误同时存在
+
+BnF对La Brède工作手稿的说明提供了一个关键原则：
+- 现存工作手稿只到1747年1月，属于出版前倒数第二文本状态；
+- 孟德斯鸠不愿在校样上逐项修改，而是不断向日内瓦印刷商Jacques Barillot寄送新的手写改动和补充；
+- 1748年初版因此存在大量错误，其中一些又被未经作者认可的印本沿袭；
+- 1749年巴黎Huart/Moreau第二种官方版经历第二轮修订；
+- 1750、1753、1757—1758年版本既纠正了部分错误，也引入了新的错误。
+
+这意味着版本异文至少要分成：
+1. 作者新增或改写；
+2. 作者发出的勘误/替换印张；
+3. 排印/转录错误；
+4. 编辑者或出版者介入；
+5. 后期版本继承的错误。
+
+不能把“后版不同于前版”自动归类为思想演变。对XI.6而言，三项关键异文仍须结合手稿、作者通信、印张和后版校勘装置判断。
+
+来源：
+- Vian 1872，IV节（《论法的精神》书目）：https://fr.wikisource.org/wiki/Page:Vian_-_Montesquieu._Bibliographie_de_ses_%C5%93uvres,_1872.djvu/22
+- 孟德斯鸠致Grosley信，1750-04-08（Laboulaye《Lettres familières》）：https://philo-labo.fr/fichiers/Montesquieu%20-%2018%20Lettres%20famili%C3%A8res.pdf
+- BnF，La Brède手稿及出版流程说明：https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu
+- ENS批判版Livre VII版本说明：https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
+- Arenberg 1750年Huart三卷十二开本及发行状态目录：https://www.my.arenbergauctions.com/catalogue/detail/907
+- 1751年Barrillot三卷十二开本实物目录：https://edition-originale.com/en/works/antique-books-1455-1820-2/philosophy-4/montesquieu-de-l-esprit-des-loix-1751-58305
