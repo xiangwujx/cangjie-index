@@ -119,3 +119,28 @@ https://montesquieu.ens-lyon.fr/IMG/article_PDF/Correspondance-du-president-de-B
 因此，前文“1749年四开本B”必须理解为特定四开本见证，不能用它代替1749年三卷八开本，也不能把所有1749年题名页署“Genève, Barrillot”的书都当成真正由日内瓦印刷。出版地、题名页地址、实际印刷地、作者参与程度应分别登记。
 
 **版本代码暂定纪律**：本次直接读取的1749年三卷八开本与ENS所列`49PHM`在题名与卷册形态上高度吻合，但在未完成书目特征逐项核对前，报告将它称作“1749年三卷八开本见证”，不在标题中无条件等同于`49PHM`。这避免把目录推定升级成已经完成的同一性鉴定。
+
+
+## 七、1753年版本的书目与数字访问进展
+
+已补充确认1753年日内瓦Barrillot三卷本确实存在，题名页声明“Nouvelle édition, revue & corrigée, avec des changemens considérables donnés par l'Auteur”。ENS批判版将其标为`53G`，并说明其中的作者修订可用于确认文本变化。
+
+目前可核验的书目/数字入口：
+- 1753年第一卷，Google Play图书记录：398页，出版者Barrillot & fils：https://play.google.com/store/books/details/Montesquieu_De_l_esprit_des_loix_ou_du_rapport_que?id=7D6W8oEbWmsC
+- 1753年第二卷，Google Books全本记录：https://books.google.com.sg/books?id=tUxlAAAAcAAJ
+- 1753年第三卷，Google Books全本记录：https://books.google.com/books/about/De_l_esprit_des_loix_ou_du_rapport_que_l.html?id=HyzjtFz5MOUC
+- 1753年三卷本馆藏描述（Starobinski藏书目录）：https://ead.nb.admin.ch/html/starobinskid-01_D-01-S.html
+- ENS批判版的版本代码与方法说明：https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
+
+**当前限制**：上述Google Play第一卷记录可确认版本与卷册，但本轮无法从其网页端读取XI.6逐字正文；第二、三卷不含第十一卷。因此，1753年XI.6的两个段落是否已经加入、以及“toujours”是否保持，仍标记为“待直接核验”。不能仅因ENS说明53G含作者修订，就把本章的具体异文提前归给1753年。
+
+## 八、版本时间轴的当前最稳妥表达
+
+- 1748初版：初版状态。
+- 1749：多种不同开本、不同出版链并存；其中已直接读取的三卷八开本有Tacitus段，仍作“presque toujours”，无“Que si...”和“Et cet affaiblissement...”两段。
+- 1751 ETH三卷本：已作“toujours”，保留Tacitus段，尚无后两段。
+- 1753 Geneva Barrillot三卷本（53G）：确认为作者修订的重要见证；XI.6具体文字尚待读取。
+- 1758实际发行的身后全集版：已有“toujours”及后两段。
+- 1777 Garnier版：XI.6沿用1758已见的扩展文本。
+
+故当前可以证明的不是“1749—1777连续逐版增补”，而是几个文本状态的时间边界；1753年仍是决定“后两段最早出现时间”能否进一步收窄的关键缺口。
