@@ -1134,6 +1134,10 @@
     {
       "date": "2026-12-25",
       "change": "Added Catherine Volpilhac-Auger's evidence of Jacob Vernet's independent editorial interventions and the interpretation of 1749-1753 corrections as partly repairing them; registered the Bodmer correction notebook and Bordeaux correction leaf as priority manuscript sources; clarified 1750 base / 1753 confirmatory witness policy."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added XI.6 pre-publication manuscript history: independent English-constitution manuscript, disputed 1734 dating (completion no later than 1739 according to cited scholarship), later integration into the work manuscript, and separation of manuscript genesis from printed witness collation."
     }
   ],
   "inventory": {
@@ -1927,6 +1931,23 @@
         "sources": [
           "https://dictionnaire-montesquieu.ens-lyon.fr/fr/presentation/",
           "https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf"
+        ]
+      },
+      "montesquieu_xi6_manuscript_prepublication_history": {
+        "status": "scholarly_evidence_with_composition_date_disputed",
+        "findings": [
+          "The English-constitution text existed as an independent manuscript before its incorporation into the folio working manuscript of L'Esprit des lois",
+          "Shackleton, relying on a statement by Montesquieu's son and heir, dated the independent manuscript to 1734",
+          "Catherine Volpilhac-Auger disputes certainty of that exact date, allowing later composition but regards the manuscript as completed no later than 1739",
+          "Montesquieu inserted the manuscript into the folio pages of L'Esprit des lois and made some alterations",
+          "Scholarly analysis identifies later-added material that links the original English-constitution discussion with the wider treatment of political liberty"
+        ],
+        "interpretation": "XI.6 textual history must distinguish the independent manuscript, its integration into the work manuscript, post-1748 printed revisions, editorial intervention, and posthumous editing. Keep manuscript genesis separate from printed-edition collation.",
+        "date_caution": "1734 is a scholarly hypothesis based on the son's testimony, not an uncontested date; later composition remains possible, with completion by 1739 as the cited scholar's upper bound.",
+        "sources": [
+          "https://journals.sagepub.com/doi/10.1177/0090591710394088",
+          "https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr",
+          "https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu"
         ]
       }
     },
