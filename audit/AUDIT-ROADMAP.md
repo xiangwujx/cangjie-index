@@ -578,3 +578,23 @@ TERM-0001已直接回读两张原始卡。教育库m185是学习者自我判断�
 原始`cangjie-m230-age-stage-math-fit`存在未经证实的强因果结论（“超前教学会破坏数感”）、无原著依据的学前符号训练案例结果（“收益为负”），并把按学段组织的章节结构转化为年龄优先的执行门槛，和自身个体差异边界冲突。按严重问题删除。
 
 已清理三张依赖卡，更新心理学库README、SKILL-INDEX和catalog，m230由9张减为8张；跨库搜索未发现外部引用。SRC-0005关闭的是活动库风险，不代表未来重建该主题已获来源验证。
+
+
+## 三十七、行为塑造、自我调节与学习者主体性冲突审计（2026-12-25）
+
+新增报告：audit/sources/CONFLICT-0001-BEHAVIOR-SELF-REGULATION-AGENCY-REVIEW-2026-12-25.md
+
+本轮直接回读哲学、教育、心理学三库相关Skill，确认必须区分四种解释层次：Skinner行为后果机制、Bandura/Walters社会学习与自我调节、Ambrose等学习者学习过程管理、Locke习惯/理性/自我约束教育。
+
+严重问题处置：
+- 删除教育库m180 rewards-punishments-off：把综合转述冒充原文，并出现“200个案例”“STEP推广成为全球家庭标准流程”等无可靠出处说法；清理三张依赖卡，更新README、SKILL-INDEX、catalog，m180由7张改为6张。
+- 删除哲学库Locke–Skinner与Locke–Deci/Ryan两张跨书卡：R/I核心为空，未形成可调用的比较方法；清理Locke–Montessori、Locke–Kant依赖，跨书目录由6张改为4张，项目总数由24张改为22张。
+- 修正心理学库m202 reinforcer-audit：将德西效应从Skinner原文层移至后设理论边界，R段改为解析稿转述，来源状态降为部分核验。
+
+保留但继续待核：
+- Bandura自我调节卡：原书全文未取得，R段依赖解析稿。
+- Ambrose等学习者移交卡：原理七为B级转引。
+- Skinner强化物审计：原著逐页核验未完成。
+- Locke原著卡：仍需核对底本与段落锚点。
+
+CONFLICT-0001保持in_progress。不得把四种理论拼成“外控→内控”的统一模型。
