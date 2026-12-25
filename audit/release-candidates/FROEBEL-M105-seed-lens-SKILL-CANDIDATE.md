@@ -3,8 +3,8 @@ name: cangjie-m105-seed-lens
 description: |
   当你需要审视教育方案隐含的学习者观，判断是否尊重已有经验、能动性、个体差异和环境条件时使用。
   “种子”仅作为解释性隐喻，不用于推断固定潜能或自然成熟年龄。
-source_book: 《人的教育》 Friedrich Fröbel
-source_chapter: §§1—4；Hailmann英译本，1887
+source_book: 《人的教育》及《Das Samenkorn und das Kind. Ein Vergleich》（收录于《Friedrich Fröbels gesammelte pädagogische Schriften》第二卷） Friedrich Fröbel
+source_chapter: 《人的教育》§§1—4；另参《Das Samenkorn und das Kind. Ein Vergleich》，第二卷第47页起（1862/1874汇编本）；后者并非1826年《人的教育》章节
 tags: [inner-development, child-view, agency, educational-assumptions]
 related_skills: [cangjie-m105-gardener-model, cangjie-m105-self-activity-audit, cangjie-m105-developmental-stages]
 ---
@@ -17,7 +17,9 @@ Hailmann 1887英译本§1—§2论述万物源于神圣统一并展开其本质�
 
 这些是福禄贝尔的神学—形而上学前提，属于历史哲学立场，不能当作现代生物学或发展心理学已经证实的自然规律。
 
-本次未在《人的教育》中找到“Der Same enthält die Pflanze”的可靠页码。因此“儿童是种子而非空瓶”“教师是园丁而非工匠”属于解释性隐喻，不得标为原著直接引文。
+“种子与儿童”的类比并非1826年《人的教育》中的章节。福禄贝尔另有短文《Das Samenkorn und das Kind. Ein Vergleich》（《种子与儿童：一个比较》），在Wichard Lange编《Friedrich Fröbels gesammelte pädagogische Schriften》第二卷中列于第47页起；该卷有1862年版及1874年第二版。Klaus Giel的研究据该文第47页引述福禄贝尔关于照料种子、使其生命与本质不受阻碍地展开的文字，并将其解释为反对把儿童当作可任意塑造的黏土。
+
+因此，种子类比有福禄贝尔本人文本依据，但其来源必须标注为另一篇短文，不能混写成《人的教育》§1—4的原文。当前核验通过书目、篇名和二手研究引文定位，尚未逐字比对1862/1874原版第47页图像；具体引文仍标为待原页复核。
 
 ## I — 方法论骨架（S）
 
@@ -29,7 +31,7 @@ Hailmann 1887英译本§1—§2论述万物源于神圣统一并展开其本质�
 
 - §1—§2：神圣统一、万物本质展开。
 - §2—§4：教育、人的自我意识和自我决定。
-- “儿童是种子”“教师是园丁”是本Skill的解释性概括，不是已核实的原文句。
+- “种子与儿童”的比较是福禄贝尔另一篇短文的主题；“儿童是种子”“教师是园丁”仍是概括性表达，不得伪装成该文逐字引文。
 
 ## A2 — 触发场景
 
@@ -65,7 +67,8 @@ Hailmann 1887英译本§1—§2论述万物源于神圣统一并展开其本质�
 
 ## 审计信息
 
-- P层：§1—§4英译本哲学命题；德文底本待校。
+- P层：《人的教育》§§1—4；另篇《种子与儿童：一个比较》第二卷第47页起，原版页图待复核。
+- S层：种子隐喻与学习者发展观的解释性联系。
 - S层：“种子/空瓶”对照及潜能观审查。
 - O层：教育假设与环境条件检查。
 - T层：家庭、课程和团队培养迁移，需独立验证。
