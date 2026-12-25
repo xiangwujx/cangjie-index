@@ -296,3 +296,50 @@ CONFLICT-0003保持in_progress。Piaget原著完成了少量关键段落定点�
 - 发现两项需降级的推论：m270-capability-vs-performance的研究史判断；m270-object-permanence-means-end-coin的“同一枚硬币”综合命题。
 - 其余卡片主要问题为操作化未标注、样本边界表达过宽、实验步骤不足以复现。
 - 原始心理学仓库本轮未修改；以上处置写入审计记录，CONFLICT-0003保持in_progress。
+
+## 十一、弗拉维尔年龄数据与柯尔伯格归属问题的再核验（2026-12-25）
+
+### AD. m132发展定位器：年龄数据不得合并为单一“发展时间表”
+
+逐行回读教育库的 developmental-locator、indicator-audit、constraints-three-factors、paradigm-selector：
+
+- developmental-locator把错误信念理解和外观—现实区分都概括为4—5岁附近，并将其称为“心理理论”年龄点。Flavell (1993) 的确在综述中把这两类能力并列讨论，并概括为3岁至4—5岁间发展；但它们是不同构念、不同任务，不能据此合并成一个单一能力或一个固定达标年龄。
+- Flavell等1983年的原始实验研究3—5岁儿童对外观—现实区分的表现，包含颜色、大小、形状、物体身份、存在与否、动作身份等不同任务；摘要指出3岁儿童已表现出一定区分能力，且能力随年龄提高。故不能把“4—5岁”写成该能力从无到有的统一起点。
+- Flavell等1986年的七项研究又指出，许多3岁儿童在简单外观—现实任务上理解有限，6—7岁儿童虽能完成简单任务，仍难以明确反思和谈论相关概念。这显示任务难度、显性语言表达与元表征要求会改变年龄表现。
+- 结论：m132把“错误信念”和“外观—现实”并列作为年龄参照，作为教材综述可以保留；但必须分列构念、任务和研究来源。不得将3—4/4—5岁写成跨任务统一常模。
+
+### AE. m132指标审查：婴儿注视时间的推论边界
+
+- 卡片将“注视时间范式”概括为婴儿对物理规律的期待，并称能力从8—12个月提前到3—4个月。此句仍过度概括：Baillargeon (1987) 是特定旋转屏幕遮挡实验；结果依赖4½个月样本及快速习惯化的3½个月样本条件。
+- 该研究测量特定事件下的注视反应，不能直接等同于完整客体永久性、一般物理因果理解，或成熟的表征能力。
+- 卡片B段已经承认注视时间解释力受质疑，但A1和I段仍用“能力一直在，只是皮亚杰指标看不见它”“婴儿已表现出对物理规律的期待”等较强措辞。应改为“不同测量范式下出现不同任务表现；其心理表征解释仍有争论”，避免把一种解释写成唯一事实。
+- 处置：保留指标审查方法；限制“能力一直在”这一实体化断言；将Baillargeon研究限定为特定范式和任务结果。
+
+### AF. 版本元数据
+
+- developmental-locator、indicator-audit、constraints-three-factors、paradigm-selector的source_book只列John H. Flavell与Patricia H. Miller两人。
+- 《Cognitive Development》第4版（2002）书目记录列三位作者：John H. Flavell、Patricia H. Miller、Scott A. Miller。若Skill确实以第4版为来源，须补齐Scott A. Miller，并核对其所据版本是否为2002年第4版；不能把版本年与版次写错。
+- 当前技能文件未在frontmatter中列出版次和ISBN，来源可追溯性不足。建议统一增加edition、year、publisher、ISBN字段，并标明引用章节/页码来自哪一版。
+
+### AG. m85/m86：作者观点、解析者规则与Skill规范必须分层
+
+- m85的I段仍写“柯尔伯格反复警告：诊断是理解的工具，不是归类的尺子”，但R段已经明确标为解析稿转述、原著页码待核。当前没有直接原著定位支撑“反复警告”及该句的作者归属，应降为“本Skill的应用边界/解析稿归纳”。
+- m85的E段“诊断结果不外传、不入库、不作评价依据”是本Skill的伦理与隐私操作规则，不能直接归为Kohlberg理论主张。可保留，但标为O（Skill作者操作化）。
+- m86仍把“定位而不定级”及“阶段是理由结构，年龄只是常见出现时间的统计描述”标成【原文】，却只给解析稿章节锚点、无原著页码与可核对逐字文本。必须降为“解析稿转述/操作化”；“不外传、不公开评级、不分班”的规则标为O，不得冒充Kohlberg原句。
+- m85 A1“海因茨两难的海量访谈”与原研究规模描述不匹配。Kohlberg (1975) 报告的纵向样本为75名男孩、追踪12年；“海量”应删除，改为明确研究设计与样本，不把多文化样本与纵向样本混为一组。
+- 跨文化普遍性：Boyes & Walker (1988) 的摘要一方面认为严格阶段模型的认知发展标准在不同文化中有支持，另一方面指出若干文化的重要道德概念可能被遗漏或误解。正确判定是“有支持、也有边界争议”，不应简化为“已证明普遍”或“完全不普遍”。
+
+### AH. 本轮判定
+
+- m132发展定位器：保留，必须把错误信念、外观—现实、客体相关任务分开；年龄点绑定具体构念、范式、样本与版本。
+- m132指标审查：保留，降低“能力一直在”的强断言；将注视时间结果与成熟客体概念分开。
+- m132书目元数据：补齐第四版三位作者和出版信息。
+- m85/m86：保留方法用途；作者归属与原文标记必须降级，Skill自设反标签和隐私规则标为操作化。
+- 本轮未修改教育学、心理学原始Skill仓库；审计记录和总登记已更新。CONFLICT-0003仍为in_progress，尚未完成全部原著逐页校勘与独立复核。
+
+来源：
+- Flavell, Flavell & Green (1983), “Development of the Appearance-Reality Distinction”：https://doi.org/10.1016/0010-0285(83)90005-1
+- Flavell, Green & Flavell (1986), “The Development of Children's Knowledge About the Appearance-Reality Distinction”：https://pubmed.ncbi.nlm.nih.gov/3807927/
+- Flavell (1993), “The Development of Children's Understanding of False Belief and the Appearance-Reality Distinction”：https://doi.org/10.1080/00207599308246944
+- Baillargeon (1987), “Object Permanence in 3½- and 4½-Month-Old Infants”：https://doi.org/10.1037/0012-1649.23.5.655
+- Boyes & Walker (1988), “Implications of Cultural Diversity for the Universality Claims of Kohlberg’s Theory of Moral Reasoning”：https://doi.org/10.1159/000273203
