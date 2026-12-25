@@ -1638,7 +1638,7 @@
     },
     "original_skill_mutation_policy": "No deletion, merge, or overwrite in domain repositories without evidence-backed remediation, versioned change, and independent review."
   },
-  "last_recheck": "2026-12-25: corrected m85-just-community source to Kohlberg 1985 Moral Education: Theory and Application, pp.27-87; rebuilt m85-moral-critical-four as a multi-source distiller framework (Gilligan, Habermas, Snarey, Lickona), removing the false Rest/stage-6 claim.",
+  "last_recheck": "2026-12-25: line-by-line recheck corrected residual Kohlberg m85/m86 claims on single-response stage inference, anti-labeling attribution, ZPD analogy, Stage 6 measurement, informal three-question interview, and four-category index validity.",
   "lastRecheck": "2026-12-25: all seven m105 replacement drafts created and family consistency report completed; source verification, independent review, and regression testing remain open.",
   "chen_heqin_1925_source_recheck": {
     "status": "in_progress_primary_text_recheck",
@@ -1756,5 +1756,30 @@
     "report": "audit/sources/CONFLICT-0003-DEVELOPMENTAL-MODELS-PARTIAL-REVIEW-2026-12-25.md",
     "report_section": "46",
     "limits": "Source-attribution correction completed; further page-level collation of Kohlberg 1985 chapter and independent reviewer check remain."
+  },
+  "kohlberg_m85_m86_residual_recheck": {
+    "status": "residual_claims_corrected",
+    "findings": [
+      "Stage-diagnosis card now treats a single reason as a preliminary hypothesis, not a stage determination.",
+      "Dilemma-interview card no longer attributes broad anti-labeling/privacy rules to Kohlberg.",
+      "Plus-one is a teaching analogy to ZPD, not the moral version of ZPD or a fixed stage jump.",
+      "Stage 6 is described as not independently scored in the later standard scoring manual; no claim that nobody reaches it or Kohlberg admitted no examples.",
+      "Three-question reason clarification is O-level, not formal MJI.",
+      "Four-category reason index does not claim validated cross-cultural or gender validity."
+    ],
+    "report": "audit/sources/CONFLICT-0003-DEVELOPMENTAL-MODELS-PARTIAL-REVIEW-2026-12-25.md",
+    "report_section": "47",
+    "modified_skills": [
+      "skills/cangjie-m85-stage-diagnosis-lens/SKILL.md",
+      "skills/cangjie-m85-stage-diagnosis-lens/SKILL.md",
+      "skills/cangjie-m85-dilemma-interview/SKILL.md",
+      "skills/cangjie-m85-plus-one-dialogue/SKILL.md",
+      "skills/cangjie-m85-plus-one-dialogue/SKILL.md",
+      "skills/cangjie-m85-reversibility-test/SKILL.md",
+      "skills/cangjie-m86-reason-structure-extraction/SKILL.md",
+      "skills/cangjie-m86-reason-structure-extraction/SKILL.md",
+      "skills/cangjie-m86-three-line-reading/SKILL.md",
+      "skills/cangjie-m86-three-line-reading/SKILL.md"
+    ]
   }
 }
