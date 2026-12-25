@@ -476,3 +476,24 @@ Arenberg目录将其所售1750年三卷十二开本标为50PH-3（1750年版三�
 
 来源：https://my.arenbergauctions.com/download/152457506349.pdf
 ENS版本说明：https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
+
+
+## 编辑介入证据：Jacob Vernet自行改动作者措辞
+
+Catherine Volpilhac-Auger在《Dictionnaire Montesquieu》“Vernet, Jacob”词条中指出，Vernet监督1747—1748年印刷、传递作者修改并阅读作者未亲自校阅的校样，但也可能自行修改他认为不准确或不妥的措辞。具体案例是Vernet于1747年自行删去《致缪斯的祈祷》，孟德斯鸠最初强烈反对，后来才接受这一决定。
+
+研究者据此把1749—1753年作者不断寄送的修改清单理解为对Vernet编辑活动的一种“修复”（réparation），其中既有重要内容改动，也有纯文体调整。作者将修订清单寄给所有重印者，并要求信任的巴黎Huart/Moreau从印刷开始编制全书目录。作者生前并未撤回Vernet的所有决定。
+
+这意味着XI.6和其他章节的异文需要新增一个判断维度：**是否为撤销或修复早期编辑者自行改动**。不可将所有1749—1753年与1748不同的文字都归类为作者思想发展。
+
+《Dictionnaire Montesquieu》另列《论法的精神》修订档案：Fondation Bodmer《Cahier de corrections》一册225页、其中87页使用且有大量亲笔页；波尔多市立图书馆La Brède档案Ms 2506/6 f.25另有修订页。它们是把印本异文追溯至作者手稿指令的关键来源。
+
+来源：
+- https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376400070/fr
+- https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr
+- https://dictionnaire-montesquieu.ens-lyon.fr/fr/presentation/
+- https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
+
+## XI.6在线入口（结构参考，非外交式校勘文本）
+
+ENS现有XI.6英文文本PDF（8页）：https://montesquieu.ens-lyon.fr/IMG/article_PDF/XI-6-On-the-English-Constitution_a2730.pdf。该文本适合段落定位和内容参照，但不是1748、1750、1753各印本的法文逐字转录，不能据此判定版本异文。
