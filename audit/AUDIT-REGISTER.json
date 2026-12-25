@@ -224,7 +224,7 @@
       "id": "P2",
       "name": "重复扫描",
       "status": "in_progress",
-      "note": "67 initial same-slug candidates fully reconciled (17 exact mirrors + 50 content-reviewed); semantic discovery across different slugs remains pending."
+      "note": "67 initial same-slug candidates fully reconciled (17 exact mirrors + 50 content-reviewed); different-slug semantic discovery has now added targeted pilots in habits/causality, causal-method interfaces, and scenario planning. Full-repository semantic discovery remains pending."
     },
     {
       "id": "P3",
@@ -737,19 +737,6 @@
       "disposition": "Add a genuine, task-specific execution sequence to each card, or downgrade V2 and label it a conceptual comparison outline. Require each step to identify its source-side claim, comparison operation, evidence check, and output. Keep original files unchanged until independent review and approval. Remediation draft: audit/remediation/cross-domain/EXEC-0007-locke-second-treatise-crossbook-execution.REMEDIATION-DRAFT.md."
     },
     {
-      "id": "DUP-0006",
-      "category": "method_overlap",
-      "title": "James habit-flywheel and Duhigg habit-loop Skills partially overlap in cue-routine-reward analysis",
-      "repositories": [
-        "xiangwujx/cangjie-psych-skills",
-        "xiangwujx/cangjie-management-skills"
-      ],
-      "risk_level": "low",
-      "status": "accepted",
-      "evidence": "Directly compared skills/cangjie-m220-habit-flywheel/SKILL.md and skills/cangjie-m010-habit-loop-three-parts/SKILL.md. Both operationalize cue/线索、routine/惯常行为、reward/奖赏. James Skill additionally covers habit formation phases, energy audit, and social habit/flywheel; Duhigg Skill focuses on reconstructing and replacing an individual habit loop. Also reviewed Dewey's cangjie-m142-habit-interest-reason and Covey's cangjie-m025-habit-three-elements; both concern different constructs (motivation/internalization and knowledge-skill-desire prerequisites), not direct duplicates.",
-      "disposition": "Classify as partial containment/high semantic overlap, not an exact or direct duplicate. Do not merge or delete. Add reciprocal links and distinguish James's macro/stage/social scope from Duhigg's micro cue-routine-reward analysis. See audit/duplicates/semantic-overlap-pilot-habits-and-causality-2026-12-25.md."
-    },
-    {
       "id": "DUP-0007",
       "category": "method_overlap",
       "title": "Two statistics Skills on correlation-versus-causation substantially overlap but differ in diagnostic coverage",
@@ -885,6 +872,19 @@
       "status": "accepted",
       "evidence": "Directly read 10 Skills across five repositories: m120-process-feedback, m135-feedback-triplet, m158-consequence-feedback-loop, m001-error-feedback-layer-check, m009-feedback-delay-and-early-warning, m251-feedback-loop-milestone, s014-feedback-polarity-diagnose, s017-negative-feedback-four, s030-negative-feedback-trades, and m006-output-loop-feedback. The shared abstraction is information/results returning to influence subsequent action, but constructs differ: process praise, formative feedback, environmental consequences, organizational single/double-loop learning, delay/early-warning, milestone signals, control-loop polarity/completeness, circuit negative-feedback trade-offs, and peer review. D4 terminology collision dominates; D3 partial overlap exists for s014/s017, m135/m120, m009/m251, and m006/m135. Full comparison, blob SHAs, relation matrix and remediation recommendations: audit/duplicates/TERM-0002-FEEDBACK-CONSTRUCTS-CROSS-DOMAIN-REVIEW-2026-12-25.md.",
       "disposition": "Retain all cards; no merge/delete. Disambiguate display names and triggers by feedback object and mechanism; add reciprocal links only for D3 relationships; keep control theory, organizational learning, educational feedback, process praise, delayed feedback, natural consequences and circuit feedback distinct. Source provenance must be audited separately. Original domain repositories remain unchanged."
+    },
+    {
+      "id": "DUP-0006",
+      "category": "semantic_method_overlap",
+      "title": "Scenario-not-forecast Skills across management and systems engineering share a core but use different scenario methods",
+      "repositories": [
+        "xiangwujx/cangjie-management-skills",
+        "xiangwujx/cangjie-systems-engineering-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "Directly reviewed management cangjie-m007-scenario-not-forecast, cangjie-m007-scenario-implies-decision-matrix, cangjie-m007-three-to-four-scenarios and systems-engineering cangjie-s007-scenario-not-forecast. The two core cards share a D3 partial-overlap core (replace single-point future claims with multiple conditional futures), but differ between Schwartz strategic narrative planning and Meadows/World3 model-based scenario analysis. Identified boundary issues: management card's 'probability means forecast' criterion is too restrictive; systems card's BAU/CT/SW triad is distiller operationalization rather than a verified fixed Meadows triad; no-date/no-point-value rule is over-absolute. Four-card review report records evidence and disposition.",
+      "disposition": "Keep all four Skills; do not merge or delete. Add reciprocal links between the two core cards; distinguish strategic narrative scenarios from system-model scenarios; label BAU/CT/SW as O-layer operationalization; qualify probability, dates, numeric ranges and scenario-count rules. No domain repository edits. See audit/duplicates/semantic-overlap-pilot-scenario-planning-2026-12-25.md."
     }
   ],
   "change_log": [
