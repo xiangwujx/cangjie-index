@@ -4,7 +4,7 @@ description: |
   当你需要设计、观察或复盘儿童游戏，判断活动是否保留参与者的自主目标、选择空间和探索过程时使用。
   不把游戏原则泛化为所有年龄、所有任务的唯一教学方式。
 source_book: 《人的教育》 Friedrich Fröbel
-source_chapter: Hailmann英译本：§§45（印刷页94）、80（印刷页55）；1826德文原版：§80游戏段落印刷页69（数字化扫描OCR定位，页图待视觉校核）；§45德文原版页码待核
+source_chapter: Hailmann英译本：§§45（印刷页94）、80（印刷页55）；1826德文原版：§80游戏段落印刷页69（数字化扫描OCR定位，页图待视觉校核）；§45相关德文原版论述见印刷页113—116（OCR定位，页图待视觉校核）
 tags: [play, self-activity, early-childhood, autonomy, observation]
 related_skills: [cangjie-m105-self-activity-audit, cangjie-m105-gift-sequence, cangjie-m105-developmental-stages]
 ---
@@ -15,7 +15,7 @@ related_skills: [cangjie-m105-self-activity-audit, cangjie-m105-gift-sequence, c
 
 1826年德文原版§80相关段落（印刷页69）称游戏是“这一时期”儿童发展的最高阶段表现，并称其为这一阶段人最纯粹、最精神性的产物。原文明确有“dieser Zeit / auf dieser Stufe”的阶段限定。Hailmann英译本对应印刷页55。
 
-同一译本§45（印刷页94）把男孩时期描述为学习占主导、教学活动占主导的阶段。因此福禄贝尔的框架包含阶段性变化，不能从儿童早期游戏论推出所有阶段都应以游戏为主。
+同一译本§45（Hailmann英译本印刷页94；1826德文原版相关论述印刷页113—116）把男孩时期描述为学习占主导、教学和学校教育成为主要活动的阶段。德文原文称男孩时期为“学习的阶段”，并称其为“教学的时期”。因此福禄贝尔的框架包含阶段性变化，不能从儿童早期游戏论推出所有阶段都应以游戏为主。
 
 ## I — 方法论骨架（S）
 
@@ -26,7 +26,7 @@ related_skills: [cangjie-m105-self-activity-audit, cangjie-m105-gift-sequence, c
 ## A1 — 原著中的讨论
 
 - §80德文原版（印刷页69）：游戏作为“这一时期”的发展表现；Hailmann英译本对应印刷页55。
-- §45（印刷页94）：男孩时期学习和教学占主导。
+- §45（Hailmann英译本印刷页94；1826德文原版相关论述印刷页113—116）：男孩时期学习、教学和学校教育占主导。
 - 两处文本共同说明游戏与教学在不同阶段具有不同位置，不支持普遍反讲授。
 
 ## A2 — 触发场景
@@ -63,7 +63,7 @@ related_skills: [cangjie-m105-self-activity-audit, cangjie-m105-gift-sequence, c
 
 ## 审计信息
 
-- P层：§80德文原版印刷页69已有扫描OCR定位，Hailmann英译本印刷页55；§45目前仅有Hailmann英译本印刷页94定位，德文页码待核。
+- P层：§80德文原版印刷页69已有扫描OCR定位，Hailmann英译本印刷页55；§45相关德文原版段落已由扫描OCR定位于印刷页113—116，页图待校。
 - S层：游戏自主性分析。
 - O层：游戏观察与复盘流程。
 - T层：现代游戏教学建议，需独立效果证据。
