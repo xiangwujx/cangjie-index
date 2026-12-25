@@ -266,9 +266,14 @@
         "xiangwujx/cangjie-science-skills"
       ],
       "risk_level": "medium",
-      "status": "investigating",
-      "evidence": "Matching Git blob SHA and matching paths in both repositories.",
-      "disposition": "Confirm intentional mirror vs accidental duplication; do not delete or merge before review."
+      "status": "accepted",
+      "evidence": "2026-12-25 direct SHA comparison of all 17 Skill files in books/kant-critique-of-judgement across philosophy and science repositories: 17/17 byte-identical. README.md, FRAMEWORK.md, BOOKS.md and source-and-quality-audit.md are also byte-identical; SKILL-INDEX.md differs. Philosophy library identifies the 17-card set as its formal book project (13 original + 4 cross-book). Science library README explicitly identifies the directory as one of 17 legacy directories excluded from its formal catalog. The science book-level index incorrectly said 16 (12+4); its global index said 17 (14+4); README body also said 14+4. All counts corrected to 17 (13+4), and the science copy is explicitly marked archive-only with philosophy as canonical maintenance source.",
+      "disposition": "Accepted as an intentional legacy archive mirror, not a second active Skill collection. Keep the philosophy repository as the sole canonical source. Retain the science repository copy for historical path compatibility, but do not independently maintain or load it as active. Counts and archive labels have been corrected.",
+      "report_paths": [
+        "audit/sources/KANT-JUDGMENT-CRITIQUE-CROSS-REPO-DUPLICATE-2026-12-25.md"
+      ],
+      "last_rechecked": "2026-12-25: all 17 Skill SHA pairs compared and identical; supporting README/FRAMEWORK/BOOKS/source audit identical; science index count and archive labels corrected.",
+      "closure_basis": "17/17 identical Skill blobs; repository documentation confirms science copy is legacy and excluded from catalog; canonical source designated as philosophy repository; contradictory counts corrected."
     },
     {
       "id": "DUP-0002",
