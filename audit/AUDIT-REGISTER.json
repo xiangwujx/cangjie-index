@@ -688,8 +688,8 @@
         "xiangwujx/cangjie-edu-skills"
       ],
       "risk_level": "high",
-      "status": "accepted",
-      "evidence": "2026-12-25 direct read of current Skill files confirms developmental-stages E-1 requires assigning a learner to 0–3/3–7/7–14/14–21 age bins and E-4 moves items to the next age stage. gift-sequence E-1 calls developmental-stages; gardener-model E-4 calls developmental-stages. This propagates the unverified age scheme beyond the primary card. Seven exact Skill file paths and blob SHAs are recorded in audit/sources/FROEBEL-M105-SEVEN-CARD-DEPENDENCY-RECHECK-2026-12-25.md.",
+      "status": "remediation",
+      "evidence": "2026-12-25 direct read of current Skill files confirms developmental-stages E-1 requires assigning a learner to 0–3/3–7/7–14/14–21 age bins and E-4 moves items to the next age stage. gift-sequence E-1 calls developmental-stages; gardener-model E-4 calls developmental-stages. This propagates the unverified age scheme beyond the primary card. Seven exact Skill file paths and blob SHAs are recorded in audit/sources/FROEBEL-M105-SEVEN-CARD-DEPENDENCY-RECHECK-2026-12-25.md. 2026-12-25: three proposed replacement drafts have been created in the audit repository only; none of the original cangjie-edu-skills files has been changed. The drafts remove the unverified fixed-age dependency from their execution flows and mark unresolved source claims partial.",
       "affected_skill_refs": [
         {
           "skill_id": "cangjie-m105-developmental-stages",
@@ -714,12 +714,29 @@
         "audit/sources/FROEBEL-M105-SEVEN-CARD-DEPENDENCY-RECHECK-2026-12-25.md",
         "audit/sources/FROEBEL-M105-REMEDIATION-PROPOSAL.md"
       ],
-      "disposition": "Treat developmental-stages as high-risk and restrict its age-bin instructions pending repair. In the same revision batch, remove age-bin dependencies from gift-sequence and gardener-model. Re-run dependency scan after revision; do not change original Skill files until the source and revision review gates are met.",
+      "disposition": "Review the three audit-only replacement drafts against the original source text and schema. If accepted, submit changes to the source repository as a separate change set, then perform independent source, dependency, and regression review. Until then the original Skills remain restricted for age-bin dependent use.",
       "target_date": null,
       "remediation_owner": null,
       "modified_version": null,
       "reviewer": null,
-      "closure_basis": null
+      "closure_basis": null,
+      "draft_refs": [
+        {
+          "repository": "xiangwujx/cangjie-index",
+          "path": "audit/drafts/FROEBEL-M105-developmental-stages-REVISED-DRAFT.md",
+          "purpose": "replace unverified age bins with performance/readiness evidence workflow"
+        },
+        {
+          "repository": "xiangwujx/cangjie-index",
+          "path": "audit/drafts/FROEBEL-M105-gift-sequence-REVISED-DRAFT.md",
+          "purpose": "remove age-stage dependency and classify five-step sequence as synthesis/operationalization"
+        },
+        {
+          "repository": "xiangwujx/cangjie-index",
+          "path": "audit/drafts/FROEBEL-M105-gardener-model-REVISED-DRAFT.md",
+          "purpose": "separate primary-source claims from modern management transfer"
+        }
+      ]
     }
   ],
   "change_log": [
@@ -879,6 +896,11 @@
       "date": "2026-12-25",
       "action": "Completed direct seven-card Froebel m105 recheck and mapped current file versions and dependency propagation.",
       "note": "Read all seven current SKILL.md files in cangjie-edu-skills and recorded exact blob SHAs in FROEBEL-M105-SEVEN-CARD-DEPENDENCY-RECHECK-2026-12-25.md. Confirmed developmental-stages age-bin instructions propagate through gift-sequence and gardener-model execution dependencies. Added DEP-0001; enriched SRC-0004 and SRC-0006 with machine-readable affected_skill_refs and report_paths. No original subject-repository Skill files modified."
+    },
+    {
+      "date": "2026-12-25",
+      "action": "Prepared three audit-only replacement drafts for the high-risk Froebel dependency chain.",
+      "note": "Created revised drafts for developmental-stages, gift-sequence, and gardener-model. The primary card no longer classifies learners by fixed age bins; the two dependent drafts no longer call the age-bin Skill. Modern transfer and operationalization are separated from primary-source claims. Original education repository files remain untouched."
     }
   ],
   "inventory": {
@@ -1308,5 +1330,5 @@
     "original_skill_mutation_policy": "No deletion, merge, or overwrite in domain repositories without evidence-backed remediation, versioned change, and independent review."
   },
   "last_recheck": "2026-12-25: completed targeted source rechecks SRC-0002 through SRC-0006; completed issue-level comparisons DUP-0003, DUP-0004, DUP-0005 and terminology review TERM-0001; updated roadmap and register. No original subject-repository Skill files modified.",
-  "lastRecheck": "2026-12-25: directly re-read all seven Froebel m105 Skills; fixed current blob SHAs; confirmed developmental-stages age-bin execution dependency propagates through gift-sequence and gardener-model; added DEP-0001; piloted structured issue-to-file refs on SRC-0004/SRC-0006."
+  "lastRecheck": "2026-12-25: three replacement drafts created in audit/drafts for developmental-stages, gift-sequence, gardener-model; original Skills unchanged; DEP-0001 moved to remediation."
 }
