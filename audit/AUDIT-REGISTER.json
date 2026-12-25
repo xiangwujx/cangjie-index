@@ -2034,7 +2034,7 @@
       "montesquieu_xi6_transcription_risk": "Second 1748-labeled source (University of Bordeaux 2026-27 teaching PDF) and MJP webpage both include the military-government weakening and Tacitus/Germanic woods paragraphs absent from 1748 A and 1749 in-4 B per Laboulaye's apparatus. Neither source supplies a specific print witness/copy identifier; classify as later-reading transcriptions with unverified witness attribution, not independent 1748 witnesses. Separate work_date from witness_date and transcription_source.",
       "montesquieu_xi6_manuscript_chronology": "Catherine Volpilhac-Auger dates the copying of XI.6 in the extant BnF work manuscript to 1734-1739 and says it appears from the outset in a form close to print. The ENS chronology labels the first drafting of the chapter '?-1739'. Keep this separate from the disputed exact date of the independent antecedent English-constitution manuscript (1734 is a scholarly hypothesis, not settled fact). The final printer's manuscript is lost; the surviving work manuscript is not automatically the printer's copy.",
       "montesquieu_manuscript_structure_revision": "Volpilhac-Auger (Dictionnaire Montesquieu, 2013) confirms XI.6 was copied 1734-1739 and from the outset already in the form it would have in print; however, the final printer's manuscript is lost and Montesquieu continued modifying the text Jan-Jun 1747. Books XI and XII were separated late, having earlier formed a single unit. The 1743 summer general revision added material to Books XI-XXVII, but this must not be imputed to XI.6 specifically without folio-level evidence.",
-      "montesquieu_xi6_folio_status": "NAF 12833, Book XI ff.156-274 is confirmed at volume level. Volpilhac-Auger 2004 explicitly cites NAF 12833 f.163 (recto) for a completely crossed-out autograph marginal intervention beside the XI.6 heading; she treats it as another heading stage, probably concurrent with stages three and four. f.163 is not established as the chapter opening folio. XI.6 body-text range, complete transcription, exact eight heading texts, and image-level reading remain unverified.",
+      "montesquieu_xi6_folio_status": "NAF 12833, Book XI ff.156-274 is confirmed at volume level. Volpilhac-Auger 2004 explicitly cites NAF 12833 f.163 (recto) for a completely crossed-out autograph marginal intervention beside the XI.6 heading; she treats it as another heading stage, probably concurrent with stages three and four. f.163 is not established as the chapter opening folio. A Commons file numbered 163 of 566 is the digital image sequence number, not folio f.163; no sequence-to-folio mapping has been established. XI.6 body-text range, complete transcription, exact eight heading texts, and image-level reading remain unverified.",
       "montesquieu_2024_critical_edition_access": {
         "status": "official_project_and_features_verified_content_access_pending",
         "editor": "Catherine Volpilhac-Auger, with Philip Stewart and collaborators",
@@ -2084,6 +2084,11 @@
           "folio_convention": "References are rectos unless verso is specified.",
           "hand_marks": "Secretaries identified by superscript letters; M denotes Montesquieu.",
           "alteration_marks": "Crossings-out, wavy-line deletions, above/below-line insertions and interlinear insertions are distinguished in the article's transcription notation."
+        },
+        "image_mapping_caution": {
+          "evidence": "Wikimedia Commons file NAF 12833 (163 of 566) is a digital sequence identifier.",
+          "distinction": "It must not be conflated with the manuscript folio reference NAF 12833 f.163 cited in Volpilhac-Auger 2004.",
+          "status": "No validated mapping from Commons sequence number to manuscript folio has yet been established."
         }
       }
     },
