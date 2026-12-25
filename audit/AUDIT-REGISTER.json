@@ -721,9 +721,10 @@
         "audit/sources/FROEBEL-M105-PRIMARY-TEXT-ANCHOR-REVIEW-2026-12-25.md",
         "audit/sources/FROEBEL-M105-P-CLAIM-LEDGER-2026-12-25.md",
         "audit/sources/FROEBEL-M105-SEVEN-CANDIDATE-DISPOSITION-2026-12-25.md",
-        "audit/sources/FROEBEL-M105-ORIGINAL-SKILL-DELETE-2026-12-25.md"
+        "audit/sources/FROEBEL-M105-ORIGINAL-SKILL-DELETE-2026-12-25.md",
+        "audit/sources/FROEBEL-M105-ORIGINAL-SIX-CARD-TRIAGE-2026-12-25.md"
       ],
-      "disposition": "Six RIA++-structured audit candidates remain for independent review. The original gift-sequence Skill was deleted for severe source-attribution and method-identity defects; dependent references and indexes were cleaned. Remaining age-stage remediation, source review, independent review and task-based testing remain open.",
+      "disposition": "One original Skill (gift-sequence) deleted for severe source-attribution and method-identity defects. Six original Skills remain subject to modification; six corrected audit candidates exist but are not published. Remaining fixed-age remediation, source verification, independent review and real task testing remain open.",
       "target_date": null,
       "remediation_owner": null,
       "modified_version": null,
@@ -798,7 +799,7 @@
           "purpose": "RIA++-structured audit candidate; not published to source repository"
         }
       ],
-      "last_rechecked": "2026-12-25: original gift-sequence Skill absent (404); catalog count six; all six remaining original m105 Skills, README, SKILL-INDEX and catalog contain no dangling gift-sequence references; all six audit candidates contain no dangling gift-sequence references."
+      "last_rechecked": "2026-12-25: original seven-card family triaged; gift-sequence deleted; six remaining cards classified for modification; indexes and dependencies cleaned."
     }
   ],
   "change_log": [
