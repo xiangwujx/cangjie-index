@@ -159,3 +159,31 @@ CONFLICT-0003保持in_progress。两张Skill已实际修改，但来源核验尚
 - Brainerd, “The stage question in cognitive-developmental theory”: https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/stage-question-in-cognitivedevelopmental-theory/B7747E2F87B11C95965FAFDD77330B08
 
 CONFLICT-0003继续保持in_progress。以上完成的是卡片级来源标注与概念边界整改，不等于Piaget原著已完成逐页校勘，也不等于阶段理论争议已裁决。
+
+
+## 八、皮亚杰原著阶段连续性与Baillargeon 1987实验核验（2026-12-25）
+
+### P. 《儿童智力的起源》原著局部校勘
+
+已取得并打开1952年Margaret Cook英译本公开扫描件（版权页记载1952年出版，后续印次为1956、1965）。本次对关键结构做了定点校核：
+- 目录（印刷页v—vii）明确列出六个感知运动阶段及对应章节。
+- 原著印刷页323指出，三个主要行为模式可视为连续阶段；新阶段出现时，并不取消前一阶段的行为模式，新的模式是在旧模式上叠加。
+- 原著印刷页383进一步强调，不同阶段行为模式之间存在连续性。
+- 原著印刷页383也把第五阶段的实验性摸索与第六阶段的心理组合联系起来，反对把第六阶段的突然发明理解为完全预先形成、与经验无关。
+
+处置：已将上述原著证据补入m270 `stage-is-structure-not-calendar`。因此，阶段应理解为具有顺序与结构变化的分析模型，不能画成前一阶段完全消失、每个人按年龄准时跨越的硬台阶。本次仅完成目录与两处关键段落的定点校勘，不宣称全书逐页审计完成。
+
+### Q. Baillargeon 1987客体永久性实验核验
+
+已核对Renée Baillargeon发表于《Developmental Psychology》23卷5期（1987），页655—664的论文《Object Permanence in 3½- and 4½-Month-Old Infants》，DOI: 10.1037/0012-1649.23.5.655。
+
+实验使用旋转屏幕遮挡物体的可能/不可能事件范式。论文报告：4½个月婴儿，以及快速习惯化的3½个月婴儿，对不可能事件注视更久。原卡把结果简写为“三个半月婴儿均注视更久”，遗漏快速习惯化这一条件；也把“旋转屏幕经过被遮挡物体所在空间”简化成“物体被挡住后出现在不可能位置”，不够准确。
+
+处置：已修改 `m270-violation-of-expectation-check`，明确样本条件、任务结构与推论边界。该研究挑战的是皮亚杰依据主动寻找行为推断客体永久性出现时间的做法；注视时间差异不自动等于成熟、完整的客体概念，也不能据此宣布皮亚杰六阶段模型整体失效。
+
+来源：
+- Piaget, *The Origins of Intelligence in Children* (1952 English translation scan): https://sites.pitt.edu/~strauss/origins_r.pdf
+- Baillargeon (1987), *Object Permanence in 3½- and 4½-Month-Old Infants*: https://doi.org/10.1037/0012-1649.23.5.655
+- 论文全文公开副本：https://labs.psychology.illinois.edu/ICL/articles.old/baillargeon1987.pdf.pdf
+
+CONFLICT-0003保持in_progress。Piaget原著完成了少量关键段落定点校勘；其余m159/m160/m161/m270卡仍需按指定版本逐条核验。
