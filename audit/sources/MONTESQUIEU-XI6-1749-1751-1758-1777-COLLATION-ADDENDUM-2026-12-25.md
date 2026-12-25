@@ -105,3 +105,17 @@ https://montesquieu.ens-lyon.fr/IMG/article_PDF/Correspondance-du-president-de-B
 - 1777年：本记录仅对XI.6作文本比较；如需确认全书版本谱系，须逐卷抽样并检查题名页、目录、印刷错误与异文。
 
 判停标准：没有直接影像或可靠全文见证的异文，标记为“待核”，不推断、不补齐。
+
+
+## 六、1749年版本身份的进一步校正
+
+1749年不能作为一个单一版本节点。至少要区分不同题名页、开本与出版链：
+
+1. 本记录直接读取的苏黎世藏本，题名页署“A Genève, chez Barrillot & Fils, MDCCXLIX”，三卷八开本，题名为“Nouvelle édition, revue & corrigée, avec des changemens considérables donnés par l'Auteur”。其题名页和XI.6全文见e-rara数字本。
+2. ENS批判版把题名署“Genève, Barrillot, 1749”的 `49PHM` 识别为实际在巴黎由Huart与Moreau印行的版本，并称其为第一种经孟德斯鸠修订的版本；这是出版地址与实际印刷地不一致的案例。ENS还把 `50E` 单独标为Edimbourg, Balfour, 1750 [1749]，把 `53G` 标为Genève, Barrillot, 1753。见：https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf
+3. BnF另有一条1749年两部分合一卷的四开本书目记录，题名页同样署“Genève, Barrillot et fils”，但馆藏目录根据C. P. Courtney指出，该版由Mme de Tencin监督、François-Vincent Toussaint校订，实际由Huart于1749年5月在巴黎出版。见：https://catalogue.bnf.fr/ark:/12148/cb309703575
+4. 另有1749年巴黎伪托地址的Durand/Prault印本，不应与上述两个“Geneva, Barrillot”题名页版本混为一谈。其书目身份可参照：https://edition-originale.com/en/works/antique-books-1455-1820-2/philosophy-4/montesquieu-de-l-esprit-des-loix-1749-61136
+
+因此，前文“1749年四开本B”必须理解为特定四开本见证，不能用它代替1749年三卷八开本，也不能把所有1749年题名页署“Genève, Barrillot”的书都当成真正由日内瓦印刷。出版地、题名页地址、实际印刷地、作者参与程度应分别登记。
+
+**版本代码暂定纪律**：本次直接读取的1749年三卷八开本与ENS所列`49PHM`在题名与卷册形态上高度吻合，但在未完成书目特征逐项核对前，报告将它称作“1749年三卷八开本见证”，不在标题中无条件等同于`49PHM`。这避免把目录推定升级成已经完成的同一性鉴定。
