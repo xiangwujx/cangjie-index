@@ -1114,6 +1114,10 @@
     {
       "date": "2026-12-25",
       "change": "Added evidence that the 1750 three-volume in-12 appeared in three emissions and shares pagination 447/427/609 with the 1751-dated witness; retained 1751 as a separate physical witness while marking its relation to 1750 emissions unresolved."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Corrected the edition taxonomy using Vian and Montesquieu's 8 April 1750 letter: the 1750 Paris/Huart base and 1751 Geneva/Barrillot title-page witness are separate entries; the 1750 three emissions do not automatically include the 1751 witness. Added BnF evidence on the authorial correction workflow and printer's errors."
     }
   ],
   "inventory": {
@@ -1683,28 +1687,38 @@
         ]
       },
       "montesquieu_1750_1751_edition_state": {
-        "status": "1750_in12_three_emissions_documented_1751_dated_witness_relation_unresolved",
-        "verified": [
-          "ENS critical edition uses the 1750 Geneva/Barrillot three-volume duodecimo as the last lifetime-published base text",
-          "ENS explicitly notes different printings of the 1750 edition remain a bibliographical research issue",
-          "ETH Rar 6321 is catalogued as 1751 and its first-volume structure includes six parts",
-          "Tournai catalogue identifies a Barrillot Tome III dated 1750",
-          "A 1751-dated three-volume set has been catalogued with Tome III dated 1750",
-          "Arenberg catalogue identifies a 1750 three-volume in-12 copy as one of three emissions of the 1750 edition",
-          "Dodecade catalogue identifies the 1750 three-volume in-12 as the first in-12 edition and gives pagination 447/427/609",
-          "1751 ETH Rar 6321 and a separately catalogued 1751 copy have the same volume pagination 447/427/609"
+        "status": "1750_paris_huart_base_and_1751_geneva_barrillot_witnesses_separate_vian_entries_exact_copy_relation_pending",
+        "witnesses": [
+          {
+            "siglum": "1750PHM-in12",
+            "identity": "Three-volume duodecimo, nominal Geneva/Barrillot, actually Paris/Huart and Moreau; ENS Marciana 207.D.182-184 is the base witness. Montesquieu's letter to Grosley dated 8 April 1750 calls the Paris Huart three-volume in-12 the most accurate edition.",
+            "printing_history": "ENS notes multiple tirages; Arenberg catalogue identifies one 1750 Huart copy as one of three emissions.",
+            "role": "Last lifetime-published base text in ENS critical edition."
+          },
+          {
+            "siglum": "s.d. G-B in-12 (Vian entry 1)",
+            "identity": "Undated Geneva/Barrillot three-volume in-12; Vian thinks it may correspond to the Paris Huart most-accurate edition, but copy identity is not proven.",
+            "role": "Separate bibliographical record; copy-level identification pending."
+          },
+          {
+            "siglum": "s.d. G-B in-12 (Vian entry 2)",
+            "identity": "Second undated Geneva/Barrillot three-volume in-12 separately listed by Vian.",
+            "role": "Separate unresolved witness."
+          },
+          {
+            "siglum": "1751G-B in-12",
+            "identity": "Three-volume Geneva/Barrillot witness, title page dated 1751; ETH Rar 6321; separately listed by Vian and catalogued by a bookseller as the third Barrillot in-12 edition.",
+            "role": "Keep as a separate physical witness; same pagination as 1750 does not prove same sheets or issue."
+          }
         ],
-        "conclusion": "Keep 1751-dated ETH Rar 6321 as a separate physical witness, but do not label it an independently reset edition or merge it into one of the 1750 emissions. Possibilities include a later issue using 1750 sheets, title-page substitution, reprint with same pagination, or revised reprint. Copy-level collation of signatures, line endings, page breaks, paper, title pages, and textual variants is required.",
+        "conclusion": "Do not merge the 1751 Geneva/Barrillot witness into the three emissions of the 1750 Paris/Huart edition. The 1750 Huart base, two undated Geneva/Barrillot in-12 entries, and the dated 1751 Geneva/Barrillot witness are separately recorded by Vian. Exact relationships require copy-level collation of title pages, signatures, line endings, typography, paper, and textual readings.",
         "sources": [
-          "https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf",
-          "https://www.e-rara.ch/zut/content/titleinfo/8273980",
-          "https://bibliotheque.seminaire-tournai.be/index.php?lvl=notice_display&id=37291",
-          "https://www.bibliorare.com/wp-content/uploads/catalogue/pdf/Bordeaux-25-05-18-cat.pdf",
-          "https://fr.wikisource.org/wiki/Montesquieu._Bibliographie_de_ses_%C5%93uvres/1872",
           "https://fr.wikisource.org/wiki/Page:Vian_-_Montesquieu._Bibliographie_de_ses_%C5%93uvres,_1872.djvu/22",
-          "https://edition-originale.com/en/works/antique-books-1455-1820-2/philosophy-4/montesquieu-de-l-esprit-des-loix-1751-58305",
+          "https://philo-labo.fr/fichiers/Montesquieu%20-%2018%20Lettres%20famili%C3%A8res.pdf",
+          "https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf",
           "https://www.my.arenbergauctions.com/catalogue/detail/907",
-          "https://dodecade.com/Event/LotDetails/16505083/MONTESQUIEU-De-lEsprit-des-Loix-1750-1%C3%A9re-in12-avec-carte"
+          "https://www.e-rara.ch/zut/content/titleinfo/8273980",
+          "https://edition-originale.com/en/works/antique-books-1455-1820-2/philosophy-4/montesquieu-de-l-esprit-des-loix-1751-58305"
         ]
       },
       "montesquieu_1753_volume1_locator": {
@@ -1764,6 +1778,23 @@
         "interpretation": "Treat 1757 as title-page date, not reliable actual publication date. Do not attribute every 1757-1758 textual change directly to Montesquieu without manuscript-level support.",
         "sources": [
           "https://montesquieu.ens-lyon.fr/IMG/article_PDF/Correspondance-du-president-de-Brosses-et-de-l-abbe-marquis_a3221.pdf",
+          "https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf"
+        ]
+      },
+      "montesquieu_authorial_revision_process": {
+        "status": "institutional_bnf_and_ens_editorial_evidence",
+        "verified": [
+          "Surviving La Brède working manuscript used until January 1747 is the penultimate textual state, not the final copy sent to print",
+          "Montesquieu did not correct proofs line by line; he regularly sent handwritten amendments and additions to Geneva printer Jacques Barillot",
+          "1748 first edition contained many errors, some later repeated by editions printed without author approval",
+          "A second wave of corrections was made for the second official edition, Paris Huart and Moreau, in 1749",
+          "The 1750, 1753, and 1757-1758 editions corrected some errors and introduced others",
+          "ENS identifies 53G (1753) as containing Montesquieu corrections useful for confirmation",
+          "1757-1758 posthumous editions were prepared under the authority of his son from unfinished corrections"
+        ],
+        "interpretation": "Do not classify every later variant as conceptual or authorial revision. Distinguish authorial rewriting/addition, author-supplied errata or replacement sheets, compositor/transcription errors, publisher/editor intervention, and inherited errors.",
+        "sources": [
+          "https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu",
           "https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf"
         ]
       }
