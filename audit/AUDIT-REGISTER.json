@@ -1106,6 +1106,10 @@
     {
       "date": "2026-12-25",
       "change": "Corrected the 1749 witness taxonomy: separated 49PHM in-4° from the distinct 1749 Geneva three-volume in-8°; Laboulaye B applies only to the in-4° witness. Reclassified the 1751 in-12 as a separately catalogued candidate third-edition witness, with its relation to ENS 1750 Marciana base still unresolved. Recorded Laboulaye's explicit attribution of six-part structure to 1751 in-12."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added documentary chronology for posthumous 1757/1758 editions: correspondence shows the new edition was still being prepared in December 1757 and had appeared by late May 1758; the 1757-dated duodecimo did not precede the 1758 quarto. Attribution of individual variants remains manuscript-dependent."
     }
   ],
   "inventory": {
@@ -1737,6 +1741,21 @@
           "https://catalogue.bnf.fr/ark:/12148/cb331041366",
           "https://www.e-rara.ch/zuz/content/titleinfo/21504241",
           "https://fr.wikisource.org/wiki/Page:Vian_-_Montesquieu._Bibliographie_de_ses_%C5%93uvres,_1872.djvu/22"
+        ]
+      },
+      "montesquieu_1757_1758_publication_chronology": {
+        "status": "documentary_correspondence_confirms_1757_dated_in12_not_issued_before_1758_quarto",
+        "verified": [
+          "Cerati letter dated 22 December 1757 describes the new revised and augmented edition as still being prepared/announced",
+          "Cerati letter dated 31 May 1758 reports that a Paris correspondent wrote on 15 May that the new edition had appeared a few days earlier",
+          "Catherine Volpilhac-Auger concludes the edition dated 1757 did not appear before the 1758 edition",
+          "1758 quarto was produced in Paris by Huart and Moreau under false Amsterdam/Leipsick imprint; 1757 duodecimo carries false London imprint",
+          "ENS critical edition attributes the posthumous 1757-1758 editions to Jean-Baptiste de Secondat, probably assisted by secretary Laurence Fitz-Patrick, using Montesquieu's unfinished corrections"
+        ],
+        "interpretation": "Treat 1757 as title-page date, not reliable actual publication date. Do not attribute every 1757-1758 textual change directly to Montesquieu without manuscript-level support.",
+        "sources": [
+          "https://montesquieu.ens-lyon.fr/IMG/article_PDF/Correspondance-du-president-de-Brosses-et-de-l-abbe-marquis_a3221.pdf",
+          "https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf"
         ]
       }
     },
