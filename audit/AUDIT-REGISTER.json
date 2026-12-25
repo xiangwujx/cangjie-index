@@ -897,9 +897,10 @@
         "xiangwujx/cangjie-management-skills"
       ],
       "risk_level": "medium",
-      "status": "accepted",
+      "status": "accepted_remediation_draft_prepared",
       "evidence": "Directly reviewed Knight risk-vs-uncertainty, Bernstein risk-vs-uncertainty and risk-as-choice, information-economics Knight uncertainty, Prigogine probability-is-objective and unpredictability-is-real, Lorenz deterministic-not-predictable, distribution-before-risk, prediction-type-triage, Seligman predictability-vs-controllability, Schwartz predetermined-vs-uncertain and robust-over-optimal. No direct same-object/same-condition logical contradiction confirmed. Identified definition-level tension (Knight distinction vs practical continuum), object/interpretation difference (Knight economic uncertainty vs Prigogine probability in specified dynamical systems), level difference (determinism/predictability/controllability), and over-absolute operational rules: data absence conflated with principled unmeasurability; probabilizability treated as exclusion from robust decision; normal-tail/ heavy-tail binary overstates distribution diagnosis; sample size treated as sole classifier of prediction type. Full disposition and repair priorities in audit/conflicts/METH-0006-risk-probability-uncertainty-prediction-cross-domain-review-2026-12-25.md.",
-      "disposition": "Keep the reviewed Skills; no merge or deletion. Revise high-priority boundaries in information-economics Knight uncertainty, robust-over-optimal and distribution-before-risk; then qualify Prigogine probability claims and prediction-type classification. Preserve domain distinctions and combine methods when appropriate. No source-domain repository modified."
+      "disposition": "Keep the reviewed Skills; no merge or deletion. Revise high-priority boundaries in information-economics Knight uncertainty, robust-over-optimal and distribution-before-risk; then qualify Prigogine probability claims and prediction-type classification. Preserve domain distinctions and combine methods when appropriate. No source-domain repository modified. An implementation-level draft now covers three priority Skills (information-economics Knight uncertainty, robust-over-optimal, distribution-before-risk), with replacement text, evidence caveats and 16 regression tests. The draft remains audit-only; no domain Skill changed and tests have not yet been run against modified Skills.",
+      "remediation_draft": "audit/remediation/cross-domain/METH-0006-THREE-SKILLS-IMPLEMENTATION-DRAFT-AND-REGRESSION-2026-12-25.md"
     }
   ],
   "change_log": [
@@ -1429,7 +1430,8 @@
       "Trace and verify the historical source of the four age bands in the Froebel Skill; prioritize this as a high-risk source-attribution correction.",
       "Inspect the cited chapters of Sousa's second edition for exact evidence about number sense, symbolic representation, and instructional sequence before proposing a revised Skill.",
       "完成METH-0006高优先级Skill的原典/解析稿来源核验与逐条修订草案；先不写回学科仓库。",
-      "扩展其他学科中概率、因果、模型风险与稳健决策的交叉审查。"
+      "扩展其他学科中概率、因果、模型风险与稳健决策的交叉审查。",
+      "请独立复核METH-0006三张Skill修订草案；取得三本书指定版本/解析稿后逐页核验作者归属，再运行16项回归测试。"
     ],
     "source_recheck": "audit/sources/locke-crossbook-source-recheck.md",
     "pilot_topic_2": "发现学习、指导教学、自主支持与奖惩",
