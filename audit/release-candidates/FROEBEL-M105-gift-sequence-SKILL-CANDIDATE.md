@@ -4,7 +4,7 @@ description: |
   当你需要为学习活动选择、组织和调整材料，并检查材料是否支持学习者主动探索时使用。
   不以固定年龄表自动决定材料投放顺序。
 source_book: 《人的教育》 Friedrich Fröbel
-source_chapter: 关于儿童游戏材料、活动与建构的相关段落；Hailmann译者附录中的恩物/作业整理
+source_chapter: 《人的教育》§49及后续建构活动段落；Hailmann译本后部“Synoptical Table of Gifts and Occupations”及编者说明（非1826年原著正文）
 tags: [gifts, learning-materials, activity, material-design]
 related_skills: [cangjie-m105-self-activity-audit, cangjie-m105-play-as-work, cangjie-m105-gardener-model]
 ---
