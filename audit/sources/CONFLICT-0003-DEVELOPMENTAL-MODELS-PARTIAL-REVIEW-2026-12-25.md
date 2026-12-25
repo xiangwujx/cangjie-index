@@ -1367,3 +1367,12 @@ m168原卡还列出：
 - 其他两个样本数字——Smith与Hall的1247份问卷、568名儿童知识测验——仍待原书页码核验，不因270天得到纠正而自动获得验证。
 
 此项数字纠错已写入教育学库隔离分支的`m168-continuous-observation-diary`；PR #1仍为Draft、未合并。
+
+
+## 三十五、270天纠错后的PR head与CI复核（2026-12-25）
+
+- 教育学库PR #1最新head更新为`24e53288b6ee43918cec98a8c93d76d5e428dfc8`，仍为Open/Draft，18个文件。
+- 与main比较仍为diverged：ahead 33、behind 1；main唯一新增提交仍是删除无效GRASPS卡的提交`1f144f07419a664ab849b72c0d8efdcd3c87b172`，未与本PR的18个目标文件重叠。
+- GitHub PR元数据本次报告`mergeable=true`；该字段只代表未检测到合并冲突，不代表独立审查或测试通过。
+- 对最新head重新查询GitHub Actions pull_request runs与combined status，结果均为空；没有CI通过记录。
+- 270天纠错已包含在最新head；PR未合并，main保持不变。
