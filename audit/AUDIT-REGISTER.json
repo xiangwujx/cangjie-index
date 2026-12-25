@@ -1138,6 +1138,10 @@
     {
       "date": "2026-12-25",
       "change": "Added XI.6 pre-publication manuscript history: independent English-constitution manuscript, disputed 1734 dating (completion no later than 1739 according to cited scholarship), later integration into the work manuscript, and separation of manuscript genesis from printed witness collation."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Refined XI.6 manuscript chronology using Volpilhac-Auger’s direct manuscript study: the extant BnF working manuscript does contain XI.6, already close to print and copied 1734-1739; clarified the manuscript’s lacunae and marked Bodmer/Bordeaux correction archives as holdings confirmed but contents not directly inspected."
     }
   ],
   "inventory": {
@@ -1940,15 +1944,36 @@
           "Shackleton, relying on a statement by Montesquieu's son and heir, dated the independent manuscript to 1734",
           "Catherine Volpilhac-Auger disputes certainty of that exact date, allowing later composition but regards the manuscript as completed no later than 1739",
           "Montesquieu inserted the manuscript into the folio pages of L'Esprit des lois and made some alterations",
-          "Scholarly analysis identifies later-added material that links the original English-constitution discussion with the wider treatment of political liberty"
+          "Scholarly analysis identifies later-added material that links the original English-constitution discussion with the wider treatment of political liberty",
+          "Catherine Volpilhac-Auger’s manuscript study explicitly confirms that the extant BnF folio working manuscript does contain XI.6; the chapter already appears close to its printed form and was copied between 1734 and 1739",
+          "The extant BnF manuscript covers the long compositional period 1739-January 1747 but has defined lacunae: Book XXVI is absent, Books XXVIII-XXIX survive only in fragments, and Books XXX-XXXI were drafted in 1748 outside the manuscript",
+          "The chapter’s pre-1739 manuscript layer is an exception to the main manuscript’s later compositional strata; the surviving work manuscript is therefore a direct witness for XI.6, not merely a later insertion inferred from secondary accounts"
         ],
-        "interpretation": "XI.6 textual history must distinguish the independent manuscript, its integration into the work manuscript, post-1748 printed revisions, editorial intervention, and posthumous editing. Keep manuscript genesis separate from printed-edition collation.",
-        "date_caution": "1734 is a scholarly hypothesis based on the son's testimony, not an uncontested date; later composition remains possible, with completion by 1739 as the cited scholar's upper bound.",
+        "interpretation": "XI.6 textual history must distinguish the independent manuscript, its integration into the work manuscript, post-1748 printed revisions, editorial intervention, and posthumous editing. Keep manuscript genesis separate from printed-edition collation. Refine earlier shorthand: do not say that the XI.6 manuscript is wholly missing or absent from the extant BnF work manuscript. The extant manuscript contains the chapter in a state already close to print; its separate earlier genesis and integration history remain analytically distinct.",
+        "date_caution": "1734 is a scholarly hypothesis based on the son's testimony, not an uncontested date; later composition remains possible, with completion by 1739 as the cited scholar's upper bound. The 1734-1739 date refers to the copying of XI.6 in the extant work manuscript as reported by Volpilhac-Auger; it does not settle the exact date of the independent antecedent manuscript.",
         "sources": [
           "https://journals.sagepub.com/doi/10.1177/0090591710394088",
           "https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr",
-          "https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu"
+          "https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu",
+          "https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr/",
+          "https://comod.universite-lyon.fr/montesquieu-bibliotheque-et-editions-358571.kjsp"
         ]
+      },
+      "montesquieu_correction_archives_access_status": {
+        "status": "holdings_confirmed_contents_not_yet_directly_inspected",
+        "Bodmer_Cahier_de_corrections": {
+          "repository": "Fondation Martin Bodmer",
+          "extent": "1 volume, 225 pages, 87 pages used, numerous autograph pages",
+          "digital_access": "No complete public digital facsimile or verifiable transcription located in this search round; Bodmer Lab autograph catalogue is a discovery lead, not proof that this specific notebook has been digitized.",
+          "source": "https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399421/fr"
+        },
+        "Bordeaux_Ms_2506_6_f25": {
+          "repository": "Bibliothèque municipale de Bordeaux, La Brède fonds",
+          "extent": "One correction leaf, folio 25",
+          "digital_access": "Catalogued as a correction leaf; no readable folio image or transcription directly inspected in this search round. The Bordeaux manuscript portal status should not be inferred from the general manuscript portal.",
+          "source": "https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr/"
+        },
+        "next_method": "Keep both as known archival witnesses with uninspected content; do not attribute any XI.6 variant to either until the folio or a reliable scholarly transcription is examined."
       }
     },
     "next_steps": [
