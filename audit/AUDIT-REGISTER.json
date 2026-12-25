@@ -1142,6 +1142,10 @@
     {
       "date": "2026-12-25",
       "change": "Refined XI.6 manuscript chronology using Volpilhac-Auger’s direct manuscript study: the extant BnF working manuscript does contain XI.6, already close to print and copied 1734-1739; clarified the manuscript’s lacunae and marked Bodmer/Bordeaux correction archives as holdings confirmed but contents not directly inspected."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added Rahe's hypothesis that XI.6's 1730s-to-1748 development primarily changed its mode of presentation, alongside Jean Terrel's critique; classified this as disputed interpretation requiring line-by-line manuscript collation."
     }
   ],
   "inventory": {
@@ -1974,6 +1978,22 @@
           "source": "https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr/"
         },
         "next_method": "Keep both as known archival witnesses with uninspected content; do not attribute any XI.6 variant to either until the folio or a reliable scholarly transcription is examined."
+      },
+      "montesquieu_xi6_expression_strategy_hypothesis": {
+        "status": "scholarly_interpretation_disputed_not_established_by_direct_collation",
+        "hypothesis": "Paul A. Rahe argues that the earlier English-constitution project was presented more openly in the 1730s, while its incorporation into L'Esprit des lois by 1748 made the critique more indirect, partly from prudence toward censorship and political consequences.",
+        "counterargument": "Jean Terrel's review cautions against reducing Montesquieu's positive account of French monarchy to concealment or deliberate contradiction; national general spirit and institutional suitability remain substantive theoretical commitments.",
+        "verification_requirements": [
+          "Collate independent antecedent manuscript, extant BnF XI.6 folios, and 1748 print line by line",
+          "Identify deletions of direct references to French institutions",
+          "Track changes from categorical propositions to conditional/comparative formulations",
+          "Separate censorship-driven omissions from genuine conceptual qualification"
+        ],
+        "interpretation": "Treat expression-strategy change as a research hypothesis, not an established authorial motive, until the specific manuscript variants are inspected.",
+        "sources": [
+          "https://montesquieu.ens-lyon.fr/IMG/article_PDF/Paul-A-Rahe-Montesquieu-and-the-Logic-of-Liberty_a885.pdf",
+          "https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr/"
+        ]
       }
     },
     "next_steps": [
