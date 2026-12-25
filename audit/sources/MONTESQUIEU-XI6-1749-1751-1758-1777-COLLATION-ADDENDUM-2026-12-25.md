@@ -657,3 +657,42 @@ https://fr.wikisource.org/wiki/Page:Montesquieu_-_Œuvres_compl%C3%A8tes,_éd._L
 6. 1758年身后版已见两个段落。
 
 这使得“两个段落在1758年身后版首次出现”的假说更有支持，但由于1753年正文尚未核验，当前仍不能将“首次印行”定年为1758年。
+
+
+## 二十二、1753年三卷本的实物身份再确认与数字影像检索结果
+
+### 22.1 独立馆藏目录确认1753年版的三卷实物
+
+本轮重新核对Jean Starobinski基金藏书目录。目录对1753年Barrillot版逐卷著录：
+- T. 1：XXIV, 356页；
+- T. 2：XVI, 358页；
+- T. 3：XVI, 442页；
+并标明题名页说明为“Nouvelle édition revue et corrigée avec des changements considérables donnés par l'auteur”。
+
+目录入口：https://ead.nb.admin.ch/html/starobinskid-01_D-01-S.html
+
+Kalliope联合目录另给出同一套书的馆藏记录和逐卷登录号：
+- T.1：ALS-JS-D-01-S-B2-2.003/1，记录号eadCH-000015-0-1424406；
+- T.2：ALS-JS-D-01-S-B2-2.003/2，记录号eadCH-000015-0-1424411；
+- T.3：同一系列续项。
+
+Kalliope记录入口：https://kalliope.staatsbibliothek-berlin.de/de/findingaid?fa.id=CH-000015-0-290000&fq=ead.pers.index%3A%28%22Dufresny%2C+Charles+Rivi%C3%A8re+%281648-1724%29%22%29&htmlFull=false&lang=de&lastparam=true&q.page=371
+
+这两条目录链可以确认1753年版本的实体身份、卷册和页数，不是文本内容证据。
+
+### 22.2 本轮数字影像检索没有获得可校勘正文
+
+再次检索Google Play、Google Books、Internet Archive、Gallica和一般数字馆藏索引，结果仍然没有提供可直接读取的1753年第一卷XI.6页面：
+- Google Play的1753年第一卷条目显示398个电子阅读页，但网页检索结果不暴露可下载的逐页图像或XI.6全文。
+- 已发现的Google Books 1753年第三卷只含第二十五卷以后内容，不含第十一卷。
+- 目录记录虽指向Starobinski基金馆藏实物，但未提供该卷的公开数字影像链接。
+- 本轮尝试Gallica NAF12836的IIIF入口，网页读取工具无法打开manifest；故不声称已经看过NAF12836 f.260—261原件。
+
+### 22.3 对1753年状态的判断
+
+1753年版确实存在，且是作者生前出版的修订版；但本次仍未取得XI.6正文。故：
+- 不得将1753年记为缺少两个段落；
+- 不得将1753年记为已经包含两个段落；
+- 不能据现有材料把两个段落的首次印行时间严格定为1758年。
+
+下一步需要通过持有实物的图书馆申请扫描/数字化，或从可访问的电子阅读器逐页导出原始页面，再进行文本校勘。OCR、书目元数据和其他年份的版本均不能替代该见证。
