@@ -348,3 +348,55 @@ ENS引言没有在可见正文中逐字引用或点名这两个句子，也没�
 4. 若手稿确无两段，进一步检查1758编辑底稿及作者遗稿；若手稿已有，则重点追踪1748—1751印本为何缺失、1758为何恢复。
 
 **本节修正结论**：手稿证据目前证明XI.6的核心论证非常早且高度稳定；军队段同样属于早期文本层，但两个具体增补句段是否已见于手稿尚未逐字确认。前文“整章已经与后来印本相同”的宽泛说法应收窄，不作为校勘结论。
+## 十五、BnF NAF 12833军队段原件影像：两个增补段落在现存工作手稿中缺席
+
+本轮已从BnF Gallica数字对象 btv1b60000369 的Wikimedia Commons镜像逐页打开并目视核对XI.6相关原件影像。该对象明确标为BnF NAF 12833，包含《论法的精神》第十一卷，原件数字化。
+
+已直接检查的影像页：
+- 影像368/566：手稿页181（核心段结尾）；https://commons.wikimedia.org/wiki/File:Montesquieu._De_l%27Esprit_des_Lois._NAF_12833_-_btv1b60000369_%28368_of_566%29.jpg
+- 影像371/566：手稿页182；https://commons.wikimedia.org/wiki/File:Montesquieu._De_l%27Esprit_des_Lois._NAF_12833_-_btv1b60000369_%28371_of_566%29.jpg
+- 影像372/566：手稿页183；https://commons.wikimedia.org/wiki/File:Montesquieu._De_l%27Esprit_des_Lois._NAF_12833_-_btv1b60000369_%28372_of_566%29.jpg
+- 影像376/566：手稿页184；https://commons.wikimedia.org/wiki/File:Montesquieu._De_l%27Esprit_des_Lois._NAF_12833_-_btv1b60000369_%28376_of_566%29.jpg
+- 影像377/566：手稿页续；https://commons.wikimedia.org/wiki/File:Montesquieu._De_l%27Esprit_des_Lois._NAF_12833_-_btv1b60000369_%28377_of_566%29.jpg
+- 影像378/566：手稿页185；https://commons.wikimedia.org/wiki/File:Montesquieu._De_l%27Esprit_des_Lois._NAF_12833_-_btv1b60000369_%28378_of_566%29.jpg
+- 影像379/566：荷兰段落所在页；https://commons.wikimedia.org/wiki/File:Montesquieu._De_l%27Esprit_des_Lois._NAF_12833_-_btv1b60000369_%28379_of_566%29.jpg
+- 影像381/566：Tacitus段与本章结尾；https://commons.wikimedia.org/wiki/File:Montesquieu._De_l%27Esprit_des_Lois._NAF_12833_-_btv1b60000369_%28381_of_566%29.jpg
+
+### 15.1 直接观察到的文本序列
+
+在手稿页184—185，军队论述从“Pour que celui qui exécute ne puisse pas opprimer...”继续，讨论军队的公民属性、常备军的控制、军队与立法机关/行政机关的关系，以及军队轻视参议院而尊重军官的倾向。
+
+在随后荷兰段落所在页（影像379/566），可见“la Hollande...”及其淹没叛军、切断补给的防御条件。该页之后，影像381/566直接进入“Si l'on veut lire l'admirable ouvrage de Tacite...”段落，随后是“Comme toutes les choses humaines ont une fin...”的结尾。
+
+**在这组连续的现存手稿页中，没有发现以下两个句段：**
+- “Que si, dans le cas où l'armée est gouvernée par le corps législatif...”
+- “Et cet affaiblissement aura une cause bien fatale...”
+
+这不是仅凭二手概述作出的缺文判断，而是对荷兰段落前后连续原件影像的直接检查。仍须在正式校勘记录中标注影像序号与手稿页码，不把Commons镜像误称为另一份独立手稿。
+
+### 15.2 这项缺文证据能证明什么，不能证明什么
+
+可证明：两个句段不在本次检查的BnF NAF 12833现存XI.6工作手稿文本序列中；该手稿的现存结尾由荷兰段直接转入Tacitus段。
+
+不能证明：孟德斯鸠从未写过这两段，或1758年编辑者必然自行创作了它们。BnF对手稿保存史的说明指出，现存NAF 12832—12836是作者使用至1747年1月的工作稿；此后作者另行制作清稿，并经常把新的修订、补充手稿寄给日内瓦印刷商。那些另寄的清稿/补充页不等同于现存工作稿，且未必全部保存下来。
+
+来源：BnF《Le manuscrit de L'Esprit des lois par Montesquieu》明确说明现存工作稿使用至1747年1月，之后另作清稿；作者不在印张上直接改稿，而是不断向印刷商寄送修订与增补；1749年又有第二轮正式修订，1750、1753、1757—1758版也各有纠错与新增。https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu
+
+### 15.3 对1758年作者归属问题的影响
+
+ENS批判版说明1757—1758PHM身后版由孟德斯鸠之子Jean-Baptiste de Secondat主持，可能得到秘书Laurence Fitz-Patrick协助，依据孟德斯鸠未完成的修订材料整理。另有Catherine Volpilhac-Auger对Niccolini—de Brosses通信的研究，确认题名标作1757的全集实际在1758年才发行，且由Huart与Moreau依据作者手稿增补修订。
+
+由此，当前最合乎证据的解释是：
+1. 两个段落不见于现存NAF 12833工作手稿；
+2. 它们不见于已直接核验的1749年三卷八开本和1751年ETH本；
+3. 它们在1758年身后版出现；
+4. 1758年版总体上依据作者未完成修订材料，且专家认为身后版的增补内容总体具有作者真实性；
+5. 因此，这两段很可能来自现存NAF 12833以外的作者后续修订材料或另存清稿，后由身后编辑者整理刊入；但尚未找到两段本身的手稿原件或编辑底稿，不能把“很可能”升级为确定归属。
+
+### 15.4 当前最重要的版本学结论
+
+**现存工作手稿的缺文 ≠ 作者没有写过；身后版的作者修订材料来源 ≠ 每一句都已经完成亲笔鉴定。**
+
+要最终判定两个段落，需要继续寻找：1750/1753印本的校样与底稿、作者寄交家属或出版者的修订页、Jean-Baptiste de Secondat与Moreau/Fitz-Patrick的出版通信，以及1758版逐段校勘装置。
+
+本节结论等级：两个段落在现存NAF 12833军队段原件序列中缺席——直接影像核验；1758版根据作者未完成修订材料整理——专家出版史证据；两段具体作者归属——较强推定，仍待逐段手稿证据。
