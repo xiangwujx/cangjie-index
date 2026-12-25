@@ -419,8 +419,12 @@
       ],
       "risk_level": "medium",
       "status": "in_progress",
-      "evidence": "Second pilot compared Bruner guided discovery, Sweller/Kirschner/Clark guidance critique, Dewey inquiry, Deci autonomy support, Dreikurs reward/punishment critique, and Bandura guided mastery. Primary and scholarly sources support a conditional guidance continuum; conceptual ambiguity remains around controlling rewards versus informational feedback.",
-      "disposition": "Use a guidance continuum conditioned on prior knowledge and task complexity; classify rewards/feedback by controlling function; preserve author attribution and separate clinical from classroom outcomes. Source manuscripts and some exact wording still require verification."
+      "evidence": "Directly reread Bruner m58, Sweller m138, Deci m123, Skinner m186 and Bandura m271. Found A1 examples in m58/m123/m138/m186/m271 were analysis-derived or distiller-constructed examples but were titled as book applications/cases; corrected headings and attribution. m58's claim that external rewards erode intrinsic interest was too absolute and is now marked conditional pending Bruner primary-text verification. m123's claimed two-month spontaneous reading outcome and broad creativity/loyalty/wellbeing effects lacked independent data and were removed/downgraded. m271's four-level assistance ladder is now explicitly labeled as distiller operationalization; clinical guided mastery is not equated with classroom teaching. m186 labels Skinner summary as paraphrase/inference and treats Deci as later critique. Dreikurs m180 was deleted under CONFLICT-0001 and is no longer treated as active evidence.",
+      "disposition": "Retain the five reviewed cards with source/illustrative-case boundaries corrected. Apply a conditional guidance continuum based on prior knowledge and task complexity; preserve autonomy support as structured, non-controlling participation; distinguish functional reinforcement from informational feedback; separate clinical guided mastery from classroom outcomes. Source verification remains open; Dewey inquiry cards still require review.",
+      "report_paths": [
+        "audit/sources/CONFLICT-0002-DISCOVERY-GUIDANCE-AUTONOMY-REWARD-REVIEW-2026-12-25.md"
+      ],
+      "last_rechecked": "2026-12-25: five cards directly reread and five corrected; report created; source manuscripts and Dewey cards remain outstanding."
     },
     {
       "id": "SRC-0003",
