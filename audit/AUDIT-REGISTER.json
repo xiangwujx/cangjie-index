@@ -449,8 +449,12 @@
       ],
       "risk_level": "medium",
       "status": "in_progress",
-      "evidence": "Third pilot compared Froebel's four periods, Piagetian structural stages, Gardner's domain-specific development, Chen Heqin's single-child longitudinal sequence, Herbart's instructional phases, age-stage math teaching, and neuroconstructivism. Identified object-category confusion and internal tension in the Froebel Skill between weak empirical status and exact age-binning steps.",
-      "disposition": "Classify the object before applying a stage model; distinguish sequence from timing and individual evidence from group norms; treat age-stage guidance as probabilistic and reversible. Review the Froebel and math brain-development Skills for overly deterministic execution steps."
+      "evidence": "Partial direct reread on 2026-12-25: Erikson m122 (psychosocial life sequence, explicitly not age scale); Gardner m173 (domain-specific artistic development and anti-mechanical mapping); Kohlberg m85/m86 (moral reasoning structure, not age/personality grade); Flavell m132 (measurement- and culture-dependent cognitive milestones); Johnson m282 (gene-brain-behavior developmental mechanism, not stage sequence). m105 Froebel Skills and m230 Sousa age-stage Skill have already been deleted from active libraries. Corrections made: m173 A1 relabeled as analysis argument example; m85 R downgraded from original quotation to parse paraphrase, cross-cultural claim qualified and A1 reclassified; m132 exact age points downgraded to reference-only pending task/sample/source verification. Piaget original cards, Chen Heqin longitudinal sequence, Herbart instructional phases and individual milestone studies remain unreviewed.",
+      "disposition": "Classify the object before applying any stage model. Preserve distinct categories: psychosocial stages, moral-reasoning structures, domain-specific trajectories, measurement-bound developmental milestones, instructional sequences, and multilevel developmental mechanisms. Do not turn sequence into fixed age cutoffs or group norms into individual diagnoses. Retain reviewed cards with evidence limits; continue source audit for unreviewed authors and primary studies.",
+      "report_paths": [
+        "audit/sources/CONFLICT-0003-DEVELOPMENTAL-MODELS-PARTIAL-REVIEW-2026-12-25.md"
+      ],
+      "last_rechecked": "2026-12-25: six cards reread and selected source/age-boundary corrections committed; report created; conflict remains open for Piaget, Chen Heqin, Herbart and milestone source verification."
     },
     {
       "id": "SRC-0004",
