@@ -2030,7 +2030,7 @@
           "https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr/"
         ]
       },
-      "montesquieu_xi6_manuscript_volume": "The ENS research-resource directory explicitly maps the manuscript transcription/commentary for Book XI to BnF NAF 12835 (Gallica ARK btv1b60000384). This resolves the physical-volume identification. Exact XI.6 folio range and page-level transcription remain unverified; do not infer them from the volume mapping."
+      "montesquieu_xi6_manuscript_volume": "CORRECTED: XI.6 is in BnF NAF 12833, not NAF 12835. Commons metadata for a BnF-sourced NAF 12833 image states the volume contains Books VII-XI and identifies Book XI as pp.156-274. ENS resource page displays a NAF 12835 label but its hyperlink resolves to NAF 12833, exposing a label/target mismatch. Exact XI.6 folio range remains unverified. Supersedes the prior NAF 12835 claim."
     },
     "next_steps": [
       "Obtain/inspect the exact Locke Finnish EPUB and English 1693 scan to verify all section-level correspondences.",
