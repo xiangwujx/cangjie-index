@@ -2034,7 +2034,7 @@
       "montesquieu_xi6_transcription_risk": "Second 1748-labeled source (University of Bordeaux 2026-27 teaching PDF) and MJP webpage both include the military-government weakening and Tacitus/Germanic woods paragraphs absent from 1748 A and 1749 in-4 B per Laboulaye's apparatus. Neither source supplies a specific print witness/copy identifier; classify as later-reading transcriptions with unverified witness attribution, not independent 1748 witnesses. Separate work_date from witness_date and transcription_source.",
       "montesquieu_xi6_manuscript_chronology": "Catherine Volpilhac-Auger dates the copying of XI.6 in the extant BnF work manuscript to 1734-1739 and says it appears from the outset in a form close to print. The ENS chronology labels the first drafting of the chapter '?-1739'. Keep this separate from the disputed exact date of the independent antecedent English-constitution manuscript (1734 is a scholarly hypothesis, not settled fact). The final printer's manuscript is lost; the surviving work manuscript is not automatically the printer's copy.",
       "montesquieu_manuscript_structure_revision": "Volpilhac-Auger (Dictionnaire Montesquieu, 2013) confirms XI.6 was copied 1734-1739 and from the outset already in the form it would have in print; however, the final printer's manuscript is lost and Montesquieu continued modifying the text Jan-Jun 1747. Books XI and XII were separated late, having earlier formed a single unit. The 1743 summer general revision added material to Books XI-XXVII, but this must not be imputed to XI.6 specifically without folio-level evidence.",
-      "montesquieu_xi6_folio_status": "NAF 12833, Book XI ff.156-274 is confirmed at volume level. Volpilhac-Auger 2004 explicitly cites NAF 12833 f.163 for XI.6 heading revision material, including a fully crossed-out autograph marginal intervention, probably concurrent with heading stages three and four. f.163 is not established as the chapter's opening folio. XI.6-specific body-text range and full transcription remain unverified. The old ENS directory's Livre XI item links to article874, currently inaccessible; its adjacent Gallica label NAF12835 is mismatched and must not override the BnF/Commons identification of NAF12833.",
+      "montesquieu_xi6_folio_status": "NAF 12833, Book XI ff.156-274 is confirmed at volume level. Volpilhac-Auger 2004 explicitly cites NAF 12833 f.163 (recto) for a completely crossed-out autograph marginal intervention beside the XI.6 heading; she treats it as another heading stage, probably concurrent with stages three and four. f.163 is not established as the chapter opening folio. XI.6 body-text range, complete transcription, exact eight heading texts, and image-level reading remain unverified.",
       "montesquieu_2024_critical_edition_access": {
         "status": "official_project_and_features_verified_content_access_pending",
         "editor": "Catherine Volpilhac-Auger, with Philip Stewart and collaborators",
@@ -2055,31 +2055,36 @@
         ]
       },
       "montesquieu_xi6_heading_history": {
-        "status": "scholarly_article_verified_specific_folio_content_partial",
+        "status": "article_notes_verified_f163_autograph_intervention",
         "scholar": "Catherine Volpilhac-Auger",
         "work": "The art of the chapter-heading in Montesquieu or 'De la constitution d'Angleterre'",
         "publication": "The Journal of Legal History 25(2) (2004), pp.169-179",
         "doi": "10.1080/014403604200027948",
-        "findings": [
-          "The XI.6 heading passed through eight stages during the 1739-1745 redaction process.",
-          "Montesquieu repeatedly pursued concision, simplification, and greater generality in chapter headings.",
+        "verified": [
+          "The XI.6 heading passed through eight stages during 1739-1745.",
           "The explanatory subtitle beginning 'ou des rapports que les lois doivent avoir...' was inserted on Jacob Vernet's initiative.",
-          "The article explicitly cites BnF NAF 12833, f.163 for an autograph, completely crossed-out marginal intervention beside the heading; the author treats it as another stage, probably concurrent with stages three and four.",
-          "The article warns that a secretary's hand had previously been confused with Montesquieu's autograph because both wrote the same words 'constitution d'Angleterre'."
+          "The article explicitly cites BnF NAF 12833, f.163 for an autograph marginal intervention beside the heading, completely crossed out in the manuscript.",
+          "The author treats the crossed-out autograph as another heading-redaction stage, probably concurrent with stages three and four, though possibly later than stage three.",
+          "A secretary's hand was previously confused with Montesquieu's autograph because both wrote 'constitution d'Angleterre'; the article emphasizes the visible difference between the hands.",
+          "The article's manuscript references use NAF 12832-12836; folio references are rectos unless otherwise marked; secretaries are designated by superscript letters and M denotes Montesquieu."
         ],
-        "folio_163": "Confirmed as a leaf containing XI.6 heading revision material and a fully crossed-out autograph marginal intervention. It is not established as the opening folio of the complete chapter.",
-        "other_manuscript_example": "The article discusses f.182v and a catchword on f.181v in a manuscript-continuity example; do not assign these leaves to XI.6 without checking the full article context.",
-        "remaining_unknowns": [
-          "The full wording of all eight heading stages",
-          "Whether f.163 contains all or most of the stages",
-          "XI.6 body-text start and end folios",
-          "The exact date and sequence of the marginal autograph intervention"
+        "boundaries": [
+          "f.163 is not established as the opening folio of XI.6.",
+          "The exact wording of all eight stages is not recovered from the abstract/notes.",
+          "The article's references to f.181v and f.182v concern a manuscript continuity example; do not attribute those leaves to XI.6 without the article's full body context.",
+          "The original image of f.163 has not yet been inspected."
         ],
         "sources": [
           "https://www.tandfonline.com/doi/abs/10.1080/014403604200027948",
           "https://www.tandfonline.com/toc/flgh20/25/2",
           "https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr/"
-        ]
+        ],
+        "manuscript_transcription_protocol": {
+          "reference_scope": "BnF NAF 12832-12836",
+          "folio_convention": "References are rectos unless verso is specified.",
+          "hand_marks": "Secretaries identified by superscript letters; M denotes Montesquieu.",
+          "alteration_marks": "Crossings-out, wavy-line deletions, above/below-line insertions and interlinear insertions are distinguished in the article's transcription notation."
+        }
       }
     },
     "next_steps": [
