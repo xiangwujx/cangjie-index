@@ -210,3 +210,17 @@ Google Play存在1753年第一卷电子书记录，398页，出版者Barrillot &
 | 1777 Garnier | Wikisource转录 | 已读取XI.6；沿用1758段落结构 |
 
 审计纪律：本表的“见证”指可辨识的具体馆藏/数字对象。任何一个馆藏本都不因年份相同而自动代表该年全部印本；任何一个数字化文本也不因网页标年相同而自动等同于另一馆藏本。
+
+
+## 十一、1749年四开本第二部分：Google Books记录的重新定位
+
+对此前记录的Google Books 398页数字对象（Oxford University原始数字化，ID eHEHAAAAQAAJ）重新检查目录后，发现其XI.6定位信息更明确：目录把“De la Constitution d'Angleterre”列在印刷页153，随后书十二起于页184。该数字对象的398页记录与1749年四开本两部分中的第二部分页数（xiv, 398 p.）吻合。
+
+相关书目证据：
+- Google Books数字对象：https://books.google.com/books?id=eHEHAAAAQAAJ
+- 1749年四开本两部分的页数描述：第一部分xxiii/xxiv, 326 p.；第二部分xiv, 398 p.。ILAB书目记录：https://ilab.org/assets/catalogues/catalogs_files_Cote-18e-Anonymes-juin20.pdf#page=19
+- 相关拍卖目录亦记录1749年Barrillot题名四开本两部分，第二部分398页，并依据Courtney指出该版由Mme de Tencin监督、Toussaint校订，Huart于巴黎印行：https://www.gazette-drouot.com/lots/33065621-montesquieu--de-l-esprit-des---
+
+因此，这个Google Books 398页对象很可能就是上述四开本的第二部分（或与之同一书目版次的数字副本），而不是一个独立的1749年三卷八开本。Google Books目录能确认XI.6页码定位，但网页工具无法抽取该页正文；PDF下载也未成功。本轮不将它计为已经完成正文校勘的见证。
+
+此项修正避免了把“1749年398页Google Books对象”误列为与四开本不同的独立版本。其最终身份仍须通过题名页、版心、签名/页码与纸张特征和馆藏本逐项匹配后才能确认。
