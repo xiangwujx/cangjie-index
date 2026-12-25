@@ -1130,6 +1130,10 @@
     {
       "date": "2026-12-25",
       "change": "Added copy-level textual and physical markers for the three cumulative issue states of 1750PHM (50PH-1/2/3), including cartons at Tome I pp.5 and 10 and the Gênes correction in Tome II Livre II. Explicitly separated these from the 1751 Barrillot witness."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added Catherine Volpilhac-Auger's evidence of Jacob Vernet's independent editorial interventions and the interpretation of 1749-1753 corrections as partly repairing them; registered the Bodmer correction notebook and Bordeaux correction leaf as priority manuscript sources; clarified 1750 base / 1753 confirmatory witness policy."
     }
   ],
   "inventory": {
@@ -1876,6 +1880,53 @@
           "https://my.arenbergauctions.com/download/152457506349.pdf",
           "https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf",
           "https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu"
+        ]
+      },
+      "montesquieu_vernet_editorial_intervention": {
+        "status": "verified_in_peer_reviewed_scholarship_and_contemporary_correspondence",
+        "scholar": "Catherine Volpilhac-Auger, 'Vernet, Jacob', Dictionnaire Montesquieu",
+        "verified_findings": [
+          "Jacob Vernet supervised the Geneva printing in 1747-1748, transmitted authorial corrections/additions to Barrillot, and read proofs Montesquieu did not personally correct",
+          "Vernet independently deleted the Invocation aux Muses because he considered it inappropriate; Montesquieu initially protested strongly and later accepted Vernet's reasons",
+          "Vernet appears to have independently corrected expressions he considered faulty or awkward",
+          "During the following two years Montesquieu sent numerous corrections, important and stylistic, to booksellers reprinting the work",
+          "The 1749-1753 editions can be understood as a repair of Vernet's editorial activity, although Montesquieu did not reverse every Vernet decision",
+          "Montesquieu preferred Paris booksellers Huart and Moreau and required them to prepare the table of contents from the beginning of printing"
+        ],
+        "interpretation": "Add an editorial-intervention class to variant analysis. A 1749-1753 variant may be an authorial conceptual addition, stylistic revision, correction of a printer's error, or reversal/repair of Vernet's unauthorized editorial change. Do not equate all post-1748 changes with authorial intellectual development.",
+        "correction_archives": [
+          {
+            "repository": "Fondation Bodmer",
+            "item": "Cahier de corrections",
+            "extent": "1 volume, 225 pages; 87 pages used; many autograph pages",
+            "significance": "Potential primary evidence to connect printed variants with authorial correction instructions."
+          },
+          {
+            "repository": "Bibliothèque municipale de Bordeaux, La Brède fonds",
+            "item": "Ms 2506/6, folio 25",
+            "extent": "One correction leaf",
+            "significance": "Potential primary evidence; inspect against print witnesses."
+          }
+        ],
+        "sources": [
+          "https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376400070/fr",
+          "https://dictionnaire-montesquieu.ens-lyon.fr/en/article/1376400070/en/",
+          "https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr",
+          "https://dictionnaire-montesquieu.ens-lyon.fr/fr/presentation/",
+          "https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu"
+        ]
+      },
+      "montesquieu_textual_base_policy": {
+        "status": "verified_critical_edition_policy",
+        "policy": [
+          "Use the 1750PHM text as the last lifetime-published base witness, not simply the latest dated edition",
+          "Use 1753G as a later witness containing authorial corrections that may confirm particular readings",
+          "The critical base text of the Œuvres complètes is the 1748 first edition corrected according to Montesquieu's indications from 1750 to 1753",
+          "1757-1758PHM remains posthumous and derives from unfinished authorial corrections under the son's authority"
+        ],
+        "sources": [
+          "https://dictionnaire-montesquieu.ens-lyon.fr/fr/presentation/",
+          "https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf"
         ]
       }
     },
