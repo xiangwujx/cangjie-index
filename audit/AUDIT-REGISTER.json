@@ -1146,6 +1146,10 @@
     {
       "date": "2026-12-25",
       "change": "Added Rahe's hypothesis that XI.6's 1730s-to-1748 development primarily changed its mode of presentation, alongside Jean Terrel's critique; classified this as disputed interpretation requiring line-by-line manuscript collation."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Identified all five BnF NAF 12832-12836 manuscript digital objects and the 2024 page-by-page electronic critical edition; added transcription-convention cautions and an image-first manuscript collation protocol."
     }
   ],
   "inventory": {
@@ -1951,7 +1955,10 @@
           "Scholarly analysis identifies later-added material that links the original English-constitution discussion with the wider treatment of political liberty",
           "Catherine Volpilhac-Auger’s manuscript study explicitly confirms that the extant BnF folio working manuscript does contain XI.6; the chapter already appears close to its printed form and was copied between 1734 and 1739",
           "The extant BnF manuscript covers the long compositional period 1739-January 1747 but has defined lacunae: Book XXVI is absent, Books XXVIII-XXIX survive only in fragments, and Books XXX-XXXI were drafted in 1748 outside the manuscript",
-          "The chapter’s pre-1739 manuscript layer is an exception to the main manuscript’s later compositional strata; the surviving work manuscript is therefore a direct witness for XI.6, not merely a later insertion inferred from secondary accounts"
+          "The chapter’s pre-1739 manuscript layer is an exception to the main manuscript’s later compositional strata; the surviving work manuscript is therefore a direct witness for XI.6, not merely a later insertion inferred from secondary accounts",
+          "BnF digital catalogue and Gallica entries for all five physical manuscript volumes NAF 12832-12836 have been identified",
+          "The 2024 Montesquieu Bibliothèque & éditions electronic critical edition presents the manuscript page by page alongside its 1748 print correspondence and flags textual differences",
+          "The 2024/2008 critical manuscript transcription is reasoned and linearized rather than strictly diplomatic: it preserves scribal spelling but modernizes u/v and i/j distinctions and capitalization, integrates corrections with editorial signs, and requires image verification for paleographic or topographical questions"
         ],
         "interpretation": "XI.6 textual history must distinguish the independent manuscript, its integration into the work manuscript, post-1748 printed revisions, editorial intervention, and posthumous editing. Keep manuscript genesis separate from printed-edition collation. Refine earlier shorthand: do not say that the XI.6 manuscript is wholly missing or absent from the extant BnF work manuscript. The extant manuscript contains the chapter in a state already close to print; its separate earlier genesis and integration history remain analytically distinct.",
         "date_caution": "1734 is a scholarly hypothesis based on the son's testimony, not an uncontested date; later composition remains possible, with completion by 1739 as the cited scholar's upper bound. The 1734-1739 date refers to the copying of XI.6 in the extant work manuscript as reported by Volpilhac-Auger; it does not settle the exact date of the independent antecedent manuscript.",
@@ -1960,7 +1967,11 @@
           "https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr",
           "https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu",
           "https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr/",
-          "https://comod.universite-lyon.fr/montesquieu-bibliotheque-et-editions-358571.kjsp"
+          "https://comod.universite-lyon.fr/montesquieu-bibliotheque-et-editions-358571.kjsp",
+          "https://iiif.biblissima.fr/collections/manifest/190bcf1020090d28c681fc9baa5e8a3ce2e2e33e",
+          "https://comod.universite-lyon.fr/montesquieu-bibliotheque-et-editions-358571.kjsp",
+          "https://montesquieu.huma-num.fr/editions/esprit-des-lois/manuscrit/presentation",
+          "https://montesquieu.ens-lyon.fr/spip.php?article890"
         ]
       },
       "montesquieu_correction_archives_access_status": {
@@ -1992,6 +2003,30 @@
         "interpretation": "Treat expression-strategy change as a research hypothesis, not an established authorial motive, until the specific manuscript variants are inspected.",
         "sources": [
           "https://montesquieu.ens-lyon.fr/IMG/article_PDF/Paul-A-Rahe-Montesquieu-and-the-Logic-of-Liberty_a885.pdf",
+          "https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr/"
+        ]
+      },
+      "montesquieu_manuscript_collation_protocol": {
+        "status": "protocol_updated_source_interfaces_identified",
+        "priority_source": "2024 Montesquieu Bibliothèque & éditions electronic critical edition",
+        "manuscript_shelfmarks": [
+          "BnF NAF 12832",
+          "BnF NAF 12833",
+          "BnF NAF 12834",
+          "BnF NAF 12835",
+          "BnF NAF 12836"
+        ],
+        "workflow": [
+          "Use the 2024 page-by-page manuscript edition and chapter-specific 1748 correspondence",
+          "Check original Gallica image for erasures, additions, handwriting, layout, and punctuation",
+          "Compare exact 1748 copy and later physical edition witnesses by format and issue state",
+          "Use 2008 complete manuscript transcription as cross-check",
+          "Keep 1747 manuscript-to-1748 print interval open because printer's copy and proofs are lost"
+        ],
+        "transcription_caution": "The critical transcription is reasoned and linearized, not strictly diplomatic. It modernizes u/v, i/j, and capitalization; editorial additions and manuscript corrections use signs. Do not treat normalized forms or linearized positions as authorial variants without image inspection.",
+        "sources": [
+          "https://comod.universite-lyon.fr/montesquieu-bibliotheque-et-editions-358571.kjsp",
+          "https://montesquieu.ens-lyon.fr/spip.php?article890",
           "https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr/"
         ]
       }
