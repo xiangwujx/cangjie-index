@@ -315,3 +315,28 @@
 - `audit/drafts/FROEBEL-M105-play-as-work-REVISED-DRAFT.md`：保留第55页阶段限定，并以§45说明后续教学的主导地位。
 
 本补充继续属于译本层面的来源核验；德文底本校勘、独立复核和真实任务测试仍未完成。
+
+
+## 十七、七张m105候选稿的RIA++结构兼容检查（2026-12-25）
+
+新增报告：
+
+`audit/sources/FROEBEL-M105-RIA-RELEASE-CANDIDATE-CHECK-2026-12-25.md`
+
+本轮读取教育库`README.md`、`FRAMEWORK.md`和`catalog.json`，确认仓库规定每张Skill包含frontmatter及R/I/A1/A2/E/B六段，并有相关skills和审计信息。此前P/S/O/T审计提案不符合直接加载的Skill结构，因此另建七份RIA++结构候选稿：
+
+- `audit/release-candidates/FROEBEL-M105-developmental-stages-SKILL-CANDIDATE.md`
+- `audit/release-candidates/FROEBEL-M105-first-garden-SKILL-CANDIDATE.md`
+- `audit/release-candidates/FROEBEL-M105-gardener-model-SKILL-CANDIDATE.md`
+- `audit/release-candidates/FROEBEL-M105-gift-sequence-SKILL-CANDIDATE.md`
+- `audit/release-candidates/FROEBEL-M105-play-as-work-SKILL-CANDIDATE.md`
+- `audit/release-candidates/FROEBEL-M105-seed-lens-SKILL-CANDIDATE.md`
+- `audit/release-candidates/FROEBEL-M105-self-activity-audit-SKILL-CANDIDATE.md`
+
+静态检查结果：7/7具备name、description、source_book、source_chapter、tags、related_skills及R/I/A1/A2/E/B、相关skills、审计信息；七张候选稿内部引用均指向m105家族内的已知Skill。候选稿将P/S/O/T来源层级写入审计信息，保留仓库RIA++外形。
+
+**重要区分：**`audit/drafts/`是审计分析提案；`audit/release-candidates/`是符合RIA++结构的待复核候选稿。二者均不是已发布的教育库Skill。
+
+重新读取教育库七张原始Skill，blob SHA与审计开始时记录一致，确认原库文件未被本轮改动。
+
+下一门槛：独立内容复核、原文版本与页码校验、真实教学任务测试和调用图回归。通过之前不向教育库提交PR，不将DEP-0001关闭。
