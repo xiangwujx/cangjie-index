@@ -1122,6 +1122,10 @@
     {
       "date": "2026-12-25",
       "change": "Added 1749D-12° three-volume in-12 false-imprint Paris/Durand witness, separate from official 1749PHM in-4°, author-revised 1749G in-8°, 1750PHM in-12°, and 1751G-B in-12°. Added authorization/imprint classification requirement."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Added direct contemporary correspondence (Vernet, 31 Jan 1749; Mme de Tencin, 10 Jan 1749) proving simultaneous preparation of the 1749 quarto and three-volume octavo, multiple errata streams, and printer-initiated minor corrections."
     }
   ],
   "inventory": {
@@ -1813,6 +1817,45 @@
           "https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu",
           "https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf"
         ]
+      },
+      "montesquieu_1749_authorial_errata_process": {
+        "status": "verified_by_contemporary_correspondence",
+        "primary_evidence": [
+          {
+            "document": "Jacob Vernet to Montesquieu, Geneva, 31 January 1749, letter 410",
+            "findings": [
+              "Bookseller simultaneously prepared two smaller-type editions: one single-volume quarto and one three-volume octavo",
+              "The two formats were to use the author's errata",
+              "The printer also corrected additional minor errors discovered independently",
+              "Montesquieu could still send further comprehensive corrections, potentially affecting about three quarters of the work"
+            ],
+            "source": "https://www.mercaba.es/ilustracion/cartas_II_de_montesquieu.pdf",
+            "locator": "Digital text lines 11248-11447, especially 11375-11439"
+          },
+          {
+            "document": "Mme de Tencin to Montesquieu, Paris, 10 January 1749, letter 403",
+            "findings": [
+              "Tencin arranged printing of 500 errata sheets for free distribution"
+            ],
+            "source": "https://www.mercaba.es/ilustracion/cartas_II_de_montesquieu.pdf",
+            "locator": "Digital text lines 9860-9907"
+          },
+          {
+            "document": "Editor note to letter 403",
+            "findings": [
+              "Distinguishes errata organized by Jacob Vernet in Geneva from errata established by Montesquieu and printed/distributed in Paris by Mme de Tencin"
+            ],
+            "source": "https://www.mercaba.es/ilustracion/cartas_II_de_montesquieu.pdf",
+            "locator": "Digital text lines 9765-9775"
+          }
+        ],
+        "interpretation": "The 1749PHM in-4° and 1749G in-8° were simultaneously prepared as separate formats during an active correction process. Their title-page claims and shared use of errata do not prove identical text. Distinguish author-prepared corrections, Vernet's errata circulation, and printer-discovered minor corrections. Do not extrapolate readings across formats.",
+        "related_witnesses": [
+          "49PHM-in4",
+          "1749G-in8",
+          "1749D-in12"
+        ],
+        "source_quality": "Primary contemporary correspondence as transcribed in the 1914 critical correspondence edition; page-image verification of the autograph is a separate task."
       }
     },
     "next_steps": [
