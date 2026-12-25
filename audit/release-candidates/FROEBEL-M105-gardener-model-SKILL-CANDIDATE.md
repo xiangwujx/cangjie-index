@@ -6,7 +6,7 @@ description: |
 source_book: 《人的教育》 Friedrich Fröbel
 source_chapter: Hailmann英译本：§§7（印刷页7—8）、8（印刷页8—10）、9（印刷页11—12）、12（印刷页13—14）；1826德文原版扫描OCR：§7印刷页10—11、§8葡萄藤类比印刷页12—13、§9干预条件印刷页14—17；页图待视觉校核
 tags: [facilitation, conditions, agency, support, intervention]
-related_skills: [cangjie-m105-seed-lens, cangjie-m105-self-activity-audit, cangjie-m105-gift-sequence]
+related_skills: [cangjie-m105-seed-lens, cangjie-m105-self-activity-audit]
 ---
 
 # 条件供给与适度介入
