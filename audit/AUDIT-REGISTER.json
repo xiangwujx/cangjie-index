@@ -1098,6 +1098,10 @@
     {
       "date": "2026-12-25",
       "change": "Refined the 1751 Montesquieu witness: six-part structure confirmed, but bibliographical evidence now requires treating ETH Rar 6321 as a candidate 1750/1751 duodecimo printing state, not a proven independent edition; XI.6 text remains unread."
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Located the 1753 Barrillot Volume I digital record (398 pages, Google Books ID 7D6W8oEbWmsC), the relevant Livre XI-bearing volume; full text access and XI.6 collation remain pending."
     }
   ],
   "inventory": {
@@ -1681,6 +1685,25 @@
           "https://bibliotheque.seminaire-tournai.be/index.php?lvl=notice_display&id=37291",
           "https://www.bibliorare.com/wp-content/uploads/catalogue/pdf/Bordeaux-25-05-18-cat.pdf",
           "https://fr.wikisource.org/wiki/Montesquieu._Bibliographie_de_ses_%C5%93uvres/1872"
+        ]
+      },
+      "montesquieu_1753_volume1_locator": {
+        "status": "google_books_volume1_identified_livre_xi_bearing_volume_body_unread",
+        "edition": "Montesquieu, De l'esprit des loix, Genève: Barrillot & fils, 1753, Volume 1; Google Books ID 7D6W8oEbWmsC; 398 pages.",
+        "verified": [
+          "Google Play/Books record identifies Volume 1, publisher chez Barrillot & fils, dated January 1753, 398 pages",
+          "This is the relevant first volume to inspect for Livre XI; previously located Volume III begins at Livre XXV",
+          "ENS critical edition identifies 53G as a witness containing Montesquieu corrections usable for confirmation"
+        ],
+        "not_verified": [
+          "1753 Volume 1 XI.6 exact page images or continuous OCR",
+          "The readings presque toujours/toujours",
+          "Presence or absence of the two paragraphs about governmental weakness and Tacitus"
+        ],
+        "sources": [
+          "https://play.google.com/store/books/details/Montesquieu_De_l_esprit_des_loix_ou_du_rapport_que?id=7D6W8oEbWmsC",
+          "https://c18.net/vll/vll_fiche.php?id_vo_vll=5429",
+          "https://montesquieu.ens-lyon.fr/IMG/pdf/LIVRE_VII.pdf"
         ]
       }
     },
