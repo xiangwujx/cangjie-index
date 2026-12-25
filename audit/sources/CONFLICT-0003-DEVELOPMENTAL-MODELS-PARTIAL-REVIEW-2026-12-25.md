@@ -1550,3 +1550,25 @@ CONFLICT-0003继续保持in_progress。
 - 结论：本轮发现的两处成人迁移边界冲突已在隔离分支修正。此为静态场景审查，不替代真实运行时触发、输入/输出与跨Skill组合测试。
 
 心理学库PR #1继续保持Draft、未合并。
+
+
+## 四十五、1954年《儿童现实的构成》原著页码核验（2026-12-25）
+
+已定位并打开《The Construction of Reality in the Child》扫描文本，版权页明确记载1954年初版（Routledge；版权©1954 Basic Books）。第一章标题为“The Development of Object Concept”，印刷页3—86。
+
+原著目录及正文明确区分：
+- **客体概念阶段IV，印刷页44**：主动寻找消失的物体，但尚不能依据可见的连续位移调整搜索位置；典型错误是物体已被眼前移到第二处，儿童仍回到第一次成功的位置寻找。
+- **阶段V，印刷页66**：开始依据可见的连续位移，在最后一次可见位置寻找物体。
+- **阶段VI，印刷页79**：开始表征不可见位移，能依据未直接看到的路径推断物体所在位置。
+
+这组页码为“客体概念/客体永久性”提供了1954年原著直接锚点。它与1952年《儿童智力的起源》第四阶段的“次级图式协调、手段—目的分化”属于相关但不同的分析对象。两书都使用阶段编号，不代表同一阶段编号下的判据可以无条件互换。
+
+**Skill修订：**
+- m270-object-permanence-means-end-coin：补入1954年第一章阶段IV—VI印刷页44、66、79；在观察表中分别记录遮挡后搜索、可见连续位移、不可见位移，并与1952年手段—目的协调分开。
+- 不把1954年“客体概念”阶段直接等同于1952年“智力发展”阶段；仍禁止凭单次搜索成功或移障碍行为作完整阶段诊断。
+
+来源：
+- 1954年扫描版权页与目录（第一章页3—86）：https://www.w.rexresearch1.com/PiagetChildPsychologyLibrary/ConstructionRealityChild.pdf
+- 阶段IV原文（印刷页44）：https://www.w.rexresearch1.com/PiagetChildPsychologyLibrary/ConstructionRealityChild.pdf#page=59
+- 阶段V原文（印刷页66）：https://www.w.rexresearch1.com/PiagetChildPsychologyLibrary/ConstructionRealityChild.pdf#page=81
+- 阶段VI原文（印刷页79）：https://www.w.rexresearch1.com/PiagetChildPsychologyLibrary/ConstructionRealityChild.pdf#page=99
