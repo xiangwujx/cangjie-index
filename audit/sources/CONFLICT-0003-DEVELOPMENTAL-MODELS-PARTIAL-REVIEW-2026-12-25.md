@@ -397,3 +397,31 @@ CONFLICT-0003保持in_progress。Piaget原著完成了少量关键段落定点�
 
 ### AN. 本轮结论
 本轮未发现m81、m151、m282需要整卡删除的证据；m154的“发展阶段”用语需去标签化；m124的成长期/成熟期必须明确为规范性解释与操作化，不能作为经验常模。CONFLICT-0003继续保持in_progress。
+
+## 十四、赫尔巴特教学形式阶段的原著与传播史核验（2026-12-25）
+
+### AO. 赫尔巴特1806年原著中的四个教学关节
+
+- 《哲学史辞典》Formalstufen词条明确指出：Herbart本人没有使用“Formalstufen”一词；其理论基础是Vertiefung（深入/专注）与Besinnung（反思）的交替，进而形成Klarheit、Assoziation、System、Methode四个关节。
+- 该词条将原著定位到Herbart《Allgemeine Pädagogik》（1806）第二编第一章第二节；并指出齐勒将Klarheit拆为Analyse与Synthese，莱因进一步表述为Vorbereitung、Darbietung、Verknüpfung、Zusammenfassung、Anwendung五阶段。
+- Herbart原著相关文本摘录（1806/1976版，第88—89页）进一步显示，他谈的是每个最小教学单元中要兼顾Klarheit、Assoziation、Anordnung与Durchlaufen dieser Ordnung等关节；不能未经版本校勘就把后世固定的课堂教案五步完整倒灌给Herbart本人。
+- 处置：四关节的理论归属成立；“Formalstufen”术语及固定五步课堂程序属于后续Herbartian传统的发展，必须标明层次。
+
+### AP. 齐勒、莱因与麦克默里传播线
+
+- 19世纪后半叶齐勒把Herbart的心理/认识过程关节转化为教学实践步骤；莱因进一步形成五步版本。学术史研究指出，Herbart原有四步并未在1806—1829年间立即广泛传播；齐勒在1861—1862年建立教学研讨与师资训练机构后，Herbart思想才获得更具体的实践传播载体。
+- 关于美国传播，数学教育史论文指出Charles McMurry的《Elements of General Method Based on the Principles of Herbart》（1895）迅速成为畅销书；这支持“Herbartian思想在北美教师教育中传播”的具体事实，但不能支持“全球标准教案模板”或“麦克默里兄弟的警告被制度淹没”等强结论。
+- 处置：m137关于四关节、齐勒/莱因后续发展的核心谱系保留；删除“世界上第一个教学模式”“全球标准模板”等未经限定的宏大断言。McMurry传播史只能按具体著作、地区和时期表述；“兄弟警告”需独立定位原文，否则删除。
+
+### AQ. m137的执行性边界
+
+- 赫尔巴特四关节原本描述学习/认识过程的内在组织，不等于所有学科、所有课时必须机械套用的五步教案。
+- 后世Herbartian的教学步骤在19世纪末和20世纪初确有制度化、标准化倾向；但批评对象应精确指向后世方法化与僵化使用，不能反向把僵化归为Herbart 1806原著的直接规定。
+- 处置：保留历史辨析和教学反思；若用于课堂设计，应标为后世教学程序或现代操作化，不得称为Herbart本人设计的固定教案模板。
+
+来源：
+- Historisches Wörterbuch der Philosophie, “Formalstufen”：https://www.schwabeonline.ch/schwabe-xaveropp/elibrary/start.xav?start=%2F%2F%2A%5B%40attr_id%3D%27verw.formalstufen%27+and+%40outline_id%3D%27hwph_verw.formalstufen%27%5D
+- Herbart, Allgemeine Pädagogik (1806), Book II, Chapter I, section II (text locator in the dictionary entry).
+- “A Mathematics Education Ghost Story: Herbartianism and School Mathematics”：https://www2.merga.net.au/documents/RP322005.pdf
+- “The circulation of Johann Friedrich Herbart’s ideas in North American textbooks (1893–1920)”：https://www.scielo.br/j/ep/a/ZrpH6KWHKJB6qBZLPk39Cnx/?lang=en
+- Herbart, Outlines of Educational Doctrine, Project Gutenberg translation and historical commentary：https://www.gutenberg.org/files/44905/44905-h/44905-h.htm
