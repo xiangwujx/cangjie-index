@@ -1333,3 +1333,14 @@ m168原卡还列出：
 - `m168-theory-case-conclusion`：保留全书包含个案、问卷、测验和外部研究的结构判断；样本数字及侄子观察细节改为待核。
   
 以上三项均在教育学库隔离分支完成，仍属于Draft PR #1，未合并。
+
+
+## 三十二、教育学库PR分支与main的最新关系复核（2026-12-25）
+
+- `main`：`1f144f07419a664ab849b72c0d8efdcd3c87b172`，提交标题为“Delete invalid GRASPS skill: claims seven elements but defines six”；该提交删除`m119-grasps-task-designer`，与本次18张发展理论整改卡无直接文件重叠。
+- 整改分支：`audit-remediation/conflict-0003-2026-12-25`，head `43f73b3c220e7c921426ffa3224248340e61337e`。
+- 比较结果：status=`diverged`，ahead_by=32，behind_by=1，merge base=`00b14f882e462fe1db7ff41ed91cd27d3267a4df`。
+- GitHub PR元数据在本次刷新中报告`mergeable=true`；这只表示当前未检测到阻止合并的文件冲突，不表示已完成独立审查或运行测试。
+- PR仍为Draft、未合并。由于分支落后main一条提交，后续合并前仍须重新检查base/head差异及主分支目标文件SHA；本轮未执行rebase、merge或force-update。
+
+心理学库PR #1仍为Draft，4个文件，未合并。两个PR都没有完成运行时回归测试和独立复核。
