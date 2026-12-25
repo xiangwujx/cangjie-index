@@ -902,6 +902,27 @@
       "disposition": "Keep the reviewed Skills; no merge or deletion. Revise high-priority boundaries in information-economics Knight uncertainty, robust-over-optimal and distribution-before-risk; then qualify Prigogine probability claims and prediction-type classification. Preserve domain distinctions and combine methods when appropriate. No source-domain repository modified. An implementation-level draft now covers three priority Skills (information-economics Knight uncertainty, robust-over-optimal, distribution-before-risk), with replacement text, evidence caveats and 16 regression tests. The draft remains audit-only; no domain Skill changed and tests have not yet been run against modified Skills. Source-verification addendum now records version/edition anchors and attribution limits: Knight's 1921 chs. VII–VIII and textbook 2nd-edition ch. 2; Schwartz's scenario-planning structure versus unverified maximin/minimax-regret attribution; Page's actual chs. 5–6 distribution topics versus unverified slogan-like author labels. Further refinement is required before any domain write-back.",
       "remediation_draft": "audit/remediation/cross-domain/METH-0006-THREE-SKILLS-IMPLEMENTATION-DRAFT-AND-REGRESSION-2026-12-25.md",
       "source_verification_addendum": "audit/remediation/cross-domain/METH-0006-SOURCE-VERIFICATION-ADDENDUM-2026-12-25.md"
+    },
+    {
+      "id": "METH-0007",
+      "category": "cross_domain_method_boundary_and_terminology",
+      "title": "Causality, feedback, decision and calibration Skills use shared labels for distinct constructs and sometimes overstate method boundaries",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills",
+        "xiangwujx/cangjie-psych-skills",
+        "xiangwujx/cangjie-systems-engineering-skills",
+        "xiangwujx/cangjie-economics-skills",
+        "xiangwujx/cangjie-management-skills",
+        "xiangwujx/cangjie-computer-information-skills",
+        "xiangwujx/cangjie-science-skills",
+        "xiangwujx/cangjie-math-stat-skills",
+        "xiangwujx/cangjie-politics-ir-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "Cross-domain sample review of 18 Skill cards across 9 repositories in four method clusters. No direct same-object/same-condition logical contradiction confirmed. Causality: intervention is overclaimed as the only causal identification route; longitudinal design is not sufficient by itself; chaos sensitivity does not nullify causal mechanisms. Feedback: learning feedback, process praise, control-loop feedback, delay, relevance feedback, and climate feedback share a broad return-information pattern but differ in object, state variables, purpose and time scale. Decision: Simon analyst workflow, Damasio individual cognitive-affective process, Savage loss-based statistical decision theory, and Schmitt exception/sovereignty theory are different analytical levels. Calibration: self-assessment calibration, probabilistic forecast calibration, calibration-vs-resolution, and within-core perceptual refinement are distinct constructs.",
+      "disposition": "Retain all original Skills; do not merge or delete. Create an audit-only terminology layer and revise over-absolute boundaries in the causal cards. Explicitly label feedback and calibration subtypes. Preserve decision-theory level distinctions and keep Schmitt's sovereignty analysis separate from operational decision procedures. The report is a sample pilot, not full-library completion. No source-domain Skill was modified.",
+      "report": "audit/conflicts/METH-0007-causality-feedback-decision-calibration-cross-domain-review-2026-12-25.md"
     }
   ],
   "change_log": [
@@ -1317,7 +1338,11 @@
       "心理学",
       "经济学",
       "系统工程",
-      "管理学"
+      "管理学",
+      "计算机与信息科学",
+      "数学与统计学",
+      "政治学与国际关系",
+      "科学"
     ],
     "pilot_topic": "习惯、奖惩、自我调节与学习者主动性",
     "reviewed_theoretical_positions": [
@@ -1406,6 +1431,28 @@
           "cangjie-m007-robust-over-optimal",
           "cangjie-s021-distribution-before-risk"
         ]
+      },
+      "cross_domain_method_clusters": {
+        "direct_logical_contradiction_confirmed": false,
+        "causality": [
+          "Intervention is a strong identification strategy, not the only route to causal inference; observational/ quasi-experimental inference requires explicit assumptions.",
+          "Longitudinal ordering alone does not identify causation.",
+          "Chaos sensitivity constrains prediction and single-event attribution, not all causal mechanism analysis."
+        ],
+        "feedback": [
+          "Educational feedback, process encouragement, control-system loops, delay, information-retrieval relevance feedback, and climate feedback are different constructs sharing a broad return-information motif.",
+          "Positive/negative feedback in control theory must not be confused with positive/negative evaluation.",
+          "Climate feedback definitions are domain-bound and should not define feedback universally."
+        ],
+        "decision": [
+          "Simon analyst workflow, Damasio cognitive-affective process, Savage statistical decision theory, and Schmitt sovereignty/exception decision belong to distinct analytical levels.",
+          "Do not re-label Simon's analyst synthesis as a canonical Simon five-step method.",
+          "Do not turn Schmitt's descriptive sovereignty concept into a normative operational procedure."
+        ],
+        "calibration": [
+          "Self-assessment calibration, probabilistic forecast calibration, calibration/resolution, and within-core perceptual refinement use different reference standards and measurement units.",
+          "Forecast calibration does not imply resolution; self-assessment calibration does not use the same procedure as forecast calibration."
+        ]
       }
     },
     "limitations": [
@@ -1439,8 +1486,21 @@
     "pilot_topic_3": "发展阶段、发展程序与领域适配",
     "pilot_topic_4": "风险、概率、不确定性、预测与决策",
     "cross_domain_pilot_reports": [
-      "audit/conflicts/METH-0006-risk-probability-uncertainty-prediction-cross-domain-review-2026-12-25.md"
-    ]
+      "audit/conflicts/METH-0006-risk-probability-uncertainty-prediction-cross-domain-review-2026-12-25.md",
+      "audit/conflicts/METH-0007-causality-feedback-decision-calibration-cross-domain-review-2026-12-25.md"
+    ],
+    "pilot_topic_5": "因果、反馈、决策与校准四类方法簇跨学科边界与术语审查",
+    "terminology_governance": {
+      "labels": [
+        "L1逻辑矛盾",
+        "P2前提冲突",
+        "S3适用范围冲突",
+        "V4价值目标冲突",
+        "C5可互补关系",
+        "T6术语碰撞"
+      ],
+      "note": "T6 is a separate terminology-collision label, not one of the five theory-conflict classes."
+    }
   },
   "sources": {
     "status": "in_progress",
