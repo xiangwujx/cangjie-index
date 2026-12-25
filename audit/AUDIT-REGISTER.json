@@ -2034,7 +2034,7 @@
       "montesquieu_xi6_transcription_risk": "Second 1748-labeled source (University of Bordeaux 2026-27 teaching PDF) and MJP webpage both include the military-government weakening and Tacitus/Germanic woods paragraphs absent from 1748 A and 1749 in-4 B per Laboulaye's apparatus. Neither source supplies a specific print witness/copy identifier; classify as later-reading transcriptions with unverified witness attribution, not independent 1748 witnesses. Separate work_date from witness_date and transcription_source.",
       "montesquieu_xi6_manuscript_chronology": "Catherine Volpilhac-Auger dates the copying of XI.6 in the extant BnF work manuscript to 1734-1739 and says it appears from the outset in a form close to print. The ENS chronology labels the first drafting of the chapter '?-1739'. Keep this separate from the disputed exact date of the independent antecedent English-constitution manuscript (1734 is a scholarly hypothesis, not settled fact). The final printer's manuscript is lost; the surviving work manuscript is not automatically the printer's copy.",
       "montesquieu_manuscript_structure_revision": "Volpilhac-Auger (Dictionnaire Montesquieu, 2013) confirms XI.6 was copied 1734-1739 and from the outset already in the form it would have in print; however, the final printer's manuscript is lost and Montesquieu continued modifying the text Jan-Jun 1747. Books XI and XII were separated late, having earlier formed a single unit. The 1743 summer general revision added material to Books XI-XXVII, but this must not be imputed to XI.6 specifically without folio-level evidence.",
-      "montesquieu_xi6_folio_status": "NAF 12833, Book XI ff.156-274 is confirmed at volume level. XI.6-specific folio range and full transcription remain unverified. The 2024 electronic critical edition is officially confirmed to offer page-by-page manuscript images and chapter-level comparison with 1748, but the Livre XI content was not accessible in this session. Do not treat the edition entry as if the chapter transcription had been read.",
+      "montesquieu_xi6_folio_status": "NAF 12833, Book XI ff.156-274 is confirmed at volume level. XI.6-specific folio range and full transcription remain unverified. Volpilhac-Auger 2004's chapter-heading study cites NAF 12833 f.163, a relevant heading-history lead, but this does not prove f.163 is the chapter's opening folio. The 2024 electronic critical edition is officially confirmed to offer page-by-page manuscript images and chapter-level comparison with 1748, but the Livre XI content was not accessible in this session.",
       "montesquieu_2024_critical_edition_access": {
         "status": "official_project_and_features_verified_content_access_pending",
         "editor": "Catherine Volpilhac-Auger, with Philip Stewart and collaborators",
@@ -2052,6 +2052,25 @@
           "https://comod.universite-lyon.fr/montesquieu-bibliotheque-et-editions-358571.kjsp",
           "https://montesquieu.huma-num.fr/editions/esprit-des-lois/manuscrit/presentation",
           "https://montesquieu.ens-lyon.fr/spip.php?rubrique31"
+        ]
+      },
+      "montesquieu_xi6_heading_history": {
+        "status": "scholarly_article_verified_manuscript_folio_lead_pending_image_check",
+        "scholar": "Catherine Volpilhac-Auger",
+        "work": "The art of the chapter heading in Montesquieu or 'De la constitution d'Angleterre'",
+        "publication": "The Journal of Legal History 25(2) (2004), pp.169-179",
+        "doi": "10.1080/014403604200027948",
+        "findings": [
+          "The XI.6 heading 'De la constitution d'Angleterre' passed through eight stages between 1739 and 1745.",
+          "Montesquieu repeatedly pursued concision, simplification, and greater generality in the heading.",
+          "The explanatory subtitle beginning 'ou des rapports que les lois doivent avoir avec la constitution de chaque gouvernement...' was inserted on Jacob Vernet's initiative."
+        ],
+        "cited_manuscript_lead": "The article's notes cite BnF NAF 12833, f.163. This is a relevant manuscript locator for the heading study, but does not establish that f.163 is the first folio of the complete XI.6 chapter.",
+        "interpretation": "Separate the early body-text formation/copying (1734-1739) from the heading's later redactional history (1739-1745), and distinguish the author's heading from Vernet's explanatory subtitle and printed contents apparatus.",
+        "sources": [
+          "https://www.tandfonline.com/doi/abs/10.1080/014403604200027948",
+          "https://www.tandfonline.com/toc/flgh20/25/2",
+          "https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376399523/fr/"
         ]
       }
     },
