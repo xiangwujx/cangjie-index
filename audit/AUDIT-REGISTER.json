@@ -1638,7 +1638,7 @@
     },
     "original_skill_mutation_policy": "No deletion, merge, or overwrite in domain repositories without evidence-backed remediation, versioned change, and independent review."
   },
-  "last_recheck": "2026-12-25: Chen Heqin lower-volume ch.15 source check confirms Book-Nowell n=124 (48 male, 76 female) at p.159; own understanding-learning test n=172 with 7 invalid, valid n=165 at p.177. Mirror-drawing day-count OCR anomaly (357/353) remains unresolved and is excluded from Skills.",
+  "last_recheck": "2026-12-25: completed content-level independent review of all six m270 Piaget Skills; two additional cards revised to qualify unverified research-history claim and clarify analysis-framework attribution. Psychology PR #1 now expected to cover six files; runtime tests remain pending.",
   "lastRecheck": "2026-12-25: all seven m105 replacement drafts created and family consistency report completed; source verification, independent review, and regression testing remain open.",
   "chen_heqin_1925_source_recheck": {
     "status": "in_progress_primary_text_recheck",
@@ -1678,5 +1678,47 @@
     "report_section": "42",
     "modified_skill": "skills/cangjie-m168-intervention-revalidation-loop/SKILL.md",
     "limits": "Evidence is from the 1933 reprint; 1925 first-edition page-level collation remains pending."
+  },
+  "piaget_m270_six_card_review": {
+    "status": "content_review_complete_runtime_tests_pending",
+    "cards": [
+      {
+        "skill": "stage-is-structure-not-calendar",
+        "disposition": "retain",
+        "notes": "1952 translation pp.323,383 support continuity and layering of behavior patterns; no fixed age thresholds."
+      },
+      {
+        "skill": "three-level-circular-reaction",
+        "disposition": "retain",
+        "notes": "Primary/secondary/tertiary reaction types map to sensorimotor stages II/III/V; stage IV intervenes."
+      },
+      {
+        "skill": "object-permanence-means-end-coin",
+        "disposition": "retain",
+        "notes": "Separate object permanence from means-end coordination; keep 1952 and 1954 books distinct."
+      },
+      {
+        "skill": "violation-of-expectation-check",
+        "disposition": "retain",
+        "notes": "Baillargeon 1987 is post-Piaget research; retain sample-condition limits and reading-checklist scope."
+      },
+      {
+        "skill": "capability-vs-performance",
+        "disposition": "revise",
+        "notes": "Research-history claim and broad controversy generalization demoted to unverified analysis; modern checklist marked as operationalization."
+      },
+      {
+        "skill": "three-controversy-sorting",
+        "disposition": "revise",
+        "notes": "Three-way empirical/framework/value taxonomy explicitly attributed to the distillation manuscript, not Piaget."
+      }
+    ],
+    "report": "audit/sources/CONFLICT-0003-DEVELOPMENTAL-MODELS-PARTIAL-REVIEW-2026-12-25.md",
+    "report_section": "43",
+    "modified_new": [
+      "skills/cangjie-m270-capability-vs-performance/SKILL.md",
+      "skills/cangjie-m270-three-controversy-sorting/SKILL.md"
+    ],
+    "limitations": "Content-level review only; trigger/input/output and cross-Skill regression tests pending; 1954 source page collation pending."
   }
 }
