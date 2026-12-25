@@ -232,3 +232,45 @@ https://upload.wikimedia.org/wikipedia/commons/1/12/Montesquieu%2C_De_l%27Esprit
 详细逐项校勘见：
 `audit/sources/MONTESQUIEU-XI6-VERIFIED-VARIANTS-1748-1749-1777.md`
 
+
+
+## 2026-12-25续审四：1748初版OCR原件重新定位，1749年三卷本数字见证发现
+
+### 1. 1748年初版XI.6原始OCR现已直接取得
+
+此前报告关于1748年Da 157扫描本的描述存在内部矛盾：一处称其有完整OCR/ALTO，另一处又称未能提取XI.6连续正文。现已通过e-rara原始下载入口实际取得完整OCR文本，消除这一访问障碍。
+
+- 馆藏：Bibliothèque de Genève，Da 157。
+- 版本：Genève, chez Barrillot & Fils, [1748]。
+- 数字对象：https://www.e-rara.ch/gep_r/doi/10.3931/e-rara-86341
+- OCR文本：https://www.e-rara.ch/gep_r/download/ftpack/plain/24517792
+- ALTO-XML亦可从数字对象页下载。
+- 该馆藏对象元数据列明两卷四开本，并列出Tchemerzine、Postigliola、Courtney等书目依据。
+
+XI.6从印刷页244开始，OCR行3443—3447可定位章题、三权区分和公民安全定义。OCR行3533—3536记录：
+`la puissance exécutrice s’exerce presque toujours sur des choses momentanées`
+这是1748原件直接文本证据，支持Laboulaye装置对A读法的记录。原始OCR行3443—3447、3533—3536均已核读。
+
+重要限制：OCR有明显古字体误识、断行和标点错误；它适合全文定位和初步对齐，不能替代关键异文的扫描页图复核。Da 157是一个1748馆藏见证，不能自动代表1748所有印刷状态（首印、cartons、errata状态）。
+
+### 2. 发现1749年三卷八开本的另一数字馆藏
+
+苏黎世中央图书馆（Zentralbibliothek Zürich）通过e-rara公开一套1749年三卷本：
+- 题名页出版信息：A Genève, Chez Barrillot & Fils, MDCCXLIX。
+- 题名页版次声明：`Nouvelle Edition. Revüe & corrigée, avec des changements considérables donées par l'Auteur`。
+- 馆藏号：25.645。
+- 形态：3 tomes。
+- 数字对象：https://www.e-rara.ch/doi/10.3931/e-rara-76348
+- IIIF manifest：https://www.e-rara.ch/i3f/v20/21504241/manifest
+- e-rara目录显示提供整套PDF、OCR文本和ALTO-XML。
+
+这是一件具体可访问的1749年三卷本见证，但其物理形态与BnF所著录的1749年四开本（2 parties in 1 vol., in-4°）不同。不得把两者混称为同一印本，也不得未经逐项校勘就把Laboulaye的B（1749 in-4°）异文直接套用于该三卷本。
+
+### 3. 校勘状态调整
+
+- 1748 Da 157：XI.6连续OCR已取得；页图复核仍需对关键异文逐项进行。
+- 1749三卷八开本：已取得准确馆藏记录、数字对象及OCR/ALTO下载入口；XI.6正文尚未提取。
+- 1749四开本B：Laboulaye校勘装置可提供部分异文证据，但必须与三卷八开本分开记录。
+- 1749官方修订本49PHM、1750年50E、1753年53G的版本关系仍须按批判版缩写和实物见证继续辨析。
+
+本轮最重要的方法修正：版本年号相同不等于同一文本见证；校勘表必须分别记录出版地/印刷者、开本、卷数、馆藏号、数字对象ID与具体异文。
