@@ -368,3 +368,18 @@
 - mergeable字段为true，但这只表示GitHub当前未检测到合并冲突，不等于质量验收通过。
 - 未执行rebase、merge或force update。
 - 教育学库仍未验收，继续本库剩余审计。
+
+
+## 25. 2026-12-26 Herbart m137七卡来源与方法整改
+
+- 版本：1806年《普通教育学》初版；以ETH Zürich/e-rara数字文本Rar 38744为本轮校勘见证。1806年不同扫描/印本存在分页差异，页码须绑定具体见证。
+- 原文核验：导言p.17“无教育之教学/无教学之教育”命题；第二编第一章第二节pp.124–127四个认知关节；第二编第四章第二节pp.166–172教学阶段段落。
+- Formalstufen为后世术语，不是Herbart原词；Ziller、Rein后续扩展与Herbart四关节已分开；凯洛夫具体传播谱系待核。
+- m137-apperception-bridge：删除“多位作者独立重新发现Herbart”；Ausubel改为后来的概念比较。
+- m137-deduction-chain-audit：六节点链标为蒸馏者重建；删除“科学性不来自实验数据”；凯洛夫历史因果不作断言。
+- m137-educative-teaching：保留导言原句，纠正“教学几乎是唯一手段”；课程思政只作现代比较。
+- m137-four-stage-cognition：德文原文页码核验通过；中文术语映射待核。
+- m137-interest-diagnosis：瑞士家教经历标为传记背景；删除直接因果和“最早全人课程论”断言。
+- m137-near-far-goals：原著较近/较远目的与现代KPI指标链分开。
+- m137-three-means-audit：原著三手段保留；批判教育学与企业类比标为外部迁移。
+- m137七卡修订完成，catalog/README已补1806年初版，SKILL-INDEX重新生成；审计报告追加第65节。
