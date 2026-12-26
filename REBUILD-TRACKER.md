@@ -18,7 +18,7 @@
 
 | 顺序 | 学科库 | 仓库 | 起始书目 | 起始编号/说明 | 状态 |
 |---:|---|---|---|---|---|
-| 1 | 教育学 | cangjie-edu-skills（新库目录：new-library/） | 杰罗姆·西摩·布鲁纳《教育过程》 | m58 | 原著来源已记录；27 个新 Skill 候选已写回，内容级验收进行中 |
+| 1 | 教育学 | cangjie-edu-skills（新库目录：new-library/） | 杰罗姆·西摩·布鲁纳《教育过程》 | m58 | **已完成：28项Skill通过最终验收并写回新库** |
 | 2 | 心理学 | cangjie-psych-skills | B. F. 斯金纳《超越自由与尊严》 | m186 | 未开始 |
 | 3 | 哲学 | cangjie-philosophy-skills | J. B. Bury《思想自由史》 | 第 1 项 | 未开始 |
 | 4 | 经济学与金融 | cangjie-economics-skills | 阿比吉特·班纳吉、埃斯特·迪弗洛《贫穷的本质》 | 第 1 项 | 未开始 |
@@ -36,17 +36,18 @@
 
 ## 当前项目位置
 
-- 当前学科库：教育学。
-- 当前书目：布鲁纳《教育过程》（m58）。
-- 本轮已完成新蒸馏：0 本（7 张新 Skill 初稿已创建，但整本尚未验收）。
-- 本轮批次计数：0/10（单本完成标准未达成）。
-- 已核实书目：Jerome S. Bruner, *The Process of Education*，初版 1960，Harvard University Press；英文原著，初版书目记录约 97 页。
-- 原文来源进展：已找到可检索的 1960 年 Vintage Books / Random House 扫描文本，版权页标示 ©1960 President and Fellows of Harvard College，并注明系经 Harvard University Press 安排重印；文件托管于非出版社域名，故记录为可读取的版本扫描件，不将托管方描述为官方馆藏。另取得 JSTOR 1977 Revised Edition 的正式章节目录与 De Gruyter / Harvard University Press 数字版信息，用于版本及目录交叉核对。
-- 已在教育学仓库建立来源记录：sources/m58-bruner-primary-source.md。
-- 当前阶段：已按用户最新指示停止旧 Skill 审计；在教育学仓库内建立独立新库目录 `new-library/`，包含 README、FRAMEWORK、SKILL-INDEX、原著来源档案及 27 个新 Skill 文件。七张均为依据 1960 年英文原著形成的首轮蒸馏稿，已写回 GitHub。
-- 当前 Skill 文件：`new-library/skills/m58/` 下 27 张候选；索引：`new-library/SKILL-INDEX.md`；证据矩阵：`new-library/sources/m58-claim-evidence-matrix.md`；来源：`new-library/sources/m58-bruner-the-process-of-education-1960.md`。
-- 本书尚未完成验收，不计入完成数量。待完成全书章节覆盖复核、关键主张与页码校对、文件回读检查及索引一致性检查后，才标记完成。
-- 下一步：完成 27 张 Skill 的逐条原著证据、归属、页码、边界与覆盖验收；不打开、不审计旧 Skill。
+- 当前学科库：教育学 m58 已完成；下一本按既定顺序为心理学 m186。
+- 当前书目：已完成 Jerome S. Bruner, *The Process of Education*（1960）。
+- 本轮已完成新蒸馏：1 本。
+- 本轮批次计数：1/10。
+- 已核实书目：1960年Harvard University Press初版；英文原著。主文本为版权页标明©1960并注明经Harvard University Press安排重印的Vintage Books / Random House扫描件。
+- 原文范围：可读取扫描件包含完整前言、正文六章（印刷pp.1–92）、索引及作者简介；扫描托管于非出版社域名，已在来源档案中披露该限制。
+- 教育学仓库新库：`new-library/`，共28项Skill；来源档案、证据矩阵、索引、README、FRAMEWORK和最终验收报告均已写回。
+- 最终验收报告：`new-library/sources/m58-final-acceptance.md`。
+- 本书验收结论：28项Skill完成内容与结构复核；六章覆盖、原著主张与印刷页码、会议成员/作者观点归属、技能边界、交叉引用、索引/矩阵ID一致性及GitHub回读检查均通过。
+- 本书计入完成书数。旧Skills未审计、未引用、未修改。
+- 下一步：按执行顺序进入心理学库 m186——B. F. Skinner, *Beyond Freedom and Dignity*；继续以原语言原著为依据，完成整本后再停。
+
 
 ## 待核问题
 
@@ -357,3 +358,17 @@
 - 索引回读：28行、28个唯一Skill ID；证据矩阵回读：28行、28个唯一Skill ID；两者ID集合完全一致。README已同步28个文件。索引、矩阵和README均能检索到第28项。
 - 本轮新增Skill 28不是为了凑数，而是依据第6章 pp.82–84 独立的程序设计和反馈逻辑新增；原著明确同时保留“效果评估尚早”和“机器不能取代教师”的限制。
 - 当前仍为候选状态：第28项刚完成结构与索引检查，尚未完成与其他27项同等深度的内容级终审；整书最终覆盖复核尚未结束。m58未验收，完成书数仍为0；旧 Skills 未审计、未引用、未修改。
+
+
+## 2026-12-27 m58《教育过程》最终验收完成
+
+- 本书完成：Jerome S. Bruner, *The Process of Education*（1960），英文原著，六章正文完整覆盖，印刷页码pp.1–92。
+- 新库共28项Skill，已全部写入 `xiangwujx/cangjie-edu-skills/new-library/skills/m58/`。最终目录与每项证据见教育学仓库 `new-library/SKILL-INDEX.md` 和 `new-library/sources/m58-claim-evidence-matrix.md`。
+- 新增第28项“程序化教学序列与即时反馈设计”，依据第6章pp.82–84。其与第7项媒介总体匹配、第9项学习事件结构的边界已明确；原著未规定错误回答后的统一提示/回退规则，已明确标记为操作化扩展。
+- 全量文件检查：28个Skill文件全部存在，均包含R/I/A1/A2/E/B/Quality checks；28个ID唯一；索引28行、证据矩阵28行，ID集合完全一致；内部Skill交叉引用无失效项。
+- 已修订并回读：README、SKILL-INDEX、FRAMEWORK、原著来源档案、证据矩阵、最终验收报告。最终报告路径：`new-library/sources/m58-final-acceptance.md`。
+- 重要来源归属：适度问题经验归David Page；概率与逻辑前课程建议归Barbel Inhelder会议备忘录；课程研究迭代流程是全书研究取向的结构性概括与操作化扩展，不伪称原著固定流程。
+- 原著来源限制已记录：扫描件版权页确认1960版权及经Harvard University Press安排重印，但文件托管于非出版社域名，不称为出版社官方数字馆藏。
+- 教育学仓库本轮关键最终提交：第28项边界修订 `9a843e4242475738bfed6a1f2d888a4585321afa`；最终验收报告 `8e05daca0be4b24aa560233af6d038b5a846655d`；README `d5c21eeaa4d06770c7693e962212e4e2c480d5c6`；索引 `e91555fb0efc4899845ebd832549a9eabcd88fa5`。
+- 总控追踪文件本次提交将记录本身更新为m58已完成。项目完成书数由0增至1；本批次计数1/10。
+- 旧Skills未审计、未引用、未修改。下一本书：心理学 m186 — B. F. Skinner, *Beyond Freedom and Dignity*。
