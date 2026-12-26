@@ -238,3 +238,12 @@
 - 区分Smith & Hall 1247份问卷答案、568名儿童知识测验、两名侄子观察、Book & Nowell 124名大学生外部研究、陈鹤琴172名学生理解性学习测验（有效n=165）和镜画试验。
 - 镜画天数357/353 OCR仍待核并排除；照片不能单独证明发展规律；环境因果链与五步回验标为蒸馏者综合。
 - 修订m168六张Skill，更新catalog/README并重新生成SKILL-INDEX；审计报告追加第64节，当前状态文件追加第23节。
+
+
+## 2026-12-26｜教育学PR状态核验（m168纳入后）
+
+- PR #1变更文件数76（73张Skill + catalog/index/README）。
+- 最新head：`af29af8c97722aa18f217b336cf73d738eba39dd`；相对main ahead 280、behind 1。
+- PR仍Open/Draft/未合并；workflow runs=0、combined status entries=0，无CI结果。
+- mergeable=true仅表示当前无Git合并冲突，不等于质量验收通过。
+- 未执行rebase、merge或force update。
