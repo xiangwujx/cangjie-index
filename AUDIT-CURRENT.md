@@ -639,3 +639,35 @@
 - m58—m65八个材料组均已完成专项审计；m59为7张完成审查、6张修订、1张暂不修改。
 - 共56张Skill完成本轮专项审计；教育学库仍未完成全库验收。
 - 下一项按目录顺序继续m66，先核对书名、版本与七张Skill清单。
+
+
+## 35. 2026-12-26 m66 Giroux《教师作为知识分子》七卡审计
+
+### 本轮范围与书目核对
+- 教育学库m66，7张Skill全部回读并修订：counter-memory、critical-possibility-gate、hidden-curriculum-reader、language-audit、transformative-intellectual、two-languages、voice-resistance-lens。
+- 书目核对：Henry A. Giroux, *Teachers as Intellectuals: Toward a Critical Pedagogy of Learning*, Bergin & Garvey, 1988；平装ISBN 9780897891561，精装ISBN 9780897891578。出版社目录确认相关章节包括第4章“Social Education in the Classroom: The Dynamics of the Hidden Curriculum”、第6章“Literacy, Writing, and the Politics of Voice”、第11章“Teaching, Intellectual Work, and Education as Cultural Politics: Teachers as Transformative Intellectuals”、第15章“Toward a Language of Critique and Possibility”。
+- 2024新版另有作者新导言；当前Skill未注明底本。Library与当前仓库分支均未找到其所引用的SY.md，因此原文逐页校勘、具体段落定位及译文版本核对暂缓。
+
+### 主要发现与修订
+- 七张卡片均存在把解析稿内部“第一节/第二节/第三节/第四节/第六节/第七节、J9、五项动作”等结构误写成原书章节或作者固定方法的风险；已删除或标明这些是蒸馏者的操作化，不能作为原著结构证据。
+- m66-counter-memory：反记忆未见于出版社目录作为独立章节或方法；改标为蒸馏者的历史溯源综合，福柯直接借用关系待原文核验；取消“消失多因利益受损”的预设。
+- m66-critical-possibility-gate：第15章可确认批判与可能的主题；第一步、成本核算、指标、停止条件均标为蒸馏者工具，不再归于吉鲁原书。
+- m66-hidden-curriculum-reader：定位至第4章；删除“隐性课程比课表更能塑造人”等无条件强断言，要求观察证据支持推论。
+- m66-language-audit：定位至第1—2章及第15章；关键词表、主语检查、反面读法和五项流程均标为蒸馏者工具，取消“出现十次以上”伪精确门槛。
+- m66-transformative-intellectual：定位至第11章；三重身份/三问自检标为蒸馏者综合，补充身份认同不能自动扩大实际判断权；删除无来源的“美国男性经验”定论。
+- m66-two-languages：定位至第15章；双语言主题保留，固定交替格式、“每条批判必须第一步”及“三十余年感召力”等未证实断言已修订。
+- m66-voice-resistance-lens：定位至第6章及全书文化政治相关讨论；区分声音、表达机会与表达合法性；明确抵抗不能一概浪漫化，需与冲突、伤害和破坏行为区分。
+- 七张卡片V1原文核验统一标记“暂缓”；V2迁移适用性与V3方法识别保留为蒸馏层检查。来源文件字段已注明SY.md当前未找到。
+- 更新catalog.json、README.md、SKILL-INDEX.md书目信息；未删除卡片。
+
+### 分支与PR状态
+- 最新分支head：b7fc88c16f42668473c5a9062e9c2a397545b7da。
+- 相对main：ahead 530、behind 1，diverged。
+- 差异文件148个；最新head workflow runs=0，combined status entries=0，无CI结果。
+- PR #1仍Open、Draft、未合并；本轮后需同步PR描述。
+- 未执行merge、rebase或force update。
+
+### 当前判定与下一步
+- m66：七张完成逻辑、概念边界、书目与目录层专项修订；原文逐页核验未完成，不能标记为原著内容验收通过。
+- m58—m66九个材料组累计63张Skill完成专项审计；教育学库尚未完成全库验收。
+- 下一项按目录顺序继续m67，先核对书名、版本与七张Skill清单。
