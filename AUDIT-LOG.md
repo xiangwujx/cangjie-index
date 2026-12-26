@@ -247,3 +247,11 @@
 - PR仍Open/Draft/未合并；workflow runs=0、combined status entries=0，无CI结果。
 - mergeable=true仅表示当前无Git合并冲突，不等于质量验收通过。
 - 未执行rebase、merge或force update。
+
+
+## 2026-12-26｜Herbart m137七卡1806年原版与方法归属整改
+
+- 采用ETH Zürich/e-rara 1806年初版数字文本校核；核实导言p.17、四认知关节pp.124–127、教学阶段pp.166–172。
+- 区分Herbart四关节、后世Formalstufen术语、Ziller/ Rein后续五步程序；凯洛夫传播关系保持待核。
+- 修正apperception的后世理论归属、六节点演绎链、教育性教学的“唯一手段”过度解释、瑞士家教经历的直接因果、远近目的/KPI迁移和三手段企业类比。
+- 修订m137七张Skill，更新catalog/README并重新生成SKILL-INDEX；审计报告追加第65节，当前状态文件追加第25节。
