@@ -1209,6 +1209,42 @@
       "status": "accepted",
       "evidence": "m151-development-orientations labels '技术取向让课程可控，艺术取向让课程有意义' and a three-question rule as 【原文·短句】; m151-four-foundations-inquiry labels its four-question checklist as 【原文·短句】; m151-seven-step-development labels the synthesized seven-step sequence and '取向自觉' addition to Tyler as 【原文·短句】. Locators point to internal analysis structures (M1/M3, J7, table 4-1), not exact textbook wording and pages. See CONFLICT-0007.",
       "disposition": "Relabel analyst formulations as summaries/operationalizations; retain verbatim quotation labels only with exact wording and edition/page verification. No original Skill edits."
+    },
+    {
+      "id": "SRC-0033",
+      "category": "source_attribution",
+      "title": "m125 attributes Reggio Emilia's 'third teacher' formulation to Montessori as an original quotation",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted",
+      "evidence": "m125-prepared-environment labels '环境不是容器而是第三位教师（与儿童、成人并列）' as 【原文】 and attributes it to Montessori. Scholarly and professional sources identify 'the environment as the third teacher' as a Reggio Emilia formulation associated with Loris Malaguzzi, while Montessori's prepared environment is a related but distinct concept. See CONFLICT-0008.",
+      "disposition": "Remove the Montessori original-quotation attribution; either cite this as a Reggio Emilia comparative borrowing or replace it with Montessori's own prepared-environment vocabulary. No original Skill edits."
+    },
+    {
+      "id": "SRC-0034",
+      "category": "source_attribution",
+      "title": "All seven m125 Skills label analyst-built paraphrases and operational summaries as original quotations",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted",
+      "evidence": "Each m125 Skill's R section labels a synthesized formulation as 【原文】, including the error-control explanation, environment-causation claim, eight-step observation loop, third-teacher phrase, sensitive-period maxim, concrete-to-abstract rule, and teacher-withdrawal role summary. The locators point to analysis headings/case reconstructions and the declared 《蒙台梭利教学法》@.md, which is absent from the complete main-branch tree; no exact edition/page locators are supplied. See CONFLICT-0008.",
+      "disposition": "Relabel analyst formulations as 【转述·推断】 or 【分析者操作化】; retain 【原文】 only with exact wording and edition/page verification. Restore the analysis source and map claims to primary text. No original Skill edits."
+    },
+    {
+      "id": "METH-0017",
+      "category": "method_validity",
+      "title": "m125 environment-first diagnosis overstates environmental causation for behaviors such as aggression and dependency",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "m125-environment-mismatch-diagnosis states '偏离行为源于环境压抑而非儿童本性' and uses environmental change followed by improved attention/order as a confirmation rule for behaviors including confusion, aggression, dependency and procrastination. Later caveats acknowledge environmental determinism and require observation, but the opening claim and single causal test are too categorical for these heterogeneous behaviors. See CONFLICT-0008.",
+      "disposition": "Treat environment mismatch as a hypothesis, compare alternative developmental, task, relational, health/sensory, safety and institutional explanations, and require repeated observations plus testable environmental changes. Do not diagnose individual children using normalization. No original Skill edits."
     }
   ],
   "change_log": [
@@ -1514,6 +1550,10 @@
     {
       "date": "2026-12-26",
       "change": "Added SRC-0031, METH-0014, METH-0015 and SRC-0032 after targeted review of m124 Wang Guowei and m151 Ornstein–Hunkins clusters. No original education-library Skill files modified."
+    },
+    {
+      "date": "2026-12-26",
+      "change": "Added SRC-0033, SRC-0034 and METH-0017 after targeted review of Montessori cluster m125 (seven Skills). No original education-library Skill files modified."
     }
   ],
   "inventory": {
