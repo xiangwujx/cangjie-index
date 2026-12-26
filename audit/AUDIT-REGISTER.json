@@ -4077,6 +4077,126 @@
       "status": "open",
       "evidence": "Monthly conflict quotas, team convergence decisions, schema obituaries, personal source audits, learning-method cards, and the five-step genesis loop are distiller tools/modern applications; some genuine examples such as pebble counting and simultaneity should be separated.",
       "disposition": "Relabel modern workflows as distiller applications; reserve book-case labels for examples actually in the 1970 lectures with page references; distinguish 1970 source, later Piagetian theory, and implementation tools. See CONFLICT-0040."
+    },
+    {
+      "id": "SRC-0173",
+      "category": "source_traceability",
+      "title": "m161 declared source manuscript and chapter locators are not traceable to the exact 1970 edition",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "All seven m161 Skills declare 《教育科学与儿童心理学》.md, absent from the education tree. Internal locators 4.1, 4.2, 7.1, 9.1 and numbered steps do not match the actual 1970 book structure: Part I has eight chapters and Part II two chapters. Exact Chinese translation/edition details are missing.",
+      "disposition": "Restore/version source manuscript and exact Chinese edition; record Derek Coltman translation from Psychologie et pédagogie; map internal headings to actual part/chapter/page. See audit/conflicts/CONFLICT-0041-PIAGET-SCIENCE-EDUCATION-CHILD-PSYCHOLOGY-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0174",
+      "category": "quotation_provenance",
+      "title": "m161 reinvention quotation page-715 locator belongs to a different Piaget source, not the 186-page 1970 book",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill cites the 'each time one prematurely teaches...' sentence under Science of Education and the Psychology of the Child, but that edition is 186 pages. A source record identifies the sentence as Piaget's 'Piaget's Theory' in Carmichael's Manual of Child Psychology, p.715.",
+      "disposition": "Add the Carmichael's Manual source/edition/page for the quotation; cite actual Part II passages in the 1970 book for active methods; label Chinese wording as translation/paraphrase until matched. See CONFLICT-0041."
+    },
+    {
+      "id": "METH-0198",
+      "category": "theory_attribution",
+      "title": "m161 action-image-symbol ladder is a Piaget-Bruner synthesis, not a Piaget-authored three-stage representation model",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The action-image-symbol sequence corresponds closely to Bruner's enactive-iconic-symbolic modes in The Process of Education (1960). Piaget contributes action/operation development and figurative/operative aspects, but not this exact three-step instructional ladder.",
+      "disposition": "Label as a distiller synthesis integrating Piaget and Bruner; add Bruner (1960) as separate source; do not attribute the triad to Piaget alone. See CONFLICT-0041."
+    },
+    {
+      "id": "METH-0199",
+      "category": "conceptual_boundary",
+      "title": "m161 image-operation Skill makes complementary cognitive aspects sound mutually exclusive",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Piaget's figurative and operative aspects are complementary components of cognition. The Skill's 'only operation guarantees objective grasp' and 'image versus operation' wording risks treating images as useless rather than insufficient by themselves for understanding transformations.",
+      "disposition": "State that images represent states while operations transform them; preserve complementarity and assess reversibility/coordinated transformation. See CONFLICT-0041."
+    },
+    {
+      "id": "METH-0200",
+      "category": "causal_overgeneralization",
+      "title": "m161 disequilibrium Skill makes deliberately created conflict a universal requirement for restructuring",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill says no disequilibrium means no restructuring and instructs teachers to deliberately create contradiction. Piaget's four-factor account includes maturation, physical experience, social transmission, and equilibration; perturbations can arise naturally and not every learning episode requires manufactured conflict.",
+      "disposition": "Label conflict design as optional distiller intervention; include ordinary experience/social interaction and other factors; remove universal no-conflict rule. See CONFLICT-0041."
+    },
+    {
+      "id": "METH-0201",
+      "category": "diagnostic_granularity",
+      "title": "m161 four-factor attribution Skill collapses four development factors into three diagnostic causes",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill identifies maturation, physical experience, social transmission, and equilibration, but its operational triage merges physical and social experience into one experience-deficit category, despite the Skill's claim that four variables can be handled separately.",
+      "disposition": "Keep four factors in the diagnostic record; if a three-way first pass is used, split physical and social experience in follow-up. See CONFLICT-0041."
+    },
+    {
+      "id": "METH-0202",
+      "category": "method_boundary",
+      "title": "m161 reinvention principle expands a conditional warning into blanket rejection of externally taught knowledge",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The source warning concerns prematurely teaching something the child could have discovered; the Skill says any externally given conclusion is a verbal illusion. Piaget's active-method argument does not invalidate all explicit instruction, modeling, cultural transmission, or conventional knowledge.",
+      "disposition": "Preserve the 'prematurely teach what learner could discover' condition; distinguish logical construction from conventions/facts/safety rules; retain timely guidance and explicit instruction. See CONFLICT-0041."
+    },
+    {
+      "id": "METH-0203",
+      "category": "method_boundary",
+      "title": "m161 maturity-training Skill overstates that training before a structure only produces imitation",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill's absolute claim conflicts with Piaget's statement that sound methods can increase efficiency and accelerate development (1970 English edition p.173), and with the Skill's own later statement that activity/cooperation can catalyze development.",
+      "disposition": "Make training effects task- and structure-dependent; treat maturity as one factor rather than a veto on teaching; preserve Piaget's account of appropriate methods supporting acceleration. See CONFLICT-0041."
+    },
+    {
+      "id": "METH-0204",
+      "category": "assessment_validity",
+      "title": "m161 structure-diagnosis Skill uses 'can say=image; can do=operation' as an invalid shortcut",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Verbal repetition is not the same as figurative representation, and routine performance does not prove a reversible operational structure. Operational understanding requires coordinated transformations, reversibility, conservation, and transfer across tasks.",
+      "disposition": "Use multiple probes and distinguish verbal, procedural, and reversible-operational evidence; do not infer a global stage from one task. See CONFLICT-0041."
+    },
+    {
+      "id": "METH-0205",
+      "category": "source_example_integrity",
+      "title": "m161 A1 examples and three-probe diagnostic are distiller constructions rather than verified book methods/cases",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Fraction-folding, monthly conflict routines, three-probe combinations, and several conservation teaching scenarios are distiller applications; some classic Piaget tasks have no exact original source/page yet. The A1 heading 'book applications' blurs source research and new teaching designs.",
+      "disposition": "Separate original research, classic Piaget tasks with primary citations, and distiller examples; do not present the three-probe diagnostic or fraction designs as Piaget's standardized method. See CONFLICT-0041."
     }
   ],
   "change_log": [
