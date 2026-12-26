@@ -802,3 +802,23 @@ Colby与Kohlberg 1987年评分手册前言要求Volume I/II配合使用，并指
 
 整改结论：七张均保留，但必须纠正Bruner/Piaget来源、1972引文出处、四因素模型和成熟边界。
 
+
+
+## 五十七、Kohlberg m85/m86十四张Skill来源核验（2026-12-26）
+
+新增报告：
+- `audit/sources/KOHLBERG-M85-M86-14-CARD-SOURCE-RECHECK-2026-12-26.md`
+- `audit/drafts/KOHLBERG-M85-M86-14-CARD-REMEDIATION-PROPOSAL-2026-12-26.md`
+
+主要结果：
+- m85除stage-diagnosis-lens外，其余六张R段把解析稿/蒸馏者总结标为“原文”；m86七张R段同样存在来源层级错误。
+- m85-dilemma-interview须补Colby等1987年《The Measurement of Moral Judgment》Vol.II：Form A/B/C各自指定三则故事组合的信效度只在这些组合上建立，其他组合或少于三则故事未充分验证。
+- +1原则的实验来源应补Blatt & Kohlberg 1975；该研究不等于证明跨年龄、跨文化的严格+1定律。
+- “From Is to Ought”是Kohlberg 1971论文，收入1981年Vol.1 Part II Chapter 4；需区分Hume的is-ought问题、Moore的自然主义谬误和Kohlberg的规范充分性论证。
+- Just Community补1975研究报告及Power/Higgins/Kohlberg 1989/1991专著。
+- 可逆性、Rawls原初状态、Gilligan关怀批评须分开归属。
+- m86“判断—动机—情境—执行”不是Kohlberg模型，也不是Rest标准四组件；Rest标准四组件为敏感性、判断、动机、品格/行动。
+- m86四类理由编码、五步冲突修复、六类谬误、三线阅读、撤回条件均为蒸馏者框架，不得冒充Kohlberg原著方法。
+
+整改结论：十四张均保留；优先补MJI标准边界、+1实验外推边界、Just Community来源、Rest模型归属和R/B来源标签。
+
