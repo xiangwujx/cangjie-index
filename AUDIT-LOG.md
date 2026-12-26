@@ -167,3 +167,12 @@
 - Benedict直接思想继承关系降为待证；四问工具标为蒸馏者方法。
 - 修订m122七张Skill，更新catalog/README并重新生成SKILL-INDEX。
 - 审计报告追加第60节；当前状态文件追加第15节。
+
+
+## 2026-12-26｜教育学PR状态核验（m122纳入后）
+
+- 教育学整改PR #1：64个变更文件（61张Skill + catalog/index/README）。
+- 最新head：`ce8ec2b2275d0b9315b19a4b7968a152e93d04fa`；相对main ahead 209、behind 1。
+- PR仍Open/Draft/未合并；最新head workflow runs=0、combined status entries=0，无CI结果。
+- 当前mergeable=false；此前API查询结果不稳定，故不作为验收依据。
+- 未执行rebase、merge或force update。
