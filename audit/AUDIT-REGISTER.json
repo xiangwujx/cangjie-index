@@ -2241,6 +2241,102 @@
       "status": "open",
       "evidence": "The Skill classifies any experience missing either criterion as non-educative using a binary checklist, while Dewey treats continuity and interaction as intimately connected and context-dependent criteria; non-educative and miseducative should also remain distinct.",
       "disposition": "Use an integrated interpretive framework rather than a mechanical pass/fail score; distinguish weakly educative from experiences that actively arrest/distort future experience. See CONFLICT-0022."
+    },
+    {
+      "id": "SRC-0078",
+      "category": "source_traceability",
+      "title": "m142 declared Moral Principles in Education SY.md analysis manuscript and exact Chinese translation are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m142 Skills declare 《道德教育原理》SY.md, but the complete education main tree contains no matching manuscript/book folder. Original 1909 work and I–V structure are identifiable, but exact Chinese translation/page mapping and internal analysis anchors are not reproducible.",
+      "disposition": "Restore/version SY.md, identify exact Chinese edition, separate original section/page locators from internal analysis tables, and label R items P/S/O/T. See audit/conflicts/CONFLICT-0023-DEWEY-MORAL-PRINCIPLES-IN-EDUCATION-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "METH-0078",
+      "category": "method_attribution",
+      "title": "m142 habit-interest-reason triad and three motive categories are distiller-created, not Dewey's formal taxonomy",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Dewey's Section V discusses habits, impulses, moral ideals, character, judgment, and emotional responsiveness; the exact habit-interest-reason triad and avoidance/reward/recognition categories are not stated as a formal model in the 1909 book.",
+      "disposition": "Label the triad and motive categories as distiller synthesis; do not reduce external motivation to avoidance/reward or claim recognition is necessarily intrinsic. See CONFLICT-0023."
+    },
+    {
+      "id": "METH-0079",
+      "category": "measurement_boundary",
+      "title": "m142 two-ideas distinction uses an invalid 1–2 week binary behavior test",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill classifies behavior change within 1–2 weeks as a moral idea and no change as an idea about morality. Short-term absence of change does not prove an idea is inert; behavior change can also result from fear, reward, or surveillance rather than internalized character.",
+      "disposition": "Use present/absent/insufficient evidence categories, observe across contexts and time, and distinguish internalized motives from externally enforced compliance. See CONFLICT-0023."
+    },
+    {
+      "id": "METH-0080",
+      "category": "governance_attribution",
+      "title": "m142 school-community model adds a fixed three-condition and student-rulemaking procedure not prescribed by Dewey",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The real-role/real-consequence/revisable-rule test, two-week trial, quota, and student adjudication are distiller operationalizations; Dewey supports shared activity, social responsibility, and participation but does not prescribe this fixed procedure.",
+      "disposition": "Label as contemporary operationalization; preserve shared activity and teacher responsibility; allow different governance arrangements where safety, law, age, or expertise require adult decision-making. See CONFLICT-0023."
+    },
+    {
+      "id": "METH-0081",
+      "category": "authorship_attribution",
+      "title": "m142 indirect-morality guard presents analysis-derived boundaries and a 3–5 habit target as Dewey's requirements",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The three guardrails are the distiller's critical synthesis and the 3–5 habits per semester target is not found in the 1909 book; the Skill itself acknowledges the analysis layer supplies the boundaries.",
+      "disposition": "Label the guardrails as critical synthesis and 3–5 as optional planning heuristic, not author rule. See CONFLICT-0023."
+    },
+    {
+      "id": "METH-0082",
+      "category": "conceptual_boundary",
+      "title": "m142 curriculum social-index rule is too rigid for abstract subject matter and indirect social relevance",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The Skill says a knowledge point without a named social scene is not a social index point; Dewey frames studies as means of realizing social situations but also discusses abstraction levels and mathematics' indirect social purposes.",
+      "disposition": "Assess broader social practices, institutions, methods, and indirect relevance; label urban-planning/noise examples as transfers rather than universal requirements. See CONFLICT-0023."
+    },
+    {
+      "id": "METH-0083",
+      "category": "causal_attribution",
+      "title": "m142 two-ethics paradox overstates that moral failure is institutional rather than individual",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Dewey foregrounds school organization and the relation of school ethics to wider social ethics, but does not establish an exclusive rule that failures are institutional and never attributable to teacher practice or judgment.",
+      "disposition": "State that Dewey rejects teacher-only explanations while retaining teacher practice as one mechanism within institutional conditions; avoid exclusive system-versus-teacher dichotomy. See CONFLICT-0023."
+    },
+    {
+      "id": "METH-0084",
+      "category": "claim_strength",
+      "title": "m142 method-as-ethics and moral-education-only-through-life slogans overstate Dewey's source claims",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Dewey supports the moral significance of instructional methods and the limits of direct moral instruction; the slogans 'method is content' and 'moral education only through life' compress this into absolute formulations and can imply direct instruction has no role.",
+      "disposition": "Label slogans as distiller summaries; say moral education cannot rely on direct instruction alone and evaluate methods' social organization; treat examples as hypotheses, not universal causal laws. See CONFLICT-0023."
     }
   ],
   "change_log": [
