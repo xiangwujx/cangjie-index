@@ -942,15 +942,17 @@
         "xiangwujx/cangjie-science-skills"
       ],
       "risk_level": "high",
-      "status": "review_complete_remediation_recommendations_pending",
+      "status": "remediation_draft_prepared_E0_baseline_review_complete_source_writeback_not_authorized",
       "evidence": "Full inventory search identified 18 Skills with validity in their slug across seven repositories. All 18 current Git Blob SHAs match the 2026-12-24 baseline. The cards cover at least seven distinct constructs: logical validity; transcendental/objective validity; genesis versus validity; research-design validity (internal/external/ecological); interpretive and qualitative-criticism validity; Habermas speech-act validity claims; and value/framework adequacy. High-priority findings: m193 misattributes ecological-validity term origin to Neisser 1976 and conflates Brunswik cue validity, representative design/task realism, and Orne-style real-world generalization; m249 turns an occasional internal/ecological design tension into a binary; Eisner card uses inter-rater reliability as if it could establish validity; Popper card attributes the named 'genetic fallacy' to Popper without source support (the original passage calls source questions 'genetic' and separates origin from validity/truth); Aristotle card's relevance dimension is an analyst extension, not Aristotle's formal validity; m017 uses validity where framework explanatory adequacy is meant; Habermas card needs precise primary-text anchors. Near-duplicate clusters: four logical validity cards (Aristotle/Copi/Priest/Hausman) and four genesis-versus-validity cards (Popper/two Husserl/Windelband).",
-      "disposition": "Keep all 18 Skills; no automatic merge or deletion. Establish shared operational cores for logical validity/soundness and genesis-versus-validity while retaining author-specific theory and source anchors. Correct ecological-validity history and definitions; separate reliability from validity in Eisner; correct Popper attribution; label Aristotle relevance as an analyst extension; rename management role/function 'validity' as explanatory adequacy; strengthen Habermas source anchors. Original subject repositories remain unchanged. See the TERM-0003 report.",
+      "disposition": "Keep all 18 Skills; no automatic merge or deletion. Establish shared operational cores for logical validity/soundness and genesis-versus-validity while retaining author-specific theory and source anchors. Correct ecological-validity history and definitions; separate reliability from validity in Eisner; correct Popper attribution; label Aristotle relevance as an analyst extension; rename management role/function 'validity' as explanatory adequacy; strengthen Habermas source anchors. Original subject repositories remain unchanged. See the TERM-0003 report. Remediation and 12-case E0 test file created at audit/remediation/TERM-0003-VALIDITY-REMEDIATION-AND-ACCEPTANCE-TESTS-2026-12-26.md. Baseline E0: 7 pass, 2 conditional, 3 fail. Source writeback remains unauthorized; all 18 original Skills unchanged.",
       "report": "audit/duplicates/TERM-0003-VALIDITY-CONSTRUCTS-CROSS-DOMAIN-REVIEW-2026-12-26.md",
       "related_reviews": [
         "TERM-0001",
         "TERM-0002",
         "METH-0007"
-      ]
+      ],
+      "remediation_draft": "audit/remediation/TERM-0003-VALIDITY-REMEDIATION-AND-ACCEPTANCE-TESTS-2026-12-26.md",
+      "test_status": "E0_baseline_12_cases_complete_7_pass_2_conditional_3_fail; post_remediation_regression_pending"
     }
   ],
   "change_log": [
