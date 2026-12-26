@@ -702,3 +702,41 @@
 - m67：七张完成书目、逻辑、测量学边界和外部研究证据专项修订；原书逐页核验待Y.md与指定底本补齐，不能标记为原著内容验收通过。
 - m58—m67十个材料组累计70张Skill完成专项审计；教育学库仍未完成全库验收。
 - 下一项按目录顺序继续m68，先核对书名、版本与七张Skill清单。
+
+
+## 37. 2026-12-26 m68 Giroux批判教育学跨书七卡审计
+
+### 本轮范围与书目核对
+- 教育学库m68，7张Skill全部回读并修订：border-crossing-pedagogy、educated-hope、hidden-curriculum-lens、ideological-critique、knowledge-politics-audit、resistance-reading、transformative-intellectual。
+- 关键发现：m68不是单一本《批判教育学》的七卡，而是至少四部著作与相关论文的跨书蒸馏。已纠正catalog、README、SKILL-INDEX，将其标记为“吉鲁批判教育学跨书蒸馏”。
+- 主要书目及章节定位：
+  - *Theory and Resistance in Education: A Pedagogy for the Opposition*（1983；2001年第2版，ISBN 9780897897969；中文《教育中的理论与抵制》，教育科学出版社2016，ISBN 9787504198730）：导言“Educated Hope, Public Pedagogy and the Politics of Resistance”；第3章隐藏课程；第4章“Reproduction, Resistance, and Accommodation”；第5章“Resistance and Critical Pedagogy”；第6章“Ideology, Culture, and Schooling”。
+  - *Teachers as Intellectuals: Toward a Critical Pedagogy of Learning*（1988；中文《教师作为知识分子：迈向批判教育学》，教育科学出版社2008，ISBN 9787504139313）：第11章“Teachers as Transformative Intellectuals”。
+  - *Border Crossings: Cultural Workers and the Politics of Education*（1992；中文《跨越边界：文化工作者与教育政治学》，华东师范大学出版社2002，ISBN 7561730349），并关联1991年border pedagogy论文。
+  - *On Critical Pedagogy*（2011；2020年第2版）：第5章“Higher Education and the Politics and Pedagogy of Educated Hope”。
+  - 隐藏课程概念另有Giroux与Penna 1981年“Social Education in the Classroom: The Dynamics of the Hidden Curriculum”论文来源；Willis《Learning to Labour》（1977）是抵抗分析的外部民族志案例。
+- Library与当前仓库分支均未找到原标注《批判教育学》.md，且无法确定蒸馏时具体采用的中文版本/底本；原文逐页核验暂缓。
+
+### 主要发现与修订
+- 七张原先把不同著作的概念、章节和蒸馏者自建模型统称为单一《批判教育学》来源；已改为逐卡列出跨书出处和可确认章节。
+- 删除原解析稿内部“三.3、四.1、M1/M2、S1/S2、F1”等编号，避免误认成原著目录或作者正式模型。
+- m68-border-crossing-pedagogy：以*Border Crossings*及1991年相关论文定位；“学生经验、主导知识、文化边界、对话条件”与“安全空间”明确为蒸馏者操作化；防止把边界穿越简化为同化或要求弱势学生暴露创伤。
+- m68-educated-hope：以*Theory and Resistance*导言及*On Critical Pedagogy*第5章定位；“诊断—可能性—行动—联盟”四要素标为蒸馏者模型；Biesta列为外部比较视角，不再写成对Giroux的直接批评。
+- m68-hidden-curriculum-lens：补明隐藏课程概念早于Giroux；以Giroux/Penna 1981论文及*Theory and Resistance*第3章定位；区分制度性后果与有意设计，删除把所有隐性效果直接归因于单一政治意图的倾向。
+- m68-ideological-critique：以*Ideology, Culture, and the Process of Schooling*及*Theory and Resistance*第6章定位；“中性词→政治词→新范畴”明确为蒸馏者流程，不能仅凭标签把“违纪”改称“抵抗”。
+- m68-knowledge-politics-audit：明确四维审计（知识选择、身份表征、评价标准、排除项）为蒸馏者综合；修正“所有选择都有单一受益方/有意排除”的过度推断。
+- m68-resistance-reading：以*Theory and Resistance*第4、5章定位；将Willis《Learning to Labour》标为外部民族志而非Giroux亲自开展的案例；将“抵抗/逃避/自毁”由强制三选一改为竞争性解释，要求分析行动者意义与实际后果。
+- m68-transformative-intellectual：以*Teachers as Intellectuals*第11章定位；四个实践维度标为蒸馏者操作化；区分专业技能训练与去技能化，删除“全书最强环节”等未经论证的评价。
+- 七张V1原文核验统一暂缓；V2迁移与V3方法识别保留为蒸馏层检查。更新catalog、README、SKILL-INDEX；未删除卡片。
+
+### 分支与PR状态
+- 最新分支head：e79cac25fc766765c8349903b6139e271ae944f4。
+- 相对main：ahead 593、behind 1，diverged。
+- 差异文件162个；最新head workflow runs=0，combined status entries=0，无CI结果。
+- PR #1仍Open、Draft、未合并；本轮后需同步m68审计说明。
+- 未执行merge、rebase或force update。
+
+### 当前判定与下一步
+- m68：七张完成跨书书目重建、概念归属纠偏、蒸馏模型标注和执行边界修订；原始《批判教育学》.md未找到，逐篇原文核验待补，不能标记为原著内容验收通过。
+- m58—m68十一个材料组累计77张Skill完成专项审计；教育学库仍未完成全库验收。
+- 下一项按目录顺序继续m69，先核对书名、版本与七张Skill清单。
