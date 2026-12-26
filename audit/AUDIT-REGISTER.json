@@ -2282,5 +2282,34 @@
     "disposition": "all_seven_require_revision; distinguish Herbart, later Herbartians and contemporary Cangjie operational tools; no education source files changed.",
     "report": "audit/sources/HERBART-M137-SEVEN-CARD-REVIEW-2026-12-26.md",
     "evidence_limits": "SEP and historical sources checked; user's Chinese translation and page-specific case sources not available in Library."
+  },
+  "sweller_m138_seven_card_review": {
+    "date": "2026-12-26",
+    "status": "static_content_review_complete_chinese_translation_and_primary_text_collation_pending",
+    "cards": 7,
+    "severity": {
+      "severe": [
+        "design-review-loop",
+        "guided-inquiry-boundary",
+        "presentation-integrity",
+        "three-ledgers-audit",
+        "worked-example-first"
+      ],
+      "high": [
+        "element-interactivity",
+        "scaffolding-fading"
+      ]
+    },
+    "severe_findings": [
+      "The seven-step design-review loop is a distiller-created synthesis and must not be represented as Sweller's original fixed procedure.",
+      "The three-ledger audit mixes the historical three-category model with later revisions and invents a non-operational find/learn ratio.",
+      "The worked-example sequence conflates goal-free problems with ordinary independent practice.",
+      "Presentation principles are stated as unconditional rules; modality, redundancy and split-attention effects require boundary conditions, and Mayer's multimedia theory must be attributed separately.",
+      "Guided inquiry is mechanically mapped to novice/expert status and risks equating inquiry/project-based learning with minimally guided instruction.",
+      "All seven R sections label paraphrase/inference as 'Original text'; complete book/edition/translation metadata and page-level anchors are missing."
+    ],
+    "disposition": "all_seven_require_revision; retain core concepts but correct source hierarchy, theory-version distinctions, terminology and operational thresholds; no education source files changed.",
+    "report": "audit/sources/SWELLER-M138-SEVEN-CARD-REVIEW-2026-12-26.md",
+    "evidence_limits": "Public research literature checked; the user's Chinese translation, title-page metadata and underlying LY.md were not available, so no page-level Chinese-translation collation is claimed."
   }
 }
