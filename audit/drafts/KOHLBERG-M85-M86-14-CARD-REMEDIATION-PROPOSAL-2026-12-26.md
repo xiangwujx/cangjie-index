@@ -41,7 +41,7 @@ Blatt, M. M., & Kohlberg, L. (1975). The Effects of Classroom Moral Discussion u
 
 ### 4. From Is to Ought
 
-`m85-ought-from-is` 补Kohlberg 1971原论文，并标明该文收入1981年Vol.1 Part II Chapter 4。将“作者坦白犯了自然主义谬误”改为“作者以挑衅性标题正面讨论描述与规范之间的桥接问题”。分别处理：
+`m85-ought-from-is` 补Kohlberg 1971原论文，并标明该文收入1981年Vol.1 Part II Chapter 4。将“作者坦白犯了自然主义谬误”改为更精确的表述：Kohlberg拒绝两种自然主义谬误，但明确承认一种“第三种形式”——规范哲学与发展心理学应相互知情、相互约束；他不是简单从实然直接推出应然。分别处理：
 - Hume的is-ought问题；
 - Moore的自然主义谬误；
 - Kohlberg关于发展阶段规范充分性的论证。
