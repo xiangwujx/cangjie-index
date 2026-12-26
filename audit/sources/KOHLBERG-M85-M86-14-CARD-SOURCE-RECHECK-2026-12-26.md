@@ -17,7 +17,7 @@
 1. Ann Colby et al., *The Measurement of Moral Judgment*, Vol. II: *Standard Issue Scoring Manual*, Cambridge University Press, 1987。
 2. Moshe M. Blatt & Lawrence Kohlberg (1975), “The Effects of Classroom Moral Discussion upon Children's Level of Moral Judgment,” *Journal of Moral Education*, 4(2), 129-161, DOI 10.1080/0305724750040207。
 3. Kohlberg 1971 “From Is to Ought”论文；该文后来收入1981年Vol.1 Part II, Chapter 4。
-4. F. Clark Power, Ann Higgins & Lawrence Kohlberg, *Lawrence Kohlberg's Approach to Moral Education*, Columbia University Press, 1989/1991；另有Kohlberg等1975年《The Just Community School》研究报告。
+4. F. Clark Power, Ann Higgins & Lawrence Kohlberg, *Lawrence Kohlberg's Approach to Moral Education*, Columbia University Press, 1989/1991；另有Kohlberg等1975年《The Just Community School》研究报告。John Snarey (1985), “Cross-Cultural Universality of Social-Moral Development,” *Psychological Bulletin*, 97(2), 202–232（跨文化证据综述）。
 5. James R. Rest, *Moral Development: Advances in Research and Theory*, Praeger, 1986（Four-Component Model）。
 6. Gilligan, *In a Different Voice* (1982)；Habermas, *Moral Consciousness and Communicative Action* (1990)；Lickona, *Educating for Character* (1991)；Rawls, *A Theory of Justice* (1971)。这些来源应在相应批判/比较Skill中独立列出。
 
@@ -44,9 +44,9 @@ R段“民主本身就是道德教育”“公正团体是道德氛围的制度�
 
 ### 3. m85-moral-critical-four
 
-“四位批评者”及其四条批判是本Skill的跨作者整理，不是Kohlberg原著提出的四分框架。
+“四位批评者”及其四条批判是本Skill的跨作者整理，不是Kohlberg原著提出的四分框架。当前main列Gilligan、Habermas、Rest、Lickona；PR #1分支将Rest替换为Snarey。二者代表不同批评维度：Rest主要涉及道德判断到道德行动的心理机制，Snarey主要涉及跨文化普遍性与经验效度。
 
-**处置：保留为蒸馏者比较框架。**补Gilligan、Habermas、Rest、Lickona的独立来源，区分关怀伦理、交往伦理、道德行为心理学和品格教育；不得用单一Kohlberg书目支撑四位作者的主张。
+**处置：保留为蒸馏者比较框架。**补Gilligan、Habermas、Rest、Lickona、Snarey的独立来源；若坚持“四路”，必须说明选择标准；若追求完整，拆为五条批评线。不得把Rest与Snarey视为同一来源或简单互换。
 
 ### 4. m85-ought-from-is
 
