@@ -817,3 +817,17 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 - 教育学PR #1：Open、Draft、未合并；head e83a13aeb8ab8d94d738a103954485bfdd50616c；相对main ahead 1487、behind 1；changed_files=428（425张Skill路径+3个目录文件）；最新head workflow runs=0，无CI结果。
 - 未执行merge、rebase或force update。
 - 下一项：教育学m90 埃米尔·涂尔干《教育思想的演进》及《教育与社会学》等多源整合。
+
+
+## 2026-12-26｜进度纠偏：教育学库当前推进至 m117
+
+- **纠偏说明**：本文件此前的尾部记录停留在m90，已落后于实际审计进度。不得再把m90作为下一项，也不得从m90重新开始。
+- **最近有效进度**：m116《课程理论：课程的基础、原理与问题》（施良方）首轮审计及主要问题修订已完成；原始蒸馏稿与实际使用版本正文仍待核；当时明确的下一项为m117。
+- **当前项目**：m117《教育目标分类学》。catalog确认七张Skill：affective-internalization、alignment-audit、behavioral-objective、cognitive-ladder、level-distribution-audit、taxonomy-humility、verb-level-diagnosis。
+- **本轮已执行**：七张Skill全部复读并修订；纠正1956认知领域、1964情感领域、2001修订版的作者/版本边界；把Mager行为目标格式、Biggs建构性对齐、分布统计审计及动词判层操作化明确标为后续理论或蒸馏者工具；去除将分类层级写成普遍心理发展阶段的表述；纠正“Bloom完成三领域分类”的错误归属；将原著案例与分析者应用示例分开。
+- **目录同步**：catalog.json、README.md、SKILL-INDEX.md已同步修订m117书目归属；七张Skill相互引用路径均存在。
+- **证据边界**：原始蒸馏MD未在资料库定位；用户实际使用的中文译本、印次和页码尚未核实。因此原文短句、解析稿节号、页码及原始案例仍不能完成V1核验。
+- **m117状态**：七张均为“修改/待核”；未删除Skill；未验收通过。
+- **GitHub状态**：教育学仓库 xiangwujx/cangjie-edu-skills，PR #1仍为Open/Draft/未合并；本轮确认七张m117 Skill及三个索引文件、catalog均在PR变更列表中；head为1449f90ed8e39d0c05f8263d989e6c487116b71e，changed_files=484；当前head未发现workflow runs。未执行merge、rebase或force update。
+- **下一项**：m118《教育的文化》——杰罗姆·布鲁纳。m117的原始底本与中文版本证据继续保留为待核项，不得伪称已验收。
+
