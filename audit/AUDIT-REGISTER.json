@@ -3165,6 +3165,90 @@
       "status": "open",
       "evidence": "The military IPISD history and Clark/Kozma publications are external historical contexts; the 1983 and 1991 media papers predate the 1992 book, and the IPISD was developed through Florida State University's Center for Educational Technology, not shown to be authored by Gagné–Briggs–Wager.",
       "disposition": "Move to external historical context and cite Branson et al. (1975), Clark (1983), and Kozma (1991) separately; call them book cases only with exact in-book pages. See CONFLICT-0031."
+    },
+    {
+      "id": "SRC-0137",
+      "category": "source_traceability",
+      "title": "m152 declared source manuscript and exact Chinese edition of The Philosophical Baby are absent",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m152 Skills declare 《宝宝也是哲学家》.md, but the complete education main tree contains no matching source manuscript/book folder. Internal analysis headings are used as source anchors; exact Chinese translation and page mapping are missing.",
+      "disposition": "Restore/version the source manuscript and identify the exact Chinese translation/edition; map internal headings to the 2009 English book pages and label R items P/S/O/T. See audit/conflicts/CONFLICT-0032-GOPNIK-THE-PHILOSOPHICAL-BABY-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0138",
+      "category": "source_provenance",
+      "title": "m152 mixes the 2009 book with separate causal-learning studies and misstates the author list of the 2004 paper",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The 2004 backwards-blocking paper is by Sobel, Tenenbaum, and Gopnik, not Gopnik, Glymour, and Sobel. The 2001 paper is by Gopnik, Sobel, Schulz, and Glymour. The four-year-old/adult conjunctive comparison is in a 2014 Lucas et al. paper, and Buchsbaum et al. (2012) is also later than the 2009 book.",
+      "disposition": "Add 2001, 2004, 2012, and 2014 studies as separate sources with exact authors/dates; keep the 2009 book as a synthesis and do not label post-2009 findings as book cases. See CONFLICT-0032."
+    },
+    {
+      "id": "METH-0137",
+      "category": "authorship_attribution",
+      "title": "m152 five-step Gopnik loop and purported original summary sentence are distiller-created",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The five-step loop and compressed 'original' sentence are anchored to internal analysis section 5.1, not a verbatim source passage or formal author-prescribed method in the 2009 book.",
+      "disposition": "Label as distiller synthesis; remove original-quote status; distinguish book themes from separate causal-learning research. See CONFLICT-0032."
+    },
+    {
+      "id": "METH-0138",
+      "category": "developmental_boundary",
+      "title": "m152 possible-worlds Skill conflates 18-month hypothetical representation/pretend play with full counterfactual reasoning",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Early desire reasoning, pretend play, and hypothetical representation around 18 months do not automatically establish adult-like counterfactual reasoning. The Skill states counterfactual thinking begins at 18 months and cites an unlocated cup utterance.",
+      "disposition": "Separate symbolic/pretend play, hypothetical representation, desire reasoning, and counterfactual reasoning; specify task and primary source; label the cup utterance as illustration unless page/source is supplied. See CONFLICT-0032."
+    },
+    {
+      "id": "METH-0139",
+      "category": "source_chronology",
+      "title": "m152 four-year-olds outperform adults conjunctive-cause result is a 2014 study, not a 2009 book case",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The child/adult conjunctive-cause comparison is documented in Lucas, Bridgers, Griffiths, and Gopnik (2014), which postdates The Philosophical Baby (2009); it is mislabeled as a 1.3 book case.",
+      "disposition": "Move to later research/external evidence and cite Lucas et al. (2014); distinguish it from 2001/2004 blicket studies. See CONFLICT-0032."
+    },
+    {
+      "id": "METH-0140",
+      "category": "causal_inference_boundary",
+      "title": "m152 intervention Skill overstates that only intervention can establish causal direction",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Gopnik's causal-learning studies use variation/covariation and indirect evidence as well as interventions; observational causal identification can be possible under explicit assumptions. The Skill's 'only intervention' statement is absolute.",
+      "disposition": "Say interventions often provide stronger directional evidence but observational evidence can support causal judgment under stated assumptions; attribute do-operator to Pearl's framework. See CONFLICT-0032."
+    },
+    {
+      "id": "METH-0141",
+      "category": "evidence_generalization",
+      "title": "m152 child-over-adult causal-learning result is generalized beyond the specific conjunctive-task evidence",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Lucas et al. (2014) found children generalized an unusual conjunctive relation more readily in a specific experimental design; this does not establish children are globally better causal learners or adults generally rigid.",
+      "disposition": "State the task-specific result with age groups/design; avoid a global child-over-adult ranking and include alternative explanations. See CONFLICT-0032."
     }
   ],
   "change_log": [
