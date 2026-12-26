@@ -344,3 +344,15 @@
 - 最新分支head c55232ae025e5bd42e20bd9d1b1c27d86f5a0f1e；相对main ahead 506、behind 1；差异141个文件（138张Skill＋3个目录/索引文件）。
 - PR #1描述已同步m65范围，仍Open/Draft/未合并；workflow runs=0，combined status entries=0，无CI结果。
 - 下一项：教育学m66，继续逐库逐组审计。
+
+
+## 2026-12-26｜教育学m66 Giroux《教师作为知识分子》七卡审计
+
+- 核对书目：Henry A. Giroux, *Teachers as Intellectuals: Toward a Critical Pedagogy of Learning*, Bergin & Garvey, 1988；ISBN 9780897891561/9780897891578。出版社目录可核对第4、6、11、15章的相关主题。
+- 未在Library及当前仓库分支找到Skill所引用的SY.md，且底本未注明；原文逐页校勘暂缓。
+- 七张Skill均回读并修订：将解析稿的内部节号、J编号、五项动作等与原书结构区分；反记忆、语言审查、第一步成本核算、三问身份检查、四问框架、声音地图等明确标注为蒸馏者综合/工具。
+- 关键纠偏：反记忆不作为已证实的吉鲁独立方法；第一步与成本核算不是原书已核验算法；隐性课程推断需证据；语言检查取消十次频次门槛；转化性知识分子三重身份为蒸馏者综合；声音/抵抗分析不浪漫化违规行为。
+- V1原文核验统一暂缓；V2迁移与V3方法识别保留为蒸馏层检查。更新catalog、README、SKILL-INDEX。
+- 最新head b7fc88c16f42668473c5a9062e9c2a397545b7da；相对main ahead 530、behind 1；差异148文件；无workflow runs和combined status。
+- PR #1仍Open/Draft，待同步m66审计说明；未合并。
+- 下一项：教育学m67，按目录顺序继续。
