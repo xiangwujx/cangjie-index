@@ -468,9 +468,10 @@
         "audit/drafts/DEVELOPMENTAL-M122-M173-M282-REMEDIATION-PROPOSAL-2026-12-26.md",
         "audit/drafts/PIAGET-M270-REMAINING-12-REMEDIATION-PROPOSAL-2026-12-26.md",
         "audit/sources/WANG-GUOWEI-M124-PRIMARY-SOURCE-RECHECK-2026-12-26.md",
-        "audit/drafts/WANG-GUOWEI-M124-REMEDIATION-PROPOSAL-2026-12-26.md"
+        "audit/drafts/WANG-GUOWEI-M124-REMEDIATION-PROPOSAL-2026-12-26.md",
+        "audit/remediation/EDU-PR1-INDEPENDENT-REVIEW-2026-12-26.md"
       ],
-      "last_rechecked": "2026-12-26: Wang Guowei m124 seven-card review; original text verified, know-feel-will order error found, Japanese intermediary source chain added for verification."
+      "last_rechecked": "2026-12-26: PR #1 second-pass review; m168 27/270 internal conflict, MJI form restrictions, m132 page anchors, m154 A2 residual stage language remain merge blockers."
     },
     {
       "id": "SRC-0004",
