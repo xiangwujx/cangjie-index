@@ -471,3 +471,38 @@
 - m60：7张完成本轮修订。
 - 以上21张仅完成本轮专项审查，不代表教育学库全库验收。
 - 下一项按目录顺序审查m61《剑桥学习科学手册》第3版7张Skill；先确认第三版版本与章目，再逐卡核验原著归属、证据和执行边界。
+
+
+## 30. 2026-12-26 m61《剑桥学习科学手册》第3版审计
+
+### 本轮范围
+- 教育学库m61，7张Skill全部回读。
+- 版本锁定为R. Keith Sawyer主编《The Cambridge Handbook of the Learning Sciences》第3版（2022），ISBN 978-1-108-84098-9。
+- 逐章核对第3、4、5、6、8、9、19、20章的章节标题、作者与页码。
+
+### 主要发现与修订
+- m61-cognitive-apprenticeship：第8章Collins、Kapur归属正确；补充Collins、Brown、Newman（1989）作为六种传统教学方法的重要理论来源；“决策注释”和“外显—共做—撤架—独立”标为蒸馏者工具。
+- m61-concept-change-loop：第6章diSessa是概念转变研究史与知识碎片理论，不是固定四阶段教学法；“预测—冲突—协调—迁移”标为蒸馏者序列，删除未经核验的图6.1/6.2定位。
+- m61-design-research-loop：第9章Barab来源正确；“问—设—证—释—改—返”六步闭环与四份档案标为蒸馏者综合。
+- m61-five-variables-lens：五变量透镜明确为跨章节综合，不归为Sawyer正式模型；城市热岛和线上迁移均标为构造案例；取消乘法模型暗示。
+- m61-knowledge-building-version：区分第19章知识建构与第20章CSCL，分别列出章节作者；观点版本图、每轮改进一个观点和个人退出票标为蒸馏者工具。
+- m61-metacognition-calibration：第5章Winne、Azevedo来源正确；四格工具与甲乙学生案例标为蒸馏者操作化。
+- m61-scaffolding-fading：第3章脚手架与第4章项目式学习来源正确；支持形态清单和四层支持标为蒸馏者综合；撤架改为适应性调整、淡出或重配，不再描述成固定单向流程。
+- 目录、README、SKILL-INDEX同步标注第三版（2022）、ISBN与主编信息。
+- 未删除卡片；七张均完成本轮修订。
+
+### 分支与PR状态
+- 最新分支head：d8d9de279eedb10efa32bbfc5d51ac1649eb298f。
+- 相对main：ahead 378、behind 1，diverged。
+- 差异文件113个：110张Skill及catalog.json、SKILL-INDEX.md、README.md。
+- PR #1仍Open、Draft、未合并；PR描述已同步更新至m58—m61，文件数为113。
+- 最新head workflow runs=0，combined status entries=0；无CI结果。
+- 未执行merge、rebase或force update。
+
+### 当前判定与下一步
+- m58：7张完成本轮修订。
+- m59：7张完成审查，6张修订、1张暂不修改。
+- m60：7张完成本轮修订。
+- m61：7张完成本轮修订。
+- 以上28张仅完成专项审查，不代表教育学库全库验收。
+- 下一项按教育学库目录顺序继续m62；先核对目录中的书名、版本与Skill清单，再逐卡审计。
