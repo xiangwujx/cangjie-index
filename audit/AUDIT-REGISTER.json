@@ -1329,6 +1329,90 @@
       "status": "accepted",
       "evidence": "All seven m130 Skills declare 《学习如何学习》.md, absent from the complete education-library main-branch tree (1,794 paths; truncated=false). R sections in cognitive-load-budget, gowin-vee-dissection, metacognitive-revision, teaching-learning-fallacy, tool-lineage-audit and understanding-as-structure label analyst summaries as 【原文】, but their locators point to internal analysis sections and no exact edition/page is supplied. concept-map-five-steps more carefully labels its summary 【转述·推断】. See CONFLICT-0012.",
       "disposition": "Restore/archive the named source; separate primary-text chapter/page anchors from analysis-source sections; relabel analyst formulations as paraphrases/operationalizations; verify verbatim quotations against exact edition/page. No original Skill edits."
+    },
+    {
+      "id": "SRC-0039",
+      "category": "source_traceability",
+      "title": "m131 declared Renzulli analysis manuscript is absent and chapter anchors point to internal analysis headings",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m131 Skills declare 《充实三元模型》Y.md, but the complete education repository main tree contains no Y.md, Renzulli source folder, or primary-text file. source_chapter fields point to analysis headings such as 2.2/3.1/5.1/6.3/7.5 rather than verifiable 1977-book chapters; no exact edition/page locators are supplied.",
+      "disposition": "Restore/version the exact analysis manuscript and identify the exact Chinese/primary editions. Separate primary chapter/page anchors from analysis headings; label each R item P/S/O/T. Do not certify quotations without exact edition locators. See audit/conflicts/CONFLICT-0013-RENZULLI-ENRICHMENT-TRIAD-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0040",
+      "category": "quotation_integrity",
+      "title": "m131-enrichment-triad-funnel labels a synthesized Chinese proposition as an original quotation",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The R block's sentence beginning '资优教育的使命不是让聪明学生学得更快...' is labelled 原文·短句 but is a Chinese synthesis of the three enrichment types and lacks a primary-language passage/page locator.",
+      "disposition": "Relabel as distiller synthesis/paraphrase and remove quotation framing, or supply the exact original-language passage and page. See CONFLICT-0013."
+    },
+    {
+      "id": "METH-0021",
+      "category": "method_boundary",
+      "title": "m131 funnel turns interacting enrichment types into a mandatory linear maturity sequence",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The funnel card frames I→II→III as maturity grading and implies that omitting any type makes a course an accelerated course. UConn Renzulli Center materials describe interaction among types, voluntary/self-selected Type III, and pathways into Type III from regular curriculum and the general environment.",
+      "disposition": "Recast I/II/III as interacting enrichment forms, not fixed developmental stages or a universal sequence. Preserve alternative entry paths and remove the rule that absence of one type automatically invalidates the program. See CONFLICT-0013."
+    },
+    {
+      "id": "SRC-0041",
+      "category": "source_attribution",
+      "title": "m131 Three-Ring Conception quotation is metadata-linked to the 1977 Triad book despite being a distinct 1978 theory",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill quotes the Three-Ring Conception at a 1978 paper page but declares 《充实三元模型》 as source_book. The 1977 Enrichment Triad Model and 1978 Three-Ring Conception are related but distinct contributions.",
+      "disposition": "Create a separate source record for the exact 1978 article and its journal/page data; keep an explicit cross-reference to the 1977 Triad Model and separate later Revolving Door/SRBCSS developments. See CONFLICT-0013."
+    },
+    {
+      "id": "METH-0022",
+      "category": "authorship_attribution",
+      "title": "m131 five-step prototype workflow is an analyst operationalization presented too closely as Renzulli's own method",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The five-step sequence prototype→three types→flow→measurement→defensibility is labelled Renzulli-style and narrated as the author's process, but institutional source summaries reviewed do not establish it as a fixed author-prescribed sequence.",
+      "disposition": "Relabel as distiller-created operationalization based on several Renzulli ideas; do not attribute the exact five-step sequence to Renzulli without a primary passage. See CONFLICT-0013."
+    },
+    {
+      "id": "METH-0023",
+      "category": "method_boundary",
+      "title": "m131 'three reals' is converted from a diagnostic heuristic into an unsupported absolute pass/fail rule",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The three-real dimensions are a useful synthesis, but the card's '缺一即退回练习题' and '一票否决' rule is not established in the institutional primary summaries; it erases developmental/contextual variation.",
+      "disposition": "Label three reals as a distiller heuristic unless an exact source is produced; assess each dimension separately and allow emerging inquiry/partial Type III status rather than automatic exercise classification. See CONFLICT-0013."
+    },
+    {
+      "id": "METH-0024",
+      "category": "method_boundary",
+      "title": "m131 consumer-producer Skill equates authentic audience with an external non-teacher recipient",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The card requires at least one non-teacher audience and calls teacher-facing school presentations a fake audience. Authenticity is better defined by a meaningful intended user/purpose and genuine response; externality alone is not a necessary condition.",
+      "disposition": "Define authenticity by audience purpose, use, and feedback rather than institutional location; distinguish teacher grading from product use without categorically excluding internal audiences. See CONFLICT-0013."
     }
   ],
   "change_log": [
