@@ -174,6 +174,6 @@ Review method: read all seven Skills; inspect the complete education repository 
 ## Disposition
 
 - Reviewed: 7/7 m147 Skills.
-- Confirmed findings: 8 (2 source/provenance issues and 6 method/claim-boundary issues).
+- Confirmed findings: 9 (2 source/provenance issues and 7 method/claim-boundary issues).
 - Original education repository: unchanged.
 - Next action: restore the exact source manuscript; add Dehaene & Cohen (2007) as a separate source; remove the false original-quote label and source-procedure attribution; reconcile four/five-layer models; relabel hypothetical cases; and update the 2007 neuromyth list against current evidence.
