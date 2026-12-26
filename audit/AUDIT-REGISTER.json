@@ -1029,6 +1029,18 @@
       "status": "accepted",
       "evidence": "The seven m86 Skills cite source_book as 《道德发展阶段》 and source file as LY.md but do not provide publisher, publication year, edition, translator, ISBN or stable primary-text page mapping. The inspected R blocks sometimes cite analysis-text structures as original text. Authoritative scoring-method references exist in Kuhmerker (1978) and Colby et al. (1987), but the exact source chain for LY.md remains unclosed. See audit/conflicts/CONFLICT-0003-FLAVELL-KOHLBERG-RECHECK-2026-12-26.md.",
       "disposition": "Identify LY.md as an analysis/distillation source file and list the exact primary works, editions and formal scoring manuals on which it relies. Map each P claim to a verifiable primary source and page/section; map S/O/T content to its analytic origin. Do not treat the analysis file's chapter/table labels as Kohlberg's original publication structure. No original repository edits."
+    },
+    {
+      "id": "METH-0010",
+      "category": "inference_validity",
+      "title": "Flavell m132 indicator-audit Skill states a contested infant-competence interpretation too conclusively",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "The m132 indicator-audit Skill says ability was always present and the measure merely failed to see it. Cognitive Development, 4th ed., ch. 3, pp. 80–82, explicitly discusses methodological-artifact objections and conceptual objections to inferring mental representations, expectations or reasoning from looking-time behavior; it notes that not all researchers accept the strong interpretation and presents more conservative alternatives. The card's B section notes uncertainty, but its I section still states the strong conclusion as fact. See audit/conflicts/CONFLICT-0003-FLAVELL-KOHLBERG-RECHECK-2026-12-26.md.",
+      "disposition": "Rewrite as: failure to search does not prove absence of all relevant knowledge; looking-time studies provide evidence for early competence under specific paradigms, but the construct interpretation remains contested. Separate observed behavior, inferred construct, alternative explanation and unresolved issue. Do not equate longer looking with a complete object concept. No original repository edits."
     }
   ],
   "change_log": [
