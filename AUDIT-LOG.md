@@ -186,3 +186,11 @@
 - 将“发达且调和”与“纵向极致/横向平衡”分开；删除“忠君/尚武尚实”是该文直接批评对象的错误表述。
 - 美育双重地位保留；五步设计、四栏自查、每日十分钟等均标为蒸馏者操作化，不归为王国维原著方法。
 - 修订m124七张Skill，更新catalog/README，重新生成SKILL-INDEX；审计报告追加第61节，当前状态文件追加第17节。
+
+
+## 2026-12-26｜教育学PR状态核验（m124纳入后）
+
+- PR #1变更文件数70（67张Skill + catalog/index/README）。
+- 最新head：`fdc1fd8469fcaade673ca3e50e61bd9cbb296158`；相对main ahead 227、behind 1。
+- PR仍Open/Draft/未合并；latest head workflow runs=0、combined status entries=0，无CI结果。
+- 当前mergeable=false；不执行rebase、merge或force update。
