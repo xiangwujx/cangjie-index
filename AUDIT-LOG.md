@@ -381,3 +381,14 @@
 - 最新head e79cac25fc766765c8349903b6139e271ae944f4；相对main ahead 593、behind 1；差异162文件；无workflow runs和combined status。
 - PR #1仍Open/Draft，待同步m68审计说明；未合并。
 - 下一项：教育学m69，按目录顺序继续。
+
+
+## 2026-12-26｜教育学m69 Illich《去学校化社会》七卡审计
+
+- 核对英文原著*Deschooling Society* (Harper & Row, 1971)七章结构及关键章节；中文版本确认吴康宁译2017汉英双语版ISBN 9787518414307、台湾1992译本ISBN 9789575517038。SY.md未在Library及当前分支找到，中文逐页映射待补。
+- 重大来源纠偏：radical monopoly不见于*Deschooling Society*，直接出处为*Tools for Conviviality* (1973) Section III.2；该卡改为跨书综合。
+- 七张Skill完成修订：概念反转清单不是Illich六步法；方案可行性审计属于蒸馏者独立评价；Epimethean/Promethean为伦理意象而非固定人格二分；隐藏课程定位第1章且原文有多组混淆；Institutional Spectrum第4章并将convivial译为共生性/自主协作性；Learning Webs第6章四类网络准确映射且不否定计划教学；激进垄断术语来源与教育应用分开。
+- 更新catalog、README、SKILL-INDEX；未删除卡片。
+- 最新head d1681eefa8206c27229b88df9dd7488fdca88740；相对main ahead 632、behind 1；差异169文件；无workflow runs和combined status。
+- PR #1仍Open/Draft，待同步m69说明；未合并。
+- 下一项：教育学m70，按目录顺序继续。
