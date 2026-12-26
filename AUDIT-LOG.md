@@ -286,3 +286,15 @@
 - 最新分支head fc167b55e203d5ea3d414b531b21687cd9b62670；相对main ahead 357、behind 1；比较差异106个文件（103张Skill＋3个目录/索引文件）。
 - PR #1描述已同步更新，仍Open/Draft/未合并；workflow runs=0，combined status entries=0，无CI结果。
 - 下一项：教育学m61《剑桥学习科学手册》第3版七张Skill审计。
+
+
+## 2026-12-26｜教育学m61《剑桥学习科学手册》第3版七卡审计
+
+- 版本锁定为Sawyer主编第三版（2022），ISBN 978-1-108-84098-9。
+- 逐章核对第3、4、5、6、8、9、19、20章作者和页码。
+- 七张Skill全部回读并修订：认知学徒决策注释、概念转变四步、设计研究六步、五变量透镜、知识建构与CSCL整合、元认知校准四格、脚手架支持形态均明确区分原著与蒸馏者综合。
+- 纠正概念转变四阶段模型的作者归属；取消未核验的图号；取消五变量乘法逻辑；区分知识建构与CSCL；脚手架撤架改为适应性调整。
+- 更新m61 catalog、README、SKILL-INDEX版本元数据；审计报告追加第70节。
+- 最新分支head d8d9de279eedb10efa32bbfc5d51ac1649eb298f；相对main ahead 378、behind 1；比较差异113个文件（110张Skill＋3个目录/索引文件）。
+- PR #1描述已同步m61审计范围，仍Open/Draft/未合并；workflow runs=0，combined status entries=0，无CI结果。
+- 下一项：教育学m62，先核对目录元数据再逐卡审计。
