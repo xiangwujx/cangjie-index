@@ -1005,6 +1005,30 @@
       "status": "accepted",
       "evidence": "Across the m132 and m86 Skill sets, R—原文 blocks and 【原文】 labels cite parsed analysis text and analyst-built models, while some cards explicitly acknowledge that the five-step flow, three-line reading, withdrawal-condition framework and fallacy checklist are analyst syntheses rather than author-defined procedures. Original-edition page-level verification is not present in the inspected Skill bodies.",
       "disposition": "Review all 14 cards and classify each claim as P (primary), S (synthesis), O (operationalization) or T (transfer). Retain author quotations as P only after exact-text and page verification; otherwise label them as analysis-text excerpts or unverified paraphrases. Preserve useful synthesized methods but stop presenting them as author quotations. No original repository edits."
+    },
+    {
+      "id": "SRC-0022",
+      "category": "bibliographic_metadata",
+      "title": "Flavell Cognitive Development m132 book metadata omits co-author Scott A. Miller and edition identifiers",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "low",
+      "status": "accepted",
+      "evidence": "The m132 SKILL-INDEX.md row lists John H. Flavell and Patricia H. Miller only. The fourth-edition title/copyright page identifies John H. Flavell, Patricia H. Miller and Scott A. Miller, ISBN 0-13-791575-6, fourth edition, with a June 2002 corrected reprint. The fourth-edition preface says it reduces emphasis on Piagetian developmental stages and expands multiple explanatory perspectives. See audit/conflicts/CONFLICT-0003-FLAVELL-KOHLBERG-RECHECK-2026-12-26.md.",
+      "disposition": "Correct the book metadata to include all three authors, fourth-edition/ISBN information and a stable source edition. Confirm chapter anchors for each of the seven Skills. Do not characterize the whole book as a single stage theory. No original repository edits."
+    },
+    {
+      "id": "SRC-0023",
+      "category": "bibliographic_provenance",
+      "title": "Kohlberg m86 LY.md analysis file lacks a verifiable bibliography and mapping to primary editions",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "The seven m86 Skills cite source_book as 《道德发展阶段》 and source file as LY.md but do not provide publisher, publication year, edition, translator, ISBN or stable primary-text page mapping. The inspected R blocks sometimes cite analysis-text structures as original text. Authoritative scoring-method references exist in Kuhmerker (1978) and Colby et al. (1987), but the exact source chain for LY.md remains unclosed. See audit/conflicts/CONFLICT-0003-FLAVELL-KOHLBERG-RECHECK-2026-12-26.md.",
+      "disposition": "Identify LY.md as an analysis/distillation source file and list the exact primary works, editions and formal scoring manuals on which it relies. Map each P claim to a verifiable primary source and page/section; map S/O/T content to its analytic origin. Do not treat the analysis file's chapter/table labels as Kohlberg's original publication structure. No original repository edits."
     }
   ],
   "change_log": [
