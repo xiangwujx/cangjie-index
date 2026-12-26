@@ -1857,6 +1857,102 @@
       "status": "open",
       "evidence": "Herbart's instruction/education formulation is supported, but the Skill moves from teaching's formative/value consequences to the stronger obligation and implication that all teaching necessarily performs successful moral formation. The Skill itself acknowledges a logical jump.",
       "disposition": "Separate value-laden consequences from intended/achieved moral education; label conscious moral responsibility as a normative interpretation rather than empirical entailment. See CONFLICT-0018."
+    },
+    {
+      "id": "SRC-0053",
+      "category": "source_traceability",
+      "title": "m138 declared LY.md source manuscript and exact Cognitive Load Theory edition are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m138 Skills declare 《认知负荷理论》LY.md, but the complete education main tree contains no matching source manuscript/book folder. Internal analysis headings are used as source anchors; the 2011 book's full authorship (Sweller, Ayres, Kalyuga) and exact Chinese edition are not specified.",
+      "disposition": "Restore/version LY.md and identify the exact 2011 edition/translation; add all authors and map internal headings to book pages. Label R items P/S/O/T. See audit/conflicts/CONFLICT-0019-SWELLER-COGNITIVE-LOAD-THEORY-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0054",
+      "category": "source_attribution",
+      "title": "m138 blends the 2006 minimal-guidance article and Mayer multimedia-learning sources into the 2011 Cognitive Load Theory book record",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The guided-inquiry Skill relies on Kirschner, Sweller & Clark (2006); presentation-integrity borrows modality/multimedia research associated with Mayer; germane-load revision relies on 2010/2011 publications. Metadata lists only the 2011 book.",
+      "disposition": "Add separate source records for the 2006 article, Mayer's relevant work, and the 2010/2011 germane-load debate; mark cross-source components and exact locators. See CONFLICT-0019."
+    },
+    {
+      "id": "METH-0053",
+      "category": "authorship_attribution",
+      "title": "m138 seven-step design review loop is a distiller reconstruction presented as the book's method",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The seven-step chain combines task analysis, element interactivity, load categories, instructional effects, sequencing, fading, and transfer; source anchors are internal LY.md analysis headings and do not establish a single author-prescribed seven-step procedure.",
+      "disposition": "Label as a distiller-created design audit; distinguish source-grounded effects from the analyst's sequence and completion rules. See CONFLICT-0019."
+    },
+    {
+      "id": "METH-0054",
+      "category": "conceptual_boundary",
+      "title": "m138 three-ledger audit treats germane load as a separate measurable account despite acknowledging it is not an independent additive source",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill notes the 2010 reformulation of germane load as resources devoted to intrinsic processing, not an independent source, but still asks users to calculate three separate accounts and a find/learn ratio.",
+      "disposition": "Separate historical triarchic terminology from the later model; do not add germane load as a third independent quantity or imply a measurable find/learn ratio. See CONFLICT-0019."
+    },
+    {
+      "id": "METH-0055",
+      "category": "conceptual_boundary",
+      "title": "m138 worked-example sequence conflates worked examples, completion problems, and goal-free problems",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill prescribes complete example→completion problem→goal-free practice as one sequence, but goal-free problems are a distinct effect with specific task conditions, not a synonym for independent practice; the book notes they are not suitable for every task.",
+      "disposition": "Separate worked-example, completion-problem, and goal-free effects; use ordinary independent practice as the usual final phase and goal-free tasks only where the problem structure supports them. See CONFLICT-0019."
+    },
+    {
+      "id": "METH-0056",
+      "category": "method_boundary",
+      "title": "m138 presentation integrity overgeneralizes modality and redundancy effects and blends CLT with multimedia learning",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill states audio narration always beats on-screen text and repeated information is harmful; these effects are conditional on material, expertise, channel capacity, accessibility, and whether verbal information is duplicated or necessary. Mayer's framework is not separately sourced.",
+      "disposition": "Specify conditions, preserve accessible captions/text where needed, distinguish Sweller's effects from Mayer's multimedia principles, and cite each source. See CONFLICT-0019."
+    },
+    {
+      "id": "METH-0057",
+      "category": "method_boundary",
+      "title": "m138 guided-inquiry Skill simplifies the 2006 minimal-guidance debate and lacks an operational definition of sufficient guidance",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The 2006 paper critiques minimally guided versions of inquiry-based teaching; the Skill's conclusion that guided inquiry is compatible is plausible but does not specify guidance levels and does not list the 2006 article in source metadata.",
+      "disposition": "Define guidance through task structure, examples, prompts, feedback, modelling, and prior-knowledge fit; add the 2006 article as a separate source and avoid blanket endorsement of all guided inquiry. See CONFLICT-0019."
+    },
+    {
+      "id": "METH-0058",
+      "category": "measurement_boundary",
+      "title": "m138 element-interactivity estimates and scaffolding-fading thresholds imply more measurement precision than the tools specify",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Element counts depend on segmentation rules and learner schemas; the fading Skill uses immediate error-rate stability without defining task sample, metric, reliability, uncertainty, delayed retention, or transfer.",
+      "disposition": "Report segmentation rules, learner prior knowledge, task conditions, and uncertainty; define performance measures and include delayed retention/transfer checks when required. See CONFLICT-0019."
     }
   ],
   "change_log": [
