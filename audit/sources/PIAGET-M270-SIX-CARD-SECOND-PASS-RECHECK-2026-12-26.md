@@ -173,3 +173,47 @@ R段已明确说明“经验／框架／价值”三类分流是蒸馏者整理�
 - R段标题与内容层级必须统一：原著逐字引文、原著事实/案例、解析稿转述、蒸馏者框架、后续研究分别标识。
 - 其中`optimal-gap-inverted-u`为最高优先级来源归属问题；`five-step-empirical-classic-reading`、`seven-element-gap-model`、`six-step-observation-to-conclusion`明确属于蒸馏者框架。
 - m270全18张卡尚未全部完成原著页码校勘；本报告不构成全组通过。
+
+
+## 九、其余12张卡的A1案例与概念归属补充抽查
+
+本轮进一步读取`ego-centrism-three-senses`、`lonely-constructivist-critique`、`optimal-gap-inverted-u`、`internalization-from-doing-to-thinking`的完整R/I/A1段，发现以下内容问题：
+
+### 1. ego-centrism-three-senses：三种含义并非已证实的本书原有分类
+
+卡片将“自我与世界未分化、不能采他人视角、不能区分主观与客观”称为《The Origins of Intelligence in Children》一书中“至少三种意思”。目前没有找到本书中Piaget明确提出该三分法的原文锚点。
+
+这三个概念可能分别涉及婴儿期主客体分化、前运算期视角采择、自我中心言语/认识论自我中心等不同问题，且可能跨越Piaget多部著作。应改为“解析者整理的三种相关含义”，并为各项分别补原著来源；不得写成Piaget本人定义的三种类型。
+
+### 2. lonely-constructivist-critique：对Piaget的批评过度泛化
+
+卡片称“全书几乎不讨论成人协助、语言输入、文化工具”，作为对《The Origins》这部早期感觉运动研究的范围描述可以成立；但进一步把Piaget整体概括为“忽视社会与语言”“倾向以适应解释一切、短于社会分析”，容易构成稻草人。
+
+Piaget 1970年《Science of Education and the Psychology of the Child》p.173已把社会互动/社会传递列为认知发展的四个因素之一。应区分：
+- 早期《The Origins》主要研究婴儿与物理对象的感觉运动互动，社会语言中介不是其主要分析对象；
+- Piaget后期教育心理学著作明确讨论社会传递；
+- Vygotsky学派批评的是社会互动、语言中介在发展机制中的权重与路径，不等于Piaget完全否认社会因素。
+
+### 3. optimal-gap-inverted-u：R段几乎完全是解析稿/现代教学设计内容
+
+“落差太小无变化、太大放弃”“倒U关系”“跳一跳够得着”及“先问今年家里哪件事最费劲”的例子，均来自解析稿/蒸馏者的教学设计，不是Piaget原著命题或案例。
+
+**处置：**从Piaget原著来源中剥离。可保留为独立教学设计启发式，但倒U不得作为普遍经验定律；如要保留理论解释，必须分别补Vygotsky、Yerkes-Dodson、Flow等具体来源，并说明它们不能简单合并。
+
+### 4. internalization-from-doing-to-thinking：Lucienne火柴盒案例被改写失真
+
+1963年Norton版《The Origins of Intelligence in Children》印刷pp.337-338确有Lucienne从狭窄开口的火柴盒中取出表链的观察，但卡片R段“她没有先试错，而是想了一下”与原文过程不符。
+
+原文过程包含：
+- Lucienne先尝试取出表链但未成功；
+- 她停下来观察开口；
+- 出现张合嘴部的动作；
+- 随后用手指扩大开口并成功取出表链。
+
+因此，这个案例展示的是失败尝试、停顿、观察、动作变换与解决问题的连续过程，不能改写为“没有尝试，直接靠思考成功”。
+
+“思维是动作在缩小时的模样”“动作被内化为心理图像与心理操作”属于解释性概括，不是Piaget逐字原句；“首试准”也不能单独作为内化的充分指标。A1应标为原著案例的分析性重构，而非作者自述的固定教学步骤。
+
+### 5. A1栏目总体边界
+
+其余12张卡中，部分A1内容是蒸馏者举例、后续理论批评或现代教学应用，并非Piaget在该书中的“应用案例”。A1标题建议由“书中的应用”改为“原著案例/后续批评/蒸馏者应用”，按实际来源分别标记，避免把现代例子回填为原著案例。
