@@ -298,3 +298,14 @@
 - 最新分支head d8d9de279eedb10efa32bbfc5d51ac1649eb298f；相对main ahead 378、behind 1；比较差异113个文件（110张Skill＋3个目录/索引文件）。
 - PR #1描述已同步m61审计范围，仍Open/Draft/未合并；workflow runs=0，combined status entries=0，无CI结果。
 - 下一项：教育学m62，先核对目录元数据再逐卡审计。
+
+
+## 2026-12-26｜教育学m62《婴幼儿的人际世界》七卡审计
+
+- 版本：Stern 1985英文原著；2000平装本新增作者导论；张庆译本，华东师范大学出版社2017，ISBN 9787567562462。
+- 七张Skill全部回读并修订：情感调谐、核心自我四项不变量、四种自我感、言语自我、微观分析、照护条件批判、RIG。
+- 主要纠正：情感调谐不等于机械模仿；四项核心自我不变量不是临床诊断量表；四种自我感按发展顺序出现但不是刚性阶段；Stern的语言表征论与Winnicott真/假自我分开；临床重建不等于实验验证；批判审计明确为蒸馏者扩展；RIG不排斥其他记忆表征，也不等于Bowlby内部工作模型。
+- 更新m62 catalog、README、SKILL-INDEX版本元数据；审计报告追加第71节。
+- 最新分支head 8c9c2b6b1c27b755e9e3a6b5a1398904a18b5959；相对main ahead 398、behind 1；差异120个文件（117张Skill＋3个目录/索引文件）。
+- PR #1描述已同步m62审计范围，仍Open/Draft/未合并；workflow runs=0，combined status entries=0，无CI结果。
+- 下一项：教育学m63，继续按目录顺序审计。
