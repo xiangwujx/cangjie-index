@@ -129,3 +129,24 @@
 - m168相关Skill继续保留n=1个案边界；具体首版页码仍待核，镜画357/353 OCR争议继续排除。
 - 本项结论：首版扫描身份已核；关键页码未核。不可标记全项通过。
 - 下一项：转向Herbart m137原著与齐勒/莱因后续教学程序的来源边界核验；陈鹤琴页码保留待核，不无限追查不可访问OCR。
+
+
+## 10. 2026-12-26 Herbart m137原著核验完成
+
+- 已取得ETH Zürich e-rara所藏1806年《Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet》初版书目记录及可检索OCR。
+- 原著第二编第一章第二节，印刷页124–127：Klarheit、Association、System、Methode，解释Vertiefung/Besinnung的内在运动。
+- 原著第二编第四章第二节，印刷页166–172：教学阶段；整体兴趣领域并非严格先后，但每个最小教学单元需要清晰呈现、联结、组织关联内容并练习沿该秩序推进。该处术语为Klarheit、Association、Anordnung、Durchlaufen dieser Ordnung。
+- 已修改教育学整改分支的`cangjie-m137-four-stage-cognition`：补入原著页码，区分两处文本语境，明确Formalstufen为后世术语，区分Ziller/Rein后续程序；把法国大革命课例标为构造示例，删除无证据效果断言；去除McMurry兄弟警告归属；将条件清单明确标为蒸馏者操作化。
+- m137核心原著来源和页码：通过本轮核验；凯洛夫与该谱系的具体传播关系仍待核。
+- 审计报告已追加第53节。
+
+### 当前分支与PR
+- 分支：`audit-remediation/conflict-0003-2026-12-25`
+- 最新head：`07500c525f5e1c83b67aabac2d38525b539d20f0`
+- 相对main：ahead 91、behind 1，diverged。
+- PR #1：Open、Draft，29个变更文件（26张Skill + catalog/index/README），未合并；GitHub当前报告mergeable=true。
+- 最新head workflow runs=0、combined status entries=0；无CI结果。mergeable不代表审核通过。
+- 未执行rebase、merge或force update。
+
+### 下一项
+继续Kohlberg m85/m86的评分与来源核验，重点是正式MJI手册/评分规则、评分者训练与一致性证据、Stage 6评分状态与哲学论证的区分。教育学库未验收前不切换第二库。
