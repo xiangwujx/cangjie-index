@@ -793,3 +793,27 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 - 教育学PR #1：Open、Draft、未合并；head c4ffab5006facd63f2a588e141349c2284ddefd0；相对main ahead 1449、behind 1；changed_files=428（425张Skill路径+3个目录文件）；最新head workflow runs=0，无CI结果。
 - 未执行merge、rebase或force update。
 - 下一项：教育学m89 D. W. Winnicott《The Child, the Family and the Outside World》（1964），并审计其1953、1958、1960、1971相关概念来源。
+
+
+## 2026-12-26｜m89 D. W. Winnicott《The Child, the Family and the Outside World》七卡专项审计
+
+### 版本与概念来源
+- 1964年Tavistock版*The Child, the Family and the Outside World*由Winnicott面向家庭的广播讲稿/文章选编而成，不宜视为按单一论证连续写成的理论专著。
+- 中文译本已识别两种：魏晨曦译《妈妈的心灵课：孩子、家庭和大千世界》，中国轻工业出版社2016年版，ISBN 9787518409129；李仑译《孩子、家庭与人世间》，世界图书出版公司2023年版，ISBN 9787519298838。两种译本不可混用页码和措辞，本组实际使用版本未确认。
+- 原始蒸馏MD未在Library定位。概念必须按各自原始来源区分：独处能力—1958年“The Capacity to Be Alone”；过渡性客体/过渡现象—1953年“Transitional Objects and Transitional Phenomena”；潜在空间与游戏—1971年*Playing and Reality*；抱持环境—1960年“The Theory of the Parent-Infant Relationship”；真我/假我—1960年报告/论文，后收入1965年文集；足够好的母亲—1950年代相关论述，常引1953年表述。
+
+### 七卡复核与修订
+- 七张全部复读并修订：alone-in-presence、good-enough-care、holding-before-explanation、non-deprivation-handoff、reverse-the-rule、transitional-space、true-false-self-detect。
+- alone-in-presence：主来源改为1958年论文，不再仅归入1964年文集。
+- good-enough-care：保留1964年第一部家庭/母婴语境，同时区分1950年代概念来源；“足够好”不等于故意挫折或照护者必须完美。
+- holding-before-explanation：主来源改为1960年亲子关系论文；将“后续婴儿观察研究已反复证实完整精神分析理论”的强断言降为部分相容证据；“抱持先于解释”为操作化概括。
+- non-deprivation-handoff：第三部“孩子与外部世界”为文本参照；交接清单是蒸馏者应用，不是Winnicott命名的规则。
+- reverse-the-rule：明确为蒸馏者方法，不是Winnicott临床或教育方法。
+- transitional-space：区分1953年过渡性客体/过渡现象与1971年潜在空间/游戏理论。
+- true-false-self-detect：来源更正为1960年报告/论文、1965年出版；禁止凭孤立行为判断某人的“假我程度”或作人格诊断。
+- m89七卡均为“修改/待核”，不验收通过。
+
+### 分支与PR状态（本次核验时）
+- 教育学PR #1：Open、Draft、未合并；head e83a13aeb8ab8d94d738a103954485bfdd50616c；相对main ahead 1487、behind 1；changed_files=428（425张Skill路径+3个目录文件）；最新head workflow runs=0，无CI结果。
+- 未执行merge、rebase或force update。
+- 下一项：教育学m90 埃米尔·涂尔干《教育思想的演进》及《教育与社会学》等多源整合。
