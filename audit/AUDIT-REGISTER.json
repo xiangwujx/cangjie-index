@@ -2337,6 +2337,126 @@
       "status": "open",
       "evidence": "Dewey supports the moral significance of instructional methods and the limits of direct moral instruction; the slogans 'method is content' and 'moral education only through life' compress this into absolute formulations and can imply direct instruction has no role.",
       "disposition": "Label slogans as distiller summaries; say moral education cannot rely on direct instruction alone and evaluate methods' social organization; treat examples as hypotheses, not universal causal laws. See CONFLICT-0023."
+    },
+    {
+      "id": "SRC-0085",
+      "category": "source_traceability",
+      "title": "m143 declared Locke education manuscript and exact Chinese edition are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m143 Skills declare 《教育漫话》.md, but the complete education main tree contains no matching source manuscript/book folder. Source anchors use internal analysis headings rather than stable Locke section/page locators; exact translation and edition are not specified.",
+      "disposition": "Restore/version the exact source manuscript and identify the Chinese edition/translation; map internal headings to Locke's numbered sections and label R items P/S/O/T. See audit/conflicts/CONFLICT-0024-LOCKE-SOME-THOUGHTS-CONCERNING-EDUCATION-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0086",
+      "category": "source_attribution",
+      "title": "m143 blank-slate doctrine is imported from Locke's Essay and conflated with Some Thoughts Concerning Education",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill attributes Tabula Rasa to the 1693 education treatise; the famous blank-slate account is directly developed in An Essay Concerning Human Understanding (1690), Book II, Chapter I. The education treatise's §1 education claim also explicitly acknowledges natural constitution and genius.",
+      "disposition": "Add the Essay as a separate source; cite §1 of Some Thoughts for the nine-out-of-ten claim and preserve Locke's qualifications; do not infer all traits are acquired. See CONFLICT-0024."
+    },
+    {
+      "id": "SRC-0087",
+      "category": "source_chronology",
+      "title": "m143 presents later modern studies and historical figures as applications in Locke's 1693 book",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Genie, Watts 2018, Lally 2009/2010, Cimpian and later praise research, James Mill/John Stuart Mill, and Franklin's autobiography all postdate 1693 but are placed under 'book applications' or direct validation of Locke.",
+      "disposition": "Move later material to subsequent evidence, historical case, or transfer application sections with independent sources; never call it a case in the 1693 book. See CONFLICT-0024."
+    },
+    {
+      "id": "METH-0085",
+      "category": "source_fidelity",
+      "title": "m143 four-tier priority model misstates Locke's four educational endowments",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Locke §134 explicitly lists virtue, wisdom, breeding, learning; §135 places virtue first. The Skill instead uses body→virtue→manners→learning, omits wisdom, and inserts health/body from a separate §1 framing statement.",
+      "disposition": "Preserve virtue→wisdom→breeding→learning; treat health/body separately and label red-light/reverse-repair rules as distiller operationalization. See CONFLICT-0024."
+    },
+    {
+      "id": "METH-0086",
+      "category": "statistical_accuracy",
+      "title": "m143 Lally habit study misreports median 66 days as average and invents a three-day fatal/reset rule",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Lally et al. report median 66 days to 95% of modeled asymptote among 39 good-fit cases (range 18–254), not a universal mean. Missing one opportunity did not materially affect formation; the study does not establish three consecutive missed days as fatal.",
+      "disposition": "Report median/range and sample subset accurately; remove the three-day reset rule and distinguish one missed opportunity from week-long lapses. See CONFLICT-0024."
+    },
+    {
+      "id": "METH-0087",
+      "category": "causal_attribution",
+      "title": "m143 conflates Watts 2018 marshmallow replication with Kidd 2013 environmental-reliability experiment",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Watts et al. found the achievement association was reduced by about two-thirds after controls, not nearly eliminated, and did not test environmental trust as the causal mechanism. Kidd et al. separately tested environmental reliability and waiting behavior.",
+      "disposition": "Cite the two studies separately and restrict each claim to its design/result; do not infer that environmental trust is the single true cause or direct validation of Locke. See CONFLICT-0024."
+    },
+    {
+      "id": "METH-0088",
+      "category": "citation_integrity",
+      "title": "m143 cited Cimpian-Mu-Weisman 2017 meta-analysis of 150 studies is not bibliographically traceable and effort praise is overgeneralized",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill supplies no title/journal/DOI for the alleged meta-analysis; the stated bibliographic description could not be matched. Mueller & Dweck 1998 is six experiments, not a 150-study meta-analysis; later work shows effort praise can be limited or backfire in some contexts.",
+      "disposition": "Supply exact citation or remove attribution; distinguish experiments/reviews/meta-analyses and use context-sensitive process feedback rather than a universal effort-praise rule. See CONFLICT-0024."
+    },
+    {
+      "id": "METH-0089",
+      "category": "evidence_generalization",
+      "title": "m143 labels the Genie case a natural experiment and uses a single case to infer a universal critical-period rule",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Genie is a single highly atypical deprivation case with trauma, health complications, and interventions; it is not a controlled natural experiment isolating one causal variable or proof of universal irreversible boundaries.",
+      "disposition": "Call it a case study, separate language/trauma/health/intervention factors, and avoid universal irreversibility or direct validation of Locke. See CONFLICT-0024."
+    },
+    {
+      "id": "METH-0090",
+      "category": "operationalization_boundary",
+      "title": "m143 rule-minimization and seven-step loop turn few rules into an unsupported universal ≤3 and 100% execution constraint",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Locke recommends few important rules and consistency but does not specify a maximum of three or universal 100% execution; safety and compliance domains require context-specific rules and exception handling.",
+      "disposition": "Label ≤3 as optional heuristic; use feasibility/reliability tests and explicit exceptions; distinguish simple household rules from safety/technical procedures. See CONFLICT-0024."
+    },
+    {
+      "id": "METH-0091",
+      "category": "authorship_attribution",
+      "title": "m143 seven-step loop and autonomy-handover test are distiller systematizations, not Locke's explicit seven-step method",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The seven-step pipeline combines dispersed Locke concepts with modern habit design, feedback templates, and withdrawal tests. The unique 'no longer need the system' criterion and 90-day/30-day tests are not prescribed by the 1693 text.",
+      "disposition": "Label as distiller reconstruction/operationalization; separate Locke's educational aims from modern habit/withdrawal testing and retain exceptions for professional/safety support. See CONFLICT-0024."
     }
   ],
   "change_log": [
