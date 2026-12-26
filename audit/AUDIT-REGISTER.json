@@ -3441,6 +3441,102 @@
       "status": "open",
       "evidence": "The Skill marks Principle 7 quote B-level from a secondary excerpt, but the 2010 book contains the exact five-stage self-directed-learning cycle in Figure 7.1 and surrounding text at pp. 191–192; Appendix F also contains the Exam Wrapper.",
       "disposition": "Upgrade quote/source grade to A-level with exact Chapter 7 page/Figure 7.1 locator; retain Zimmerman (2001) as lineage, not replacement for primary citation. See CONFLICT-0034."
+    },
+    {
+      "id": "SRC-0155",
+      "category": "source_traceability",
+      "title": "m155 declared source manuscript and exact Chinese edition of Situated Learning are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m155 Skills declare 《情境学习：合法的边缘性参与》.md, but the complete education main tree contains no matching manuscript/book folder. Internal analysis headings are used as source locators; exact Chinese translation and page mapping are missing.",
+      "disposition": "Restore/version the exact manuscript and Chinese edition; record the full 1991 English bibliographic details; map internal anchors to original pages and label R items P/S/O/T. See audit/conflicts/CONFLICT-0035-LAVE-WENGER-SITUATED-LEARNING-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0156",
+      "category": "theory_chronology",
+      "title": "m155 community-of-practice three-dimension model is attributed to Lave & Wenger 1991 without separating Wenger 1998",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill's mutual engagement/joint enterprise/shared repertoire triad is the well-known framework elaborated by Wenger in 1998. Lave & Wenger 1991 define CoP relationally as relations among persons, activity, and world over time and overlapping communities.",
+      "disposition": "Add Wenger (1998) as a separate source for the three dimensions; keep the 1991 relational definition/LPP distinct. See CONFLICT-0035."
+    },
+    {
+      "id": "METH-0155",
+      "category": "authorship_attribution",
+      "title": "m155 five-step apprenticeship participation method is a distiller workflow, not an author-prescribed Lave–Wenger procedure",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The five-step identify community→obtain peripheral position→participate→move to center→identity transformation sequence is labelled inference in R but I claims the book turns LPP into a five-step method; the 1991 book does not prescribe this exact checklist.",
+      "disposition": "Label as distiller operationalization and separate source concepts from added order/completion criteria. See CONFLICT-0035."
+    },
+    {
+      "id": "METH-0156",
+      "category": "conceptual_misinterpretation",
+      "title": "m155 LPP is reduced to a universal linear periphery-to-one-center path and mandatory full membership",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill says periphery is always a starting point and learners must move to the center. The 1991 primary text explicitly warns there is no single core/center or linear model of skill acquisition; peripherality can empower or disempower and trajectories vary.",
+      "disposition": "Replace mandatory center movement with multiple participation trajectories; distinguish full participation from one organizational center or promotion ladder. See CONFLICT-0035."
+    },
+    {
+      "id": "METH-0157",
+      "category": "conceptual_boundary",
+      "title": "m155 learning-curriculum/teaching-curriculum distinction is turned into a blanket superiority ranking",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill says real learning curriculum is superior to teaching curriculum and whole practice superior to fragmented knowledge. Lave & Wenger define different perspectives/resources; they do not prescribe replacing formal teaching with unstructured practice, and learning curriculum can coexist with teaching curriculum.",
+      "disposition": "Describe the concepts as different but interacting curricula; remove the blanket superiority claim and retain context-sensitive complementarity. See CONFLICT-0035."
+    },
+    {
+      "id": "METH-0158",
+      "category": "causal_overgeneralization",
+      "title": "m155 situated-learning lens makes context rupture the universal root cause of transfer failure",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill treats context rupture as the root cause of 'learned but cannot use' and frames abstract instruction as the main source. Lave & Wenger critique context-free acquisition/transfer models but do not establish this as a universal cause or reject all formal teaching.",
+      "disposition": "Use context rupture as one hypothesis among prior knowledge, cognitive load, task design, practice, feedback, and motivation; preserve the source's critique without universalizing. See CONFLICT-0035."
+    },
+    {
+      "id": "METH-0159",
+      "category": "method_attribution",
+      "title": "m155 ethnographic-case Skill turns the book's case-based argument into a formal protocol and overstates generalization",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The four-step field→cross-case comparison→abstraction→critique method and three-case minimum are distiller-created; the 1991 book uses theoretically selected ethnographic/apprenticeship cases but does not prescribe this exact research protocol or statistically representative generalization.",
+      "disposition": "Label as distiller qualitative-analysis heuristic; state case-selection logic, negative cases, and boundary conditions before generalizing. See CONFLICT-0035."
+    },
+    {
+      "id": "METH-0160",
+      "category": "source_example_integrity",
+      "title": "m155 A1 labels generic onboarding, medical-student, and personal-learning applications as book cases",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "New-employee onboarding and personal entry into a field are distiller transfer scenarios; the medical-student hospital internship is not among the 1991 book's core cases. Actual book cases include midwives, tailors, quartermasters, meat cutters, and non-drinking alcoholics.",
+      "disposition": "Move generic scenarios to distiller transfer/hypothetical applications; reserve book-case labels for documented examples with chapter/page references. See CONFLICT-0035."
     }
   ],
   "change_log": [
