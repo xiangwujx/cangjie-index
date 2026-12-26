@@ -229,3 +229,12 @@
 - 最新head：`93566c2f48bf0604ec704d606505fa11e070f9d7`；相对main ahead 270、behind 1。
 - PR仍Open/Draft/未合并；latest head workflow runs=0、combined status entries=0，无CI结果。
 - 当前mergeable=false；未执行rebase、merge或force update。
+
+
+## 2026-12-26｜陈鹤琴m168六卡版本与样本整改
+
+- 核对1925年初版与1930/1933年再版本，补入版本边界和再版本印刷页码。
+- 明确1933年再版本27天/357问句与2008年《全集》270天记载冲突；暂以可直接回读的再版本正文为准，初版异文仍待核。
+- 区分Smith & Hall 1247份问卷答案、568名儿童知识测验、两名侄子观察、Book & Nowell 124名大学生外部研究、陈鹤琴172名学生理解性学习测验（有效n=165）和镜画试验。
+- 镜画天数357/353 OCR仍待核并排除；照片不能单独证明发展规律；环境因果链与五步回验标为蒸馏者综合。
+- 修订m168六张Skill，更新catalog/README并重新生成SKILL-INDEX；审计报告追加第64节，当前状态文件追加第23节。
