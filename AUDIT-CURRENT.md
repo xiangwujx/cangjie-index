@@ -1328,3 +1328,21 @@
 - **GitHub状态**：教育学仓库PR #1仍为Open/Draft/未合并；head为348c30d5e8d549a1acd469351411e350f0be4376；changed_files=532，列表与PR元数据一致；当前head无workflow runs。未执行merge、rebase或force update。
 - **下一项**：m127《把整个心灵献给孩子》——瓦西里·苏霍姆林斯基。
 
+
+
+## 2026-12-26｜m127 Vasyl Sukhomlynsky《Serdtse otdaiu detiam》七卡专项审计
+
+- **版本核对**：俄文初版1969年；2012年基辅版由Olga Sukhomlynska整理，依据作者1966年手稿；Alan Cockerill 2016年英译本*My Heart I Give to Children*据2012年版翻译。中文版本包括2022年漓江出版社靳芳、杜林杰译本（ISBN 9787540791780）及2023年人民教育出版社版（ISBN 9787107372810）；本组实际使用的中文译本/印次未确认。2016英译本页码不能直接套用到中文版本。
+- **原著性质**：作者明确说明本书记录的是与特定儿童群体进行的五年教育实践，不是普遍适用的教学手册；31名六岁儿童及家庭走访见Part One pp.15–30。
+- **七卡修订**：
+  1. connect-before-correct：删除本书中未找到的“玫瑰送病中奶奶”故事及错误拼接的季娜家庭史；改用Sashko、Vanya悲伤案例，突出保护隐私、不强迫披露、同伴支持。“先理解再介入”明确为蒸馏者流程。
+  2. five-education-lens：将“德智体美劳”标为中文框架映射，不冒充作者明确五分法；删除“每项活动必须五育俱全”的要求，改为项目层面检查发展是否失衡。
+  3. joy-calibration：把“快乐是教育有效的第一信号”降为兴趣和成功体验是重要支持条件；“兴致高点收尾”及次日复测标为蒸馏者工具。
+  4. living-knowledge：确认“A thousand problems from the maths book of life”为原著章节；删除季娜为奶奶菜园算播种量的未核实案例；将“知识在被需要时才学习”限定为设计启发，不写成普遍规律。
+  5. self-esteem-guard：删除“自尊如玫瑰露珠”误引，改用原著“劳动的欢乐、学习成功的欢乐、自我价值和自豪感”论述；以Alyosha、Misha和Petrik案例说明羞辱性评分与成功体验。
+  6. study-the-child：确认31名儿童及家庭走访；删除本书未支持的“观察2700名学生”说法；“一人一档”明确为蒸馏者记录建议；纠正将Sashko经历混入季娜个案的错误。
+  7. word-source-journey：保留“词语源头旅行”和“ЛУГ”草地练习；删除“苏霍姆林斯基不从拼音起步”的绝对说法，明确原著不排斥独立语音分析；纠正季娜“奶奶菜园第一篇文章”案例。
+- **m127状态**：七张全部修改/待核；无删除；原始蒸馏稿及实际中文底本未定位；不验收通过。
+- **GitHub状态**：教育学仓库PR #1仍为Open/Draft/未合并；head为3568d47d10292ead0defde26c53b685f2201e118；changed_files=539，列表与PR元数据一致；当前head无workflow runs。未执行merge、rebase或force update。
+- **下一项**：m128《孩子是个哲学家》——皮耶罗·费鲁奇。
+
