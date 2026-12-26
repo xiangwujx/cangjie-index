@@ -2565,6 +2565,114 @@
       "status": "open",
       "evidence": "The Skill ranks direct physical experience above pictures/screens as a general rule; Pestalozzi's Letter X discusses sensory experience through sight and hearing and describes illustrated boards/books as intentional supports, not merely inferior substitutes.",
       "disposition": "Distinguish passive display from purposeful mediated representation; evaluate attention, discrimination, comparison, conceptual judgment, and accessibility rather than applying a blanket media hierarchy. See CONFLICT-0025."
+    },
+    {
+      "id": "SRC-0098",
+      "category": "source_traceability",
+      "title": "m145 declared source is a 1989 journal article, not a book, and its analysis manuscript is absent",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The declared Brown, Collins & Duguid work is a 1989 Educational Researcher article, 18(1), 32–42, not a standalone book. The complete education main tree contains no matching analysis manuscript; source_chapter labels such as '第5节五步流程' are internal analysis headings, not article sections.",
+      "disposition": "Record full article citation/DOI/pages, restore/version the analysis manuscript, map internal headings to original pages, and label R items P/S/O/T. See audit/conflicts/CONFLICT-0026-BROWN-COLLINS-DUGUID-SITUATED-COGNITION-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0099",
+      "category": "source_attribution",
+      "title": "m145 six-method cognitive apprenticeship framework is sourced to the wrong 1989 work",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Brown, Collins & Duguid (1989) propose cognitive apprenticeship and explicitly cite Collins, Brown & Newman as a separate forthcoming work. The six methods are developed in the separate Collins, Brown & Newman 1989 chapter, not solely in the situated-cognition article.",
+      "disposition": "Add Collins, Brown & Newman (1989) as a separate primary source; attribute six methods to that chapter and situated cognition/cultural argument to Brown, Collins & Duguid. See CONFLICT-0026."
+    },
+    {
+      "id": "METH-0098",
+      "category": "authorship_attribution",
+      "title": "m145 five-step situated-design method is a distiller workflow, not a procedure in the 1989 article",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The authenticity→concept tool→tacit interview→cognitive apprenticeship→culture contrast sequence is assembled from article ideas and internal analysis headings; no author-prescribed five-step procedure is established in the 1989 article.",
+      "disposition": "Label as distiller reconstruction; distinguish source concepts from the analyst's ordering, criteria, and stop rules. See CONFLICT-0026."
+    },
+    {
+      "id": "METH-0099",
+      "category": "method_attribution",
+      "title": "m145 structured tacit-expert interview protocol is not prescribed by Brown, Collins & Duguid",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The observe 2–3 times, record hesitation, ask structured questions, and extract three tacit judgments procedure is anchored to internal analysis sections, not the 1989 article's source text.",
+      "disposition": "Label as distiller knowledge-elicitation procedure; cite independent cognitive task analysis/expert elicitation research if treated as evidence-based. See CONFLICT-0026."
+    },
+    {
+      "id": "METH-0100",
+      "category": "operationalization_boundary",
+      "title": "m145 culture-contrast and authenticity rubrics are analyst checklists, not fixed source procedures",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The five culture dimensions, three-tier authenticity rating, four-row comparison, and redesign table are useful operationalizations but are not prescribed as such in the 1989 article.",
+      "disposition": "Label dimensions and rubrics as distiller tools; preserve source-level authentic activity/school culture concepts and avoid universal definitions. See CONFLICT-0026."
+    },
+    {
+      "id": "METH-0101",
+      "category": "evidence_characterization",
+      "title": "m145 describes Anderson, Reder & Simon (1996) as a failed context-group experiment rather than a critical review",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The 1996 paper reviews four situated-learning claims and empirical literature; it is not itself one head-to-head randomized comparison of a context group with direct instruction.",
+      "disposition": "Describe it as a critical review; cite individual empirical studies for specific comparative outcomes and identify design/sample/outcome. See CONFLICT-0026."
+    },
+    {
+      "id": "METH-0102",
+      "category": "source_example_integrity",
+      "title": "m145 school-math/street-math case includes analyst-generated examples presented as source cases",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The 3x+5=11 equation and current buy/sell/dosing/scaffolding comparison are not identified as verbatim examples in Brown, Collins & Duguid; the article draws on separate everyday-mathematics research.",
+      "disposition": "Label the equation/scenarios as distiller illustrations and cite the original everyday-mathematics studies for empirical claims. See CONFLICT-0026."
+    },
+    {
+      "id": "METH-0103",
+      "category": "conceptual_boundary",
+      "title": "m145 concept-as-tool equates concept understanding with participation too strongly unless weak/strong situated claims are separated",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The article says knowledge is situated and 'in part' a product of activity, context, and culture; the Skill's headline equation 'learn concept = learn use = participate' can be read as a stronger identity claim, despite later caveats.",
+      "disposition": "Preserve the qualified 'in part' source claim; label the equation as a strong distiller slogan and acknowledge explicit definitions/abstraction/new theoretical concepts. See CONFLICT-0026."
+    },
+    {
+      "id": "METH-0104",
+      "category": "conceptual_boundary",
+      "title": "m145 indexicality lens turns contextual dependence into a binary lab-reasoning versus life-reasoning rule",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The article argues meaning depends partly on context and activity; the Skill's 'lab reasoning ≠ life reasoning' headline can be read as categorical non-equivalence and may reject formal abstraction despite its own weak/strong caveat.",
+      "disposition": "Describe differing contextual cues/constraints, test which cues matter, and preserve abstract practice/formal representations and transfer across contexts. See CONFLICT-0026."
     }
   ],
   "change_log": [
