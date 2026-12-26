@@ -2457,6 +2457,114 @@
       "status": "open",
       "evidence": "The seven-step pipeline combines dispersed Locke concepts with modern habit design, feedback templates, and withdrawal tests. The unique 'no longer need the system' criterion and 90-day/30-day tests are not prescribed by the 1693 text.",
       "disposition": "Label as distiller reconstruction/operationalization; separate Locke's educational aims from modern habit/withdrawal testing and retain exceptions for professional/safety support. See CONFLICT-0024."
+    },
+    {
+      "id": "SRC-0092",
+      "category": "source_traceability",
+      "title": "m144 declared Pestalozzi source manuscript and exact Chinese edition are absent; the 1801 book's letter count is misstated",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m144 Skills declare 《葛笃德如何教育她的子女》.md, but the complete education main tree contains no matching manuscript/book folder. The authoritative 1801 source says the work contains 14 letters to publisher Gessner; the 15 web pages include a 1820 preface plus 14 letters.",
+      "disposition": "Restore/version the exact source manuscript and translation; correct 14 letters and distinguish the 1820 preface; map internal analysis headings to original letters and label R items P/S/O/T. See audit/conflicts/CONFLICT-0025-PESTALOZZI-HOW-GERTRUD-TEACHES-HER-CHILDREN-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0093",
+      "category": "source_chronology",
+      "title": "m144 Stans case is misattributed to the 1801 book and its size/duration are incorrect",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill says Stans was a one-year, 130-child trial in the 1801 book. The institutional biography states the school opened 14 Jan 1799, had over 80 children after six weeks, and Pestalozzi left 9 Jun 1799; the Stanser Brief is separate and was published in 1807.",
+      "disposition": "Correct Stans dates and size; add Stanser Brief as separate source; distinguish Stans 1799 from the 1801 book based on Burgdorf 1799–1801. See CONFLICT-0025."
+    },
+    {
+      "id": "SRC-0094",
+      "category": "quotation_integrity",
+      "title": "m144 mislabels the ABC of Anschauungskunst and conflates it with the head-heart-hand triad",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Letter IX describes Anschauung as foundation of knowledge; Letter X distinguishes Anschauung from Anschauungskunst and uses ABC of Anschauungskunst specifically for form. The 1801 elemental fields are form, number, word; head-heart-hand is linked to the separate Stans moral-education sequence.",
+      "disposition": "Split exact claims by letter and distinguish Anschauung/Anschauungskunst, form-number-word, and Stans head-heart-hand. Mark Chinese summaries as paraphrase unless verbatim. See CONFLICT-0025."
+    },
+    {
+      "id": "METH-0092",
+      "category": "authorship_attribution",
+      "title": "m144 five-step loop and ruins principle are distiller reconstructions, not Pestalozzi-authored universal procedures",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The five-step loop integrates principles from multiple letters and Stans material; the Stans episode is a historically situated case, not a controlled worst-condition stress test proving general efficacy.",
+      "disposition": "Label the loop as distiller reconstruction; treat Stans as a contextual historical case and separate the 1801 text from the 1799 experience. See CONFLICT-0025."
+    },
+    {
+      "id": "METH-0093",
+      "category": "conceptual_boundary",
+      "title": "m144 head-heart-hand is converted into a universal per-lesson balance rubric",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The head-heart-hand connection appears in the Stans moral-education account as feeling/action/thinking; the Skill turns it into a universal lesson-level three-dimension balance rule with automatic downgrade, which the 1801 text does not prescribe.",
+      "disposition": "Identify head-heart-hand as broader educational anthropology/Stans sequence; distinguish from form-number-word and label balance/downgrade as a heuristic. See CONFLICT-0025."
+    },
+    {
+      "id": "METH-0094",
+      "category": "causal_inference",
+      "title": "m144 CPA/TIMSS and Montessori lineage claims infer direct influence and causal efficacy from structural similarity",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill calls Singapore CPA completely isomorphic to Pestalozzi and TIMSS outcomes historical evidence of the 1801 method's measurable advantage; structural similarity and country-level achievement do not establish direct lineage or causality. Montessori transmission is also not sourced.",
+      "disposition": "Label CPA as structural analogy absent a transmission chain; cite Bruner/Singapore curriculum history and TIMSS separately; substantiate Montessori influence historically. See CONFLICT-0025."
+    },
+    {
+      "id": "METH-0095",
+      "category": "operationalization_boundary",
+      "title": "m144 self-activity Skill invents 60% learner activity and 10-minute lecture thresholds",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The 1801 text supports learner self-activity and self-development but does not set 60% class activity or a 10-minute teacher-explanation cap; thresholds lack age/task/accessibility evidence.",
+      "disposition": "Label numeric thresholds as optional heuristics or remove; judge meaningful learner work and evidence of understanding, while allowing modelling and teacher guidance. See CONFLICT-0025."
+    },
+    {
+      "id": "METH-0096",
+      "category": "method_boundary",
+      "title": "m144 psychological-order Skill overgeneralizes a universal speaking-writing-reading sequence and vague later scientific confirmation",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The 1801 letters describe differentiated sequences across sound/word/language, drawing/writing, and reading; the Skill compresses them into speak→write→read and claims later verification by Herbart/Piaget without specific sources.",
+      "disposition": "Specify sequence by subdomain with exact letter/page anchors; label summary as such; cite named later comparisons and avoid claiming direct empirical validation. See CONFLICT-0025."
+    },
+    {
+      "id": "METH-0097",
+      "category": "conceptual_boundary",
+      "title": "m144 intuition anchoring turns mediated representation into a universally inferior form of intuition",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The Skill ranks direct physical experience above pictures/screens as a general rule; Pestalozzi's Letter X discusses sensory experience through sight and hearing and describes illustrated boards/books as intentional supports, not merely inferior substitutes.",
+      "disposition": "Distinguish passive display from purposeful mediated representation; evaluate attention, discrimination, comparison, conceptual judgment, and accessibility rather than applying a blanket media hierarchy. See CONFLICT-0025."
     }
   ],
   "change_log": [
