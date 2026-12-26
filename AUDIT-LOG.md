@@ -932,3 +932,22 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 - **GitHub状态**：教育学仓库PR #1仍为Open/Draft/未合并；head为44ba846007f0746d087e5ea2a72d38a6d586f960；changed_files=511，列表与PR元数据一致；当前head无workflow runs。未执行merge、rebase或force update。
 - **下一项**：m123《内在动机：自主掌控人生的力量》——爱德华·L.德西、理查德·弗拉斯特。
 
+
+
+## 2026-12-26｜m123 Deci/Flaste《Why We Do What We Do》七卡专项审计
+
+- **版本核对**：Edward L. Deci with Richard Flaste, Why We Do What We Do: The Dynamics of Personal Autonomy（Putnam, 1995）；1996年Penguin平装版使用副标题Understanding Self-Motivation。中文译本《内在动机：自主掌控人生的力量》，王正林译，机械工业出版社2020年版，ISBN 9787111660231。
+- **理论来源分层**：三种基本心理需要属于Deci与Richard M. Ryan共同发展的自我决定理论；目标内容分类主要来自Kasser与Ryan 1993/1996研究；奖励元分析来自Deci、Koestner、Ryan 1999年研究。不可把这些外部研究都归为Deci/Flaste这本通俗著作的独立原创。
+- **七卡修订**：
+  1. aspiration-compass：目标内容分类明确归于Kasser与Ryan；区分三类内在目标、三类外在目标，并说明1996年扩展研究另列身体健康这一第七类；群体相关不能写成个体因果。
+  2. autonomy-support-five：五项操作明确为蒸馏者清单，不是原著编号的五原则；参与式评估不等于取消外部标准和反馈。
+  3. controlling-informational-reframe：控制性与信息性意义不是所有刺激必然二分；同一奖励可能兼有两种功能，须看任务、情境与接收者体验。
+  4. internalization-ladder：补入外在调节；区分内摄、认同、整合；整合调节仍是外在动机，不等于内在动机。
+  5. motivation-nine-step：九步闭环明确为蒸馏者综合流程；“动机修复比破坏慢十倍”只可视为修辞提醒，不能当作量化规律。
+  6. soma-reward-test：Soma拼图经典研究按1971年发表版本标注；1999年128项研究元分析限定于特定预期有形奖励和任务条件；“索玛测试”是启发式问题，不是标准化测验。
+  7. three-needs-audit：三需要理论归于Deci与Ryan；温度计为蒸馏者观察工具，不是临床量表；删除“动机问题十有八九是营养问题”的无依据比例断言。
+- **证据边界**：1995/1996英文版本、2020年中文译本书目信息及相关外部研究已核；原始蒸馏MD未在资料库定位，内部节号与逐字引文待核。
+- **m123状态**：七张全部修改/待核；未删除Skill；不验收通过。
+- **GitHub状态**：教育学仓库PR #1仍为Open/Draft/未合并；head为60c2141584781260abd1bd1fe97d5c134d85d037；changed_files=518，列表与PR元数据一致；当前head无workflow runs。未执行merge、rebase或force update。
+- **下一项**：m124《论教育之宗旨》——王国维。
+
