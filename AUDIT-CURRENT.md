@@ -1228,3 +1228,23 @@
 - **GitHub状态**：教育学仓库PR #1仍为Open/Draft/未合并；head为ee000768e2f7928a234a350415d7ee520ef79b87；changed_files=511，列表与PR元数据一致；当前head无workflow runs。未执行merge、rebase或force update。
 - **下一项**：m122《童年与社会》——埃里克·埃里克森。
 
+
+
+## 2026-12-26｜m122 Erik H. Erikson《童年与社会》七卡专项审计
+
+- **版本核对**：英文原著为Erik H. Erikson, Childhood and Society, 2nd edition, revised and enlarged, W. W. Norton, 1963，445页。2018年中文译本由高丹妮、李妮翻译，世界图书出版公司出版，ISBN 9787519239923。1992年罗一静等编译、学林出版社版为290页选译/编译本，不可与2018年译本混用。1968年Identity: Youth and Crisis为另一部独立著作。
+- **七卡范围**：configuration-comparison、crisis-reframe、eight-stage-map、history-relativity、identity-seam、read-situation-four-questions、zone-mode-form。
+- **主要修订**：
+  1. 统一书目版本信息，明确1992年选译/编译本与2018年译本的差异，并区分1968年独立著作。
+  2. crisis-reframe：把“危机”界定为发展张力，不强制解释成清醒的A/B选择；发展性张力与临床问题可以并存。
+  3. identity-seam：身份认同改为持续整合过程；“接缝/妥协”明确为蒸馏者解释隐喻，不是Erikson正式定义或一次性事件。
+  4. eight-stage-map：阶段框架不作年龄常模；晚年反复讲述不能单独证明生命整合，需考虑记忆、健康、孤独与表达意愿。
+  5. read-situation-four-questions：四问明确为蒸馏者工具、非原著程序和非穷尽分类；不强迫个案归类；身体节律问题按相关性使用。
+  6. configuration-comparison：修正苏族/尤洛克案例的群体本质化表达；比较时暂缓简单排序，但不以此回避权利、伤害与规范评价。
+  7. zone-mode-form：区域、器官模式、社会心理形式属于精神分析理论结构，不是现代神经科学确证的单向因果链；删除“每半日只推进一种模式”的任意课程规则。
+  8. history-relativity：确认Sam与Marine为两份不同病例史，不能写成同一症状的跨情境对照实验。
+- **证据边界**：1963年英文第二版目录、馆藏书目、2018年中文译本书目信息和相关章节页码已核；原始蒸馏底本LY.md未在资料库定位，内部节号与逐字引文待补证。
+- **m122状态**：七张全部修改/待核；未删除Skill；不验收通过。
+- **GitHub状态**：教育学仓库PR #1仍为Open/Draft/未合并；head为44ba846007f0746d087e5ea2a72d38a6d586f960；changed_files=511，列表与PR元数据一致；当前head无workflow runs。未执行merge、rebase或force update。
+- **下一项**：m123《内在动机：自主掌控人生的力量》——爱德华·L.德西、理查德·弗拉斯特。
+
