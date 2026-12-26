@@ -575,3 +575,27 @@ m80—m100共21个材料组，第一轮逐组核查书目/版本、作者原文�
 - m100注明Selwyn第三版2022；第二层数字鸿沟追溯Hargittai等来源；四层定义、五相炒作周期、三问审计标为蒸馏者操作化。
 
 catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX按catalog重新生成，当前128册、886张有效Skill（原893为过期计数）。m80—m100仅第一轮修改/待核，尚未独立验收；下一项按目录顺序为m101。
+
+
+## 2026-12-26｜m80 列夫·维果茨基《思维与语言》七卡专项审计
+
+### 版本与底本
+- 中文版：李维译，北京大学出版社2010年版，184页，ISBN 9787301179437；大学图书馆书目将作品语种标为chi/rus，故不能默认该译本直接译自1962或1986英文版。俄文具体底本版次仍待核实。
+- 英文对照：1962年Hanfmann、Vakar英译；1986年MIT Press修订扩充版由Alex Kozulin编辑。不同语言版本页码不可互换。
+- 原始中文蒸馏MD未在Library检索到，中文译本逐页核验未完成。
+
+### 七卡复核与修订
+- 七张全部复读并修订：concept-dual-track、concept-formation-stages、internalization-from-outside-in、language-mediation、private-speech-protection、scaffold-fade-rhythm、zpd-zone-locator。
+- concept-formation-stages：纠正为三大阶段——含混堆积、复合思维、概念思维；复合思维内部包含联想、链式、集合、弥散、假概念等形式，潜在概念为重要过渡形态。删除原著“四阶段”误标。
+- concept-dual-track：日常概念与科学概念是相互作用的发展线；“双轨制”是分析性概括，不是作者正式命名的程序。
+- internalization-from-outside-in：以社会言语→自我中心言语→内部言语的变化为核心；“社会→符号→个体”是蒸馏者简写，不是原著固定三步公式；删除“内化永远不完全”的绝对结论。
+- language-mediation：删除未经核实的“语言是思维的骨骼”引文；改为语言参与思维形成与组织，但思想不完全等同于语言。“心理工具”作为维果茨基更广泛理论背景，不冒充本书独立章节模型。
+- private-speech-protection：纠正原著术语为自我中心言语（egocentric speech）；private speech是后续研究常用术语。将“绝不打断”改为先判断任务调节功能，再作情境化回应。
+- scaffold-fade-rhythm：明确脚手架概念由Wood、Bruner、Ross等后续研究发展，不是维果茨基原著术语；独立表现只能作为掌握/内化证据，不能直接证明内部过程已经完成。
+- zpd-zone-locator：最近发展区在原著第6章有依据；三区定位是蒸馏者操作化，不是作者正式三分法。
+- m80七卡均为“修改/待核”，不验收通过；原始蒸馏MD和中文页码待补。
+
+### 分支与PR状态（本次核验时）
+- 教育学PR #1：Open、Draft、未合并；head ec8bdb7608b20f5b2a85fe3695ca23355ed23699；相对main ahead 1078、behind 1；changed_files=372；文件列表与REST一致；最新head workflow runs=0，无CI结果。
+- 未执行merge、rebase或force update。
+- 下一项：教育学m81《教育心理学》，继续逐库审计。
