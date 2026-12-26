@@ -720,3 +720,27 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 - 教育学PR #1：Open、Draft、未合并；head 81129f037deb6d539f4190f4275046f831b522b9；相对main ahead 1331、behind 1；changed_files=428（425张Skill路径+3个目录文件）；最新head workflow runs=0，无CI结果。
 - 未执行merge、rebase或force update。
 - 下一项：教育学m86《道德发展心理学：道德阶段的本质与确证》（1984 Vol. II及相关方法论来源）。
+
+
+## 2026-12-26｜m86 柯尔伯格《道德发展心理学：道德阶段的本质与确证》七卡专项审计
+
+### 版本与底本
+- 英文版：*The Psychology of Moral Development: The Nature and Validity of Moral Stages*（*Essays on Moral Development*, Vol. II），Harper & Row，1984年，xxxvi+729页，ISBN 0060647612 / 9780060647612。
+- 中文版：《道德发展心理学：道德阶段的本质与确证》，郭本禹等译，华东师范大学出版社2004年版，711页，ISBN 7-5617-3893-5。
+- 2026年Kohlberg解析稿原始MD未在Library定位；本轮按各卡标明的原著、评分手册和外部文献分别核对。
+
+### 七卡复核与修订
+- 七张全部复读并修订：conflict-restoration-five-step、judgment-action-gap、reason-structure-extraction、six-fallacy-audit、stage-not-label、three-line-reading、withdrawal-condition。
+- conflict-restoration-five-step：五步冲突化解流程明确为蒸馏者教学模型，不归为Kohlberg原方法；“加一”不写成固定、已被普遍验证的跨度。
+- judgment-action-gap：Rest（1986）四过程模型明确归属Rest；社会氛围、制度压力是情境因素，不是Rest四过程组件。1985 Just Community章节页码统一为27–86。
+- reason-structure-extraction：“该不该—为什么—角色互换”是初步澄清工具，不是正式MJI或Standard Issue Scoring；混合理由与主导结构限制保留。
+- six-fallacy-audit：六类审计清单及隐藏前提重建明确为蒸馏者工具，不归为Kohlberg自我批判；Gilligan、Turiel、Snarey、Haidt、Rest各自批评对象不同，不拼成单一反驳。
+- stage-not-label：阶段结构不等于人格标签；混合理由常见，阶段5/6评分边界是测量问题，不等于无人达到阶段6。
+- three-line-reading：三线并读是蒸馏者读法；评分体系不独立区分阶段6，不能改写为Kohlberg晚年自承“没有实例”。
+- withdrawal-condition：可修正性审计为蒸馏者方法；Popper/Lakatos是比较资源，不等同于所有规范主张都必须满足单一经验可证伪条件。Kohlberg 1984 Vol. II pp.270–274的阶段6推测性理论地位与1987评分操作边界分开。
+- m86七卡均为“修改/待核”，不验收通过。
+
+### 分支与PR状态（本次核验时）
+- 教育学PR #1：Open、Draft、未合并；head 12e49636cfa6003766969c3a9fb7ba484287193e；相对main ahead 1386、behind 1；changed_files=428（425张Skill路径+3个目录文件）；最新head workflow runs=0，无CI结果。
+- 未执行merge、rebase或force update。
+- 下一项：教育学m87《什么是教育》（雅斯贝尔斯1977年德文选编本；非生前编定的同名专著）。
