@@ -1113,6 +1113,30 @@
       "status": "accepted",
       "evidence": "m80-zpd-zone-locator presents '独立区—ZPD—恐慌区' as a three-zone locator and includes a shoe-tying example with a one-/two-week outcome. The card acknowledges relationality and operationalization, but does not consistently distinguish this analyst-built taxonomy and illustrative timing from Vygotsky's original theory; the named analysis source is absent from the repository tree. See CONFLICT-0004.",
       "disposition": "Label the three-zone scheme as a later operationalization, not Vygotsky's own three-part theory; label the shoe-tying case as illustrative unless independently documented; remove predictable timing claims. No original Skill edits."
+    },
+    {
+      "id": "SRC-0028",
+      "category": "source_attribution",
+      "title": "m168/m173/m174 cite analysis-source books and internal chapter anchors not delivered in the education repository",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "The education repository main-branch complete recursive tree (1,794 paths; truncated=false) has no path matching 《儿童心理之研究》, 《艺术与人的发展》, 《艺术般的涂鸦》 or their named authors. Relevant Skills use internal headings such as '发展程序框架', '五步可复用流程', '三领域章' and '涂鸦观察法' as source_chapter anchors. These are analysis-source locations, not primary-book chapter/page references. See CONFLICT-0005.",
+      "disposition": "Restore/archive named analysis sources; separate primary source chapter/page from analysis-source section fields; verify empirical and historical claims against specified editions. No original Skill edits."
+    },
+    {
+      "id": "METH-0013",
+      "category": "method_validity",
+      "title": "m174 four-stage drawing sequence and million-drawing archive require explicit Kellogg/Gardner attribution split",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted",
+      "evidence": "m174 is indexed to Howard Gardner's 《艺术般的涂鸦》 but presents placement/shape/design/pictorial as a Gardner framework and describes the million-drawing archive in Gardner's book. Rhoda Kellogg is explicitly identified as author of 'Understanding Children's Art' in the ERIC-hosted 1983 volume contents (pp. 67 onward), and that chapter names the four stages; additional scholarship describes the taxonomy as Kellogg's. The current cards do not clearly distinguish Kellogg's original taxonomy/archive, Gardner's later interpretation/adaptation, and the distiller's five-step workflow. See CONFLICT-0005.",
+      "disposition": "Attribute the taxonomy and archive to Kellogg where appropriate; cite Gardner separately for his own discussion/adaptation with exact page; label the five-step workflow analyst-built; avoid treating stages as a universal diagnostic scale. No original Skill edits."
     }
   ],
   "change_log": [
@@ -1406,6 +1430,10 @@
     {
       "date": "2026-12-26",
       "change": "Added four developmental-theory audit findings (SRC-0026, SRC-0027, METH-0011, METH-0012) after reviewing 28 Skills across Erikson, Piaget and Vygotsky clusters in the education repository. No original Skill files modified."
+    },
+    {
+      "date": "2026-12-26",
+      "change": "Added SRC-0028 and METH-0013 after targeted review of Chen Heqin and Gardner/Kellogg art-development clusters m168, m173 and m174. No original Skill files modified."
     }
   ],
   "inventory": {
