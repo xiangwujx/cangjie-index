@@ -853,3 +853,21 @@ Colby与Kohlberg 1987年评分手册前言要求Volume I/II配合使用，并指
 
 处置：七张均保留；优先修正原文顺序和思想来源链。
 
+
+
+## 六十、教育学库PR #1第二轮独立复核（2026-12-26）
+
+更新报告：`audit/remediation/EDU-PR1-INDEPENDENT-REVIEW-2026-12-26.md`
+
+本轮逐文件核对确认：
+- PR仍为Draft，20个文件，m85/m86仅覆盖10张卡，另有4张未纳入。
+- m168-theory-case-conclusion存在I段27天、A1段270天的文件内冲突；1925初版下册pp.11-12已确认27天，必须统一。
+- m132-indicator-audit仍写页码待补，但Flavell 2002第四版p.97、pp.200-201已核得。
+- m154 A2仍残留“不同发展阶段”，需改为认知准备、先备经验、文化位置和支持条件。
+- m85-dilemma-interview仍未写清Form A/B/C各自规定的三故事组合及其他组合/少于三则故事未充分验证的边界。
+- PR未覆盖m85-ought-from-is、m86-judgment-action-gap、m86-six-fallacy-audit、m86-withdrawal-condition。
+- m124原文知情意顺序错误、m137其余六卡仍需后续整改。
+- PR中m85-moral-critical-four从Rest改为Snarey，二者代表不同批评维度，不能视为简单替换。
+
+**结论：PR #1暂不合并。** 先修P0/P1阻断项，再同步main并重跑目录、引用、版本与来源回归检查。PR外的卡片继续保持独立整改状态。
+
