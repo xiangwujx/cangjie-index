@@ -771,3 +771,34 @@
 - m69：七张完成英文原著章节、概念来源、术语翻译、方法归属和执行边界专项审计；中文底本映射待补，不能视为中文译本逐页验收完成。
 - m58—m69十二个材料组累计84张Skill完成专项审计；教育学库仍未完成全库验收。
 - 下一项按目录顺序继续m70，先核对书名、版本与七张Skill清单。
+
+
+## 39. 2026-12-26 m70 Spelke《Core Knowledge》七卡审计
+
+### 本轮范围与书目核对
+- 教育学库m70，7张Skill全部回读并修订：building-blocks-lens、combination-flexibility、cross-species-convergence、domain-specificity-check、evidence-weight-audit、five-step-discovery-loop、signature-limits-diagnosis。
+- 重大书目纠正：原目录所列《核心知识：人类先天的认知结构》不是一本书名。核心来源是Elizabeth S. Spelke, “Core Knowledge,” *American Psychologist*, 55(11), 1233–1243 (2000), DOI 10.1037/0003-066X.55.11.1233。该文是获奖演讲，编辑说明注明未经同行评审。
+- 补充来源：Spelke与Kinzler（2007）“Core Knowledge,” *Developmental Science*, 10(1), 89–96, DOI 10.1111/j.1467-7687.2007.00569.x；Spelke（2017）“Core Knowledge, Language, and Number,” *Language Learning and Development*, 13(2), 147–170, DOI 10.1080/15475441.2016.1263572。
+- Library与当前仓库分支未找到原标注Y.md；英文论文及关键外部研究已核对，中文逐页映射待补。
+
+### 主要发现与修订
+- m70-building-blocks-lens：区分2000年文章开篇列出的四类内容（物体、人及行动、空间、数量）与正文主要展开的物体/数量系统；2007年综述另有四系统框架及可能的第五类社会伙伴系统；复杂技能的组合机制不能泛化为统一算法。
+- m70-combination-flexibility：修正“只有人类能组合系统”“复杂成就从不需要新表征”等排他性说法；自然数概念的组合例子明确包括物体表征、近似数量表征与数词/计数语言；教学迁移标为蒸馏者扩展。
+- m70-cross-species-convergence：跨物种比较改用论文中婴儿与恒河猴的物体/数量任务；行为相似只能支持共享表征或进化关联假设，不能单凭同一任务证明机制同源；几何再定向与Munduruku研究标为外部研究脉络。
+- m70-domain-specificity-check：领域特异性解释为程度性、任务特异与相对封装，不写成各系统绝不互动；纠正Fodor模块论不等于“所有认知全先天”。
+- m70-evidence-weight-audit：纠正重大事实错误——Simon、Hespos与Rochat（1995）并未推翻Wynn（1992），而是复制并支持婴儿数量表征解释；Carey与Xu（2001）讨论物体表征/object files，不是算术效应消失的反证；Leibovich等（2017）才是数量特异性与连续量解释的重要外部批评。补充2000年文章未经同行评审的编辑说明，并按多方法、刺激控制与推论强度重新评价证据。
+- m70-five-step-discovery-loop：五步研究清单明确标为蒸馏者工作流，不是Spelke原文方法；“越早出现越先天”改为多证据假设，跨物种相似不直接等于机制同源。
+- m70-signature-limits-diagnosis：“signature limits”标为蒸馏者对“characteristic limits of domain and task specificity”的命名；任务失败不能证明系统缺席，更不能单独诊断学生缺少先天建构块。
+- 更新catalog、README、SKILL-INDEX，将m70来源改为2000年论文而非图书；未删除卡片。
+
+### 分支与PR状态
+- 最新分支head：1c48ea454c71bc0dcd5e7cd7e04df9691fcdd9e3。
+- 相对main：ahead 649、behind 1，diverged。
+- 差异文件176个；最新head workflow runs=0，combined status entries=0，无CI结果。
+- PR #1仍Open、Draft、未合并；本轮后需同步m70审计说明。
+- 未执行merge、rebase或force update。
+
+### 当前判定与下一步
+- m70：七张完成书目类型纠正、英文原文核验、外部研究归属纠偏及证据强度修订；中文译文逐页映射待补。
+- m58—m70十三个材料组累计91张Skill完成专项审计；教育学库仍未完成全库验收。
+- 下一项按目录顺序继续m71，先核对来源题名、版本与七张Skill清单。
