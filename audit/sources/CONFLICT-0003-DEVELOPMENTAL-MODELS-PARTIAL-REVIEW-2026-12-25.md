@@ -2310,3 +2310,43 @@ m60七张Skill全部回读并完成修订；目录、README与SKILL-INDEX同步�
 - 第2版第8章“Design-Based Research”（Barab）：https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-learning-sciences/designbased-research/8B63A46F5068939E445B6E2125BF88C5
 - 第2版第36章“Conclusion”（Sawyer）：https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-learning-sciences/conclusion/76A11ABC11A2EA0461D5C14EE6755EB7
 - 第1版目录及第13章“Assessing for Deep Understanding”：https://www.cambridge.org/core/books/cambridge-handbook-of-the-learning-sciences/7A7518E7668B85CC26569A576BC0D130
+
+
+## 七十、教育学m61《剑桥学习科学手册》第3版七张Skill审计（2026-12-26）
+
+### 70.1 版本与章节核对
+
+- m61来源锁定为R. Keith Sawyer主编《The Cambridge Handbook of the Learning Sciences》第3版（2022），ISBN 978-1-108-84098-9。
+- 第3章“Scaffolding”：Iris Tabak、Brian J. Reiser，pp.53–71。
+- 第4章“Project-Based Learning”：Joseph S. Krajcik、Namsoo Shin，pp.72–92。
+- 第5章“Metacognition and Self-Regulated Learning”：Philip H. Winne、Roger Azevedo，pp.93–113。
+- 第6章“A History of Conceptual Change Research: Threads and Fault Lines”：Andrea A. diSessa，pp.114–133。
+- 第8章“Cognitive Apprenticeship”：Allan Collins、Manu Kapur，pp.156–174。
+- 第9章“Design-Based Research: A Methodological Toolkit for Engineering Change”：Sasha Barab，pp.177–195。
+- 第19章“Knowledge Building and Knowledge Creation”：Marlene Scardamalia、Carl Bereiter，pp.385–405。
+- 第20章“Computer-Supported Collaborative Learning”：Gerry Stahl、Timothy Koschmann、Daniel Suthers，pp.406–427。
+- Sawyer为主编；以上章节分别由不同作者撰写，不能把各章观点一律归为Sawyer个人理论。
+
+### 70.2 七卡逐项处置
+
+- **m61-cognitive-apprenticeship**：第8章与Collins、Kapur的章节归属正确；补充Collins、Brown、Newman（1989）作为认知学徒六种教学方法的重要理论来源。将“决策注释”及“外显—共做—撤架—独立”标为蒸馏者工具；提醒专家隐性知识未必能完全言说。
+- **m61-concept-change-loop**：第6章是diSessa对概念转变研究史与“知识碎片”理论的讨论，不是固定四阶段教学法。将“预测—冲突—协调—迁移”标为蒸馏者序列；将抛体运动解释标为教学示意，不再引用未经核验的第6章图6.1/6.2。
+- **m61-design-research-loop**：第9章Barab的设计研究章节归属正确；“问—设—证—释—改—返”六步闭环、四份档案和六句话模板均明确为蒸馏者操作化，不冒充Barab原著模型。
+- **m61-five-variables-lens**：先前知识、指导、参与、反思、情境五变量为蒸馏者跨章节综合，不是手册单章或Sawyer提出的正式模型。将城市热岛与线上迁移标为构造案例；取消“五变量乘法模型”暗示，改为并行检查变量与情境瓶颈。
+- **m61-knowledge-building-version**：区分第19章知识建构（Scardamalia、Bereiter）与第20章CSCL（Stahl、Koschmann、Suthers），两者相关但不是同一理论。Knowledge Forum作为第19章应用保留；“每轮改进一个观点”、观点版本图与个人退出票明确为蒸馏者操作化。
+- **m61-metacognition-calibration**：第5章对元认知、自我调节、监控与校准的支持可核；“预测—表现—校准—调整”四格工具、甲乙学生案例及评价蓝图标为蒸馏者工具，不归为Winne与Azevedo原著程序。
+- **m61-scaffolding-fading**：第3章脚手架、第4章项目式学习章节与作者归属正确。提示、分解、约束选择、可视化、范例与反馈不是原著固定“五要素”；社区河流污染和四层支持为蒸馏者示例；撤架不应被写成单向固定步骤，应根据学习者表现调整、淡出或重配支持。外部元分析与最少指导批评另行标注来源。
+
+### 70.3 本轮结论
+
+m61七张Skill全部回读并完成修订；目录、README与SKILL-INDEX同步标注第三版（2022）、ISBN及主编。未删除卡片。主要问题是将蒸馏者自建流程写成作者模型、将跨章节综合归给主编、把概念转变和脚手架理论过度简化，以及未区分知识建构与CSCL。版本与章节作者信息已由Cambridge University Press第三版目录及章节页核对。
+
+主要来源：
+- Cambridge University Press, *The Cambridge Handbook of the Learning Sciences*, Third Edition (2022), ISBN 9781108840989: https://www.cambridge.org/core/books/cambridge-handbook-of-the-learning-sciences/7C81E0DD3BB25810E14CFBD4DD92A89E
+- 第3章“Scaffolding”：https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-learning-sciences/scaffolding/5AE10BE45F8CA2D5D69B0B0D42C69D59
+- 第5章“Metacognition and Self-Regulated Learning”：https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-learning-sciences/metacognition-and-selfregulated-learning/D974BC55B2728E18D3F2A2E1B144709C
+- 第6章“A History of Conceptual Change Research”：https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-learning-sciences/history-of-conceptual-change-research/CA7E946570188227A907AD683E2DAC25
+- 第8章“Cognitive Apprenticeship”：https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-learning-sciences/cognitive-apprenticeship/6FB3422B7B2F16076F2E082C5C18EAA7
+- 第9章“Design-Based Research”：https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-learning-sciences/designbased-research/649A84D6BF4DFC9C819F3EE699DFE4F3
+- 第19章“Knowledge Building and Knowledge Creation”：https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-learning-sciences/knowledge-building-and-knowledge-creation/13A038E97984F60BB5590724AC7ADB35
+- 第20章“Computer-Supported Collaborative Learning”：https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-learning-sciences/computersupported-collaborative-learning/0E68E9757ED72DBEA6C2A2CAB0BDCBE7
