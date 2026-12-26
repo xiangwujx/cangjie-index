@@ -1317,6 +1317,18 @@
       "status": "accepted",
       "evidence": "m129-mistaken-goal-decoder states '一切不当行为' is a mistaken pursuit of belonging and significance and treats adult feelings/first reactions as fingerprints of the child's goal. Later caveats correctly call the model heuristic, not clinical, and note mixed goals plus neurodevelopmental/trauma exceptions. The categorical opening is broader than the safeguards. See CONFLICT-0011.",
       "disposition": "Present the four goals as one Adlerian interpretive framework for some recurring interaction patterns, not an exhaustive taxonomy. Treat adult feelings as hypothesis prompts, not diagnostic fingerprints; test alternative explanations. No original Skill edits."
+    },
+    {
+      "id": "SRC-0038",
+      "category": "source_attribution",
+      "title": "m130 source text and declared analysis file are absent; several analyst-built learning-tool summaries are labelled as original quotations",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "All seven m130 Skills declare 《学习如何学习》.md, absent from the complete education-library main-branch tree (1,794 paths; truncated=false). R sections in cognitive-load-budget, gowin-vee-dissection, metacognitive-revision, teaching-learning-fallacy, tool-lineage-audit and understanding-as-structure label analyst summaries as 【原文】, but their locators point to internal analysis sections and no exact edition/page is supplied. concept-map-five-steps more carefully labels its summary 【转述·推断】. See CONFLICT-0012.",
+      "disposition": "Restore/archive the named source; separate primary-text chapter/page anchors from analysis-source sections; relabel analyst formulations as paraphrases/operationalizations; verify verbatim quotations against exact edition/page. No original Skill edits."
     }
   ],
   "change_log": [
@@ -1638,6 +1650,10 @@
     {
       "date": "2026-12-26",
       "change": "Added SRC-0037, METH-0019 and METH-0020 after targeted review of m129 Jane Nelsen cluster (seven Skills). No original education-library Skill files modified."
+    },
+    {
+      "date": "2026-12-26",
+      "change": "Added SRC-0038 after targeted review of m130 Novak/Gowin learning-tools cluster (seven Skills). No original education-library Skill files modified."
     }
   ],
   "inventory": {
