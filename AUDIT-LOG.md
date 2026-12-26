@@ -78,3 +78,15 @@
 - 处置：首版扫描身份已核；具体关键页码仍待核。m168相关Skill保留；镜画357/353 OCR争议继续排除。
 - 审计报告追加第52节；AUDIT-CURRENT追加第9节。
 - 下一项：转向Herbart m137原著与Ziller/Rein后续教学程序的来源边界核验。
+
+
+## 2026-12-26｜赫尔巴特1806年原著页码核验
+
+- 已通过e-rara/ETH-Bibliothek取得Herbart 1806年Göttingen初版《Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet》的书目记录与OCR文本。
+- 原著第二编第一章第二节印刷页124–127：Klarheit、Association、System、Methode，属于Vertiefung/Besinnung的内在运动。
+- 原著第二编第四章第二节印刷页166–172：教学阶段；不同兴趣领域不严格先后，但每个最小教学单元要兼顾清晰呈现、联结、组织和沿序推进。原文术语为Klarheit、Association、Anordnung、Durchlaufen dieser Ordnung。
+- 已修改教育学分支`cangjie-m137-four-stage-cognition`，补齐原著定位、区分两处文本语境、后世Formalstufen术语、Ziller/Rein后续五步程序；重写A1示例和执行步骤，删除无证据的McMurry警告归属及普遍效果结论。
+- 复读确认修改写入分支。PR #1说明更新为29个变更文件、26张Skill。
+- 最新分支head仍为`07500c525f5e1c83b67aabac2d38525b539d20f0`；PR #1仍Open/Draft/未合并，mergeable=true；最新head无workflow runs和combined status。
+- 审计报告追加第53节；当前状态文件追加第10节。
+- 下一项：Kohlberg m85/m86正式MJI评分规则、评分者训练与一致性来源核验。
