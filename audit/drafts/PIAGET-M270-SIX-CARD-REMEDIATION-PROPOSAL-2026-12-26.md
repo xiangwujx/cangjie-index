@@ -98,7 +98,7 @@ R段继续明确该分类是蒸馏者框架，不归为Piaget本人提出。
 - Stage III / secondary circular reactions：第三章，印刷页153起；
 - Stage IV / coordination of secondary schemata：第四章，印刷页210起；
 - Stage V / tertiary circular reaction and active experimentation：第五章，印刷页263起；
-- 阶段行为模式连续性：印刷页323、383。
+- 阶段行为模式连续性：印刷页329、331、383。
 
 正式提交前仍须以指定版本页面图像核对印刷页码和上下文。
 
