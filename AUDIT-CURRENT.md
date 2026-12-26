@@ -1308,3 +1308,23 @@
 - **GitHub状态**：教育学仓库PR #1仍为Open/Draft/未合并；head为badab5cadd6daa9064a92fe5a99a17ccaaf606a5；changed_files=525，列表与PR元数据一致；当前head无workflow runs。未执行merge、rebase或force update。
 - **下一项**：m126《培养人性》——玛莎·努斯鲍姆。
 
+
+
+## 2026-12-26｜m126 Martha C. Nussbaum《Cultivating Humanity》七卡专项审计
+
+- **版本核对**：英文原著Cultivating Humanity: A Classical Defense of Reform in Liberal Education，Harvard University Press，1997年，328页，ISBN 9780674179493。中文译本《培养人性：从古典学角度为通识教育改革辩护》，李艳译，上海三联书店，2013年，ISBN 9787542641397。
+- **原著结构核对**：导论pp.1–14；Chapter I “Socratic Self-Examination” pp.15–49；Chapter II “Citizens of the World” pp.50–84；Chapter III “The Narrative Imagination” pp.85–112；Chapter IV–VIII为具体课程/校园案例；结语pp.293–304。
+- **七卡修订**：
+  1. argument-audit：三联论证引擎、F3/F5编号和四轴反方清单明确为蒸馏者框架；文学阅读到持续公民行为的因果桥梁列为待证环节；删除无可核验来源的“德索萨”具名反方。
+  2. canonical-internal-critique：修正历史人物混淆：第欧根尼的“世界公民”主张、希耶罗克勒斯同心圆、芝诺的斯多亚创始人身份、爱比克泰德的奴隶经历分别处理；芝诺并非奴隶出身。
+  3. capability-first-design：区分本书三项教育能力与Nussbaum后期Capability Approach及十项核心人类能力清单；课程目标倒推和表现性验收属于蒸馏者应用。
+  4. concentric-circles：区分犬儒派第欧根尼与斯多亚派希耶罗克勒斯；“画圆—选环—拉近一环”明确为蒸馏者练习，不冒充Nussbaum原著程序。
+  5. narrative-imagination：保留Chapter III的叙事想象力框架，明确阅读练习和跨领域迁移为蒸馏者工具；不把文学阅读与公民行为写成已证实的单向因果。
+  6. socratic-self-examination：明确原著Chapter I与VIII的来源；个人省察清单、会议流程和团队质询为蒸馏者应用。
+  7. three-capabilities-audit：第三项统一为“世界公民意识”；年度/季度自审、打分和补强计划明确为蒸馏者设计，原著未规定该节律。
+- **关键理论边界**：本书三项教育能力是批判性自我省察、世界公民意识、叙事想象力；不可与后期能力取向理论混为一谈。
+- **证据边界**：1997年英文原著目录与2013年中文译本书目信息已核；原始蒸馏Y.md未在资料库定位，内部节号待补证。
+- **m126状态**：七张全部修改/待核；未删除Skill；不验收通过。
+- **GitHub状态**：教育学仓库PR #1仍为Open/Draft/未合并；head为348c30d5e8d549a1acd469351411e350f0be4376；changed_files=532，列表与PR元数据一致；当前head无workflow runs。未执行merge、rebase或force update。
+- **下一项**：m127《把整个心灵献给孩子》——瓦西里·苏霍姆林斯基。
+
