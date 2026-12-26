@@ -2199,5 +2199,32 @@
     "disposition": "all_seven_require_revision; distinguish original 1984 study from later renewal work and analyst-built tools; no education source files changed.",
     "report": "audit/sources/GOODLAD-M134-SEVEN-CARD-REVIEW-2026-12-26.md",
     "evidence_limits": "Original Chinese translation/source text not found in accessible Library; page-level quotation and coding verification pending."
+  },
+  "hattie_m135_seven_card_review": {
+    "date": "2026-12-26",
+    "status": "static_content_review_complete_primary_chinese_edition_page_collation_pending",
+    "cards": 7,
+    "severity": {
+      "severe": [
+        "effect-size-lens",
+        "feedback-triplet",
+        "resource-priority",
+        "visible-learning"
+      ],
+      "high": [
+        "comparison-baseline",
+        "evidence-four-questions",
+        "visible-teaching"
+      ]
+    },
+    "severe_findings": [
+      "d≈0.4 hinge point is conflated with a one-school-year growth equivalence and treated as a universal decision threshold, despite Hattie's caveats.",
+      "Self-reported grades d≈1.44 is interpreted as student self-prediction/self-assessment causal effect; methodological review traces the estimate largely to retrospective grade-reporting accuracy research.",
+      "Feedback's three questions are conflated with its four feedback levels; self-regulation and self/person distinctions are collapsed.",
+      "A distiller-created resource priority order is presented as if directly implied by effect-size rankings, without cost, equity, context or implementation analysis."
+    ],
+    "disposition": "all_seven_require_revision; retain tools with construct, version and causal-inference corrections; no education source files changed.",
+    "report": "audit/sources/HATTIE-M135-SEVEN-CARD-REVIEW-2026-12-26.md",
+    "evidence_limits": "English 2009 edition accessible; user's Chinese translation and page-specific cases not available in Library."
   }
 }
