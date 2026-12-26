@@ -21,3 +21,19 @@
 - `AUDIT-CURRENT.md` 创建提交：`d9d1752688a1a0d168d63399a13399aa954fe762`；复读确认存在，blob SHA：`806a476b697dd94fdb91e1c9a77632a829890f2c`。
 - `AUDIT-LOG.md` 创建提交：`8d99b42364c6bcfdf6a137f56a8fc6bc267d2245`；复读确认存在，当前追加本段前blob SHA：`f22830f1c1ba4ba0d73ac611a9dac7afc431983f`。
 - 三份交接文件均已从GitHub默认分支成功复读，确认写入生效。
+
+
+## 2026-12-26｜交接机制现场复核
+
+- 本轮重新读取总控仓库默认分支，确认三份交接文件已存在且内容可读：
+  - `AUDIT-MASTER.md`：blob `50cb585bf1f8faeab2cab4daee6ec73815fa6685`
+  - `AUDIT-CURRENT.md`：blob `806a476b697dd94fdb91e1c9a77632a829890f2c`
+  - `AUDIT-LOG.md`：本次更新前blob `93556c0f5316387a39ce7781d90e64106a53ddac`
+- 已重新读取 `MASTER-INDEX.md` 与总控 `README.md`。确认顶部14,305与正文/MASTER-INDEX的14,287不一致；该问题继续登记，不在当前教育学单库审计中处理。
+- 已重新读取教育学仓库 `README.md`，确认其索引口径为129册、903张Skill。
+- 已检索教育学仓库开放PR：PR #1仍为Open、Draft，标题为“[Draft] CONFLICT-0003: correct developmental Skill source attribution and stage boundaries”。PR正文仍明确要求独立复核、正式MJI模拟/双评分及剩余原始来源页码检查后才可合并。
+- 已检索整改分支，确认 `audit-remediation/conflict-0003-2026-12-25` 仍存在。分支搜索接口仅返回分支名，未返回当前head SHA；PR正文记载的 `3bfd6be37417f8edef5b0f435cc67ac93a30bc87` 只能作为历史记录，不能当作本轮实时head核验。
+- 已重新读取总控仓库中的 `audit/sources/CONFLICT-0003-DEVELOPMENTAL-MODELS-PARTIAL-REVIEW-2026-12-25.md`，确认报告仍标记 `in_progress`，并保留Piaget、陈鹤琴、Herbart、Flavell、Kohlberg等未结来源核验。
+- 本轮未修改教育学Skill，未合并PR，未变更整改分支。
+- 交接机制状态：三份文件已可作为恢复入口；但教育学分支head与PR checks仍需在具备对应读取接口时核实。恢复时不得把PR正文中的旧SHA当作最新SHA。
+- 下一步唯一动作：继续教育学库审计，先解决CONFLICT-0003报告中可核验的未结事项，并在每次对话结束前更新AUDIT-CURRENT与AUDIT-LOG。
