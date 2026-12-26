@@ -1413,6 +1413,78 @@
       "status": "open",
       "evidence": "The card requires at least one non-teacher audience and calls teacher-facing school presentations a fake audience. Authenticity is better defined by a meaningful intended user/purpose and genuine response; externality alone is not a necessary condition.",
       "disposition": "Define authenticity by audience purpose, use, and feedback rather than institutional location; distinguish teacher grading from product use without categorically excluding internal audiences. See CONFLICT-0013."
+    },
+    {
+      "id": "SRC-0042",
+      "category": "source_traceability",
+      "title": "m133 declared Brubacher analysis manuscript and exact edition are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m133 Skills declare 《高等教育哲学》.md, but the complete recursive education main tree contains no matching manuscript or book directory. Cards mix book chapters/pages with internal analysis headings; exact edition and Chinese translation are not consistently identified.",
+      "disposition": "Restore/version the analysis manuscript and specify the exact primary edition and translation. Separate book chapter/page anchors from analysis headings; label R items P/S/O/T. See audit/conflicts/CONFLICT-0014-BRUBACHER-HIGHER-EDUCATION-PHILOSOPHY-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0043",
+      "category": "quotation_integrity",
+      "title": "m133 quotation blocks combine paraphrases and quotations without precise edition/page verification",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "m133 academic-freedom, common-base-point, two-pole-map, and limited-courage cards use composite or broadly located quotation blocks; some explicitly lack precise page anchors while retaining original-quotation framing.",
+      "disposition": "Split composite propositions; label synthesis/paraphrase accurately; retain verbatim quotation status only after exact edition/page verification. See CONFLICT-0014."
+    },
+    {
+      "id": "METH-0025",
+      "category": "authorship_attribution",
+      "title": "m133 five-step legitimacy loop is an analyst reconstruction presented as Brubacher's prescribed standard procedure",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The five-step sequence is a coherent reconstruction of the book's argument but the exact SOP is not established by the cited source. The rule '找不到高深学问内核的争议是伪争议' is an additional normative extension.",
+      "disposition": "Label the workflow as a distiller reconstruction; remove authorial attribution and automatic pseudo-dispute stop rule unless primary text evidence is supplied. See CONFLICT-0014."
+    },
+    {
+      "id": "METH-0026",
+      "category": "method_boundary",
+      "title": "m133 experience-over-logic principle is generalized beyond its qualified institutional context",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The cited proposition says '有时' experience rather than logic constrains academic tradition; the Skill generalizes it into a broad rule that institutions and traditions are bounded by experience rather than logic, risking empirical reductionism.",
+      "disposition": "Preserve the qualification and distinguish empirical constraints from normative/legal reasoning; treat funding/precedent checks as one evidence route rather than a universal test. See CONFLICT-0014."
+    },
+    {
+      "id": "METH-0027",
+      "category": "interpretive_boundary",
+      "title": "m133 meaning-community lens attributes an extended meaning-production thesis to the University-as-Church metaphor",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The card correctly labels its R block as inference but then states that Brubacher implies a general meaning/value production function and a deliberate third dimension beyond the two philosophies. Chapter 8's church/secular-church metaphor does not alone establish the stronger thesis or authorial intent.",
+      "disposition": "Separate Chapter 8's stated metaphor from the distiller's extension to meaning community, third dimension, and secular meaning production. Mark the latter as interpretation. See CONFLICT-0014."
+    },
+    {
+      "id": "METH-0028",
+      "category": "conceptual_boundary",
+      "title": "m133 academic freedom workflow insufficiently separates individual academic freedom from institutional autonomy",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The revised book distinguishes Chapter 2 Academic Autonomy from Chapter 3 Academic Freedom, but the Skill's execution combines individual research/teaching/expression with institutional funding, governance, and accountability constraints.",
+      "disposition": "Separate right-holder, decision domain, and constraint for institutional autonomy versus individual academic freedom before applying the boundary procedure. See CONFLICT-0014."
     }
   ],
   "change_log": [
