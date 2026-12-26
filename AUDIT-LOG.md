@@ -90,3 +90,16 @@
 - 最新分支head仍为`07500c525f5e1c83b67aabac2d38525b539d20f0`；PR #1仍Open/Draft/未合并，mergeable=true；最新head无workflow runs和combined status。
 - 审计报告追加第53节；当前状态文件追加第10节。
 - 下一项：Kohlberg m85/m86正式MJI评分规则、评分者训练与一致性来源核验。
+
+
+## 2026-12-26｜Kohlberg m85/m86评分与样本来源复核
+
+- 已核对Kohlberg 1984关于intuitive issue scoring的原文：约90%评分者间一致率仅限充分训练或有经验的评分者；不能套用到简化三问。
+- 已核对Colby & Kohlberg 1987两卷《The Measurement of Moral Judgment》书目与评分系统说明；Stage 6在后续标准化评分中不再独立区分，不能把评分处理误写成哲学论证被否定。
+- 已区分三项样本：Kohlberg 1975 “Moral Education for a Society in Moral Transition” p.48的50名芝加哥地区男孩；Kohlberg 1968 “The Child as a Moral Philosopher”的75名男孩；Blatt & Kohlberg 1975课堂干预文章为独立研究，当前可核验摘要没有给出样本数。
+- 修改8张m85/m86卡片的R/A1/B标签与样本边界；将Gilligan批评标为外部理论批评；明确MJI正式评分与非正式理由澄清的差异。
+- Library未找到完整MJI评分手册；正式访谈模拟和双评分一致性核验仍未执行，保持待核。
+- 更新教育学PR #1说明：仍为29个文件变更，最新head `0499480de21e488ebee20ce3e62994b4472e33a9`，ahead 103、behind 1。
+- 重复PR API检查的mergeable字段曾返回true和false，记录为不稳定；PR仍Open、Draft、未合并。最新head无workflow runs和combined status。
+- 审计报告追加第54节；当前状态文件追加第11节。
+- 下一项：教育学库Piaget相关m159/m160/m161卡片审计；心理学库m270不纳入本轮。
