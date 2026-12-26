@@ -624,3 +624,27 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 - 教育学PR #1：Open、Draft、未合并；head 302a5ef1405bd3736145ef662c8ecee12914878e；相对main ahead 1104、behind 1；changed_files=379（376张Skill路径+3个目录文件）；最新head workflow runs=0，无CI结果。
 - 未执行merge、rebase或force update。
 - 下一项：教育学m82《社会中的心智：高级心理过程的发展》，继续逐库审计。
+
+
+## 2026-12-26｜m82 维果茨基《社会中的心智：高级心理过程的发展》七卡专项审计
+
+### 版本与底本
+- 英文版：*Mind in Society: The Development of Higher Psychological Processes*，Harvard University Press，1978年，xi+159页，ISBN 9780674576292；由Michael Cole、Vera John-Steiner、Sylvia Scribner、Ellen Souberman编选与组织。
+- 中文版：《社会中的心智：高级心理过程的发展》，麻彦坤译，北京师范大学出版社2018年版，203页，ISBN 9787303212866。
+- 本书是编者从维果茨基不同文本中选编、组织的论文集，不是作者按单一书稿连续撰写的专著。仓库解析稿原文件名写作“社会中的心理 LY.md”，与正式中文题名“社会中的心智”不一致；原始MD未在Library定位。
+
+### 七卡复核与修订
+- 七张全部复读并修订：internalization-two-stage、mediation-boundary-guard、mediation-triangle、steelman-pairing-critique、symbol-ladder-design、unit-double-stimulation、zpd-calibration。
+- internalization-two-stage：将“两次出现”限定为高级心理机能的文化发展规律；强调它描述社会来源与个体发展，不是所有心理活动的机械两阶段流程。
+- mediation-triangle：校正柯勒猿实验归纳。原文讨论工具使用与符号活动的相互独立，不支持“动物工具不累积、不传递”的绝对结论；S-X-R图式作为解释性简化。
+- mediation-boundary-guard：三条边界明确为蒸馏者对全书的审查工具，不再归为作者逐条提出的批判。
+- steelman-pairing-critique：“最强版本—六路反驳—逐条评断—配对”明确为蒸馏者方法；单元分析等跨文本方法须另查原始出处。
+- symbol-ladder-design：校正书写前史的主要发展关系为手势、象征性游戏/物品替代、绘画、书写；物品替代属于游戏中的符号活动，序列不构成所有儿童必须遵循的固定课程阶梯。
+- unit-double-stimulation：聚焦第5章功能性双重刺激法；“词义是言语思维的分析单位”属于《思维与语言》，不再冒充本书第5章证据。
+- zpd-calibration：ZPD作为依任务、协助和学习者状态变化的可观察教学判断，不是固定可测区间；三区分类属于蒸馏者工具。
+- m82七卡均为“修改/待核”，不验收通过；原始MD与中文页码仍待补。
+
+### 分支与PR状态（本次核验时）
+- 教育学PR #1：Open、Draft、未合并；head 73c8bc8527aca9f06e195ebb8722261ab3b61a82；相对main ahead 1138、behind 1；changed_files=393（390张Skill路径+3个目录文件）；最新head workflow runs=0，无CI结果。
+- 未执行merge、rebase或force update。
+- 下一项：教育学m83《哲学与幼童》，继续逐库审计。
