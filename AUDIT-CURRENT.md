@@ -220,3 +220,23 @@
 - m161-structure-diagnosis保留并修改，不作为个体发展阶段诊断工具。
 - 审计报告已追加第58节。
 - 教育学整改分支最新head：`482acb5ed61f6e7632d15926b59bdb4238e73cc3`；PR #1仍为50个文件变更，未合并。
+
+
+## 14. 2026-12-26 Gardner m173七卡审计
+
+- 版本链：1973英文原著；蓝金仁译《艺术与人的发展》，光明日报出版社1988；1994修订英文版页码与前两版不同。实际使用的中文原书未在Library定位，中文页码待核。
+- 发现主要概念错误：把音乐、图像艺术、文学称作Gardner的“三系统”。已纠正：三个系统是制作（making）、感知（perceiving）、情感（feeling）；音乐、文学、图像艺术是不同艺术媒介/研究对象。
+- 五问法明确为蒸馏者构造流程，不归Gardner。
+- 跨文化符号审查明确为蒸馏者研究设计扩展；不声称Gardner提出了专门的跨文化模型。
+- 正发生原则归属Werner；Gardner是否在1973书中明确采用该原则尚未核实；“globule”改为“globality/相对整体性”。
+- 跨媒介迁移作为待检验经验问题；阶段映射审查作为蒸馏者方法，不将Gardner说成全面反对阶段理论。
+- 符号系统卡区分Gardner三系统、Goodman符号理论与不同艺术媒介。
+- m173七卡均补充版本链、章节锚点、R/A1来源归属；catalog/README更新，SKILL-INDEX重新生成。
+- 审计报告追加第59节。
+
+### 当前PR与分支
+- 教育学整改分支PR #1最新head：`a8ad81dce224b502e63049bf5a378a6dd80ee739`。
+- 分支相对main：ahead 187、behind 1；57个文件变更（54张Skill + catalog/index/README）。
+- PR仍Open、Draft、未合并；最新head workflow runs=0、combined status entries=0，无CI结果。
+- mergeability字段重复查询不稳定，不作为合并依据。
+- 下一步：继续教育学库剩余未结项；教育学库未验收前不切换第二库。
