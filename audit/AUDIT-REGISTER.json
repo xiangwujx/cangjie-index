@@ -3861,6 +3861,114 @@
       "status": "open",
       "evidence": "FIRE, laid-off manager, Toyota Andon, Louv, early academic training fadeout, autism/early intervention, Piaget comparison, honesty/cheating hypothetical, and 5:2:3 ratio are modern analogies or distiller scenarios, not cases in Emile.",
       "disposition": "Separate book cases, external research, and distiller transfer cases; add primary sources for empirical claims and label modern analogies clearly. See CONFLICT-0038."
+    },
+    {
+      "id": "SRC-0170",
+      "category": "source_traceability",
+      "title": "m159 declared Piaget Y.md source manuscript and exact Chinese edition are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "All seven m159 Skills declare 《儿童的语言和思维》Y.md, but the complete education main tree contains no matching manuscript/book folder. Internal analysis headings are used as source locators; exact translation/edition and distinction between 1923, 1948, and later materials are missing.",
+      "disposition": "Restore/version Y.md and exact Chinese edition; separate 1923 original chapters, 1948 additions, and later Piagetian developments; map internal anchors to original pages. See audit/conflicts/CONFLICT-0039-PIAGET-LANGUAGE-THOUGHT-CHILD-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0171",
+      "category": "quotation_integrity",
+      "title": "m159 all seven R blocks label distiller summaries as original Piaget quotations",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Clinical-probe, decentering, monologue-respect, nine-step loop, retell, speech-function, and understanding/explanation slogans are interpretive summaries anchored to internal analysis headings, not exact 1923 passages.",
+      "disposition": "Reclassify as distiller summary/paraphrase; reserve original quote status for exact text with edition/chapter/page; separate Piaget's categories from later instructional conclusions. See CONFLICT-0039."
+    },
+    {
+      "id": "METH-0183",
+      "category": "method_history_accuracy",
+      "title": "m159 clinical-probe Skill misstates the 1923 observation sample and overstates clinical method's role in the book",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill claims three years of systematic observation of children aged 2–7. Chapter 1 describes two boys around 6½ observed for about one month; Chapter 3 expands to about twenty children aged 4–7. The 1923 first study is primarily naturalistic observation; the clinical-critical method was developed and described more fully in later research.",
+      "disposition": "Correct sample and duration; distinguish observation, occasional clinical questioning, and the later clinical-critical method; remove 'first proved' overclaim. See CONFLICT-0039."
+    },
+    {
+      "id": "METH-0184",
+      "category": "conceptual_misinterpretation",
+      "title": "m159 understanding-explanation Skill misreads verbal explanation as expressive-language ability",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Piaget's Chapters 4–5 study verbal comprehension/explanation between children and separates explainer understanding, explainer expression, and reproducer understanding with multiple coefficients. The Skill turns this into a general receptive-before-expressive developmental law and reverses the book's finding that children often overestimate what they understand.",
+      "disposition": "Rename as child-to-child verbal comprehension/explanation; preserve the explainer/reproducer design and coefficients; do not equate explanation with expressive-language production. See CONFLICT-0039."
+    },
+    {
+      "id": "METH-0185",
+      "category": "theory_attribution",
+      "title": "m159 monologue-respect Skill imports Vygotsky's private-speech self-regulation theory into Piaget",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Piaget treats egocentric speech as not genuinely adapted to a listener and expected to decline; Vygotsky later argues private speech supports planning/self-regulation. The Skill attributes the scaffold account to Piaget while citing Vygotsky's obstacle experiments.",
+      "disposition": "Separate Piaget's egocentric-speech account from Vygotsky's self-regulatory private-speech theory; label non-shaming self-talk practice as contemporary synthesis. See CONFLICT-0039."
+    },
+    {
+      "id": "METH-0186",
+      "category": "developmental_statistics",
+      "title": "m159 speech-function Skill overstates age range in which egocentric speech remains dominant",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill says egocentric speech is dominant before age 7. Cited figures are about 54–60% for ages 3–5 but 44–47% for ages 5–7; at 6½ it is near half and declines further by 7½. Edition and age-group samples are not separated.",
+      "disposition": "Provide exact age bands, sample, and edition for each percentage; replace universal 'dominant before 7' with qualified decline-by-age/context finding. See CONFLICT-0039."
+    },
+    {
+      "id": "METH-0187",
+      "category": "measurement_boundary",
+      "title": "m159 decentering Skill presents speech proportions as acoustic proof and lifelong theory from the 1923 book",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The later 1948 text calls declining egocentric speech an index of reduced intellectual/social egocentrism, not direct exhaustive proof. Lifelong decentering and the bear perspective-taking prompt are later/distiller extensions, not exercises prescribed in the 1923 book.",
+      "disposition": "Say one observable indicator; cite later Piagetian works for broader decentration; label bear prompt as distiller exercise. See CONFLICT-0039."
+    },
+    {
+      "id": "METH-0188",
+      "category": "assessment_validity",
+      "title": "m159 retell test simplifies Piaget's explainer-reproducer experiment and overstates what one failure proves",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The original experiment separates explainer understanding, expression, and reproducer understanding through several coefficients; a single retell failure is not equivalent to no understanding. The Skill reduces it to a simple repeat-and-count test.",
+      "disposition": "Present retelling as one probe in a multi-source assessment; distinguish memory, expression, prior knowledge, task demands, and reproducer understanding; preserve original design when claiming replication. See CONFLICT-0039."
+    },
+    {
+      "id": "METH-0189",
+      "category": "source_example_integrity",
+      "title": "m159 A1 examples and nine-step listening loop are distiller-created, not Piaget's documented cases or a book method",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The nine-step workflow, plant-corner eight-week outcomes, bear prompt, and train-to-Paris example are internal or distiller applications; the Paris utterance is not found in the searchable 1923 text. A1 headings/source locators can make them appear to be Piaget cases.",
+      "disposition": "Relabel as distiller transfer/hypothetical applications; keep nine-step loop as a composite tool; reserve book-case labels for original observation and explainer/reproducer experiments with page references. See CONFLICT-0039."
     }
   ],
   "change_log": [
