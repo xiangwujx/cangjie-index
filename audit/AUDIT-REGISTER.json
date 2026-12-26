@@ -1485,6 +1485,90 @@
       "status": "open",
       "evidence": "The revised book distinguishes Chapter 2 Academic Autonomy from Chapter 3 Academic Freedom, but the Skill's execution combines individual research/teaching/expression with institutional funding, governance, and accountability constraints.",
       "disposition": "Separate right-holder, decision domain, and constraint for institutional autonomy versus individual academic freedom before applying the boundary procedure. See CONFLICT-0014."
+    },
+    {
+      "id": "SRC-0044",
+      "category": "source_traceability",
+      "title": "m134 declared Goodlad analysis manuscript and exact edition are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m134 Skills declare 《一个称作学校的地方》.md, but the complete education main tree contains no matching source manuscript/book folder. Internal analysis headings are cited as if they were source chapter structures; exact Chinese translation and page mapping are absent.",
+      "disposition": "Restore/version the analysis manuscript and identify the exact English/Chinese editions. Separate source chapter/page anchors from internal headings and label R items P/S/O/T. See audit/conflicts/CONFLICT-0015-GOODLAD-A-PLACE-CALLED-SCHOOL-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0045",
+      "category": "source_attribution",
+      "title": "m134 simultaneous-renewal Skill attributes Goodlad's later school-university renewal framework to the 1984 A Place Called School",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill's core framework concerns simultaneous renewal of schools and teacher-education programs and NNER, developed in later Goodlad work including Educational Renewal (1994); NNER launched in 1986. This framework cannot be safely attributed in full to the 1984 book alone.",
+      "disposition": "Add the later primary works and earlier papers as separate sources; distinguish 1984 diagnosis from subsequent simultaneous-renewal proposal and NNER implementation. See CONFLICT-0015."
+    },
+    {
+      "id": "METH-0029",
+      "category": "authorship_attribution",
+      "title": "m134 five-step school-audit procedure is an analyst reconstruction presented as Goodlad's formal method",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The five-step sequence across goal clarity, classroom mode, subject integration, evaluation, and renewal is referenced through internal analysis headings, not a verifiable formal procedure in the 1984 book's documented chapter structure.",
+      "disposition": "Label the sequence as a distiller-created audit framework and separate individual source-grounded diagnostic dimensions from the reconstructed workflow. See CONFLICT-0015."
+    },
+    {
+      "id": "METH-0030",
+      "category": "operationalization_boundary",
+      "title": "m134 talk-ratio mirror turns Goodlad's classroom observations into an unsupported quantitative talk-time ratio",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The source supports observations of frontal teaching, listening, seatwork, quizzes, and limited classroom activity, but the reviewed source records do not establish a standardized teacher-talk/student-talk time ratio or universal balance threshold.",
+      "disposition": "Label time ratio as a new operationalization; preserve original observation categories and avoid universal normative thresholds. See CONFLICT-0015."
+    },
+    {
+      "id": "METH-0031",
+      "category": "cross_source_synthesis",
+      "title": "m134 four-critic matrix and NNER multi-decade evaluation are cross-source synthesis, not Goodlad's method in the 1984 book",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Apple/Fullan/Cuban/Ravitch four-route critique is a later comparative framework, while NNER launched in 1986 and its history postdates the 1984 book. These materials are presented too closely as one source-derived Goodlad method.",
+      "disposition": "Label the matrix as distiller comparative synthesis, cite each critic independently, and treat NNER as a later implementation case with separate evaluation evidence. See CONFLICT-0015."
+    },
+    {
+      "id": "METH-0032",
+      "category": "evidence_generalization",
+      "title": "m134 sameness claims need to respect Goodlad's maximum-diversity rather than probability sampling design",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "Goodlad's study covered 38 diverse schools and 1,016 classrooms but explicitly states a random sample representing all U.S. school types was impossible; the team sought maximum diversity. Recurring patterns are supported, national prevalence estimates are not.",
+      "disposition": "Describe recurring patterns across a diverse multi-region sample; do not imply statistical representativeness of all U.S. schools. See CONFLICT-0015."
+    },
+    {
+      "id": "METH-0033",
+      "category": "operationalization_boundary",
+      "title": "m134 goal-focus card presents a 3–5 goal limit as an unqualified rule rather than an optional heuristic",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The execution procedure requires no more than 3–5 core goals and mandates further merging above five, but this numeric threshold is not established as Goodlad's source prescription.",
+      "disposition": "Label 3–5 as an optional facilitation heuristic; judge goal focus by hierarchy and coherence rather than a universal numeric cutoff. See CONFLICT-0015."
     }
   ],
   "change_log": [
