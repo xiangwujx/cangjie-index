@@ -156,3 +156,14 @@
 - 修订m173七张Skill，更新catalog/README，重新生成SKILL-INDEX。
 - 审计报告追加第59节；当前状态文件追加第14节。
 - 教育学PR #1最新head：`a8ad81dce224b502e63049bf5a378a6dd80ee739`；57个文件变更，Open/Draft/未合并；无CI结果。
+
+
+## 2026-12-26｜Erikson m122七卡版本与概念整改
+
+- 核对1963年《Childhood and Society》修订扩充第二版、2018年高丹妮/李妮中译本和1992年罗一静等编译本的差异；补充1968年*Identity: Youth and Crisis*为独立著作。
+- 修正Sam神经系统危机与Marine战斗危机为两个不同病例，删除“同一症状对照”误读。
+- 危机概念改为发展转折点与正负两极张力；八阶段不作为固定年龄刻度或一次性选择模型。
+- 身份同一性区分1963与1968两部作品；区域—模式—形式改为zones、organ modes、social modalities三层关系，删除一对一映射。
+- Benedict直接思想继承关系降为待证；四问工具标为蒸馏者方法。
+- 修订m122七张Skill，更新catalog/README并重新生成SKILL-INDEX。
+- 审计报告追加第60节；当前状态文件追加第15节。
