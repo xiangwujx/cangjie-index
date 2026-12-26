@@ -194,3 +194,12 @@
 - 最新head：`fdc1fd8469fcaade673ca3e50e61bd9cbb296158`；相对main ahead 227、behind 1。
 - PR仍Open/Draft/未合并；latest head workflow runs=0、combined status entries=0，无CI结果。
 - 当前mergeable=false；不执行rebase、merge或force update。
+
+
+## 2026-12-26｜Ambrose m154七卡来源与方法整改
+
+- 核对Ambrose等五位作者2010年英文第一版及2012年中文译本；确认原著面向大学教学，向其他场景迁移需标注。
+- 按英文原著Chapter 1–7及Appendix B/F补充章节锚点。
+- 修正m154发展阶段标签、Gagné归属、SDT具名对手、Ausubel意图归属、Lovett考试反思表发明者归属、Roediger对原理五的“修正/推翻”等问题。
+- 七问诊断、三断点、社会文化批判、概念图工具物化等明确标为蒸馏者操作化或外部研究对读。
+- 修订m154七张Skill，更新catalog/README，重新生成SKILL-INDEX；审计报告追加第62节，当前状态文件追加第19节。
