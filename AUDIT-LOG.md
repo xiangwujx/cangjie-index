@@ -468,3 +468,16 @@
 - 最新head 108c23e504586cc6d737ec8ae738ad10ce54720c；相对main ahead 956、behind 1；差异300文件；无workflow runs和combined status。
 - PR #1仍Open/Draft，未合并；未执行merge。
 - 下一项：教育学m77《我们如何学习》，按目录顺序继续。
+
+
+## 2026-12-26｜m76二次复核补记
+
+- 七张Skill全部在整改分支复读；本轮新增修订五张：banking-diagnostic、consciousness-ladder、dialogue-five-conditions、liberation-nine-step、thematic-investigation。domination-compass与praxis-spiral完成复核，无需新增文字修改。
+- banking-diagnostic：删除“教育史最广泛引用清单”“一张表即可诊断学校”等无来源夸大表述；十项师生关系特征仍锚定原著第2章，诊断表为蒸馏者工具。
+- consciousness-ladder：进一步校正为Freire *Education for Critical Consciousness*（1973）中的semi-intransitive、naïve transitivity、critical transitivity；“魔幻解释”不是独立阶段，也会部分出现在naïve transitivity。明确该框架是跨文本、历史语境中的概念对照，不可作为个人固定发展阶段或诊断量表。该书英文本1973年初版得到书目记录支持。
+- dialogue-five-conditions与liberation-nine-step：将五项对话条件从机械评分/始终在线门槛改为规范性维度与反思检查；五条件清单及九步闭环仍明确标为蒸馏者操作化。
+- thematic-investigation：移除跨场景通用“10个生成词/3个情境”硬门槛；以参与者实际生活矛盾、候选主题质量和筛选理由作为完成标准。
+- Angicos历史数字以Paulo Freire Institute的50周年项目时间线复核：380名居民于项目启动时参加；1月28日首个识字课使用生成词“belota”；4月2日记载第40小时活动；项目结束评估记载300名参与者被认定具备识读能力，识字测试成功率70%、政治化测试成功率87%（时间线引Lyra 1996:171）。不再把300人简单表述为“40小时后全部达标”，也不把项目结果当作蒸馏流程的因果验证。
+- m76状态仍为“修改/待核”：英文原著章节结构及跨书归属已核，中文原书逐页页码、实际蒸馏底本及原始MD仍未定位；不验收通过。
+- 教育学PR #1：Open、Draft、未合并；当前PR head为62ee4e857a0be7faaea29d68a52fca72d41d0737；相对main ahead 972、behind 1；PR changed_files=330，changed-file listing亦为330项（327张Skill+3个目录文件）；最新head workflow runs=0，无CI结果。未执行merge、rebase或force update。
+- 下一项：教育学m77《我们如何学习》，仍只审计教育学库。
