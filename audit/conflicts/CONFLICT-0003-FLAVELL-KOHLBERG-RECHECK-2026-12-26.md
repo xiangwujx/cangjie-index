@@ -136,3 +136,41 @@ conflict-restoration-five-step 的 I 段明确说明该五步流程是解析者�
 - 对 m132 案例效果数字未找到独立数据支撑，暂不认定为伪造，但不得作为效能证据。
 - 所有修改建议仅针对审计总控记录；未修改两个原始学科仓库。
 - 本报告属于定向样本复核，不代表教育学库903张或心理学库1,166张 Skill 已完成全库审计。
+
+
+## 八、书目元数据与版本链补核（2026-12-26）
+
+### 8.1 弗拉维尔《认知发展》书目字段有缺漏
+
+检索到第四版版权页与书目记录：
+- 书名：Cognitive Development；
+- 作者：John H. Flavell、Patricia H. Miller、Scott A. Miller；
+- 版次：Fourth Edition；
+- ISBN：0-13-791575-6；
+- 版权页标注 © 2002, 1993, 1985, 1977，且注明 2002 年 6 月更正重印。
+
+教育学库 SKILL-INDEX.md 的 m132 行只列 John H. Flavell 与 Patricia H. Miller，遗漏共同作者 Scott A. Miller；Skill 的 source_book 字段也没有注明版次或可识别的版本信息。
+
+第四版序言还明确说明：本版减少对皮亚杰及其发展阶段观的强调，增加信息加工、社会文化、理论变化、新皮亚杰主义、神经科学与制约性理论等视角。因此，不得把 m132 七张卡概括成一套由弗拉维尔提出的单一发展阶段理论。
+
+**新增 SRC-0022：** m132 书目元数据遗漏共同作者 Scott A. Miller，且缺少版次/ISBN等版本标识。建议补全三位作者、第四版及 ISBN，并逐张确认引用究竟来自第四版哪一章。
+
+版本证据：
+- 书目记录：https://books.google.com/books/about/Cognitive_Development.html?id=ZbJ9AAAAMAAJ
+- 第四版版权页、目录和序言文本（第三方上传的可检索文本，仅作定位辅助，最终应以实体书/正式电子版复核）：https://www.scribd.com/document/732008860/John-H-Flavell-Patricia-H-Miller-Scott-a-Miller-Cognitive-Development-Prentice-Hall-2002
+
+### 8.2 科尔伯格 m86 的原始书目身份仍未闭合
+
+m86 七张 Skill 的 source_book 统一写作《道德发展阶段》，source file 写作“劳伦斯·科尔伯格《道德发展阶段》LY.md”，但当前卡片没有提供可复核的出版者、出版年、版次、译者、ISBN或稳定原著页码。LY.md 作为解析文件的身份与其所依据的科尔伯格原著之间，尚缺明确的书目映射。
+
+可用于评分方法核验的权威资料至少包括：
+- Kuhmerker（1978）对科尔伯格评分方法发展、结构化访谈与评分流程的说明：https://eric.ed.gov/?id=ED157815
+- Colby、Kohlberg 等（1987）《The Measurement of Moral Judgment》第二卷，Cambridge University Press 标注其为 Standard Issue Scoring Manual；序言要求先学习第一卷理论基础，按手册规则评分，并指出访谈质量、训练和监督实践影响可靠性：https://assets.cambridge.org/97805211/70796/frontmatter/9780521170796_frontmatter.pdf
+
+**新增 SRC-0023：** m86 的解析文件与原始出版物之间缺少明确书目链和页码映射。建议把 LY.md 明确标注为解析/蒸馏底稿；另列其所依据的原著、正式评分手册和二手研究，不得将解析稿的章节、表格和自拟模型标成科尔伯格原著章节或原文。
+
+### 8.3 对本轮结论的影响
+
+- Flavell m132 的核心问题仍是年龄参照、测量构念和多范式边界；第四版本身并不支持将全书压缩为单一阶段论。
+- Kohlberg m86 的阶段诊断要求比四类理由提示严格得多。正式评分资料将访谈形式、议题、规范、要素、阶段结构与评分手册分别处理；少量追问或四类粗分不能替代标准评分。
+- 本轮新增两个书目来源问题；此前 METH-0009 与 SRC-0021 的判定不变。
