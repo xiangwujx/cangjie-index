@@ -1762,13 +1762,13 @@
   "last_recheck": "2026-12-25: completed static trigger/negative-misuse review of all ten Kohlberg m85/m86 Skills; formal MJI simulation, blinded double-scoring, and inter-rater reliability tests remain pending.",
   "lastRecheck": "2026-12-26: completed E0 known-answer desk test of Kohlberg m85/m86 using five published examples; independently reviewed current education PR #1 head 3bfd6be; PR remains Draft and not merge-ready due m168 source-number regressions, m132 source mislabel, m154 trigger-boundary conflict, m119 dangling GRASPS reference, stale indexes, and incomplete MJI Form A/B/C restriction. Formal MJI, trained independent double scoring, and inter-rater reliability remain pending.",
   "chen_heqin_1925_source_recheck": {
-    "status": "1925_lower_scan_identified_page_collation_pending",
+    "status": "primary_pages_verified_1925",
     "findings": {
-      "nephews_observation": "1925 lower-volume scan located; page-level collation not yet completed. Do not settle 27 vs 270 from the 1933 reprint or later secondary citation alone.",
-      "smith_hall_questionnaire": "1925 lower-volume scan located; exact source attribution and 1,247-answer figure still require page-level collation and, ideally, the original Smith/Hall study.",
+      "nephews_observation": "1925 first-edition lower volume, ch.11 printed pp.11-12: 27 days, 357 questions; A=238, B=119. Later 2008 Collected Works citation says 270 days and conflicts with the primary 1925 text. Use 27 days for this reported observation unless evidence of a distinct study emerges.",
+      "smith_hall_questionnaire": "1925 first-edition lower volume, ch.11 printed p.4: Chen reports Smith and Hall's 1895 questionnaire and 1,247 answers received. This is an external study cited by Chen; 1,247 is answer count, not child count. The underlying Smith/Hall publication still merits separate bibliographic verification.",
       "knowledge_test": "1933 reprint lower vol., ch.14 printed pp.102-103: 568 children; grade totals 276+187+105=568. 1925 first-edition page comparison pending."
     },
-    "report": "audit/sources/CONFLICT-0003-DEVELOPMENTAL-MODELS-PARTIAL-REVIEW-2026-12-25.md",
+    "report": "audit/remediation/EDU-PR1-SECOND-PASS-RECHECK-2026-12-26.md",
     "report_section": "40",
     "remediation_branch": "audit-remediation/conflict-0003-2026-12-25",
     "modified_skills": [
@@ -1784,7 +1784,7 @@
       "pages": 421,
       "source": "Wikimedia Commons file SSID-13649283",
       "url": "https://commons.wikimedia.org/wiki/File:SSID-13649283_%E5%85%92%E7%AB%A5%E5%BF%83%E7%90%86%E4%B9%8B%E7%A0%94%E7%A9%B6_%E4%B8%8B.pdf",
-      "status": "scan metadata verified; relevant page images not yet collated"
+      "status": "1925 first-edition searchable text/pages verified for ch.11 printed pp.4, 11-12"
     }
   },
   "chen_heqin_1930_reprint_recheck": {
@@ -1982,8 +1982,8 @@
     "changed_files": 20,
     "merge_ready": false,
     "blockers": [
-      "m168 27/270 observation-period conflict remains unresolved; 1925 first-edition lower-volume scan has now been located, but page-level collation is pending",
-      "m168 Smith/Hall 1,247-answer claim lacks a verified primary-source page and remains stated as fact in two cards",
+      "m168 theory-case-conclusion A1 still treats 270 days as a live figure although 1925 first-edition pp.11-12 verify 27 days and 357 questions (238+119)",
+      "m168 theory-case-conclusion A1 still says Smith/Hall author attribution and sample size are unverified although 1925 first-edition p.4 verifies Chen's report of 1,247 answers; wording must specify answer count and external study",
       "m132 six of seven R sections still mislabel parsing/distiller summaries as original text; only indicator-audit is corrected in PR",
       "m132 3-4 month and 4-5 year examples remain without task/sample/page-level anchors",
       "m154 E-step partly corrected but A2 stage-diagnosis triggers remain",
