@@ -187,6 +187,6 @@ The book's habit loop has four parts—cue, routine, reward, belief—and it exp
 ## Disposition
 
 - Reviewed: 7/7 m153 Skills.
-- Confirmed findings: 8 (1 source-traceability issue and 7 method/quotation/evidence issues).
+- Confirmed findings: 9 (1 source-traceability issue and 8 method/quotation/evidence issues).
 - Original education repository: unchanged.
 - Next action: restore the exact source manuscript/Chinese edition; remove the false Teflon connection; preserve the source's “according to legend” qualification; soften the binary neural-mode and memory-palace claims; relabel six distiller slogans and internal engineering cases; and add Cowan/Duhigg/Scott Young source records.
