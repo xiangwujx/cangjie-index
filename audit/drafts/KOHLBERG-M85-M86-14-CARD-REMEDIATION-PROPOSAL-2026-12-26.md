@@ -57,12 +57,13 @@ Blatt, M. M., & Kohlberg, L. (1975). The Effects of Classroom Moral Discussion u
 ### 6. Moral critical four
 
 `m85-moral-critical-four` 将四位作者列为独立来源：
-- Gilligan 1982；
-- Habermas 1990；
-- Rest 1986；
-- Lickona 1991。
+- Gilligan 1982（关怀伦理）；
+- Habermas 1990（交往伦理）；
+- Rest 1986（道德行动与四组件模型）；
+- Snarey 1985（跨文化普遍性与经验效度）；
+- Lickona 1991（品格教育）。
 
-明确“四批判”是蒸馏者比较框架，不是Kohlberg原著分类。
+明确“四批判/五视角”是蒸馏者比较框架，不是Kohlberg原著分类。Rest与Snarey不可互换：前者偏道德行动心理机制，后者偏跨文化效度。若需保留四路，说明删选标准；默认建议五视角并列。
 
 ## 三、m86七张卡的归属修正
 
