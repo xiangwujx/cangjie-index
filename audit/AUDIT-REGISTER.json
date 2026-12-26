@@ -2145,6 +2145,102 @@
       "status": "open",
       "evidence": "Dewey's 1916 formulation includes simplifying/ordering desired dispositions, purifying and idealizing existing customs, and creating a wider/better-balanced environment; the Skill narrows purification mainly to prohibitions such as humiliation, domination, and retaliation.",
       "disposition": "Keep the source-level formulation broad; label the blacklist as contemporary operationalization and include positive selection/idealization of cooperative, inquiry-supporting practices. See CONFLICT-0021."
+    },
+    {
+      "id": "SRC-0070",
+      "category": "source_traceability",
+      "title": "m141 declared Experience and Education LY.md manuscript and exact Chinese translation are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m141 Skills declare 《经验与教育》LY.md, but the complete education main tree contains no matching manuscript/book folder. Source anchors are mostly internal analysis sections and exact edition/translation/page mapping is absent.",
+      "disposition": "Restore/version LY.md and identify the exact 1938 edition/Chinese translation; map internal headings to source pages and label R items P/S/O/T. See audit/conflicts/CONFLICT-0022-DEWEY-EXPERIENCE-AND-EDUCATION-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0071",
+      "category": "source_chapter_integrity",
+      "title": "m141 freedom, social-control, and subject-matter chapter locators do not match the 1938 book structure",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "In the eight-chapter 1938 book, Social Control is Chapter 4, The Nature of Freedom Chapter 5, Progressive Organization of Subject-Matter Chapter 7, and Experience—The Means and Goal of Education Chapter 8. The m141 cards cite Freedom as Chapter 7, social control under Chapter 7, and subject matter under Chapters 5/6.",
+      "disposition": "Correct source_chapter fields and map each internal analysis section to the exact original/translated chapter and page. See CONFLICT-0022."
+    },
+    {
+      "id": "METH-0072",
+      "category": "claim_strength",
+      "title": "m141 collateral-learning claim turns Dewey's qualified 'may be and often is more important' into a universal persistence ranking",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "Dewey says collateral learning in attitudes/dispositions may be and often is much more important than the immediate lesson; the Skill summarizes this as attitudes being more persistent than content learning without preserving the qualification or distinguishing importance from measured durability.",
+      "disposition": "Preserve the source's qualification and distinguish importance, durability, and measurable persistence; label the audit method as operationalization. See CONFLICT-0022."
+    },
+    {
+      "id": "METH-0073",
+      "category": "method_attribution",
+      "title": "m141 freedom ladder is a distiller-created three-level model, not Dewey's explicit developmental ladder",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "Dewey distinguishes freedom of movement from freedom of intelligence; the activity→choice→intellectual freedom sequence is the analyst's model, although the Skill notes it is not an original Dewey scale.",
+      "disposition": "Label the ladder consistently as a distiller heuristic; avoid presenting it as a mandatory source-defined progression or scoring scale. See CONFLICT-0022."
+    },
+    {
+      "id": "METH-0074",
+      "category": "governance_attribution",
+      "title": "m141 participation-order Skill turns Dewey's social control into a fixed student rule-making/adjudication procedure",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Dewey locates social control in shared activity and common responsibility while retaining the teacher as leader of group activities. The Skill prescribes student rule-making, sanctions/adjudication, appeals, and treats manager adjudication as evidence that community is absent.",
+      "disposition": "Label the governance procedure as a contemporary operationalization; preserve teacher responsibility and distinguish shared activity control from universal student voting/adjudication. See CONFLICT-0022."
+    },
+    {
+      "id": "METH-0075",
+      "category": "authorship_attribution",
+      "title": "m141 experience-knowledge loop and seven-step curriculum design are distiller-created procedures",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The source supports connecting learners' present experience with organized subject matter, but the exact experience→knowledge→experience loop and seven-step procedure are internal operationalizations, not verified Dewey-prescribed steps.",
+      "disposition": "Label the seven-step sequence as distiller operationalization; cite Chapter 7 for subject matter and Chapter 8 for experience as means/goal; separate principles from step ordering. See CONFLICT-0022."
+    },
+    {
+      "id": "METH-0076",
+      "category": "critical_extension_attribution",
+      "title": "m141 content and power standards are critical supplements, not Dewey's own additional experience criteria",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The growth audit adds content and power standards and acknowledges Dewey did not supply them, but some sections present them as part of the source's own diagnostic method.",
+      "disposition": "Retain as a critical extension while consistently separating Dewey's growth/experience theory from the distiller's content/power critique. See CONFLICT-0022."
+    },
+    {
+      "id": "METH-0077",
+      "category": "measurement_boundary",
+      "title": "m141 two-standard filter turns continuity and interaction into a rigid binary checklist",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill classifies any experience missing either criterion as non-educative using a binary checklist, while Dewey treats continuity and interaction as intimately connected and context-dependent criteria; non-educative and miseducative should also remain distinct.",
+      "disposition": "Use an integrated interpretive framework rather than a mechanical pass/fail score; distinguish weakly educative from experiences that actively arrest/distort future experience. See CONFLICT-0022."
     }
   ],
   "change_log": [
