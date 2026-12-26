@@ -1761,6 +1761,102 @@
       "status": "open",
       "evidence": "The five-step metacognition loop and diagnose-externalize-confront-reconstruct sequence synthesize multiple HPL principles and examples; the source does not establish these exact sequences as universal author-prescribed protocols.",
       "disposition": "Label sequences as distiller operationalizations, not universal source protocols; retain the context of Minstrell and other cases. See CONFLICT-0017."
+    },
+    {
+      "id": "SRC-0050",
+      "category": "source_traceability",
+      "title": "m137 declared Herbart analysis manuscript and exact 1806/translated edition are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m137 Skills declare 《普通教育学》.md, but the complete education main tree contains no matching source manuscript/book folder. Source anchors are internal analysis headings rather than original 1806 chapter/page locators; exact German/Chinese edition and translation are unspecified.",
+      "disposition": "Restore/version the exact analysis manuscript and identify the exact German/Chinese edition. Map internal headings to source pages and label R items P/S/O/T. See audit/conflicts/CONFLICT-0018-HERBART-GENERAL-PEDAGOGY-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "METH-0046",
+      "category": "conceptual_boundary",
+      "title": "m137 apperception bridge overstates the circle of thought as a fixed learning boundary and claims independent rediscovery by later theories",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill says prior thought determines the boundary of learning and that Piaget, Vygotsky, Ausubel, and conceptual-change research independently rediscovered the claim. Herbart's circle of thought is dynamic; conceptual similarity does not establish identical mechanisms or independent historical rediscovery.",
+      "disposition": "Describe prior representations as shaping interpretation/uptake, not a fixed ceiling; label modern comparisons as retrospective analogies unless intellectual-historical evidence supports stronger lineage. See CONFLICT-0018."
+    },
+    {
+      "id": "METH-0047",
+      "category": "method_attribution",
+      "title": "m137 four instructional moments are operationalized as a fixed universal checklist and time-table warning attributed to Herbart",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The Skill correctly distinguishes Herbart's four moments from later Formalstufen and Rein's five steps, but turns them into a mandatory modern checklist and attributes time-table warnings through internal analysis anchors without primary page evidence.",
+      "disposition": "Label the modern checklist as distiller operationalization; distinguish Herbart's four moments, later followers' Formalstufen, and later critiques of mechanical lesson staging. See CONFLICT-0018."
+    },
+    {
+      "id": "METH-0048",
+      "category": "causal_overclaim",
+      "title": "m137 interest diagnosis treats interest as the root cause of learning failure beyond the evidence of the cited biographical account",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill states Herbart's Swiss tutoring experience proved learning failure was due to interest rather than intelligence and directly generated interest/apperception concepts; its source anchor is an internal analysis background rather than a verified primary passage. Interest is central to Herbart but not a universal sole cause of failure.",
+      "disposition": "Separate biography from theory and treat interest deficit as one diagnostic hypothesis alongside prior knowledge, instruction, accessibility, emotion, and other factors. See CONFLICT-0018."
+    },
+    {
+      "id": "METH-0049",
+      "category": "authorship_attribution",
+      "title": "m137 five-cell deduction-chain audit is a distiller reconstruction presented as Herbart's formal method",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Purpose→means→mechanism→content→procedure and the five-cell audit are anchored to internal analysis templates, not verified as Herbart's own formal procedure. Claims about most educational slogans failing at mechanism and science not deriving from empirical data are not established.",
+      "disposition": "Label the chain as distiller reconstruction inspired by Herbart's relation of ethics, psychology, and pedagogy; remove unsupported claims about Herbart rejecting empirical evidence. See CONFLICT-0018."
+    },
+    {
+      "id": "METH-0050",
+      "category": "measurement_boundary",
+      "title": "m137 near/far goals transfer risks treating proximal interest indicators as measurable evidence of distal moral virtue",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill accurately identifies many-sided interest as a nearer aim and virtue as a farther aim, but generalizes to OKR/KPI and proposes inferring moral progress from proximal indicators without evidence that interest metrics measure moral character.",
+      "disposition": "Label management applications as analogy; do not infer virtue directly from interest indicators; separate normative ends from measurable proxies. See CONFLICT-0018."
+    },
+    {
+      "id": "METH-0051",
+      "category": "transfer_application",
+      "title": "m137 three educational means are mapped onto corporate governance/business/culture with unsupported causal claims",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill maps Herbart's government/instruction/discipline to organizational order/business capability/culture and claims organizations using only the first two necessarily produce morally drifting executors. This is a distiller analogy, not a demonstrated source finding or empirical law.",
+      "disposition": "Label the corporate mapping as transfer analogy, remove deterministic 'necessarily' claims, and require independent organizational evidence. See CONFLICT-0018."
+    },
+    {
+      "id": "METH-0052",
+      "category": "normative_boundary",
+      "title": "m137 educative teaching conflates unavoidable formative consequences with successful moral education",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "Herbart's instruction/education formulation is supported, but the Skill moves from teaching's formative/value consequences to the stronger obligation and implication that all teaching necessarily performs successful moral formation. The Skill itself acknowledges a logical jump.",
+      "disposition": "Separate value-laden consequences from intended/achieved moral education; label conscious moral responsibility as a normative interpretation rather than empirical entailment. See CONFLICT-0018."
     }
   ],
   "change_log": [
