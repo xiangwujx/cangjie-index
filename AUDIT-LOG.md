@@ -648,3 +648,24 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 - 教育学PR #1：Open、Draft、未合并；head 73c8bc8527aca9f06e195ebb8722261ab3b61a82；相对main ahead 1138、behind 1；changed_files=393（390张Skill路径+3个目录文件）；最新head workflow runs=0，无CI结果。
 - 未执行merge、rebase或force update。
 - 下一项：教育学m83《哲学与幼童》，继续逐库审计。
+
+
+## 2026-12-26｜m83 加雷斯·B·马修斯《哲学与幼童》七卡专项审计
+
+### 版本与底本
+- 英文原著：Gareth B. Matthews, *Philosophy and the Young Child*，Harvard University Press，1980年，115页，ISBN 9780674644763。
+- 中文版：《哲学与幼童》，陈国容译、蒋永宜校译，生活·读书·新知三联书店2015年版，ISBN 9787108053145；2020年另有新版/重印书目，ISBN 9787108069030。
+- 仓库原始文件名写作“幼童与哲学.md”，与正式中文题名《哲学与幼童》顺序不同；原始蒸馏MD未在Library定位。解析稿的2.1/2.2/4.2/6/7/9等均为内部编号，不是原著章节编号。
+
+### 七卡复核与修订
+- m83原有七卡：five-six-window、invitation-detector、playmate-cultivation、probe-over-answer、text-juxtaposition、underestimation-alert、wonder-archive。
+- five-six-window：删除。其核心经验断言“五六岁儿童比十三四岁儿童更可能提出并思考哲学问题”没有找到指定1980年原著的可核验页码或章节锚点；可能涉及马修斯后期《童年哲学》（m84）的跨书污染，但未在无证据情况下转挂。
+- 剩余六卡全部复读并修订书目与来源边界；A1案例区统一暂时清空，等待原始中文底本，以免把解析稿构造的家庭场景、父亲回应、每周问题时光、渡口石档案等误当作原著对话。
+- underestimation-alert：去除对五六岁年龄窗口的依赖；收窄对标准化测量及皮亚杰研究的批评，改为蒸馏者的测量盲区诊断工具，不泛化为对全部皮亚杰研究的否定。
+- invitation-detector、playmate-cultivation、probe-over-answer、text-juxtaposition、wonder-archive：保留为候选方法工具，但原著案例和引文均待译本逐页核验，不验收。
+- m83现有六卡状态均为“修改/待核”，不验收通过。
+
+### 分支与PR状态（本次核验时）
+- 教育学PR #1：Open、Draft、未合并；head b847f19fc8a29655ef93c3b91b8a1e42c369a43f；相对main ahead 1211、behind 1；changed_files=414（411张Skill路径+3个目录文件）；最新head workflow runs=0，无CI结果。
+- 未执行merge、rebase或force update。
+- 下一项：教育学m84《童年哲学》，继续逐库审计；m83的五六岁年龄比较不自动转入m84。
