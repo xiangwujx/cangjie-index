@@ -2094,5 +2094,33 @@
       "pr_branch_has_nine_window": false,
       "note": "PR branch is behind main; reconcile dependency and regenerate catalog/index after syncing."
     }
+  },
+  "renzulli_m131_seven_card_review": {
+    "date": "2026-12-26",
+    "status": "static_content_review_complete_primary_page_collation_and_runtime_tests_pending",
+    "cards": 7,
+    "reviewed_skills": [
+      "cangjie-m131-enrichment-triad-funnel",
+      "cangjie-m131-flow-connection",
+      "cangjie-m131-consumer-producer-shift",
+      "cangjie-m131-three-real-test",
+      "cangjie-m131-three-ring-behavior",
+      "cangjie-m131-defensibility-case",
+      "cangjie-m131-prototype-backward-design"
+    ],
+    "severe_findings": [
+      "m131-enrichment-triad-funnel linearizes Type I/II/III as a mandatory funnel; evidence allows direct Type I to Type III transition.",
+      "m131-three-ring-behavior merges the 1978 Three-Ring Conception with the 1977 Enrichment Triad Model and contains unsupported research-history claims."
+    ],
+    "high_findings": [
+      "m131-flow-connection treats an exact quotation and fixed one-way flow as verified without original page anchor.",
+      "m131-consumer-producer-shift attributes exact quotation to 1977 original without page-level verification and overstates teacher-as-audience exclusion.",
+      "m131-three-real-test presents the distiller's three-real checklist and veto rule as if they were Renzulli's named original test.",
+      "m131-defensibility-case conflates defensibility with legal legitimacy and authorial argument with distiller synthesis.",
+      "m131-prototype-backward-design presents a five-step distiller reconstruction as Renzulli's reasoning engine; A1 examples are circular references to the distillation text."
+    ],
+    "disposition": "retain_all_seven_with_revisions; separate 1977 curriculum model, 1978 three-ring theory, and later implementation tools; no original education repository files changed.",
+    "report": "audit/sources/RENZULLI-M131-SEVEN-CARD-REVIEW-2026-12-26.md",
+    "evidence_limits": "Full 1977 primary text/page images not available in current accessible materials; official UConn model descriptions and ERIC records support the model outline but do not replace page-level primary-source collation."
   }
 }
