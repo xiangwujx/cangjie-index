@@ -969,16 +969,18 @@
         "xiangwujx/cangjie-history-literature-skills"
       ],
       "risk_level": "high",
-      "status": "review_complete_remediation_recommendations_pending",
+      "status": "remediation_draft_prepared_E0_baseline_review_complete_source_writeback_not_authorized",
       "evidence": "A representative cross-domain sample of 18 evidence-related Skills across eight repositories was checked against the 2026-12-24 inventory; 18/18 Git Blob SHAs match. Findings: a universal hierarchy (systematic review/meta-analysis > RCT > observational > expert > anecdote) is overgeneralized; evidence forms and study designs are mixed; clinical evidence must be question- and outcome-specific; observational cohort studies are treated too categorically as association-only; local A-D evidence grades are not GRADE; historical, textual, archaeological, philosophical and statistical evidence have different standards; two Mill evidence Skills have highly similar execution steps; a framework/evidence review pair in psychology is parent-child, not duplicate.",
-      "disposition": "Keep all 18 sampled Skills. Replace universal evidence ranking with question-fit routing; distinguish evidence form, study design, certainty, source reliability and action permission. Keep clinical, educational, textual, historical, archaeological, statistical and philosophical evidence standards domain-specific. Consolidate only shared operational cores; retain source-specific adapters. No original Skill repository was modified. See METH-0008 report.",
+      "disposition": "Keep all 18 sampled Skills. Replace universal evidence ranking with question-fit routing; distinguish evidence form, study design, certainty, source reliability and action permission. Keep clinical, educational, textual, historical, archaeological, statistical and philosophical evidence standards domain-specific. Consolidate only shared operational cores; retain source-specific adapters. No original Skill repository was modified. See METH-0008 report. Remediation and 16-case E0 test file created at audit/remediation/METH-0008-EVIDENCE-QUESTION-FIT-REMEDIATION-AND-TESTS-2026-12-26.md. Baseline E0: 6 pass, 5 conditional, 5 fail. Source writeback remains unauthorized; all 18 original Skills unchanged.",
       "report": "audit/conflicts/METH-0008-EVIDENCE-HIERARCHY-QUESTION-FIT-CROSS-DOMAIN-REVIEW-2026-12-26.md",
       "related_reviews": [
         "METH-0006",
         "METH-0007",
         "TERM-0001",
         "TERM-0002"
-      ]
+      ],
+      "remediation_draft": "audit/remediation/METH-0008-EVIDENCE-QUESTION-FIT-REMEDIATION-AND-TESTS-2026-12-26.md",
+      "test_status": "E0_baseline_16_cases_complete_6_pass_5_conditional_5_fail; post_remediation_regression_pending"
     }
   ],
   "change_log": [
