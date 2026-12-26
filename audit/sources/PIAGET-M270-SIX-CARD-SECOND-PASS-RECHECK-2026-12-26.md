@@ -217,3 +217,11 @@ Piaget 1970年《Science of Education and the Psychology of the Child》p.173已
 ### 5. A1栏目总体边界
 
 其余12张卡中，部分A1内容是蒸馏者举例、后续理论批评或现代教学应用，并非Piaget在该书中的“应用案例”。A1标题建议由“书中的应用”改为“原著案例/后续批评/蒸馏者应用”，按实际来源分别标记，避免把现代例子回填为原著案例。
+
+
+### 6. 其他A1标题错配
+
+- `ego-centrism-three-senses`的“我哭，世界就来人”是解释性例子，当前未定位为Piaget原著个案，不能标作“书中案例”。
+- `lonely-constructivist-critique`的A1是Vygotsky对Piaget的后续批评，不是Piaget在本书中的应用。
+- `optimal-gap-inverted-u`的A1“先问今年家里哪件事最费劲”是现代工作场景示例，不是Piaget案例。
+- `internalization-from-doing-to-thinking`的“停顿、首试成功、说出原因”三指标是Skill自创的内化判据；原著火柴盒观察不能单独验证这三项，也不能据此形成通用测量标准。
