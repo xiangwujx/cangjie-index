@@ -440,3 +440,34 @@
 - m59：6张已修订，m59-ripple-design复核后暂不修改；待独立复读与原著引用映射复核。
 - 这14张卡属于本轮完成内容审查，不等于教育学库全库验收。
 - 下一步：继续按教育学库目录顺序审查m60《剑桥学习科学手册》7张Skill；先核对版本/编者/章节结构，再逐卡审来源归属、证据等级、执行条件和边界。
+
+
+## 29. 2026-12-26 m60《剑桥学习科学手册》第2版审计
+
+### 本轮范围
+- 教育学库m60，7张Skill全部回读。
+- 主版本锁定为R. Keith Sawyer主编《The Cambridge Handbook of the Learning Sciences》第2版（2014），ISBN 978-1-107-03325-2。
+- 与第1版（2006）和第3版（2022）区分；未将不同版本的章号混用。
+
+### 主要发现与修订
+- 发现m60多个Skill将第2版章节与第1版章节混用，且将章节作者观点统一归给主编Sawyer。
+- 第2版第3章为Scaffolding（Reiser、Tabak）；第8章为Design-Based Research（Barab）；第12章为教育评价（Pellegrino）；第13章为Educational Data Mining and Learning Analytics（Baker、Siemens）；第36章为Sawyer结论。
+- 第1版第13章才是Assessing for Deep Understanding（Carver）；现仅作为m60-deep-learning-target的补充来源，并明确版本。
+- 修订7张Skill：情境化设计不再绝对化为“先情境后内容”；深层理解、迁移和实践参与分列；设计研究不再称为学习科学唯一方法；Hattie效应量不再当作手册自身数据；五步学习设计闭环明确为蒸馏者综合；前概念诊断不再混同最近发展区；脚手架理论不再归结为维果茨基单一来源。
+- m60目录、README、SKILL-INDEX已同步标注第2版与主编信息。
+- 未删除卡片；全部七卡完成本轮修订，仍需核对LY.md与指定中译本页码。
+
+### 分支与PR状态
+- 最新分支head：fc167b55e203d5ea3d414b531b21687cd9b62670。
+- 相对main：ahead 357、behind 1，diverged。
+- 差异文件106个：103张Skill及catalog.json、SKILL-INDEX.md、README.md。
+- PR #1仍Open、Draft、未合并；已更新PR描述，纳入m58、m59、m60新增审计范围。
+- 最新head workflow runs=0，combined status entries=0；无CI结果。
+- 未执行merge、rebase或force update。
+
+### 当前判定与下一步
+- m58：7张完成本轮修订。
+- m59：7张完成本轮审查，6张修订、1张暂不修改。
+- m60：7张完成本轮修订。
+- 以上21张仅完成本轮专项审查，不代表教育学库全库验收。
+- 下一项按目录顺序审查m61《剑桥学习科学手册》第3版7张Skill；先确认第三版版本与章目，再逐卡核验原著归属、证据和执行边界。
