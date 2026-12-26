@@ -949,7 +949,8 @@
 - m85七卡已完成复合来源边界、样本区分、评分手册、跨文化综述和章节页码整改；原始蒸馏MD仍待补，状态为“修改/待核”，不验收通过。
 - m86七卡已完成来源归属、Rest模型边界、评分手册、阶段6和可修正性框架整改；原始蒸馏MD仍待补，状态为“修改/待核”，不验收通过。
 - m87七卡已完成Hermann Horn选编身份、1991/2021两种译本、章节映射与蒸馏者工具边界整改；原始蒸馏MD及2021译本德文底本仍待补，状态为“修改/待核”。
-- 下一项按目录顺序继续m88：Donald O. Hebb《The Organization of Behavior: A Neuropsychological Theory》（1949）。
+- m88七卡已完成Hebb原文机制边界、Lashley归因、双痕迹措辞、共激活方向性和后续证据边界整改；中文译本与原始蒸馏MD仍待补，状态为“修改/待核”。
+- 下一项按目录顺序继续m89：D. W. Winnicott《The Child, the Family and the Outside World》（1964），并审计其相关论文/著作来源。
 - 当前工作对象仍为教育学库；15个学科库的整体审计尚未完成。
 
 
@@ -973,8 +974,8 @@
 - 七张V1状态统一为“版本与章节来源已核，中文页码/原始MD待补”；未删除卡片。
 
 ### 分支与PR状态
-- 最新教育学整改PR head：bb47a1f8850885d8ede9004d282f25a24dd2f838。
-- 相对main：ahead 1411、behind 1，diverged；PR changed_files=428（425张Skill路径+3个目录文件），文件列表一致。
+- 最新教育学整改PR head：c4ffab5006facd63f2a588e141349c2284ddefd0。
+- 相对main：ahead 1449、behind 1，diverged；PR changed_files=428（425张Skill路径+3个目录文件），文件列表一致。
 - 最新head workflow runs=0，combined status entries=0，无CI结果。
 - PR #1仍Open、Draft、未合并；未执行merge、rebase或force update。
 
@@ -1115,3 +1116,11 @@
 - m87状态：七张修改/待核，无删除。
 - PR #1 Open/Draft；head bb47a1f8850885d8ede9004d282f25a24dd2f838；ahead 1411 / behind 1；428项变更；无CI。
 - 下一项：m88《The Organization of Behavior》。
+
+
+## 2026-12-26 m88二次状态记录
+- 七张Skill均已复读和修订；细胞集合、相位序列、双痕迹、突触假设、知觉学习和LTP等概念的理论/证据边界已校正。
+- 1949英文版书目信息已核；中文译本和原始蒸馏MD未定位。
+- m88状态：七张修改/待核，无删除。
+- PR #1 Open/Draft；head c4ffab5006facd63f2a588e141349c2284ddefd0；ahead 1449 / behind 1；428项变更；无CI。
+- 下一项：m89《The Child, the Family and the Outside World》。
