@@ -1960,3 +1960,42 @@ CONFLICT-0003继续in_progress。教育学库的m159/m160/m161已完成一轮概
 - 保留三探针为蒸馏者操作化组合，要求每个任务分别核对原始范式和测量构念。
 
 处置：m161-structure-diagnosis保留并修改；不允许凭单题结果进行阶段定级。
+
+
+## 五十九、Gardner m173《艺术与人的发展》分类层级与来源归属审计（2026-12-26）
+
+### 59.1 版本与书目
+
+- 英文原著：Howard Gardner, *The Arts and Human Development: A Psychological Study of the Artistic Process*（Wiley, 1973，395页）。
+- 中文版：《艺术与人的发展》，蓝金仁译，光明日报出版社，1988年7月，469页。
+- 1994年Basic Books修订英文版含新序，目录页码与1973版、1988中文本不同。本轮Skill以章节名称定位，1994版页码仅作为该版参考，不移植到1973/1988版。
+- 本轮Library未找到实际使用的中文原书文件，具体中文页码仍待核。
+
+### 59.2 发现的分类层级错误
+
+原m173-three-domains-audit将音乐、图像艺术、文学写成Gardner提出的“三个独立发展领域”，并与“制作—感知—情感”三个系统混为一谈。这是实质性概念错误。
+
+Gardner书中“三系统”是：
+1. 制作（making）；
+2. 感知（perceiving）；
+3. 情感（feeling）。
+
+音乐、文学、图像艺术等则是书中讨论的不同艺术媒介/研究对象，不是上述三个系统。三系统可以在不同艺术媒介中发挥作用。已重写m173-three-domains-audit的理论骨架、案例和执行步骤，标题改为“三系统与艺术媒介审查”。
+
+### 59.3 其他来源与理论归属问题
+
+- m173-five-question-domain-loop：五问流程是蒸馏者构造的研究审查流程，Gardner原著没有提出这套五问法。
+- m173-cross-cultural-symbol-audit：现有目录没有显示专门的跨文化章节；该卡改为蒸馏者补充的跨文化研究设计，不再归为Gardner明确提出的“普遍性—文化变量模型”。
+- m173-orthogenetic-lens：正发生原则归属Heinz Werner，不归Gardner。将“globule”纠正为“globality/相对整体性”；Gardner是否在1973书中明确采用Werner原则尚未核实，故只作为外部分析透镜。
+- m173-domain-transfer-test：不同艺术媒介表现差异不能证明迁移必然存在或不存在；跨媒介迁移是需用具体任务、对照和结果指标检验的经验问题。
+- m173-stage-mapping-audit：Gardner书中讨论艺术发展与Piaget形式运算的关系；本卡提炼的是“单一艺术表现不能直接推断一般认知阶段”的审查规则，不应说Gardner全面反对阶段理论。
+- m173-symbol-system-lens：区分Gardner的制作/感知/情感三个发展系统、Goodman的符号理论，以及音乐/文学/图像艺术等媒介，避免把不同层级合并为一个分类。
+
+### 59.4 修订状态
+
+- m173七张Skill全部补充1973英文原著、1988中文译本和1994修订版的版本区分；source_chapter不再把解析稿小节冒充原著章节。
+- R栏统一为蒸馏者概括；A1栏区分原著研究主题与蒸馏者构造示例。
+- m173-three-domains-audit、m173-five-question-domain-loop、m173-cross-cultural-symbol-audit、m173-orthogenetic-lens、m173-domain-transfer-test、m173-stage-mapping-audit、m173-symbol-system-lens均已修订。
+- catalog/README补充1973原著与1988中译本信息；SKILL-INDEX已重新生成。
+
+处置：m173七卡完成一轮概念分类和作者归属整改；Gardner中文原书页码、Werner原则在Gardner原著中的具体引用仍待核，不宣布逐页来源审计通过。
