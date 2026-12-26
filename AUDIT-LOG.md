@@ -481,3 +481,28 @@
 - m76状态仍为“修改/待核”：英文原著章节结构及跨书归属已核，中文原书逐页页码、实际蒸馏底本及原始MD仍未定位；不验收通过。
 - 教育学PR #1：Open、Draft、未合并；当前PR head为62ee4e857a0be7faaea29d68a52fca72d41d0737；相对main ahead 972、behind 1；PR changed_files=330，changed-file listing亦为330项（327张Skill+3个目录文件）；最新head workflow runs=0，无CI结果。未执行merge、rebase或force update。
 - 下一项：教育学m77《我们如何学习》，仍只审计教育学库。
+
+
+## 2026-12-26｜m77 克努兹·伊列雷斯《我们如何学习》七卡专项审计
+
+### 版本与底本
+- 英文原著：Knud Illeris, *How We Learn: Learning and Non-learning in School and Beyond*，Routledge 2007年第一版，ISBN 9780415438476；Routledge 2017年第二版，ISBN 9781138689817。
+- 中文译本：孙玫璐译，教育科学出版社2010年版，332页，ISBN 9787504146144；2014年第2版，333页，ISBN 9787504190529；2021年版，340页，ISBN 9787519124427。
+- 版本信息由Routledge、大学图书馆目录及作者机构资料交叉核对；原始蒸馏MD未在Library检索到，实际蒸馏底本仍未确认，中文页码逐页核验未完成。
+
+### 七卡复核与修订
+- 七张全部复读：barrier-unblock、kolb-cycle-check、learning-type-diagnostic、nine-step-design-loop、nonlearning-detective、tacit-channel、triadic-checkup。
+- barrier-unblock：纠正最严重的概念错配。作者的三类主要非学习现象为误学（mislearning）、学习防御（learning defence）和学习抵抗（learning resistance），分别主要关联内容、激励、互动维度。矛盾心理（ambivalence）是学习防御的常见形式，不是第四类；学习抵抗是面对不可接受内容时的主动回应，也可能成为顺应性或转换性学习的起点，不等于环境惩罚尝试，更不能简单以改奖惩“拆除”。
+- kolb-cycle-check：明确体验式学习循环源自Kolb（1984），Illeris只是相关讨论；四环节不作为所有学习任务的硬性顺序，删除学习风格匹配教学的处方化表述。
+- learning-type-diagnostic：核对第4章四种学习类型——累积、同化、顺应、转换；不把它们处理为每个人必须逐级上升的固定阶梯；转换学习不简化为“批判反思”或普遍追求的最高目标。
+- nine-step-design-loop：九步明确为蒸馏者跨章节整合，可合并、跳过或调整；删除未经证实的“培训失败八成源于动机与互动缺失”及案例成效因果断言。
+- nonlearning-detective：延迟检验与三分归因明确为蒸馏者工具，不与作者的误学/学习防御/学习抵抗分类混用；“言语泡沫”案例保留待Inhelder原始研究核验。
+- tacit-channel：区分默会知识与无意识学习；“默会—表达—再练习”标为蒸馏者建议，不强制所有默会知识完整外化。
+- triadic-checkup：术语校正为内容（content）、激励（incentive）、互动（interaction）；0–2评分只是本卡自设粗略记录工具，不是作者量表。
+- m77七卡均为“修改/待核”，不验收通过；原始蒸馏MD、实际底本及中文页码仍待补。
+
+### 分支与PR状态（本次核验时）
+- 教育学PR #1：Open、Draft、未合并；最新观测head 584a7963340daae60b7c89373aff3eb88bb5caff；相对main ahead 1013、behind 1，diverged。
+- PR REST元数据changed_files=345；changed-file listing在本轮连续读取出现348项，存在数量不一致；compare接口只返回300个文件条目，不能作为完整文件数。PR正文中的m77 head/文件数描述可能滞后，待最终整库审计时统一刷新。
+- 最新head workflow runs=0，无CI结果。未执行merge、rebase或force update。
+- 下一项：教育学m78《始于家庭：关怀与社会政策》，只继续教育学库。
