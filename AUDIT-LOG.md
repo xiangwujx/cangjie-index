@@ -309,3 +309,15 @@
 - 最新分支head 8c9c2b6b1c27b755e9e3a6b5a1398904a18b5959；相对main ahead 398、behind 1；差异120个文件（117张Skill＋3个目录/索引文件）。
 - PR #1描述已同步m62审计范围，仍Open/Draft/未合并；workflow runs=0，combined status entries=0，无CI结果。
 - 下一项：教育学m63，继续按目录顺序审计。
+
+
+## 2026-12-26｜教育学m63 Siemens连通主义论文七卡审计
+
+- 来源锁定为Siemens 2005年期刊论文（2004年先行发布），期刊卷期2(1)，pp.3–9。
+- 原文页码核对：know-where p.4；自组织p.6；弱连接pp.6–7；八项原则pp.7–8；管道隐喻p.9。
+- 七张Skill全部回读并修订：边界守卫、决策留痕、know-where三步、网络透镜、管道审计、自组织条件设计、弱连接桥接。
+- 主要纠正：把解析者工具从原文模型中剥离；CCK08标为2008年后续案例；Granovetter作为外部来源；连接、know-where、弱连接、自组织、管道等保留原文锚点。
+- 更新m63 catalog、README、SKILL-INDEX书目信息；审计报告追加第72节。
+- 最新分支head 779896bc0f918f4483e4d897923488629b73ca2c；相对main ahead 418、behind 1；差异127个文件（124张Skill＋3个目录/索引文件）。
+- PR #1描述已同步m63范围，仍Open/Draft/未合并；workflow runs=0，combined status entries=0，无CI结果。
+- 下一项：教育学m64，继续逐库逐组审计。
