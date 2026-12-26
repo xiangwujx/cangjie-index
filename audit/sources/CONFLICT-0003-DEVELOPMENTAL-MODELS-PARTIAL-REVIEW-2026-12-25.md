@@ -2181,3 +2181,43 @@ m168六卡完成一轮版本、样本、研究归属和方法边界修订；cata
 ### 65.3 处置
 
 m137七卡完成一轮1806原版来源、版本页码、作者归属和现代迁移边界整改；catalog/README注明1806年初版，SKILL-INDEX重新生成。尚待事项：中文译本的术语对应；凯洛夫与Herbart教学步骤的具体传播史。没有证据的历史谱系不继续追认。
+
+
+## 六十六、Kohlberg m85/m86两卷本、Rest模型与蒸馏者工具归属审计（2026-12-26）
+
+### 66.1 两卷本与中文版本
+
+- **m85**对应Kohlberg, *Essays on Moral Development*, Vol. I: *The Philosophy of Moral Development: Moral Stages and the Idea of Justice*（1981）；中译本《道德教育的哲学》，魏贤超、柯森等译，浙江教育出版社，2000。
+- **m86**对应Kohlberg, *Essays on Moral Development*, Vol. II: *The Psychology of Moral Development: The Nature and Validity of Moral Stages*（1984）；中译本《道德发展心理学：道德阶段的本质与确证》，郭本禹等译，华东师范大学出版社，2004。
+- 两卷本不能混称为一本《道德发展阶段》；具体Skill可以引用另一卷、1987评分手册或独立论文，但须在source_book中分别列明。
+- m85《从是到应该》论文最初发表于1971年Thomas Mischel编*Cognitive Development and Epistemology*，pp.151–235；后收入1981年Vol. I，pp.101–189。标题是修辞性提问，不等于Kohlberg自认已犯自然主义谬误。
+
+### 66.2 Stage 6的理论与测量边界
+
+- Kohlberg在1984年Vol. II pp.270–274仍讨论Stage 6作为推测性理想；其经验支持有限。
+- 相关二手研究指出，Kohlberg将实证阶段序列收缩到五阶段，同时保留Stage 6作为尚待证明的理想。
+- Colby与Kohlberg（1987）评分手册未将Stage 6作为常规独立评分阶段。这是测量操作边界，不等于理论被彻底放弃，也不能归因于Rest单独“实证放弃”。
+
+### 66.3 m86判断—行为差距卡的模型纠正
+
+- 旧卡将“判断、动机、情境、执行”四环归为Kohlberg模型，属于模型混淆。
+- Rest（1986）四过程模型为：道德敏感性、道德判断、道德动机、道德品格/行动。情境压力、社会氛围、权力关系和制度规则是外部影响条件，不是Rest四组件之一。
+- m86-judgment-action-gap已改为Rest四过程＋独立情境检查；Kohlberg道德判断理论与1985年Just Community实践作为不同来源对读。公正团体实践不能单独证明Rest四过程模型。
+
+### 66.4 m86六谬误与撤回条件两卡的归属纠正
+
+- **m86-six-fallacy-audit**：概念漂移、因果推断、证据选择、样本外推、循环论证、未明示前提六项是蒸馏者创建的审计清单，不是Kohlberg自列的六种谬误。三项“隐藏前提”也是分析者重建；Gilligan、Turiel、Snarey、Haidt等批评对象不同，不能虚构为对同一组三前提的统一反驳。
+- **m86-withdrawal-condition**：撤回/修正条件框架是蒸馏者的认识审查工具，不是Kohlberg方法。已将“给不出可观察撤回条件者不算认识”的绝对规则改为按经验、概念、规范、偏好等主张类型选择修正标准；无法给出单一经验条件不自动等于非知识。Popper可证伪性与Lakatos研究纲领方法仅作外部比较。
+- **m86-conflict-restoration-five-step、m86-three-line-reading**：五步教学流程与三线阅读法均明确为蒸馏者工具，不归为Kohlberg原著方法。
+- **m86-reason-structure-extraction、m86-stage-not-label**：保留理由结构提取和反标签化边界；正式访谈评分须遵循Colby与Kohlberg（1987）手册，蒸馏者三问不冒充正式MJI。
+
+### 66.5 m85/m86其余卡片核验
+
+- m85-dilemma-interview区分Kohlberg 1968年75名男孩研究、1975年50名男孩研究、Blatt与Kohlberg 1975年课堂讨论干预及1987评分手册，不混用样本。
+- m85-just-community以Kohlberg 1985年Just Community章节为主源；m85-moral-critical-four明确为Gilligan、Habermas、Snarey、Lickona等多来源蒸馏框架。
+- m85-plus-one-dialogue区分Blatt与Kohlberg 1975年干预研究与后来的教学迁移；“+1”不是固定最优年龄或与ZPD完全等同。
+- m85-reversibility-test以1981年Vol. I为主源，Stage 5/6评分边界另对照1987手册与跨文化研究。
+- m85-stage-diagnosis-lens以1984年Vol. II和1987评分手册为主源，年龄分布不作为个人定级。
+- m85/m86目录已改为准确卷名、卷次与中文版本；catalog/README更新，SKILL-INDEX重新生成。
+
+处置：m85与m86共14张Skill完成一轮版本、来源、模型归属和方法边界复核。评分手册的正式评分程序与个别跨文化证据仍需按具体研究逐项核对；蒸馏者工具不得冒充Kohlberg正式方法。
