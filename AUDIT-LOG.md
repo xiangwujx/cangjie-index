@@ -274,3 +274,15 @@
 - 最新分支head 4f1f29aa4a32672764d03f4286cec3a96beb7679；相对main ahead 333、behind 1；比较差异99个文件。
 - PR #1仍Open/Draft/未合并；head无workflow runs及combined status，无CI结果。
 - 下一项：教育学m60《剑桥学习科学手册》七张Skill审计。教育学库未验收前不切换第二库。
+
+
+## 2026-12-26｜教育学m60《剑桥学习科学手册》第2版七卡审计
+
+- 主版本锁定为Sawyer主编《The Cambridge Handbook of the Learning Sciences》第2版（2014），ISBN 978-1-107-03325-2；与2006第一版、2022第三版分开。
+- 发现并纠正章节混号：第二版第3章脚手架、第8章设计研究、第12章教育评价、第13章学习分析、第36章结论；第一版第13章才是Carver的“Assessing for Deep Understanding”。
+- 区分主编与章节作者；避免把多作者章节观点全部归给Sawyer。
+- m60七张Skill全部修订：情境设计去绝对化；深层理解/迁移/实践参与分维度；设计研究不再称唯一方法；Hattie效应量标为外部来源；五步闭环标为蒸馏者综合；前概念诊断与最近发展区分开；脚手架不归结为维果茨基单一来源。
+- 更新catalog、README、SKILL-INDEX的m60版本与主编信息；审计报告追加第69节。
+- 最新分支head fc167b55e203d5ea3d414b531b21687cd9b62670；相对main ahead 357、behind 1；比较差异106个文件（103张Skill＋3个目录/索引文件）。
+- PR #1描述已同步更新，仍Open/Draft/未合并；workflow runs=0，combined status entries=0，无CI结果。
+- 下一项：教育学m61《剑桥学习科学手册》第3版七张Skill审计。
