@@ -2122,5 +2122,25 @@
     "disposition": "retain_all_seven_with_revisions; separate 1977 curriculum model, 1978 three-ring theory, and later implementation tools; no original education repository files changed.",
     "report": "audit/sources/RENZULLI-M131-SEVEN-CARD-REVIEW-2026-12-26.md",
     "evidence_limits": "Full 1977 primary text/page images not available in current accessible materials; official UConn model descriptions and ERIC records support the model outline but do not replace page-level primary-source collation."
+  },
+  "flavell_m132_seven_card_review": {
+    "date": "2026-12-26",
+    "status": "static_content_review_complete_primary_page_collation_pending",
+    "cards": 7,
+    "severity": {
+      "critical_source_attribution": "7/7 cards contain original-source labels anchored only to distillation text, not verifiable original quotations/page numbers",
+      "severe": "cognitive-diagnosis-loop; developmental-locator; metacognition-os; theory-change-lens",
+      "high": "constraints-three-factors; indicator-audit; paradigm-selector"
+    },
+    "severe_findings": [
+      "R sections systematically mislabel distiller-composed Chinese slogans as original quotations.",
+      "Cognitive Diagnosis Nine-Step Loop is a distiller-built workflow, not established as an author-proposed model.",
+      "Developmental locator conflates violation-of-expectation looking-time responses with Piagetian object permanence and turns task-specific findings into age norms.",
+      "Metacognition is overstated as the singular core variable/operating system of learning; SRL and metacognition are artificially separated.",
+      "Theory-change card uses a questionable 'sun follows me -> geocentric model' example and asserts direct instruction is useless."
+    ],
+    "disposition": "all_seven_require_revision; retain tools but relabel distiller synthesis, remove unsupported data and examples; no source repository files changed.",
+    "report": "audit/sources/FLAVELL-M132-SEVEN-CARD-REVIEW-2026-12-26.md",
+    "evidence_limits": "Full Cognitive Development 4th edition primary text/page images unavailable in accessible Library; book metadata checked externally; page-level quotations and case provenance remain unverified."
   }
 }
