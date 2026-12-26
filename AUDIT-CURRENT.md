@@ -950,7 +950,8 @@
 - m86七卡已完成来源归属、Rest模型边界、评分手册、阶段6和可修正性框架整改；原始蒸馏MD仍待补，状态为“修改/待核”，不验收通过。
 - m87七卡已完成Hermann Horn选编身份、1991/2021两种译本、章节映射与蒸馏者工具边界整改；原始蒸馏MD及2021译本德文底本仍待补，状态为“修改/待核”。
 - m88七卡已完成Hebb原文机制边界、Lashley归因、双痕迹措辞、共激活方向性和后续证据边界整改；中文译本与原始蒸馏MD仍待补，状态为“修改/待核”。
-- 下一项按目录顺序继续m89：D. W. Winnicott《The Child, the Family and the Outside World》（1964），并审计其相关论文/著作来源。
+- m89七卡已完成1964年文集性质、两种中文译本及1953/1958/1960/1971概念来源拆分；原始蒸馏MD与实际底本仍待补，状态为“修改/待核”。
+- 下一项按目录顺序继续m90：涂尔干《教育思想的演进》《教育与社会学》等多源整合。
 - 当前工作对象仍为教育学库；15个学科库的整体审计尚未完成。
 
 
@@ -974,8 +975,8 @@
 - 七张V1状态统一为“版本与章节来源已核，中文页码/原始MD待补”；未删除卡片。
 
 ### 分支与PR状态
-- 最新教育学整改PR head：c4ffab5006facd63f2a588e141349c2284ddefd0。
-- 相对main：ahead 1449、behind 1，diverged；PR changed_files=428（425张Skill路径+3个目录文件），文件列表一致。
+- 最新教育学整改PR head：e83a13aeb8ab8d94d738a103954485bfdd50616c。
+- 相对main：ahead 1487、behind 1，diverged；PR changed_files=428（425张Skill路径+3个目录文件），文件列表一致。
 - 最新head workflow runs=0，combined status entries=0，无CI结果。
 - PR #1仍Open、Draft、未合并；未执行merge、rebase或force update。
 
@@ -1124,3 +1125,11 @@
 - m88状态：七张修改/待核，无删除。
 - PR #1 Open/Draft；head c4ffab5006facd63f2a588e141349c2284ddefd0；ahead 1449 / behind 1；428项变更；无CI。
 - 下一项：m89《The Child, the Family and the Outside World》。
+
+
+## 2026-12-26 m89二次状态记录
+- 七张Skill均已复读和修订；1964年文集性质、两种中文译本、独处/过渡/抱持/真我假我等概念的原始论文来源及蒸馏者应用边界已校正。
+- 原始蒸馏MD和实际使用的中文译本未定位。
+- m89状态：七张修改/待核，无删除。
+- PR #1 Open/Draft；head e83a13aeb8ab8d94d738a103954485bfdd50616c；ahead 1487 / behind 1；428项变更；无CI。
+- 下一项：m90《教育思想的演进》及《教育与社会学》等多源整合。
