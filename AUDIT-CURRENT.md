@@ -861,7 +861,7 @@
 - 七张V1标记为“书目与目录已核对、原文逐页核验待补”；更新catalog、README、SKILL-INDEX。未删除卡片。
 
 ### 分支与PR状态
-- 最新分支head：892860433cdaf25d2486920f98acc1f2d37f0a18。
+- 最新分支head：beda0da3d1ee287b030f9b0fe8e86fc4c26a3ae7。
 - 相对main：ahead 694、behind 1，diverged。
 - 差异文件183个；最新head workflow runs=0，combined status entries=0，无CI结果。
 - PR #1仍Open、Draft、未合并；本轮后需同步m71审计说明。
