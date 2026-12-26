@@ -356,3 +356,16 @@
 - 最新head b7fc88c16f42668473c5a9062e9c2a397545b7da；相对main ahead 530、behind 1；差异148文件；无workflow runs和combined status。
 - PR #1仍Open/Draft，待同步m66审计说明；未合并。
 - 下一项：教育学m67，按目录顺序继续。
+
+
+## 2026-12-26｜教育学m67 Wellman《构建心智》七卡审计
+
+- 书目核对：Henry M. Wellman, *Making Minds: How Theory of Mind Develops*, Oxford University Press, 2014；ISBN 9780199334919 / 9780190207472。出版社目录核对14章及相关主题。
+- Library与当前仓库分支未找到Y.md，译本/底本未注明，原文逐页校勘暂缓。
+- 七张Skill全部回读并修订，清除无法核验的解析稿内部节号。
+- 核心纠偏：跨文化任务顺序并非完全一致（中国样本KA先于DB，美国样本DB先于KA）；五任务量表源自2004年7项候选任务筛选；错误信念任务不能单独代表整体心理理论；聋童语言证据须区分观察研究与训练研究；“本体升级”“实体—原则—解释”及流程清单明确为蒸馏者工具。
+- 参考外部研究：Wellman & Liu 2004；Wellman, Cross & Watson 2001；Wellman et al. 2006；Fang et al. 2009；Schick et al. 2007；Wellman & Peterson 2013；Quesque & Rossetti 2020。
+- 更新catalog、README、SKILL-INDEX。七张V1原文核验暂缓。
+- 最新head a5e06ae7020b7b112ea7e6a907884f146f0f6455；相对main ahead 568、behind 1；差异155文件；无workflow runs和combined status。
+- PR #1仍Open/Draft，待同步m67审计说明；未合并。
+- 下一项：教育学m68，按目录顺序继续。
