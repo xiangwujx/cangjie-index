@@ -40,7 +40,9 @@
 - 当前书目：布鲁纳《教育过程》（m58）。
 - 本轮已完成新蒸馏：0 本。
 - 本轮批次计数：0/10。
-- 已核实书目：Jerome S. Bruner, The Process of Education，初版 1960，Cambridge, MA，Harvard University Press（与 Oxford University Press 联合发行记录）；英文原著，约 97 页。Internet Archive 收录 1960 年扫描本，但页面标记 access-restricted-item=true；Google Books 仅提供 limited preview / 目录与词项，不足以证明已取得全文。官方出版社页面另列 1976 Revised Edition，不能将其误记为 1960 初版。\n- 当前阶段：版本与书目已核实；原文全文尚未取得；未开始内容蒸馏；本书不计完成。\n- 下一步：取得可合法读取的完整英文原文或足够覆盖全书的可靠文本后，再按教育学仓颉方法论重新蒸馏。
+- 已核实书目：Jerome S. Bruner, The Process of Education，初版 1960，Cambridge, MA，Harvard University Press（与 Oxford University Press 联合发行记录）；英文原著，约 97 页。Internet Archive 收录 1960 年扫描本，但页面标记 access-restricted-item=true；Google Books 仅提供 limited preview / 目录与词项，不足以证明已取得全文。官方出版社页面另列 1976 Revised Edition，不能将其误记为 1960 初版。
+- 当前阶段：版本与书目已核实；原文全文尚未取得；未开始内容蒸馏；本书不计完成。
+- 下一步：取得可合法读取的完整英文原文或足够覆盖全书的可靠文本后，再按教育学仓颉方法论重新蒸馏。
 
 ## 待核问题
 
