@@ -822,3 +822,18 @@ Colby与Kohlberg 1987年评分手册前言要求Volume I/II配合使用，并指
 
 整改结论：十四张均保留；优先补MJI标准边界、+1实验外推边界、Just Community来源、Rest模型归属和R/B来源标签。
 
+
+
+## 五十八、Erikson m122、Gardner m173、Neuroconstructivism m282复核（2026-12-26）
+
+新增报告：
+- `audit/sources/DEVELOPMENTAL-M122-M173-M282-RECHECK-2026-12-26.md`
+- `audit/drafts/DEVELOPMENTAL-M122-M173-M282-REMEDIATION-PROPOSAL-2026-12-26.md`
+
+主要结论：
+- Erikson m122七卡：区分《Childhood and Society》1950初版与1963第二版；m122-identity-seam补《Identity: Youth and Crisis》(1968)；Sioux/Yurok和Sam/Marine案例只能作历史个案材料，不能泛化为全族群规律或临床诊断。
+- Gardner m173七卡：orthogenetic principle源自Heinz Werner 1948/1957；symbol systems需补Nelson Goodman 1968《Languages of Art》；三艺术形式分组在Gardner 2011回顾文字中明确出现，尚不能认定为1973年原著固定三分法；迁移测试和五问循环属于蒸馏者方法。
+- m282 Neuroconstructivism：补Westermann et al. 2007, *Developmental Science*, 10(1), 75-83为核心框架来源；Johnson 2005作为前导/阐释来源。该模型是多层相互约束的发展机制，不是年龄分期理论。
+
+处置：所有卡片保留，补来源、版本和使用边界；不整卡删除。
+
