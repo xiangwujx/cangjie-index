@@ -1137,6 +1137,30 @@
       "status": "accepted",
       "evidence": "m174 is indexed to Howard Gardner's 《艺术般的涂鸦》 but presents placement/shape/design/pictorial as a Gardner framework and describes the million-drawing archive in Gardner's book. Rhoda Kellogg is explicitly identified as author of 'Understanding Children's Art' in the ERIC-hosted 1983 volume contents (pp. 67 onward), and that chapter names the four stages; additional scholarship describes the taxonomy as Kellogg's. The current cards do not clearly distinguish Kellogg's original taxonomy/archive, Gardner's later interpretation/adaptation, and the distiller's five-step workflow. See CONFLICT-0005.",
       "disposition": "Attribute the taxonomy and archive to Kellogg where appropriate; cite Gardner separately for his own discussion/adaptation with exact page; label the five-step workflow analyst-built; avoid treating stages as a universal diagnostic scale. No original Skill edits."
+    },
+    {
+      "id": "SRC-0029",
+      "category": "source_attribution",
+      "title": "m137/m141 cite source books and internal analysis sections without delivering the analysis source files",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "The complete education-library main-branch tree (1,794 paths; truncated=false) has no path matching 《普通教育学》, 《经验与教育》 or the authors' names. m137 and m141 source_chapter fields include internal analysis structures such as '五步闭环', '核心短句', 'M3自由分层（分析者整理）' and 'M4参与生秩序（分析者整理）'. These do not replace edition-specific primary-book chapter/page anchors. See CONFLICT-0006.",
+      "disposition": "Restore/archive named analysis sources; separate primary-source chapter/page from analyst-created sections; map quotations to exact editions/pages. No original Skill edits."
+    },
+    {
+      "id": "SRC-0030",
+      "category": "source_attribution",
+      "title": "m137 synthesized Herbart teaching maxims are labelled as original quotations without verifiable edition/page locators",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted",
+      "evidence": "m137-deduction-chain-audit labels the analyst-built three-question audit template as 【原文】; m137-apperception-bridge similarly labels a synthesized explanatory sentence about the existing '思想范围' as 【原文】; m137-interest-diagnosis labels a composite synthesis as 【原文·合成】, conflating synthesis with verbatim source text. No exact edition/page locator is supplied, and the named source book is absent from the education repository tree. See CONFLICT-0006.",
+      "disposition": "Relabel analyst-built maxims as summaries/operationalizations, remove quotation marks where not verbatim, and retain original-quotation status only with exact edition/page evidence. No original Skill edits."
     }
   ],
   "change_log": [
@@ -1434,6 +1458,10 @@
     {
       "date": "2026-12-26",
       "change": "Added SRC-0028 and METH-0013 after targeted review of Chen Heqin and Gardner/Kellogg art-development clusters m168, m173 and m174. No original Skill files modified."
+    },
+    {
+      "date": "2026-12-26",
+      "change": "Added SRC-0029 and SRC-0030 after targeted review of Herbart and Dewey education-theory clusters m137 and m141. No original Skill files modified."
     }
   ],
   "inventory": {
