@@ -2350,3 +2350,36 @@ m61七张Skill全部回读并完成修订；目录、README与SKILL-INDEX同步�
 - 第9章“Design-Based Research”：https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-learning-sciences/designbased-research/649A84D6BF4DFC9C819F3EE699DFE4F3
 - 第19章“Knowledge Building and Knowledge Creation”：https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-learning-sciences/knowledge-building-and-knowledge-creation/13A038E97984F60BB5590724AC7ADB35
 - 第20章“Computer-Supported Collaborative Learning”：https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-learning-sciences/computersupported-collaborative-learning/0E68E9757ED72DBEA6C2A2CAB0BDCBE7
+
+
+## 七十一、教育学m62《婴幼儿的人际世界》原著概念与临床迁移边界审计（2026-12-26）
+
+### 71.1 版本与文本范围
+
+- 英文原著为Daniel N. Stern, *The Interpersonal World of the Infant: A View from Psychoanalysis and Developmental Psychology*，Basic Books，1985，ISBN 978-0-465-03403-1。
+- 2000年Basic Books平装本增加作者新导论；“层阶模型”应明确关联该作者导论，不能不加区分地全部归为1985年正文。
+- 中文版为张庆译《婴幼儿的人际世界：精神分析与发展心理学视角》，华东师范大学出版社，2017，ISBN 9787567562462。中译本具体页码仍需与实际纸本/电子版逐页映射。
+- 目录和英文原著章节核对：第4章核心自我I（pp.69–99）；第5章核心自我II（pp.100–123）；第7章主观自我II/情感调谐（pp.138–161）；第8章言语自我（pp.162–182）；第9—11章为临床含义及治疗性重建问题。
+
+### 71.2 七卡逐项处置
+
+- **m62-attunement**：第7章支持情感调谐与严格模仿的区别，以及强度、时间、形状等匹配维度。纠正“最佳回应不是模仿”的绝对表述，改为“严格模仿本身不足以证明主观情感分享”；跨通道回应是常见形式，不要求复制动作。三记观察法、成人沟通迁移和回应顺序标为蒸馏者操作化。
+- **m62-core-self-four-pillars**：四项核心自我不变量为能动性、连贯性、情感性、历史连续性。“四柱”是蒸馏者比喻，不是作者命名的临床诊断量表。删除“至今常用于婴儿心理健康评估”的无来源断言；不再按四柱直接开干预处方，也不从单次行为推断婴儿发展缺陷。
+- **m62-four-selves-map**：区分四种自我感与2000年平装本导论中的层阶模型；它们按发展过程先后出现，但后来的领域不简单替代先前领域。补充粗略年龄范围并标为参考，不作为月龄门槛；删除以“12个月主观自我未稳”为前提的诊断式案例；成人压力反应不能仅凭表面行为推断为“退回某层”。
+- **m62-language-split**：第8章确实讨论语言如何扩大共享意义，同时在生活经验与语言表征之间形成楔子，使部分经验难以被语言完整表达。纠正“语言直接制造真我/假我”的归属错误；真我/假我是Winnicott的术语，只能作为另一个理论传统的对读。家庭叙事、创痛陪伴与非语言替代通道均标为蒸馏者迁移，不作为临床治疗程序。
+- **m62-micro-analysis**：原著确实整合婴儿观察、实验研究与临床重建；但“微观分析—实验并置—临床互证”三法框架、四栏记录、三分钟片段和五项操作动作是蒸馏者整理，不是Stern命名的标准方法。临床解释力不能单独证明理论有效；录像编码本身不能建立因果。
+- **m62-recognition-conditions-audit**：保留为蒸馏者对Stern理论的批判性扩展，不再伪装成作者原著Skill。“被认出”及三条隐藏前提、四个结构审查问题均明确为分析者概括；区分理论文本的研究焦点与照护劳动分配、制度支持等外部批判议题。
+- **m62-rig-interaction-format**：RIG为“Representations of Interactions that have been Generalized”，即从重复互动经验中抽象出的已一般化互动表征。纠正“记忆单位不是客体表象”的排他说法；RIG不取代客体表征、情景记忆等其他形式。与Bowlby内部工作模型只作相关比较，不再称为后者的更细颗粒版本。RIG不只由调谐形成；托育固定脚本、团队规则和焦虑指标均标为蒸馏者迁移，且不能机械要求所有照护者执行完全相同动作。
+
+### 71.3 本轮结论
+
+m62七张Skill全部回读并完成来源归属、理论边界和临床迁移修订。目录、README与SKILL-INDEX同步补充1985英文原著、2000年平装本作者导论及2017年张庆中译本信息。未删除卡片。主要风险是将作者的理论构念变成临床诊断工具、把跨理论术语混同、将分析者自建流程写成原著方法，以及把成人/组织迁移当作已验证结论。
+
+主要来源：
+- Basic Books, 2000 paperback edition and new author introduction: https://www.hachettebookgroup.com/titles/daniel-n-stern/the-interpersonal-world-of-the-infant/9780465095896/
+- PEP bibliography and 1985 chapter contents: https://pep-web.org/books/zbk016
+- Chapter 4, “The Sense of a Core Self: I. Self versus Other”: https://stage.pep-web.org/content/ZBK.016.0069A
+- Chapter 7, “The Sense of a Subjective Self: II. Affect Attunement” (Rutgers-hosted original chapter excerpt): https://nwkpsych.rutgers.edu/~kharber/selectedtopicsinsocialpsychology/READINGS/Stern%201985%20The%20sense%20of%20a%20subjective%20self%20OPTIONAL%20READING.pdf
+- Chapter 8, “The Sense of a Verbal Self”: https://stage.pep-web.org/content/ZBK.016.0162A
+- 2017 Chinese translation bibliographic record, ISBN 9787567562462: https://www.newton.com.tw/wiki/%E5%AC%B0%E5%B9%BC%E5%85%92%E7%9A%84%E4%BA%BA%E9%9A%9B%E4%B8%96%E7%95%8C
+- RIG as generalized representations of interaction episodes, with reference to Stern 1985: https://ebrary.net/245729/sociology/infant_analytical_work_with_adults
