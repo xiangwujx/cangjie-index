@@ -255,3 +255,11 @@
 - 区分Herbart四关节、后世Formalstufen术语、Ziller/ Rein后续五步程序；凯洛夫传播关系保持待核。
 - 修正apperception的后世理论归属、六节点演绎链、教育性教学的“唯一手段”过度解释、瑞士家教经历的直接因果、远近目的/KPI迁移和三手段企业类比。
 - 修订m137七张Skill，更新catalog/README并重新生成SKILL-INDEX；审计报告追加第65节，当前状态文件追加第25节。
+
+
+## 2026-12-26｜教育学PR状态核验（m137纳入后）
+
+- PR #1变更文件数82（79张Skill + catalog/index/README）。
+- 最新head：`206a7655ff83e48a04b0d393c8524a0fca300b4c`；相对main ahead 299、behind 1。
+- PR仍Open/Draft/未合并；workflow runs=0、combined status entries=0，无CI结果。
+- mergeable=false；未执行rebase、merge或force update。
