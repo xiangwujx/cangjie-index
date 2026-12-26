@@ -695,3 +695,28 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 - 教育学PR #1：Open、Draft、未合并；head cc3bcb942430098c733a80f027eb80050e55b93f；相对main ahead 1257、behind 1；changed_files=422（419张Skill路径+3个目录文件）；最新head workflow runs=0，无CI结果。
 - 未执行merge、rebase或force update。
 - 下一项：教育学m85《道德教育的哲学》（以1981年Vol.I为理论锚点，并审计其外部材料边界）。
+
+
+## 2026-12-26｜m85 柯尔伯格道德发展/德育复合来源组七卡专项审计
+
+### 来源范围
+- 本库不是单一著作蒸馏：以1981年Vol. I《The Philosophy of Moral Development: Moral Stages and the Idea of Justice》为理论锚点，同时纳入1984年Vol. II、1985年Just Community章节、1971年“From Is to Ought”、Blatt—Kohlberg 1975课堂干预、Colby—Kohlberg 1987评分手册、Snarey 1985跨文化综述，以及Gilligan、Habermas、Lickona、Rawls等独立比较/批评来源。
+- 1981英文版：Harper & Row，xxxv+441页，ISBN 0060647604 / 9780060647605。中文《道德教育的哲学》，魏贤超、柯森等译，浙江教育出版社2000年版，414页，ISBN 7-5338-3250-7。
+- 1971年“From Is to Ought”原收T. Mischel编《Cognitive Development and Epistemology》，pp.151–235；1981 Vol. I重印pp.101–189。原书名核对为Cognitive Development and Epistemology。
+- 1985年“The Just Community Approach to Moral Education in Theory and Practice”页码为pp.27–86，纠正原卡pp.27–87。
+- 原始中文蒸馏MD未在Library定位；各Skill按其实际外部来源分开核验，不能把所有来源归到1981 Vol. I。
+
+### 七卡复核与修订
+- 七张全部复读并修订：dilemma-interview、just-community、moral-critical-four、ought-from-is、plus-one-dialogue、reversibility-test、stage-diagnosis-lens。
+- dilemma-interview：确认标准化访谈三个故事、六个议题；约90%的评分者间一致只适用于经过充分训练/有经验的直觉式议题评分，不可套用于简化三问。区分1968年75名男孩纵向研究、1975年50名芝加哥男孩研究、Blatt—Kohlberg 1975课堂干预，不移植样本量。
+- just-community：更正1985章节页码27–86，保留Cambridge Cluster、Scarsdale等案例页码。
+- moral-critical-four：Snarey 1985正文报告44项研究、26个文化区域；计入Kohlberg最初的美国研究时为45项、27个区域。该文指出纵向研究涉及七个国家/地区，其余20个文化区域仅有横断研究；删除“七项纵向研究”的错误表达。
+- ought-from-is：保留“From Is to Ought”作为对自然主义谬误的挑衅性标题，明确不等于作者承认自己犯错；经验阶段描述与规范充分性判断必须分别检验。
+- plus-one-dialogue：保留Blatt—Kohlberg 1975课堂干预12周、共12小时的研究描述；“加一阶段”作为教学启发式，不说成该研究已直接证明的普遍规则。
+- reversibility-test、stage-diagnosis-lens：区分阶段6的哲学充分性主张与1987评分手册不独立评分阶段6的测量边界；不能推成“无人达到阶段6”。
+- m85七卡均为“修改/待核”，不验收通过。
+
+### 分支与PR状态（本次核验时）
+- 教育学PR #1：Open、Draft、未合并；head 81129f037deb6d539f4190f4275046f831b522b9；相对main ahead 1331、behind 1；changed_files=428（425张Skill路径+3个目录文件）；最新head workflow runs=0，无CI结果。
+- 未执行merge、rebase或force update。
+- 下一项：教育学m86《道德发展心理学：道德阶段的本质与确证》（1984 Vol. II及相关方法论来源）。
