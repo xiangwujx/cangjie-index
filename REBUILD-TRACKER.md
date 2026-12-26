@@ -1,6 +1,6 @@
 # 15 个学科库原著重建进度
 
-> 项目状态：已建立总控记录，尚未开始新一轮原著蒸馏。
+> 项目状态：已建立总控记录，已开始第一本原著的来源核验与重建；尚未完成新 Skill 蒸馏。
 > 执行原则：以作者原语言正式出版的原著为依据；译本仅作辅助对照。逐本记录版本、原文可得范围、蒸馏结果与 GitHub 写回状态。资料不足不得标记完成。
 > 批次规则：每个对话最多完成 10 本；第 10 本完成后停止并交接。若上下文提前接近限制，则提前交接。未达到单本完成标准的书不计数。
 
@@ -18,7 +18,7 @@
 
 | 顺序 | 学科库 | 仓库 | 起始书目 | 起始编号/说明 | 状态 |
 |---:|---|---|---|---|---|
-| 1 | 教育学 | cangjie-edu-skills | 杰罗姆·西摩·布鲁纳《教育过程》 | m58 | 未开始 |
+| 1 | 教育学 | cangjie-edu-skills | 杰罗姆·西摩·布鲁纳《教育过程》 | m58 | 原文来源已找到；蒸馏进行中 |
 | 2 | 心理学 | cangjie-psych-skills | B. F. 斯金纳《超越自由与尊严》 | m186 | 未开始 |
 | 3 | 哲学 | cangjie-philosophy-skills | J. B. Bury《思想自由史》 | 第 1 项 | 未开始 |
 | 4 | 经济学与金融 | cangjie-economics-skills | 阿比吉特·班纳吉、埃斯特·迪弗洛《贫穷的本质》 | 第 1 项 | 未开始 |
@@ -40,9 +40,11 @@
 - 当前书目：布鲁纳《教育过程》（m58）。
 - 本轮已完成新蒸馏：0 本。
 - 本轮批次计数：0/10。
-- 已核实书目：Jerome S. Bruner, The Process of Education，初版 1960，Cambridge, MA，Harvard University Press（与 Oxford University Press 联合发行记录）；英文原著，约 97 页。Internet Archive 收录 1960 年扫描本，但页面标记 access-restricted-item=true；Google Books 仅提供 limited preview / 目录与词项，不足以证明已取得全文。官方出版社页面另列 1976 Revised Edition，不能将其误记为 1960 初版。
-- 当前阶段：版本与书目已核实；原文全文尚未取得；未开始内容蒸馏；本书不计完成。
-- 下一步：取得可合法读取的完整英文原文或足够覆盖全书的可靠文本后，再按教育学仓颉方法论重新蒸馏。
+- 已核实书目：Jerome S. Bruner, *The Process of Education*，初版 1960，Harvard University Press；英文原著，初版书目记录约 97 页。
+- 原文来源进展：已找到可检索的 1960 年 Vintage Books / Random House 扫描文本，版权页标示 ©1960 President and Fellows of Harvard College，并注明系经 Harvard University Press 安排重印；文件托管于非出版社域名，故记录为可读取的版本扫描件，不将托管方描述为官方馆藏。另取得 JSTOR 1977 Revised Edition 的正式章节目录与 De Gruyter / Harvard University Press 数字版信息，用于版本及目录交叉核对。
+- 已在教育学仓库建立来源记录：sources/m58-bruner-primary-source.md。
+- 当前阶段：原文全文可读取；版本边界与来源限制已记录；逐章蒸馏和新 Skill 生成尚未完成；本书不计完成。
+- 下一步：以 1960 年文本为主逐章提炼方法论，检查旧 m58 Skills 的误归因、推论越界和内容遗漏；完成后更新七张 Skill、索引及来源记录。
 
 ## 待核问题
 
@@ -58,5 +60,5 @@
 
 ## 批次交接记录
 
-- 批次 0：本文件建立；尚未开始新一轮蒸馏。
+- 批次 0：本文件建立；已启动教育学 m58《教育过程》原文核验，新增来源记录；尚未完成新一轮蒸馏。
 - 每批完成后追加：本批完成书目、提交链接/提交 SHA、未完成事项、下一本书、下一批计数起点。
