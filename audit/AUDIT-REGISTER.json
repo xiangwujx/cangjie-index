@@ -394,7 +394,8 @@
       "disposition": "Keep theoretical methods separate by explanatory object: Skinner = behavior-consequence mechanism; Bandura/Walters = social learning and self-regulation; Ambrose et al. = learner learning-process management and scaffold transfer; Locke = historically situated habit, reason and self-command education. Do not collapse them into a single external-control-to-autonomy continuum. Severe false-attribution and empty-method cards deleted; source-level verification remains open. The six remaining m180 cards are not to be deleted as a group: their core concepts are present in the primary text. Replace synthetic R text with exact page-anchored source excerpts, label modern frameworks as O/T, and update author metadata to include Vicki Soltz.",
       "report_paths": [
         "audit/sources/CONFLICT-0001-BEHAVIOR-SELF-REGULATION-AGENCY-REVIEW-2026-12-25.md",
-        "audit/sources/DREIKURS-M180-REMAINING-SIX-PRIMARY-SOURCE-RECHECK-2026-12-26.md"
+        "audit/sources/DREIKURS-M180-REMAINING-SIX-PRIMARY-SOURCE-RECHECK-2026-12-26.md",
+        "audit/drafts/DREIKURS-M180-REMAINING-SIX-REMEDIATION-PROPOSAL-2026-12-26.md"
       ],
       "last_rechecked": "2026-12-26: six remaining m180 Skills page-level collated against the 1990 Plume reprint of the 1964 book; exact source anchors found; all six require R/I repair, no bulk deletion."
     },
