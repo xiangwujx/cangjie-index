@@ -2452,3 +2452,35 @@ m64七张Skill全部回读并完成逻辑、历史与方法归属修订；目录
 - Takase Kohei (2025), “The Transition of Policies toward Religious Schools in Meiji Japan”: https://www.l.u-tokyo.ac.jp/postgraduate/database/2025/page_00036.html
 - Hobsbawm & Ranger (eds.), *The Invention of Tradition* (1983), Cambridge University Press.
 - Research on Inoue’s 1925 *Wagakuni no kokutai to kokumin dotoku* and the 1926–1927 controversy should be treated as a separate historical episode, not evidence about the 1893 book’s direct policy influence.
+
+
+## 七十四、教育学m65 Aaron Stupple《The Sovereign Child》七卡来源与方法边界审计（2026-12-26）
+
+### 74.1 版本与证据性质
+
+- 书目锁定：Aaron Stupple with Logan Chipkin, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents*, Conjecture Institute, 2025-01-13，210页；平装ISBN 9781544547978，电子版ISBN 9781544547985。
+- 原书前言说明Taking Children Seriously运动由Sarah Fitz-Claridge与David Deutsch共同发起；作者于2018年接触该运动，并以自己五个孩子的家庭经验展开论述。
+- 第10章明确说，本书建议并非来自“the research”，而是来自认识论；作者采用波普尔批判理性主义作为组织框架。前言同时声明不存在唯一最终的最佳育儿方式，并说明书中关于作者孩子的轶事是真实经历，其他家庭/亲友例子多为假设。
+- 作者在前言明确声明，书中内容不构成医疗或精神医学建议。该书属于哲学论证与家庭案例相结合的育儿立场书，不能将家庭轶事当作控制实验或临床证据。
+
+### 74.2 七卡逐项处置
+
+- **m65-knowledge-sovereignty-lens**：第10章知识哲学、第11章教育为主要依据。“知识主权”是蒸馏者命名，不是作者正式术语；将“不能强制灌输”限定为强制接受不能保证理解，外部解释、信息、示范与反馈仍可成为学习材料；组织、培训与产品设计迁移标为蒸馏者扩展。
+- **m65-opt-out-legitimacy**：第4章约第65页作者明确把本书所说的“规则”限定为儿童无法退出的规则，并与语法、礼貌等自愿参与的制度区分。退出检查是蒸馏者工具，不是普遍法律合法性标准；退出可能性也不充分证明同意，须考虑儿童依赖、权力差异、退出成本与基本照护义务。
+- **m65-rule-reflexivity-audit**：保留作者的“Foul Four”四类概念分类：亲子关系、自我关系、对问题的理解、对解决问题方式的理解。该分类针对儿童无法退出的强制规则，不自动适用于自愿惯例或制度；“两类风险触发复查”是蒸馏者阈值，不是作者给出的自动废除标准。
+- **m65-scarcity-disenchantment**：第1—3章包含食物、睡眠与屏幕的家庭案例。修正棒棒糖案例：原文没有“几天后从疯抢到无视”的控制实验；冰淇淋案例是作者五岁儿子连续数月几乎只吃冰淇淋的家庭轶事，不是“一个月实验”。删除把“内感受器校准”归给作者的说法；限制可能强化欲望只保留为待检验假设。明确不得迁移到成瘾治疗、进食障碍、营养/代谢疾病、药物酒精尼古丁或真实食物匮乏。
+- **m65-third-space-blast**：原书讨论的是“third option”与双赢问题解决；“第三空间”是蒸馏者命名。保留站着换尿布的作者家庭案例，但取消“所有二分都可消解”及“第三方案必然自然出现”的推断；紧急安全、资源和时间约束须单独处理。
+- **m65-voluntary-indicator**：原书第4章约第81页将无强制时仍自愿行动称为“one of the best indicators”，并非唯一或充分指标。修正“行为撤掉强制后改变即证明不理解”的推断；自愿行为须与理由表达、迁移应用、能力、习惯、资源和情境共同评估。
+- **m65-win-win-solver**：原书第5章介绍四步问题解决过程，并明确否认固定算法；可访问PDF文本只清楚标出三个编号步骤，第四步未单独编号。Skill中的八个检查点属于蒸馏者扩展，不是作者的八步法；组织、制度和产品迁移也须另行验证权力差异、法律义务与退出成本。
+
+### 74.3 本轮结论
+
+m65七张Skill全部回读并完成来源归属、证据性质和安全边界修订；catalog、README与SKILL-INDEX同步为2025年英文原版、合作者、出版社及ISBN。未删除卡片。主要风险集中在把哲学主张写成普遍实证定律、把家庭轶事写成实验、把“one of the best”扩大为“唯一”、把作者四步问题解决过程改写成作者八步算法，以及把低风险偏好讨论外推到成瘾和临床营养问题。
+
+主要来源：
+- Official book PDF: https://www.thesovereignchild.com/The-Sovereign-Child.pdf
+- Conjecture Institute book page: https://conjectureinstitute.org/press
+- Google Books bibliographic record, publication date and ISBN: https://books.google.com/books/about/The_Sovereign_Child.html?id=CLoJ0QEACAAJ
+- Author’s January 14, 2025 release announcement: https://news.criticalrationalism.org/p/the-sovereign-child-is-out-now
+- Chapter 4 “The Four Problems with Rules,” including the author’s definition of rules and the Foul Four: see the official PDF, printed pp.63–86.
+- Chapter 5 “Parenting Without Rules,” problem-solving process and the author’s warning against treating it as an algorithm: see the official PDF, printed pp.87–98.
