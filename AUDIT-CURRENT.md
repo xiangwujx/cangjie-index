@@ -740,3 +740,34 @@
 - m68：七张完成跨书书目重建、概念归属纠偏、蒸馏模型标注和执行边界修订；原始《批判教育学》.md未找到，逐篇原文核验待补，不能标记为原著内容验收通过。
 - m58—m68十一个材料组累计77张Skill完成专项审计；教育学库仍未完成全库验收。
 - 下一项按目录顺序继续m69，先核对书名、版本与七张Skill清单。
+
+
+## 38. 2026-12-26 m69 Illich《去学校化社会》七卡审计
+
+### 本轮范围与书目核对
+- 教育学库m69，7张Skill全部回读并修订：concept-reversal-audit、diagnosis-solution-gap-audit、epimethean-limit-check、hidden-curriculum-decode、institution-spectrum-lens、learning-web-design、radical-monopoly-test。
+- 《去学校化社会》英文原著：Ivan Illich, *Deschooling Society* (Harper & Row, 1971)，七章结构与原始英文文本核对完成。
+- 中文版本：吴康宁译《中国轻工业出版社》2017年汉英双语版，ISBN 9787518414307；另有台湾桂冠1992年《非学校化社会》，ISBN 9789575517038。原卡未注明采用哪一译本，Library及当前仓库分支均未找到SY.md；中文逐页映射待补。
+- 关键书目纠偏：m69-radical-monopoly-test所用“激进垄断”术语并不见于《去学校化社会》；其直接出处是Illich *Tools for Conviviality* (Harper & Row, 1973; ISBN 9780060803087), Section III.2 “Radical Monopoly”。该卡已标为跨书综合，并将学校制度垄断分析与激进垄断概念分开。
+
+### 主要发现与修订
+- m69-concept-reversal-audit：第1章确实分析学校把过程与实质、教学与学习、年级晋升与教育、文凭与能力、流利表达与说出新内容、服务与价值混淆；五步反转清单标为蒸馏者工具，不再称为Illich的六步方法；明确去学校化不等于取消教学、学习和公共支持。
+- m69-diagnosis-solution-gap-audit：原“诊断强、方案弱”“三处弱点”“先去垄断、再谈替代”等框架是审计者独立评价与建议，不是Illich的自我总结或原书方法；补充方案质量、认证、安全、经费、公平和过渡成本检查。
+- m69-epimethean-limit-check：第7章的普罗米修斯/厄庇米修斯对照是伦理—文化意象，不是“全能/有限”两类固定人格；修正为期待、制造、控制与希望、关怀、人与地球关系的对照；发展援助案例标为蒸馏者迁移。
+- m69-hidden-curriculum-decode：核心来源改为第1章开篇，不再错误定位第2章；原文列出多组混淆，三组分类明确为蒸馏者归并；“学校最重要产品”改为分析概括，要求证据支撑。
+- m69-institution-spectrum-lens：第4章“制度光谱”“虚假的公用事业”定位确认；将convivial译为“共生性/自主协作性”，纠正“欢愉性”；说明光谱是制度类型分析，不是精确量表。
+- m69-learning-web-design：第6章四类网络核对为教育物品参考服务、技能交换、同伴匹配、教育者参考服务；删除“学习不需要被生产，只需要被连接”作为原文引句的暗示；补明Illich并未否定所有有计划的教学，复杂技能在适当条件下仍可受益于指导。
+- m69-radical-monopoly-test：把“激进垄断”准确归入*Tools for Conviviality*第III.2节；应用到学校属于跨书蒸馏，不再声称该术语出自《去学校化社会》第4、5章。
+- 七张V1标记为“英文原著相关章节已核对；SY.md及中文逐页映射待补”；更新catalog、README、SKILL-INDEX。未删除卡片。
+
+### 分支与PR状态
+- 最新分支head：d1681eefa8206c27229b88df9dd7488fdca88740。
+- 相对main：ahead 632、behind 1，diverged。
+- 差异文件169个；最新head workflow runs=0，combined status entries=0，无CI结果。
+- PR #1仍Open、Draft、未合并；本轮后需同步m69审计说明。
+- 未执行merge、rebase或force update。
+
+### 当前判定与下一步
+- m69：七张完成英文原著章节、概念来源、术语翻译、方法归属和执行边界专项审计；中文底本映射待补，不能视为中文译本逐页验收完成。
+- m58—m69十二个材料组累计84张Skill完成专项审计；教育学库仍未完成全库验收。
+- 下一项按目录顺序继续m70，先核对书名、版本与七张Skill清单。
