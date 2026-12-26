@@ -2415,3 +2415,40 @@ m63七张Skill全部回读并完成来源归属修订；目录、README与SKILL-
 - Kop & Hill (2008), “Connectivism: Learning theory of the future or vestige of the past?”: https://www.irrodl.org/index.php/irrodl/article/view/523/1103
 - Bell (2011), “Connectivism: Its Place in Theory-Informed Research and Innovation in Technology-Enabled Learning”: https://www.irrodl.org/index.php/irrodl/article/view/902/1664
 - Kirschner, Sweller & Clark (2006), “Why Minimal Guidance During Instruction Does Not Work”: https://doi.org/10.1207/s15326985ep4102_1
+
+
+## 七十三、教育学m64井上哲次郎《教育ト宗教ノ衝突》版本、论争史与方法归属审计（2026-12-26）
+
+### 73.1 原始文献与证据边界
+
+- 国立国会图书馆记录确认：井上哲次郎《教育ト宗教ノ衝突》，敬业社，1893年4月出版；另有同年5月再版记录。
+- NDL另有1893年4月“増補2版”记录，183页，数字典藏标识为DOI 10.11501/814826。另有1902年4月第4版记录。
+- m64七张Skill均引用SY.md，但该解析文件目前不在本仓库，也未在用户资料库检索到；Skill中的“第二节论点A”“第四节模型”等是解析稿标题，不是已核实的原书章节名。原书底本究竟是初版、增补2版还是再版，现阶段无法确定。
+- 因此，本轮完成的是七张Skill的逻辑、历史背景、外部法令与方法归属审计；没有把未经逐页核对的SY.md转述升级为原书直接引文。原书扫描可通过NDL数字典藏查阅，后续仍需将SY.md与指定底本逐页对照。
+
+### 73.2 七卡逐项处置
+
+- **m64-axiom-audit**：将“国体/教育勅语/基督教”的论证起点标为解析稿重建，不再断言全书完全不论证国体前提；把“反转公理后结论崩塌”改为前提敏感性测试，并明确结论变化只显示依赖关系，不自动证明论证无效。
+- **m64-binary-pressure-test**：取消强制将国家主义/世界主义改成单一连续谱；先检验互斥与穷尽，再根据问题结构选择第三位置、二维矩阵、多类型分类或连续谱。
+- **m64-case-representativeness**：纠正“全书只用一个样本”的简化。井上论证涉及内村事件、其他事件与教义比较；审计重点改为从个案和教义判断推到基督教整体时，结论范围是否超过证据。内村“两个J”是外部材料，表达双重忠诚，但不能单独证明其对1891年奉读仪式的态度。
+- **m64-freedom-bisection**：加入明治宪法第28条的实际限制条件；区分宪法条文、井上论证的解析者重建和1899年后续行政训令。删除“外在行为当然不受保护”及“强制行礼必然不违宪”的未经核实断言。
+- **m64-institutional-echo**：将1893文本与1899年訓令第12号的关系限定为时间和议题对应，不推断直接因果。訓令于1899年8月3日发布，适用于官公立学校及课程受法令规制的私立学校，禁止课程内外宗教教育与仪式；同年10月另有通牒调整课外宗教教育/仪式的适用，1900年起宗教系学校又获得特定制度待遇。政策形成涉及私立学校监管、条约改正准备与部门协商，不能归结为井上一本书的直接结果。
+- **m64-institutional-echo**另将1925年《我が国体と国民道徳》引发的1926—1927年争议与1893年文本分开：争议焦点是井上关于镜与剑失落、现存为模造品的记述遭批判；不能写成“他说三种神器比天皇更尊贵”，也不能当作1893文本的直接制度回声。
+- **m64-invented-tradition**：将Hobsbawm与Ranger（1983）的“被发明的传统”明确标为后设分析工具；删除“传统大多不超过150年”的伪精确门槛；区分前近代实践的延续、明治时期制度重组与国家叙事再诠释，不把全部神道传统概括为近代凭空创造。
+- **m64-polemic-triage**：将四栏体检表、三把钥匙、九步流程标为SY.md解析稿/蒸馏者工具；研究与动员改为多维评价，不强行二分。所谓井上自评“引证不确”的引文未找到可靠原始出处，暂从证据链中移除；1927年事件仅作独立后续背景。
+
+### 73.3 本轮结论
+
+m64七张Skill全部回读并完成逻辑、历史与方法归属修订；目录、README和SKILL-INDEX补充1893年初版、增补2版、再版及1902年第4版的书目信息，并注明SY.md未标底本。未删除卡片。由于SY.md未提供、原书页码映射未完成，m64暂列“专项审计完成、原文逐字校勘待补”，不能宣称已完成原著全文验收。
+
+主要来源：
+- NDL, 1893 first-edition bibliographic record: https://ndlsearch.ndl.go.jp/books/R100000136-I1970304959813346178
+- NDL, 1893 expanded second edition, 183 pages, DOI 10.11501/814826: https://ndlsearch.ndl.go.jp/books/R100000002-I000000459960
+- NDL, 1902 fourth edition: https://ndlsearch.ndl.go.jp/books/R100000136-I1971430859863536795
+- NDL search record for 1893 debate materials and contemporary counter-arguments: https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%E6%95%99%E8%82%B2%E3%83%88%E5%AE%97%E6%95%99%E3%83%8E%E8%A1%9D%E7%AA%81%22&size=20
+- Meiji Constitution, Article 28; original constitutional text and historical discussion should be read together.
+- Ministry of Education Instruction No.12 (1899-08-03), full text: https://ja.wikisource.org/wiki/%E4%B8%80%E8%88%AC%E3%83%8E%E6%95%99%E8%82%B2%E3%83%B2%E5%AE%97%E6%95%99%E5%A4%96%E3%83%8B%E7%89%B9%E7%AB%8B%E3%82%BB%E3%82%B7%E3%83%A0%E3%83%AB%E4%BB%B6
+- Takase Kohei (2021), “Restructuring of Relationships between School Education and Religion in the Process of Making the Ministry of Education Instruction No.12 in 1899”: https://doi.org/10.20716/rsjars.95.1_151
+- Takase Kohei (2025), “The Transition of Policies toward Religious Schools in Meiji Japan”: https://www.l.u-tokyo.ac.jp/postgraduate/database/2025/page_00036.html
+- Hobsbawm & Ranger (eds.), *The Invention of Tradition* (1983), Cambridge University Press.
+- Research on Inoue’s 1925 *Wagakuni no kokutai to kokumin dotoku* and the 1926–1927 controversy should be treated as a separate historical episode, not evidence about the 1893 book’s direct policy influence.
