@@ -2157,3 +2157,27 @@ m154七卡完成一轮书目、章节、适用范围和方法归属修订；cata
 ### 64.4 处置
 
 m168六卡完成一轮版本、样本、研究归属和方法边界修订；catalog/README标注1925年初版及1930/1933年再版，SKILL-INDEX重新生成。1925年初版逐页异文校勘仍待完成；当前不得将再版本页码或样本数字冒充初版已核。
+
+
+## 六十五、Herbart m137《普通教育学》1806年初版七卡来源与方法归属审计（2026-12-26）
+
+### 65.1 版本与原著定位
+
+- 底本：Johann Friedrich Herbart, *Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet*, Göttingen: Johann Friedrich Röwer, 1806，初版X + 482页。采用ETH-Bibliothek Zürich/e-rara数字文本Rar 38744（DOI 10.3931/e-rara-88018）作为本轮校勘见证。
+- 1806年原版存在不同印本/扫描本的分页差异。页码必须绑定具体扫描见证，不得把另一数字副本、后续版或现代译本页码混用。
+- 已核对原文：导言印刷页17有“keinen Begriff zu haben von Erziehung ohne Unterricht ... keinen Unterricht anerkenne, der nicht erzieht”；第二编第一章第二节印刷页124–127有“Klarheit. Association. System. Methode”；第二编第四章第二节印刷页166–172讨论“Stufen des Unterrichts”及“Klarheit, Association, Anordnung, Durchlaufen dieser Ordnung”。
+- “Formalstufen”是后世对教学形式阶段传统的称呼，不是Herbart本人使用的术语。Ziller将Klarheit细分为分析与综合；Rein进一步形成准备、呈现、联想、概括、应用五步。凯洛夫教学步骤与该谱系的具体关系尚无充分独立史料，不作确定归因。
+
+### 65.2 七卡修订
+
+- **m137-apperception-bridge**：保留思想范围与新知联结的解释；删除Piaget、Vygotsky、Ausubel等“四次独立重新发现”说法。Ausubel先行组织者改为后来的概念比较，不称Herbart理论的实证验证或直接继承。职场沟通流程标为蒸馏者迁移。
+- **m137-deduction-chain-audit**：六节点“目的—手段—机制—内容—程序—三手段”明确为蒸馏者跨章节重建，不称原著固定演绎链。删除“科学性不来自实验数据”的绝对判断；凯洛夫五段教学法与Herbart四阶段的直接历史因果改为待证，不作断言。
+- **m137-educative-teaching**：保留导言p.17原文命题，改正“教学是教育的几乎唯一手段”的过度解释；强调原著另有Regierung、Unterricht、Zucht三种区分。课程思政比较标为现代类比，不称Herbart理论的制度源流。
+- **m137-four-stage-cognition**：1806年德文原文pp.124–127、166–172已核，V1更新为通过；保留四个认知关节与后续教学阶段的区分。中文译词映射仍待核。
+- **m137-interest-diagnosis**：瑞士家庭教师经历标为外部传记背景；删除“某次教不会直接创造兴趣/统觉概念”“失败根源不在智力而在兴趣”及“最早全人课程论”等无证据因果和优先权断言。
+- **m137-near-far-goals**：保留较近目的（多方面兴趣）与较远目的（道德品格）的原著区分；“远近目标链”“指标架空目的”标为蒸馏者现代管理迁移，不归为Herbart的KPI警告。
+- **m137-three-means-audit**：保留Regierung（管理/治理）、Unterricht（教学）、Zucht（训育/纪律）三手段原著区分；Foucault/Freire批判教育学比较及企业文化类比明确标为外部理论和蒸馏者迁移，不归为Herbart自我批判或原著案例。
+
+### 65.3 处置
+
+m137七卡完成一轮1806原版来源、版本页码、作者归属和现代迁移边界整改；catalog/README注明1806年初版，SKILL-INDEX重新生成。尚待事项：中文译本的术语对应；凯洛夫与Herbart教学步骤的具体传播史。没有证据的历史谱系不继续追认。
