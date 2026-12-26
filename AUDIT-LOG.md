@@ -599,3 +599,28 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 - 教育学PR #1：Open、Draft、未合并；head ec8bdb7608b20f5b2a85fe3695ca23355ed23699；相对main ahead 1078、behind 1；changed_files=372；文件列表与REST一致；最新head workflow runs=0，无CI结果。
 - 未执行merge、rebase或force update。
 - 下一项：教育学m81《教育心理学》，继续逐库审计。
+
+
+## 2026-12-26｜m81 列夫·维果茨基《教育心理学》七卡专项审计
+
+### 版本与底本
+- 俄文原著《Педагогическая психология》，1926年。
+- 中文单行本：龚浩然、许高渝等译，浙江教育出版社2003年版，233页，ISBN 7-5338-4769-5。
+- 2016年《维果茨基全集》第6卷（473页，ISBN 9787533683054）包含两部分：1926年《教育心理学》与1935年《教学过程中儿童的智力发展》文集，不能混为一个年代的文本。
+- 英文译本由Robert Silverman译，1992年St. Lucie Press出版、后由Routledge/CRC发行（1997版，416页，ISBN 9781878205155）。原始中文蒸馏MD未在Library检索到；具体俄文底本版次和中文页码待核。
+
+### 七卡复核与修订
+- 七张全部复读并修订：five-step-translation-loop、foreign-theory-critique、instruction-leads-development、stimulus-history-diagnosis、teachability-design、use-before-manual-reading、version-boundary-citation。
+- five-step-translation-loop：五步是蒸馏者后设分析框架，不是维果茨基本人方法；删除“反射学是全苏联唯一官方语法、作者不得不使用”的无证断言。
+- foreign-theory-critique：保留“引用—比较—批判”作为分析工具；删除未经核实的民族/本位立场推断及“石器/青铜”伪引语。
+- instruction-leads-development：改为跨版本辨析。1926年文本讨论教育、社会因素与儿童发展；“教学走在发展前面”的经典命题及最近发展区论证须引用1934—1935年后期文本。2016年全集第6卷引用时必须标注具体部分。
+- stimulus-history-diagnosis：刺激史与条件反射仅作为可能的诊断视角；“惩罚使作业成为恐惧刺激”是蒸馏者课堂应用示例，不是已核实的原著案例，也不是行为问题的完整解释。
+- teachability-design：删除“所有心理机能都可被教学训练”的普遍断言；改为分别考察心理过程与教育条件的关系及其边界。
+- use-before-manual-reading：删除“多数结论被作者本人推翻”的概括，改为早期文本与后期理论之间的延续、修订和断裂比较。
+- version-boundary-citation：明确2003年单行本与2016年两部分全集的文本边界；ZPD属于后期文本，脚手架术语由Wood、Bruner、Ross于1976年提出。
+- m81七卡均为“修改/待核”，不验收通过。
+
+### 分支与PR状态（本次核验时）
+- 教育学PR #1：Open、Draft、未合并；head 302a5ef1405bd3736145ef662c8ecee12914878e；相对main ahead 1104、behind 1；changed_files=379（376张Skill路径+3个目录文件）；最新head workflow runs=0，无CI结果。
+- 未执行merge、rebase或force update。
+- 下一项：教育学m82《社会中的心智：高级心理过程的发展》，继续逐库审计。
