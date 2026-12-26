@@ -530,3 +530,22 @@
 - 教育学PR #1：Open、Draft、未合并；head cfe716f5229aa393443e975ce5d624900453e3d1；相对main ahead 1037、behind 1；changed_files=358；文件列表与PR元数据本轮一致；最新head workflow runs=0，无CI结果。
 - 未执行merge、rebase或force update。
 - 下一项：教育学m79《学会关心》，仍只审计教育学库。
+
+
+## 2026-12-26｜m79《学会关心》P0来源错配：七卡删除
+
+### 书目核对
+- 《学会关心：教育的另一种模式》对应Nel Noddings, *The Challenge to Care in Schools: An Alternative Approach to Education*；英文初版1992，2005年第2版。中文2003年首译本（教育科学出版社，于天龙译，243页，ISBN 7-5041-2591-1）；2011年第2版（ISBN 9787504153364）；2015年版/重印（ISBN 9787504190512）；2024年上海教育出版社新译/重版（331页，ISBN 9787572026836）。
+- m79七卡实际引用的“The One-Caring”“The Cared-For”“An Ethic of Caring”“Moral Education”等章节结构，对应另一部著作*Noddings, Caring: A Feminine Approach to Ethics and Moral Education*（1984）及其2013年第二版更新本*Caring: A Relational Approach to Ethics and Moral Education*，不属于*The Challenge to Care in Schools*的目录结构。
+- *The Challenge to Care in Schools* 2005年第2版实际12章为：Shallow Educational Response to Deep Social Change、Caring、Beyond the Disciplines、An Alternative Vision、Caring and Continuity、Caring for Self、Caring in the Inner Circle、Caring for Strangers and Distant Others、Caring for Animals, Plants, and the Earth、Caring for the Human-Made World、Caring for Ideas、Getting Started in Schools。
+
+### 处理结果
+- 判定为P0级来源错配，涉及七卡整体理论来源与章节锚点，不属于页码小错。
+- 按审计规则删除七张m79 Skill文件：care-completion-check、care-critique-audit、care-education-four、engrossment-listening、ethical-care-recall、motivational-displacement、relation-first-lens。
+- catalog.json保留m79书目但skills置空；SKILL-INDEX.md与README.md同步改为0张有效Skill，并注明原七卡因来源错配删除，待基于本书重审。
+- 未将这七张Skill改挂到*Caring*，未新建Skill；Library未找到原始中文蒸馏MD。m79暂时没有可验收的有效Skill，需后续以《学会关心》真实底本重新审计。
+
+### 分支与PR状态（本次核验时）
+- 教育学PR #1：Open、Draft、未合并；head 52e183857fa354f3301f3987ed7723c40180166f；相对main ahead 1062、behind 1；changed_files=372（文件列表372，369张Skill路径+3个目录文件）；最新head workflow runs=0，无CI结果。
+- 未执行merge、rebase或force update。
+- 下一项：教育学m80《思维与语言》，继续逐库审计。
