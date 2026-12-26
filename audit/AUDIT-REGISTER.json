@@ -1257,6 +1257,30 @@
       "status": "accepted",
       "evidence": "m126 Skills declare 《培养人性》Y.md; m127 Skills declare 《把整个心灵献给孩子》.md. The complete education-library main-branch tree (1,794 paths; truncated=false) contains no matching source title, author, or named analysis file. source_chapter fields include internal analysis sections such as '论证结构审计', '五步流程', '心灵教育九步闭环' and '五育核对表', which cannot independently verify primary-text quotations or reconstructed procedures. See CONFLICT-0009.",
       "disposition": "Restore/archive named analysis sources with provenance; separate primary-text chapter/page anchors from analysis-source sections; verify direct quotations against exact editions/pages. No original Skill edits."
+    },
+    {
+      "id": "SRC-0036",
+      "category": "source_attribution",
+      "title": "m128 source text and declared analysis file are absent; original-quotation labels lack edition/page locators",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "All seven m128 Skills declare 《孩子是个哲学家》.md, absent from the complete education-library main-branch tree (1,794 paths; truncated=false). Direct-quotation labels in circle-time, educator-quality-law, mirror-moment, privilege-reframe and space-guard point to internal analysis headings/short-quote sections rather than exact primary-text edition/page locators. See CONFLICT-0010.",
+      "disposition": "Restore/archive the named source file and provenance; identify original-language title, translator and edition; map quotations to exact pages; relabel analyst formulations as paraphrases. No original Skill edits."
+    },
+    {
+      "id": "METH-0018",
+      "category": "method_validity",
+      "title": "m128 mirror model risks turning adult self-reflection into a causal diagnosis of the child's behavior",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "m128-mirror-moment frames a child's emotional outburst as a reflection of a parent's unconscious/unprocessed emotions and attributes a six-year-old child's aggression to the mother's layoff anxiety. Although the Skill cautions that the mirror is not a verdict, its worked explanation privileges the parent's state without independently testing child-developmental, relational, sensory, health, school or situational explanations. See CONFLICT-0010.",
+      "disposition": "Use the mirror as an adult self-reflection prompt, not a causal verdict. Separate observable behavior, adult emotional response, interaction hypotheses and independent evidence about the child. No original Skill edits."
     }
   ],
   "change_log": [
@@ -1570,6 +1594,10 @@
     {
       "date": "2026-12-26",
       "change": "Added SRC-0035 after reviewing m126 Nussbaum and m127 Sukhomlinsky clusters (14 Skills). No original education-library Skill files modified."
+    },
+    {
+      "date": "2026-12-26",
+      "change": "Added SRC-0036 and METH-0018 after targeted review of m128 Ferrucci cluster (seven Skills). No original education-library Skill files modified."
     }
   ],
   "inventory": {
