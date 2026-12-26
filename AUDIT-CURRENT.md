@@ -1147,3 +1147,22 @@
 - **GitHub状态**：教育学仓库 xiangwujx/cangjie-edu-skills，PR #1仍为Open/Draft/未合并；本轮确认七张m117 Skill及三个索引文件、catalog均在PR变更列表中；head为1449f90ed8e39d0c05f8263d989e6c487116b71e，changed_files=484；当前head未发现workflow runs。未执行merge、rebase或force update。
 - **下一项**：m118《教育的文化》——杰罗姆·布鲁纳。m117的原始底本与中文版本证据继续保留为待核项，不得伪称已验收。
 
+
+
+## 2026-12-26｜m118 布鲁纳《教育的文化》七卡专项审计
+
+- **核查范围**：culture-nine-step-loop、culture-toolkit-lens、folk-pedagogy-diagnosis、knowing-by-doing、narrative-lens、possibility-audit、three-time-curriculum，共七张。
+- **书目与结构**：英文原著为Jerome S. Bruner, The Culture of Education（Harvard University Press, 1996），全书九章，属于论文/主题文章集；不能把现存七张Skill拼接出的流程说成作者原著中的统一教学系统。章节与页码已依据出版社书目核对。
+- **主要修订**：
+  1. 九步闭环明确标为蒸馏者跨章综合模型，删除“布鲁纳原著提出九步流程”的伪归属。
+  2. “文化工具箱”保留为原著核心论点；“文化立境”“谁的文化审计”标为后续操作化与批判性延伸。
+  3. 庶民教学观四种模式更正为：模仿型学习者（know-how）、讲授性呈现（命题性知识）、儿童作为思考者（主体间交流）、儿童作为有知识的学习者（个人知识与文化中公认知识的关系）。第四型不得简化成“建构型”；Bruner强调四种模式应协调整合，不是固定教师人格或随意切换。
+  4. “Knowing as Doing”第八章与agency、reflection、collaboration、culture四要素的来源分开：四要素见第四章p.87，不归为第八章单一模型；删除未经核实的Piaget“集体独白”引语归属。
+  5. 叙事透镜区分1996年Chapter 6–7与Bruner 1986年《Actual Minds, Possible Worlds》的范式/叙事两种思维模式来源；“定论课三问”和牛顿/伽利略教学案例标为蒸馏者应用，科学史细节另待核。
+  6. 可能性审计明确为蒸馏者工具，不再称为作者提出的“最高审计项”；删除将可能性作为单一教育成效指标的强断言。
+  7. 三时课程保留“现在、过去与可能”这一原著主题；删除“低段重现在、中段重过去、高段重可能”的无依据年龄配比，以及把“无现在则空、无过去则浮、无可能则死”伪装成原著引语的做法。
+- **证据边界**：原始蒸馏MD和用户实际使用的中文译本/印次尚未定位。原文逐字引文、解析稿内部节号、中文页码及具体案例来源仍待核验。
+- **m118状态**：七张均已修改，状态为“修改/待核”；未删除Skill；不验收通过。
+- **GitHub状态**：教育学仓库PR #1仍为Open/Draft/未合并；head为043fd2f94baf61569b5bb14360af6d31c58fff93；changed_files=491，列表与PR元数据一致；当前head无workflow runs。未执行merge、rebase或force update。
+- **下一项**：m119《追求理解的教学设计》——格兰特·威金斯、杰伊·麦克泰。
+
