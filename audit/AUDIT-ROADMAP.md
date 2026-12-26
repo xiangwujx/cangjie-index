@@ -783,3 +783,22 @@ Colby与Kohlberg 1987年评分手册前言要求Volume I/II配合使用，并指
 
 整改结论：七张均保留；补1806与1835两部作品的准确来源；R/B分层；将McMurry历史句降为待证解释，Dewey批评归还Dewey。
 
+
+
+## 五十六、Piaget m161《教育科学与儿童心理学》七张Skill核验（2026-12-26）
+
+新增报告：
+- `audit/sources/PIAGET-M161-EDUCATION-AND-CHILD-PSYCHOLOGY-RECHECK-2026-12-26.md`
+- `audit/drafts/PIAGET-M161-REMEDIATION-PROPOSAL-2026-12-26.md`
+
+七张卡的核心问题：
+- m161-action-symbol-ladder把Bruner 1966《Toward a Theory of Instruction》的enactive-iconic-symbolic三种表征模式归给Piaget，属于严重跨作者混合。
+- m161-reinvention-principle把“每次我们教孩子他本可自行发现的东西……”归入Piaget 1970书，准确出处为Piaget 1972 “Some Aspects of Operations”, p.27。
+- m161-maturity-training-match把“必要但不充分”过度简化成“结构未成熟只能模仿”。Piaget 1970 pp.36-37明确：自然发展可被教育利用和加速，但不能由教育凭空产生；成熟必要但不充分；阶段不对应绝对年龄。
+- m161-four-factor-attribution须区分Piaget 1970 p.173四因素（成熟、物理经验/行动、社会互动、平衡化）与Skill自创三类归因。
+- m161-image-vs-operation有Piaget 1970 p.34原著依据。
+- m161-structure-diagnosis三探针是蒸馏者形成性观察工具，不是Piaget标准化诊断。
+- 七张卡B段均把分析者边界或后续研究批评写成“作者警告”，应统一降级。
+
+整改结论：七张均保留，但必须纠正Bruner/Piaget来源、1972引文出处、四因素模型和成熟边界。
+
