@@ -356,3 +356,15 @@
 - 镜画试验357/353 OCR天数仍待核，排除在Skill结论之外。
 - 六卡全部补版本与章节锚点，R/A1归属更新；环境链、五步回验、理论—研究—结论框架均标为蒸馏者综合。
 - 审计报告追加第64节；1925年初版逐页异文仍待核。
+
+
+## 24. 2026-12-26 教育学PR状态更新（m168纳入后）
+
+- m168六卡修订已纳入教育学整改分支。
+- PR #1变更文件数仍为76（73张Skill + catalog/index/README）。
+- 最新head：`af29af8c97722aa18f217b336cf73d738eba39dd`。
+- 相对main：ahead 280、behind 1；diverged。
+- PR仍Open、Draft、未合并；latest head workflow runs=0、combined status entries=0，无CI结果。
+- mergeable字段为true，但这只表示GitHub当前未检测到合并冲突，不等于质量验收通过。
+- 未执行rebase、merge或force update。
+- 教育学库仍未验收，继续本库剩余审计。
