@@ -607,3 +607,35 @@
 - 共49张Skill完成本轮专项审计；教育学库仍未完成全库验收。
 - m64暂列“专项审计完成、原文逐字校勘待补”，不能视为原著全文验收。
 - 下一项按目录顺序继续m65，先核对书名、版本与七张Skill清单。
+
+
+## 34. 2026-12-26 m65《The Sovereign Child》七卡审计
+
+### 本轮范围
+- 教育学库m65，7张Skill全部回读。
+- 版本锁定：Aaron Stupple with Logan Chipkin, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents*, Conjecture Institute, 2025-01-13；平装ISBN 9781544547978，电子版ISBN 9781544547985。
+- 直接核对官方PDF章节与页码。第10章明确说明建议来自认识论而非实证研究；前言声明不存在唯一最佳育儿方式，并声明不构成医疗或精神医学建议。
+
+### 主要发现与修订
+- m65-knowledge-sovereignty-lens：将“知识主权”明确为蒸馏者命名；强调外部信息、解释、示范和反馈仍可支持学习，强制接受不能保证理解。
+- m65-opt-out-legitimacy：补充作者对“规则”的特殊定义——儿童无法退出的规则；区分自愿制度、家庭边界与基本照护义务；退出是自愿性检查条件，不是完整法律合法性标准。
+- m65-rule-reflexivity-audit：保留作者“Foul Four”四类概念分类；限定于儿童无法退出的强制规则；“两类风险触发复查”标为蒸馏者阈值，不自动废除。
+- m65-scarcity-disenchantment：纠正棒棒糖与冰淇淋案例：冰淇淋是五岁孩子连续数月几乎只吃的家庭轶事，不是一个月实验；棒棒糖原文没有“几天后疯抢消退”的实验过程；删除把内感受器校准归给作者的说法。明确不用于成瘾、进食障碍、营养/代谢疾病、药物酒精尼古丁及真实资源匮乏。
+- m65-third-space-blast：原书是“第三选项”，第三空间为蒸馏者命名；取消所有二分都能消解、双赢必然出现的推断。
+- m65-voluntary-indicator：把“one of the best indicators”从“唯一指标”纠正为“一项重要线索”；行为改变不能直接证明理解未发生。
+- m65-win-win-solver：原书第5章称四步问题解决过程并否认固定算法；可访问PDF文本只清楚标出三个编号步骤；Skill八检查点明确为蒸馏者扩展，不再归为作者八步法。
+- 更新catalog、README、SKILL-INDEX书目信息；审计报告追加第74节。
+- 未删除卡片；七张全部完成本轮修订。
+
+### 分支与PR状态
+- 最新分支head：c55232ae025e5bd42e20bd9d1b1c27d86f5a0f1e。
+- 相对main：ahead 506、behind 1，diverged。
+- 差异文件141个：138张Skill及catalog.json、SKILL-INDEX.md、README.md。
+- PR #1仍Open、Draft、未合并；描述已同步更新至m58—m65，文件数141。
+- 最新head workflow runs=0，combined status entries=0；无CI结果。
+- 未执行merge、rebase或force update。
+
+### 当前判定与下一步
+- m58—m65八个材料组均已完成专项审计；m59为7张完成审查、6张修订、1张暂不修改。
+- 共56张Skill完成本轮专项审计；教育学库仍未完成全库验收。
+- 下一项按目录顺序继续m66，先核对书名、版本与七张Skill清单。
