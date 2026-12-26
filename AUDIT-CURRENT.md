@@ -829,8 +829,8 @@
 
 ### 当前分支与PR
 - 教育学整改分支：audit-remediation/conflict-0003-2026-12-25。
-- 本轮读取PR #1最新head：7ba42338c486ea951a741ef84ecdffb2e00fe597；base SHA：00b14f882e462fe1db7ff41ed91cd27d3267a4df。
-- 分支相对main：ahead 689、behind 1，diverged；比较接口返回的文件差异包含m71七张卡及此前整改文件。
+- 本轮读取PR #1最新head：beda0da3d1ee287b030f9b0fe8e86fc4c26a3ae7；base SHA：00b14f882e462fe1db7ff41ed91cd27d3267a4df。
+- 分支相对main：ahead 694、behind 1，diverged；比较接口返回的文件差异包含m71七张卡及此前整改文件。
 - PR #1仍Open、Draft、未合并；changed_files=183。最新head combined status为空，无CI结果。
 - 未执行merge、rebase或force update。
 
