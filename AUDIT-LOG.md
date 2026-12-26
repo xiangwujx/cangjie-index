@@ -426,6 +426,6 @@
 - 七卡全部回读修订：探索性对话改为“探究对话”；三阶段改革、九步流程、双螺旋、技术放大器、三维原则和三子系统结构均明确为蒸馏者整理；避免二分判型、技术决定论和单层改革必然失败等过度断言。
 - 删除无来源的“协作学习元分析不稳定”和日本改革复制性批评；将多个三年后升学率、教师/家长态度改变等无出处数据改为假设场景。
 - 更新catalog、README、SKILL-INDEX。
-- 最新head 892860433cdaf25d2486920f98acc1f2d37f0a18；相对main ahead 694、behind 1；差异183文件；无workflow runs和combined status。
+- 最新head beda0da3d1ee287b030f9b0fe8e86fc4c26a3ae7；相对main ahead 694、behind 1；差异183文件；无workflow runs和combined status。
 - PR #1仍Open/Draft，待同步m71说明；未合并。
 - 下一项：教育学m72，按目录顺序继续。
