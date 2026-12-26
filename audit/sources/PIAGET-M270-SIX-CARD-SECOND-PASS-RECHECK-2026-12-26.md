@@ -2,7 +2,7 @@
 
 日期：2026-12-26  
 仓库：`xiangwujx/cangjie-psych-skills`  
-对象：六张发展理论相关卡，不代表m270全部17张Skill已审计。  
+对象：六张发展理论相关卡，本次实际树中m270共有18张Skill；先对其中6张发展理论相关卡作页码/内容复核，随后对其余12张作R/B来源标签结构审查。  
 原始仓库修改：无。
 
 ## 一、来源版本
@@ -79,7 +79,7 @@ R段已明确说明“经验／框架／价值”三类分流是蒸馏者整理�
 3. `violation-of-expectation-check`必须把Baillargeon论文加入独立来源元数据。
 4. `capability-vs-performance`中的“当时未系统提出”属于未证实的研究史断言。
 5. `object-permanence-means-end-coin`的“同一枚硬币两面”和“两项同现”属于蒸馏者建模，不是原著定义。
-6. m270当前共有17张Skill。本报告只复核其中6张发展理论相关卡；其余11张未因本报告而自动通过。
+6. m270当前共有18张Skill。此前六张发展理论相关卡已作页码/内容复核；其余12张在本轮完成R/B结构审查，但尚未逐张完成原著页码校勘。
 
 ## 四、结论
 
@@ -134,3 +134,42 @@ R段已明确说明“经验／框架／价值”三类分流是蒸馏者整理�
 | P2 | three-controversy-sorting | 明确分类可重叠，保留经验检验 |
 
 以上仅为审计与整改提案，不代表心理学库已修改。
+
+
+## 八、m270其余12张卡的R/B结构抽查
+
+本轮从Git树确认m270共有18张Skill，而非17张。对此前未纳入六卡发展模型专项的其余12张逐张读取R、B、E段，发现其中12张R段均使用“原文（Reading）”标题，但实际内容混合了解析稿摘要、蒸馏者方法、现代理论迁移和后续研究。不能因其位于R段就视为Piaget原著原文。
+
+### 12张卡的初步分类
+
+| Skill | R段实际性质 | 初步处置 |
+|---|---|---|
+| assimilation-accommodation-three-beat | 同化—失衡—顺应—平衡的蒸馏者“三拍”模型 | 改标为蒸馏者概念模型；保留原著概念页码 |
+| ego-centrism-three-senses | 三种自我中心含义的二手综合，含后续批评 | 拆分Piaget概念、后续批评与蒸馏者分类 |
+| failure-locates-structure | “以失败定位结构”的方法论归纳 | 改标为蒸馏者方法；原著观察案例另列 |
+| five-step-empirical-classic-reading | 五步读书流程和时间预算 | 明确为蒸馏者阅读流程，不归Piaget |
+| internalization-from-doing-to-thinking | 火柴盒/表链观察是真实原著案例；“思维是动作缩小后的模样”等是解释性概括 | 保留观察，拆出分析者命题 |
+| lonely-constructivist-critique | 维果茨基学派及后续社会文化批评 | 增列独立批评来源，不归Piaget原著 |
+| naturalistic-micro-experiment-method | 对Piaget观察设计的现代方法论总结 | 改标为蒸馏者方法；不能直接称标准实验协议 |
+| optimal-gap-inverted-u | “可承受落差/倒U”学习设计模型 | 当前未见Piaget原著依据；删除Piaget归属或补独立理论来源 |
+| repeat-then-vary | 三级循环反应原著事实与“重复—变式交替”蒸馏模型混合 | 拆分原著反应类型与现代练习模型 |
+| schema-as-action-format | 图式概念的操作化定义 | 改标为分析者操作定义，补原著概念锚点 |
+| seven-element-gap-model | 七要素失衡/顺应模型 | 明确为蒸馏者框架，不归Piaget |
+| six-step-observation-to-conclusion | 六步观察到结论流程 | 明确为蒸馏者流程，不归Piaget |
+
+### 两项新增来源边界
+
+**火柴盒/表链案例：** Piaget确有Lucienne试图取出缩小开口火柴盒内表链的观察。1963年W. W. Norton版《The Origins of Intelligence in Children》印刷pp.337—338记载：Lucienne失败后停顿，注视开口，反复张合嘴巴，随后用手指扩大开口并取出表链。该观察可保留为原著案例；“思维是动作在缩小后的模样”属于分析者的概念总结，不能当作Piaget原句。若Skill继续引用1952版，必须按1952版重新核对页码，不得把1963版页码直接移植。
+
+**最优落差/倒U：** 当前卡把“落差太小无变化、太大放弃、有效学习在跳一跳够得着区间”作为Piaget原著内容，但本轮未找到《儿童智力的起源》对应原文。该关系更像现代学习设计综合模型。应将其从Piaget原著归属中剥离，另行追溯具体理论来源；未找到来源前不得保留“倒U”作为经验定律。
+
+### 跨卡B段共同问题
+
+其余12张卡也都设有“作者在书中警告的失败模式”栏目，内容大多来自解析稿的“谬误/局限”分类或蒸馏者归纳。统一改为“解析稿整理的误读与方法风险”；能在原著定位的作者明确主张才保留“作者指出/警告”标签。
+
+### 处置结论
+
+- 其余12张卡不因此整卡删除。
+- R段标题与内容层级必须统一：原著逐字引文、原著事实/案例、解析稿转述、蒸馏者框架、后续研究分别标识。
+- 其中`optimal-gap-inverted-u`为最高优先级来源归属问题；`five-step-empirical-classic-reading`、`seven-element-gap-model`、`six-step-observation-to-conclusion`明确属于蒸馏者框架。
+- m270全18张卡尚未全部完成原著页码校勘；本报告不构成全组通过。
