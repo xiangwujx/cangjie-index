@@ -1166,3 +1166,22 @@
 - **GitHub状态**：教育学仓库PR #1仍为Open/Draft/未合并；head为043fd2f94baf61569b5bb14360af6d31c58fff93；changed_files=491，列表与PR元数据一致；当前head无workflow runs。未执行merge、rebase或force update。
 - **下一项**：m119《追求理解的教学设计》——格兰特·威金斯、杰伊·麦克泰。
 
+
+
+## 2026-12-26｜m119 Wiggins & McTighe《追求理解的教学设计》六卡专项审计
+
+- **核查范围**：backward-design、big-idea-filter、essential-questions、misconception-as-path、six-facets-audit、whereto-planning，共六张。
+- **版本核对**：按Grant Wiggins与Jay McTighe的《Understanding by Design》2005年扩展第二版核查。出版社/书目资料确认版本、作者和章节目录；用户实际使用的中文译本、译者与印次仍未确认。
+- **主要修订**：
+  1. 逆向设计三阶段改为逻辑顺序而非不可回退的僵化流程；明确设计可迭代；纠正把六侧面与GRASPS强制捆绑的错误。
+  2. 区分big idea（大概念）与enduring understanding（持久理解）；四问过滤器标为蒸馏者工具，不伪称原著固定四问；迁移效果不作自动保证。
+  3. 基本问题改为开放、持续、要求证据与论证的探究问题；不再把“没有标准答案”当作绝对定义，也不强制所有基本问题都由大概念机械改写。
+  4. 误解资源定位至Chapter 2 pp.35–55（特别是p.54）及Chapter 10 pp.227–253；删除“误解章章次不明”表述；误解数量不再固定为三条；区分误解与一时困惑/注意力不集中。
+  5. 理解六侧面校正为解释、阐释、应用、视角、共情、自知；不要求每个任务覆盖全部六项，按目标选取相关侧面与证据。
+  6. WHERETO校正为Where/Why、Hook/Hold、Equip/Experience、Rethink/Reflect/Revise、Evaluate、Tailor、Organize；明确有两个E，首个E不能只写Explore；WHERETO是设计检查框架，不是固定顺序脚本。
+  7. 清除指向仓库中不存在的GRASPS独立Skill的断链；GRASPS仍作为原著中的可选表现性任务框架保留。
+- **来源与证据边界**：2005年扩展第二版章节目录与英文页码已核；原始蒸馏MD、用户实际使用的中文译本/印次、逐字引文和中文页码未定位。各Skill的蒸馏者流程、案例、跨领域迁移不得伪称原著方法。
+- **m119状态**：六张均已修改，状态为“修改/待核”；未删除Skill；不验收通过。
+- **GitHub状态**：教育学仓库PR #1仍为Open/Draft/未合并；head为5b2c39f9579c0c0f520d3bf83ad2f9df7943b27d；changed_files=497，列表与PR元数据一致；当前head无workflow runs。未执行merge、rebase或force update。
+- **下一项**：m120《育儿脑科学：大脑发育的秘密与科学养育法》——池谷裕二。
+
