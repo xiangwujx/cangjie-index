@@ -2278,3 +2278,35 @@ m59七卡均完成内容审查，六卡作了实质性修订，一卡经核对�
 - Merrill (2002), “First Principles of Instruction,” *Educational Technology Research and Development*, 50(3), 43–59. DOI: https://doi.org/10.1007/BF02505024
 - Merrill, “First Principles of Instruction: A Synthesis”: https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/firstprinciplessynthesis.pdf
 - Merrill, “Pebble-in-the-Pond Development”: https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/08/pebble_in_the_pond.pdf
+
+
+## 六十九、教育学m60《剑桥学习科学手册》版本、编者与章节归属审计（2026-12-26）
+
+### 69.1 版本锁定
+
+- m60主体来源锁定为R. Keith Sawyer主编《The Cambridge Handbook of the Learning Sciences》第2版（2014），ISBN 978-1-107-03325-2。
+- 必须与第1版（2006）及第3版（2022）分开。第1版有34章；第2版章节结构调整为36章；第3版又再次调整。
+- 版本差异直接影响章号：第2版第3章为“Scaffolding”，第8章为“Design-Based Research”，第12章为教育评价视角，第13章为“Educational Data Mining and Learning Analytics”，第36章为结论。
+- 第1版第13章才是“Assessing for Deep Understanding”；第1版第3章为“Constructionism”，第10章为“Design-Based Research”，第34章为结论。不得跨版本沿用章号而不标版本。
+- 本书为多作者编著。Sawyer是主编；除导论和结论等由其撰写外，各章应分别署章节作者，不可把全书观点统一归给Sawyer。
+
+### 69.2 七卡逐项处置
+
+- **m60-context-first-design**：以第2版第2章、14—15章及18—19章为来源范围；把“先情境后内容”改为情境、任务、互动、工具与目标协同设计，避免将情境化绝对化；区分项目式学习与问题式学习；“情境三问”明确为蒸馏者工具。
+- **m60-deep-learning-target**：原卡混用第1版第13章与第2版第36章，且未标版本。现以第2版第12章和第36章为主，另将第1版第13章明确列为补充来源；深层理解、迁移、实践参与分列为相关但不同的维度，不再称为全书唯一总目标。
+- **m60-design-based-iteration**：第8章准确对应第2版Barab的设计研究章节。将设计研究从“学习科学统一方法”改为“重要方法路径之一”，与其他方法并列；教研一学期一轮标为蒸馏者迁移方案。
+- **m60-evidence-weighting**：第12章Pellegrino与第13章Baker、Siemens分别对应评价和学习分析。证据加权及Hattie/Kirschner比较标为蒸馏者跨文献综合；删除把Hattie效应量当作本手册自身证据的表达，具体效应量须回到原研究版本核对。
+- **m60-learning-design-loop**：五步闭环明确为蒸馏者综合，不能称为原著正式流程；区分前概念诊断与最近发展区，取消“不诊断不开课”的绝对命令。
+- **m60-preconception-diagnosis**：第5章为diSessa的概念转变研究史综述，不是diSessa提出的固定诊断程序；诊断流程和跨场景迁移标为蒸馏者操作化；缺少先备经验者应先提供经验，不以“完全空白”作为跳过诊断的理由。
+- **m60-scaffolding-gradient**：第3章作者为Brian J. Reiser与Iris Tabak；脚手架概念与Wood、Bruner、Ross（1976）及最近发展区等理论背景分别说明，避免单一源头归因；生成式AI影响撤架的说法降为待研究问题；与Merrill渐撤只作操作比较，不推断同源。
+
+### 69.3 本轮结论
+
+m60七张Skill全部回读并完成修订；目录、README与SKILL-INDEX同步锁定第2版（2014）及编者信息。未删除卡片。主要问题是版本混用、章节作者归属不清、蒸馏者流程被写成原著模型，以及把跨书比较数据误当成手册内部证据。第2版章节与作者信息已由Cambridge University Press目录核对；原中文解析稿LY.md与具体中译版本、页码映射仍需后续逐项核验。
+
+主要来源：
+- Cambridge University Press, *The Cambridge Handbook of the Learning Sciences*, Second Edition (2014), ISBN 978-1-107-03325-2: https://assets.cambridge.org/97811070/33252/frontmatter/9781107033252_frontmatter.pdf
+- 第2版第3章“Scaffolding”（Reiser、Tabak）：https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-learning-sciences/scaffolding/34EA9CC0630357C7390E868CBC985DF7
+- 第2版第8章“Design-Based Research”（Barab）：https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-learning-sciences/designbased-research/8B63A46F5068939E445B6E2125BF88C5
+- 第2版第36章“Conclusion”（Sawyer）：https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-learning-sciences/conclusion/76A11ABC11A2EA0461D5C14EE6755EB7
+- 第1版目录及第13章“Assessing for Deep Understanding”：https://www.cambridge.org/core/books/cambridge-handbook-of-the-learning-sciences/7A7518E7668B85CC26569A576BC0D130
