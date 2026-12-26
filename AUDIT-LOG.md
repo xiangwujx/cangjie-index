@@ -439,3 +439,17 @@
 - 21张Skill已在独立整改分支完成第一轮修订并回读；没有任何一组因此自动验收通过。主分支未改。
 - 最新PR #1 head：af800a78cfbc35a5214da4f5d0a668a404339aae；PR仍Open/Draft、未合并；本轮分支差异文件204个；CI状态待最终复核。
 - 下一项按目录顺序继续m75《终身教育引论》，教育学库保持当前唯一工作对象。
+
+
+## 2026-12-26｜教育学m75 保尔·朗格朗《终身教育引论》七卡审计
+
+- 版本核对：Paul Lengrand, *An Introduction to Lifelong Education*，Croom Helm / UNESCO Press，1975年New Enlarged Edition；1970年已有同名UNESCO版。1985年中文译本《终身教育引论》，周南照、陈树清译，中国对外翻译出版公司，145页。其目录含第二部分第6章“与作者的谈话”，与1975增订版结构吻合；1985版直接底本仍待版权页确认。
+- 原标注《终身教育引论》.md未在Library及当前分支找到；1975英文增订版可核，中文逐页校勘待补。
+- 七卡全部回读并修订：challenge-inventory、dialogic-closure、four-forces-audit、integration-principle、learn-to-learn、multi-channel-supply、stock-flow-reframe。
+- 真实章节映射：第一部分第1章现代挑战、第2章四项作用因素、第3—5章终身教育意义/内容目标/策略；第二部分第2章内容与方法；第二部分第1—5章和第一部分第6章用于多渠道分析；第二部分第6章作者访谈。
+- 主要纠偏：四项因素按原文改为政治革命、消费者的抗争（the battle of the consumer）、发展及其问题、成人教育；四力推阻矩阵为蒸馏者工具。作者访谈不是作者提出的对话闭合方法。终身教育整合原则需要制度支持，不等于反对新增机构。“学会学习”按原文能力要素解释；多渠道分类为蒸馏者综合；“存量—流量”是蒸馏者经济学比喻。
+- 1975年英文增订版与1985年中文译本的目录结构吻合，但中文译本直接底本未由版权页确认。七卡V1状态均为“英文版与章节结构已核、中文逐页映射待补”，不验收通过。
+- 更新catalog、README、SKILL-INDEX。
+- 最新head d696758a6978360ad338a3dbb2ae99bd510411be；相对main ahead 874、behind 1；差异274文件；无workflow runs和combined status。
+- PR #1仍Open/Draft、未合并；未执行merge。
+- 下一项：教育学m76《被压迫者教育学》，按目录顺序继续。
