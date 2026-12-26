@@ -392,3 +392,15 @@
 - 最新head d1681eefa8206c27229b88df9dd7488fdca88740；相对main ahead 632、behind 1；差异169文件；无workflow runs和combined status。
 - PR #1仍Open/Draft，待同步m69说明；未合并。
 - 下一项：教育学m70，按目录顺序继续。
+
+
+## 2026-12-26｜教育学m70 Spelke《Core Knowledge》七卡审计
+
+- 纠正书目：原目录中文题名并非正式书名；核心来源为Spelke（2000）“Core Knowledge,” *American Psychologist* 55(11):1233–1243, DOI 10.1037/0003-066X.55.11.1233。编辑说明注明该文为获奖演讲、未经同行评审。
+- 补充核对Spelke & Kinzler（2007）“Core Knowledge”及Spelke（2017）“Core Knowledge, Language, and Number”。Y.md未在Library及当前分支找到，中文逐页映射待补。
+- 七张Skill全部回读并修订：四类早期表征与2007四/五系统框架分开；组合灵活性不排他；跨物种相似不等于机制同源；领域特异性不等于完全隔离；五步闭环与signature limits均标为蒸馏者工具。
+- 重大事实纠错：Simon、Hespos与Rochat（1995）是对Wynn（1992）的复制支持，不是推翻算术效应；Carey & Xu（2001）是物体表征/object files研究，不是算术反证；Leibovich等（2017）是连续量解释的外部批评。
+- 更新catalog、README、SKILL-INDEX，将m70明确为论文来源而非图书。
+- 最新head 1c48ea454c71bc0dcd5e7cd7e04df9691fcdd9e3；相对main ahead 649、behind 1；差异176文件；无workflow runs和combined status。
+- PR #1仍Open/Draft，待同步m70说明；未合并。
+- 下一项：教育学m71，按目录顺序继续。
