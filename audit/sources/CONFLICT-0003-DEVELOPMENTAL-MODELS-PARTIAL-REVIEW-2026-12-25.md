@@ -1831,3 +1831,38 @@ CONFLICT-0003仍为in_progress。m132七卡的书目、归属、案例边界和�
 - Seidenfaden, “Formalstufen,” *Historisches Wörterbuch der Philosophie*.
 - “The circulation of Johann Friedrich Herbart’s ideas in North American textbooks (1893–1920),” *Educação e Pesquisa* 48 (2022), e244750.
 - Stanford Encyclopedia of Philosophy, “Johann Friedrich Herbart,” section 5.1.
+
+
+## 五十四、Kohlberg m85/m86评分来源、样本区分与归属复核（2026-12-26）
+
+### 54.1 正式MJI与非正式理由澄清必须分开
+
+- Kohlberg 1984年“Moral Stages and Moralization”讨论的intuitive issue scoring约有90%评分者间一致率，但原文明确限定为经过充分训练或有经验的评分者；可靠评分需要个人教学、监督和实践。该数字不能移植到Skill中的三问理由澄清。
+- Colby与Kohlberg 1987年《The Measurement of Moral Judgment》两卷中，Vol. I提供理论、程序与验证基础，Vol. II为Standard Issue Scoring Manual。标准化评分使用结构化访谈、议题标准判断和评分手册，不是凭单句或三问流程机械打分。
+- 1987年标准化评分手册不再独立区分阶段6与阶段5；潜在阶段6回答在评分中按阶段5处理。这是测量与评分规则，不等于哲学论证中的阶段6被彻底否定，也不能推出“没有人达到阶段6”。
+- Library检索未找到Colby—Kohlberg完整MJI评分手册；当前完成的是方法边界与书目/摘要层核验，尚未完成真实访谈协议的双评分模拟。
+
+### 54.2 三项容易混淆的样本
+
+1. **Kohlberg 1975, “Moral Education for a Society in Moral Transition”**：原文印刷页48写明20年研究中的一个样本为芝加哥地区50名男孩（中产与工人阶级），初访年龄10–16岁，之后每三年复访；另有土耳其村镇男孩的六年纵向研究及多个国家/地区的横断、纵向研究。
+2. **Kohlberg 1968, “The Child as a Moral Philosopher”**：报告的是另一组75名男孩，初访年龄10–16岁，追踪至22–28岁。不能把75与1975年文章中的50混为同一批样本。
+3. **Blatt & Kohlberg 1975, “The Effects of Classroom Moral Discussion upon Children's Level of Moral Judgment”**：是独立的课堂干预研究，摘要报告12周、共12小时的讨论干预及实验组相对控制组的变化趋势。当前可核验的出版商摘要未给出样本数；不得把前两项纵向研究的50或75移植到该干预研究。
+
+### 54.3 m85/m86卡片归属修订
+
+已在整改分支更新：
+- m85-dilemma-interview、m85-plus-one-dialogue、m85-reversibility-test、m86-reason-structure-extraction、m86-stage-not-label：将蒸馏者总结从“原文”栏改为蒸馏者概括；A1标题区分原著访谈材料、外部研究和迁移示例。
+- m86-conflict-restoration-five-step、m86-three-line-reading：明确A1为蒸馏者构造的迁移/阅读示例，不冒充原著案例。
+- m85-plus-one-dialogue：明确Blatt—Kohlberg 1975研究的样本数不从其他Kohlberg研究推断。
+- m85-dilemma-interview：补入Kohlberg 1975 p.48样本来源，并区分1968年的75人样本及Blatt—Kohlberg 1975课堂干预论文。
+- m85-stage-diagnosis-lens与m85-reversibility-test：Gilligan的关怀伦理批评标为外部理论批评；“早期样本为男性”限于原始纵向样本，不泛化到全部后续MJI研究。
+
+### 54.4 当前结论与未结事项
+
+- m85/m86共10张Skill的关键评分边界、来源归属和样本混淆已完成一轮复核与修改。
+- 正式MJI模拟、双评分一致性复核仍未完成；完整评分手册未在Library中找到，不能声称该项已通过。
+- 1975年50名芝加哥男孩、1968年75名男孩、Blatt—Kohlberg 1975课堂干预研究三者已分开记录。
+- PR #1仍Open/Draft、未合并；最新head为`0499480de21e488ebee20ce3e62994b4472e33a9`，29个变更文件；分支相对main ahead 103、behind 1。重复API检查对mergeable标志返回过true和false，状态不稳定；不把该标志当作审核或CI通过。
+- 最新head workflow runs=0、combined status entries=0；没有CI结果。
+
+CONFLICT-0003继续in_progress。m85/m86卡片层面修订已完成一轮，但正式MJI双评分条件未满足，不能合并PR或宣布整个教育学库验收。
