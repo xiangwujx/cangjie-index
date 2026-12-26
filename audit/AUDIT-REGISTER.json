@@ -1953,6 +1953,102 @@
       "status": "open",
       "evidence": "Element counts depend on segmentation rules and learner schemas; the fading Skill uses immediate error-rate stability without defining task sample, metric, reliability, uncertainty, delayed retention, or transfer.",
       "disposition": "Report segmentation rules, learner prior knowledge, task conditions, and uncertainty; define performance measures and include delayed retention/transfer checks when required. See CONFLICT-0019."
+    },
+    {
+      "id": "SRC-0055",
+      "category": "source_traceability",
+      "title": "m139 declared Dewey analysis manuscript and exact Chinese edition are not traceable",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "All seven m139 Skills declare 《我们怎样思维》@.md, but the complete education main tree contains no matching source manuscript/book folder. Some cards cite a 1991 Chinese page, 1910 chapter titles, 1933 material, and internal analysis headings without stable edition mapping.",
+      "disposition": "Restore/version the exact @.md and specify the Chinese translation. Create separate 1910/1933 source records; map all quotations and chapters to the edition used and label R items P/S/O/T. See audit/conflicts/CONFLICT-0020-DEWEY-HOW-WE-THINK-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0056",
+      "category": "source_chronology",
+      "title": "m139 mixes 1910 chapter numbering with 1933 revised-edition material",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The skills cite 1910 chapter V-VIII titles/numbers (psychological/logical, complete act, induction/deduction, judgment) while also relying on the 1933 first-part attitudes. The 1933 edition extensively rearranged its logical chapters and replaced the induction/deduction framing in relevant sections.",
+      "disposition": "Add edition fields and map each chapter/page to the correct edition; separate 1910 and 1933 claims and show retained/revised/new material. See CONFLICT-0020."
+    },
+    {
+      "id": "SRC-0057",
+      "category": "anachronism",
+      "title": "m139 psychological-logical bridge presents generative-AI collaboration as a book application despite the historical impossibility",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill lists generative-AI collaboration under '书中的应用' and attributes an AI-era judgment to Dewey; the 1910/1933 books predate generative AI and the source anchor is an internal analysis section.",
+      "disposition": "Move the AI case to distiller transfer application and describe it as a contemporary inference from Dewey's framework, not a historical book example or author statement. See CONFLICT-0020."
+    },
+    {
+      "id": "METH-0059",
+      "category": "conceptual_overformalization",
+      "title": "m139 attitude-skill unity turns Dewey's three attitudes into an unsupported multiplication formula and zero-score rule",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Dewey argues method alone is insufficient without favorable dispositions and vice versa, but does not establish 'thinking quality = skill × attitude' or that one missing/unobserved attitude makes overall thinking quality zero.",
+      "disposition": "Label multiplication as a distiller metaphor; use observed behavioral profiles and development over time rather than binary zero scoring. See CONFLICT-0020."
+    },
+    {
+      "id": "METH-0060",
+      "category": "intellectual_history",
+      "title": "m139 attributes the 1933 revision to a Jamesian nominalism-to-Peircean realism shift without scholarly evidence",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill states the 1910 edition is closer to Jamesian nominalism and the 1933 edition moves toward Peircean realism, but gives no named scholar, publication, textual comparison, or page evidence.",
+      "disposition": "Remove the claim or cite a specific contested scholarly interpretation with exact textual comparison; do not infer philosophical conversion from revised terminology or structure. See CONFLICT-0020."
+    },
+    {
+      "id": "METH-0061",
+      "category": "method_attribution",
+      "title": "m139 perplexity-first three-part good-problem test is a distiller checklist, not a verified Dewey formal triad",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The 'answer unknown, consequences personal, materials accessible' criteria are packaged as a good-problem test, but the source anchors are internal analysis headings and no exact Dewey passage establishes this three-part checklist.",
+      "disposition": "Label as distiller operationalization synthesized from Dewey's discussion of perplexity, relevance, and available materials; avoid making personal stakes universal. See CONFLICT-0020."
+    },
+    {
+      "id": "METH-0062",
+      "category": "method_attribution",
+      "title": "m139 hypothesis-deduction imports modern falsifiability and mutually exclusive hypothesis rules into Dewey's method",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill requires 2–3 mutually exclusive hypotheses and Popperian-style falsifiability; Dewey supports deriving consequences from suggestions and testing them against evidence but does not prescribe this exact number or formal criterion.",
+      "disposition": "Label the fixed number and falsifiability test as contemporary operationalizations; preserve Dewey's source-grounded reasoning/testing cycle and allow overlapping hypotheses. See CONFLICT-0020."
+    },
+    {
+      "id": "METH-0063",
+      "category": "conceptual_boundary",
+      "title": "m139 inquiry loop overstates Dewey's objection to instructional procedures and underplays 1933 teacher guidance",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill says Dewey opposed turning stages into teaching procedures. Dewey distinguishes logical analysis from fixed chronological sequencing, but the 1933 revision also criticizes unguided disconnected activity and emphasizes teacher guidance and organized educative experiences.",
+      "disposition": "State that Dewey rejects mechanical fixed templates, not organized instructional supports; distinguish non-fixed logical phases from teacher-designed procedures and include the 1933 revision's guidance emphasis. See CONFLICT-0020."
     }
   ],
   "change_log": [
