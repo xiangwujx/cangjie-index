@@ -306,3 +306,15 @@
 - m154-targeted-practice-feedback：原理五保留；检索/间隔/交错练习标为外部补充，不说成对原理五的推翻或作者具名对手。
 - m154七卡已补版本和章节元数据；catalog/README更新，SKILL-INDEX重新生成；审计报告追加第62节。
 - 中文译本页码尚未核对；原著页码使用英文2010版。
+
+
+## 20. 2026-12-26 教育学PR状态更新（m154纳入后）
+
+- m154七张Skill已纳入教育学整改分支。
+- PR #1变更文件数：76（73张Skill + catalog.json、SKILL-INDEX.md、README.md）。
+- 最新head：`e854fd1a119bbbd06f56a5eb9da4a45c55156e5f`。
+- 相对main：ahead 250、behind 1；分支diverged。
+- PR仍Open、Draft、未合并；latest head workflow runs=0、combined status entries=0，无CI结果。
+- mergeable=false；不作为质量验收依据。
+- 未执行rebase、merge或force update。
+- 教育学库仍未验收，继续本库剩余审计。
