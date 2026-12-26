@@ -291,3 +291,18 @@
 - mergeable=false；不作为质量验收依据。
 - 未执行rebase、merge或force update。
 - 教育学库仍未验收，继续本库剩余审计。
+
+
+## 19. 2026-12-26 Ambrose m154七卡来源与方法整改
+
+- 版本链：2010年Jossey-Bass英文第一版，五位作者；2012年华东师范大学出版社中译本《聪明教学7原理：基于学习科学的教学策略》。原著主要面向大学教学，向K–12、家庭、团队等迁移必须标明。
+- 章节定位已按英文原著校正：七原则分别位于Chapter 1–7；概念图Appendix B；考试反思表Appendix F。
+- m154-development-climate-fit：发展准备与课程气氛保留；阶段标签诊断触发移除；社会文化批评标为蒸馏者外部延伸。
+- m154-mastery-three-conditions：三项精熟条件保留；纠正Gagné归属，四阶段轨迹归于书中引用的Sprague与Stuart（2000）。
+- m154-motivation-three-plug：价值、期望、环境支持保留；SDT标为外部补充，不再称作者的具名对手，也不把模型硬分成动机量/质。
+- m154-prior-knowledge-probe：七问和三断点标为蒸馏者综合；删除“作者暗用Ausubel”的意图归属。
+- m154-self-regulated-handover：考试反思表保留；删除Lovett发明者归属；结论部分不再误称第八章。
+- m154-structure-mapping：概念图保留；“工具物化”等标为蒸馏者实践提醒。
+- m154-targeted-practice-feedback：原理五保留；检索/间隔/交错练习标为外部补充，不说成对原理五的推翻或作者具名对手。
+- m154七卡已补版本和章节元数据；catalog/README更新，SKILL-INDEX重新生成；审计报告追加第62节。
+- 中文译本页码尚未核对；原著页码使用英文2010版。
