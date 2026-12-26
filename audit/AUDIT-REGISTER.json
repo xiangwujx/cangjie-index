@@ -3633,6 +3633,114 @@
       "status": "open",
       "evidence": "Meeting design, family time audit, praise-inflation examples, five-step protocol, Apple/Willis critiques are external or distiller applications. The '40 students' case is not the cited passage; Jackson describes a teacher managing approximately 25–30 children.",
       "disposition": "Move external examples to distiller transfer/hypothetical applications or later critiques; correct or qualify the class-size figure; reserve book-case labels for original page-supported observations. See CONFLICT-0036."
+    },
+    {
+      "id": "SRC-0167",
+      "category": "source_traceability",
+      "title": "m157 declared Mindstorms Y.md manuscript and exact 1980 Chinese edition are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m157 Skills declare 《头脑风暴》Y.md, but the complete education main tree contains no matching manuscript/book folder. Internal F1-F7, step, and quote headings are used as source locators; the Skills do not consistently distinguish the 1980 first edition from later reprints/translations.",
+      "disposition": "Restore/version Y.md, identify exact Chinese translation/edition, record 1980 first-edition bibliographic details, map internal headings to original pages, and label R items P/S/O/T. See audit/conflicts/CONFLICT-0037-PAPERT-MINDSTORMS-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "METH-0167",
+      "category": "terminology_accuracy",
+      "title": "m157 body-syntonic Skill uses 'self-syntonic' instead of Papert's term 'ego-syntonic'",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Papert's 1980 text distinguishes body-syntonic and ego-syntonic; the Skill calls the second 'self-syntonic', changing the technical term.",
+      "disposition": "Replace with ego-syntonic and explain the distinction: bodily movement knowledge versus coherence with the learner's intentions/goals/sense of self. See CONFLICT-0037."
+    },
+    {
+      "id": "METH-0168",
+      "category": "quotation_integrity",
+      "title": "m157 microworld three-condition checklist is labelled original although it is a distiller synthesis",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill labels 'rules explorable, errors reversible, ideas tangible' as original key points, but source locator points to internal analysis sections; Papert discusses related themes but does not give this exact formal three-condition definition.",
+      "disposition": "Relabel as distiller operationalization and cite the original passages for exploration, debugging, and powerful ideas separately. See CONFLICT-0037."
+    },
+    {
+      "id": "METH-0169",
+      "category": "source_example_integrity",
+      "title": "m157 microworld Skill misrepresents Papert's Brazilian samba-school analogy as a children's computer-programming project",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Mindstorms describes Brazilian samba schools as social learning environments for carnival music/dance with novices and experts; it does not describe a Brazilian Logo/computer-programming field project.",
+      "disposition": "Rename as Brazilian samba-school learning-environment analogy; do not claim it demonstrates computer microworld efficacy or scalability. See CONFLICT-0037."
+    },
+    {
+      "id": "METH-0170",
+      "category": "source_chronology",
+      "title": "m157 misattributes Pea & Kurland 1984 transfer critique as Papert's own admission and calls it falsification",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Pea & Kurland's critical paper appeared in 1984, four years after Mindstorms (1980), so it cannot be Papert's admission in the book; it questions sufficiency of evidence for broad transfer, not a definitive falsification.",
+      "disposition": "Reclassify as later external critique; replace 'Papert admits'/'falsification' with a qualified account of the evidence and transfer boundaries. See CONFLICT-0037."
+    },
+    {
+      "id": "METH-0171",
+      "category": "theory_distinction",
+      "title": "m157 conflates Piagetian constructivism with Papert's later constructionism and ignores the term's chronology",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Mindstorms (1980) predates Papert's explicit 1991 formulation of constructionism; constructionism builds on but is distinct from Piagetian constructivism and emphasizes constructing public/shareable artifacts.",
+      "disposition": "Separate 1980 source themes from the later constructionism formulation; distinguish constructionism from constructivism and avoid saying programming simply 'installs' Piaget's theory. See CONFLICT-0037."
+    },
+    {
+      "id": "METH-0172",
+      "category": "method_boundary",
+      "title": "m157 microworld Skill overstates removal of prior instruction and contradicts Papert's samba-school example",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill instructs teachers to remove prior instruction and let the environment reveal rules; Papert's samba-school example explicitly includes deliberate expert teaching within authentic activity, and constructionism is not opposed to all instruction.",
+      "disposition": "Replace absolute no-instruction rule with exploration before revealing target rules plus timely deliberate scaffolding/instruction when needed. See CONFLICT-0037."
+    },
+    {
+      "id": "METH-0173",
+      "category": "source_example_integrity",
+      "title": "m157 A1 sections label distiller applications and external critiques as book applications",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Error casebook/team postmortem, individualized gear diagnosis, parent course audit, product selection checklist, and modern AI applications are distiller transfers, not empirical cases or formal procedures prescribed in Mindstorms.",
+      "disposition": "Relabel as distiller transfer/hypothetical applications; reserve book-case labels for gear autobiography, turtle geometry, Logo/CAI, debugging, powerful ideas, and samba-school analogy with page references. See CONFLICT-0037."
+    },
+    {
+      "id": "METH-0174",
+      "category": "source_provenance",
+      "title": "m157 Proteus Skill imports Selwyn's benefit/cost/access questions without a separate source record",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The three questions who benefits, who pays, and who controls access are a later political-economy lens, not a question set in Papert's 1980 book; A1 labels them as a book application while source_book lists only Papert.",
+      "disposition": "Add the exact Selwyn source/year/page; label the three questions as a later distiller extension and keep separate from Papert's Proteus argument. See CONFLICT-0037."
     }
   ],
   "change_log": [
