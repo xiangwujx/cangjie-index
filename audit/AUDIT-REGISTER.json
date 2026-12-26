@@ -1053,6 +1053,18 @@
       "status": "accepted",
       "evidence": "All seven m86 Skills cite source file '劳伦斯·科尔伯格《道德发展阶段》LY.md' and source_chapter entries such as '本书专属五步流程', '我的暂定认识框架', '极简现场提问模板', and custom numbered tables. A complete recursive GitHub tree of the education repository main branch returned truncated=false and 1,794 paths; no path matched LY.md, 道德发展阶段, Kohlberg or 科尔伯格. Library search did not locate the file either. These chapter labels are internal analysis/distillation structure, not verified chapters of a Kohlberg publication. Therefore the R—原文 quotations and source_chapter claims lack a verifiable primary-source chain. See audit/conflicts/CONFLICT-0003-FLAVELL-KOHLBERG-RECHECK-2026-12-26.md.",
       "disposition": "Treat LY.md as missing until restored. If restored, label it as an analysis/distillation source, not a Kohlberg primary work. Rebuild source_book fields using identifiable primary works and formal manuals; move internal chapter anchors to an analysis_source_section field; verify each R quotation against an actual edition and page. Reclassify analyst-built procedures as S/O/T. Until the seven cards are remediated, mark their claimed primary-text quotations unverified and restrict source-dependent use. No original repository edits."
+    },
+    {
+      "id": "SRC-0025",
+      "category": "source_attribution",
+      "title": "Flavell m132 Skills cite a missing Cognitive Development.md analysis source and use internal chapter anchors as primary-text locations",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "All seven m132 Skills declare the source file as '约翰·H·弗拉维尔等《认知发展》.md'. A complete recursive tree of the education repository main branch returned truncated=false and 1,794 paths; no path matched 认知发展, Cognitive Development, Flavell or 弗拉维尔. The seven source_chapter fields cite internal analysis headings such as '六个终身可用思维模型', '认知诊断九步闭环', '核心立论' and '指标审查律', not verified fourth-edition chapter/page anchors. See audit/conflicts/CONFLICT-0003-FLAVELL-KOHLBERG-RECHECK-2026-12-26.md.",
+      "disposition": "Restore/archive the claimed markdown source as an explicitly identified analysis/distillation file. Keep its internal headings separate from primary-text locations. Map each Skill claim to the fourth edition by actual chapter and page; until then, do not mark original quotations or age-specific claims verified. Classify analyst-built material as S/O/T. No original repository edits."
     }
   ],
   "change_log": [
