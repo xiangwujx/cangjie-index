@@ -2226,5 +2226,32 @@
     "disposition": "all_seven_require_revision; retain tools with construct, version and causal-inference corrections; no education source files changed.",
     "report": "audit/sources/HATTIE-M135-SEVEN-CARD-REVIEW-2026-12-26.md",
     "evidence_limits": "English 2009 edition accessible; user's Chinese translation and page-specific cases not available in Library."
+  },
+  "bransford_m136_seven_card_review": {
+    "date": "2026-12-26",
+    "status": "static_content_review_complete_chinese_edition_page_collation_pending",
+    "cards": 7,
+    "severity": {
+      "severe": [
+        "deep-knowledge-triad",
+        "evidence-grading",
+        "transfer-bridging"
+      ],
+      "high": [
+        "conditionalized-coding",
+        "four-lens-design",
+        "metacognition-loop",
+        "prior-knowledge-diagnosis"
+      ]
+    },
+    "severe_findings": [
+      "The multiplication formula 'quantity × structure × conditionalization' is a distiller-created metaphor, not an established original formula.",
+      "Evidence grading and action-permission tiers are an analyst-created governance tool, not a formal model in How People Learn.",
+      "Transfer is overstated as 'designed or it will not happen'; the original report describes dynamic transfer and warns that one-shot tests can underestimate transfer.",
+      "The four learning-environment perspectives are turned into a rigid all-four-or-deficient checklist, while the source frames them as interconnected design perspectives, not a recipe."
+    ],
+    "disposition": "all_seven_require_revision; retain core research concepts but distinguish editors' synthesis, cited studies and Cangjie-created tools; no education source files changed.",
+    "report": "audit/sources/BRANSFORD-M136-SEVEN-CARD-REVIEW-2026-12-26.md",
+    "evidence_limits": "2000 Expanded Edition English text checked at National Academies Press; user's Chinese translation and page-specific examples not available in Library."
   }
 }
