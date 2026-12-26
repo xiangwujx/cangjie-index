@@ -456,7 +456,8 @@
       "report_paths": [
         "audit/sources/CONFLICT-0003-DEVELOPMENTAL-MODELS-PARTIAL-REVIEW-2026-12-25.md",
         "audit/sources/PIAGET-M270-SIX-CARD-SECOND-PASS-RECHECK-2026-12-26.md",
-        "audit/remediation/EDU-PR1-SECOND-PASS-RECHECK-2026-12-26.md"
+        "audit/remediation/EDU-PR1-SECOND-PASS-RECHECK-2026-12-26.md",
+        "audit/drafts/PIAGET-M270-SIX-CARD-REMEDIATION-PROPOSAL-2026-12-26.md"
       ],
       "last_rechecked": "2026-12-26: Piaget six-card live-state recheck and Flavell/Chen primary-text corrections recorded; m270 E-step and author-warning attribution still open; m154 trigger language and m132 R/metadata issues remain; m105 no longer active."
     },
