@@ -1994,7 +1994,8 @@
     "report_paths": [
       "audit/remediation/EDU-PR1-INDEPENDENT-REVIEW-2026-12-26.md",
       "audit/remediation/EDU-PR1-REGRESSION-RECHECK-2026-12-26.md",
-      "audit/remediation/EDU-PR1-SECOND-PASS-RECHECK-2026-12-26.md"
+      "audit/remediation/EDU-PR1-SECOND-PASS-RECHECK-2026-12-26.md",
+      "audit/drafts/EDU-PR1-SECOND-PASS-REMEDIATION-PROPOSALS-2026-12-26.md"
     ],
     "m132_source_review": {
       "status": "partial_primary_text_recheck",
@@ -2004,6 +2005,19 @@
         "false_belief": "pp.200-201: 4-5 year-olds usually understand false belief; some 3-year-olds show understanding under specific conditions; task demands affect performance"
       },
       "limits": "Text copy metadata and page anchors located; scan page images not independently inspected. Six of seven R sections still mislabel distiller/parsing text as original quotation; six cards omit Scott A. Miller in source metadata."
+    },
+    "remediation_proposals": {
+      "status": "drafts_created_in_audit_repository_only",
+      "path": "audit/drafts/EDU-PR1-SECOND-PASS-REMEDIATION-PROPOSALS-2026-12-26.md",
+      "includes": [
+        "m168 1925 primary-source corrections",
+        "m132 six R-section relabels and complete author metadata",
+        "m132 age-task boundary corrections",
+        "m154 A2 trigger correction",
+        "m85 MJI Form A/B/C validation restriction",
+        "index and dependency cleanup sequence"
+      ],
+      "original_education_repository_modified": false
     }
   },
   "edu_deleted_skill_reference_recheck": {
