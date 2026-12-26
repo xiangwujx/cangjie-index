@@ -953,6 +953,32 @@
       ],
       "remediation_draft": "audit/remediation/TERM-0003-VALIDITY-REMEDIATION-AND-ACCEPTANCE-TESTS-2026-12-26.md",
       "test_status": "E0_baseline_12_cases_complete_7_pass_2_conditional_3_fail; post_remediation_regression_pending"
+    },
+    {
+      "id": "METH-0008",
+      "category": "cross_domain_method_conflict",
+      "title": "Evidence hierarchy, evidence types, and question-fit across disciplines",
+      "repositories": [
+        "xiangwujx/cangjie-philosophy-skills",
+        "xiangwujx/cangjie-psych-skills",
+        "xiangwujx/cangjie-thought-communication-skills",
+        "xiangwujx/cangjie-edu-skills",
+        "xiangwujx/cangjie-math-stat-skills",
+        "xiangwujx/cangjie-med-health-skills",
+        "xiangwujx/cangjie-science-skills",
+        "xiangwujx/cangjie-history-literature-skills"
+      ],
+      "risk_level": "high",
+      "status": "review_complete_remediation_recommendations_pending",
+      "evidence": "A representative cross-domain sample of 18 evidence-related Skills across eight repositories was checked against the 2026-12-24 inventory; 18/18 Git Blob SHAs match. Findings: a universal hierarchy (systematic review/meta-analysis > RCT > observational > expert > anecdote) is overgeneralized; evidence forms and study designs are mixed; clinical evidence must be question- and outcome-specific; observational cohort studies are treated too categorically as association-only; local A-D evidence grades are not GRADE; historical, textual, archaeological, philosophical and statistical evidence have different standards; two Mill evidence Skills have highly similar execution steps; a framework/evidence review pair in psychology is parent-child, not duplicate.",
+      "disposition": "Keep all 18 sampled Skills. Replace universal evidence ranking with question-fit routing; distinguish evidence form, study design, certainty, source reliability and action permission. Keep clinical, educational, textual, historical, archaeological, statistical and philosophical evidence standards domain-specific. Consolidate only shared operational cores; retain source-specific adapters. No original Skill repository was modified. See METH-0008 report.",
+      "report": "audit/conflicts/METH-0008-EVIDENCE-HIERARCHY-QUESTION-FIT-CROSS-DOMAIN-REVIEW-2026-12-26.md",
+      "related_reviews": [
+        "METH-0006",
+        "METH-0007",
+        "TERM-0001",
+        "TERM-0002"
+      ]
     }
   ],
   "change_log": [
@@ -1238,6 +1264,10 @@
     {
       "date": "2026-12-26",
       "change": "Added TERM-0003 cross-domain validity review: 18 Skills across seven repositories, seven distinct validity constructs, two near-duplicate method clusters, and high-priority ecological-validity, reliability/validity, Popper attribution and source-anchor corrections. No original Skill files modified."
+    },
+    {
+      "date": "2026-12-26",
+      "change": "Added METH-0008 cross-domain review of evidence hierarchies and question-fit: 18 Skills across eight repositories, 18/18 baseline SHAs unchanged; identified universal hierarchy overreach, evidence-type/design conflation, local grade-to-action gates, cohort causal overrestriction, and Mill near-duplicate execution flows. No original Skill files modified."
     }
   ],
   "inventory": {
