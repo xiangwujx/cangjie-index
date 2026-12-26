@@ -656,7 +656,7 @@ CONFLICT-0003保持in_progress。下一步对Piaget三部原著指定版本逐�
 
 新增审计报告见 `audit/sources/CONFLICT-0003-DEVELOPMENTAL-MODELS-PARTIAL-REVIEW-2026-12-25.md` 第八节。
 
-- Piaget 1952英译本《The Origins of Intelligence in Children》目录确认六个感知运动阶段；原著印刷页323、383明确强调新阶段不取消旧阶段行为模式，阶段间存在连续性。已补入m270阶段卡，防止被读成互不相容的硬台阶。
+- Piaget 1952英译本《The Origins of Intelligence in Children》目录确认六个感知运动阶段；原著印刷页329、331、383明确强调不同阶段行为模式并非线性替代、新阶段模式叠加于旧模式，且阶段间存在完整连续性。此前p.323引用已纠正为pp.329、331、383。
 - Baillargeon 1987论文已核对：4½个月婴儿，以及快速习惯化的3½个月婴儿，对不可能事件注视更久。m270违背预期卡已纠正样本条件与旋转屏幕范式描述，并限制结论强度。
 - 本次为关键段落和单篇论文定点核验，不等于Piaget全书、整个婴儿认知研究或CONFLICT-0003全部完成。
 
@@ -706,12 +706,13 @@ Colby与Kohlberg 1987年评分手册前言要求Volume I/II配合使用，并指
 - `audit/remediation/EDU-PR1-REGRESSION-RECHECK-2026-12-26.md`
 
 当前PR head为`3bfd6be37417f8edef5b0f435cc67ac93a30bc87`，base为`00b14f882e462fe1db7ff41ed91cd27d3267a4df`，ahead 56、behind 1，20个文件变更，仍为Draft。m85/m86整体修订方向正确，但当前head仍有以下阻断项：
-1. m168两张卡仍出现27/270天冲突及未经支持的Smith/Hall 1,247问卷数字；
-2. m132把解析稿措辞标为原文；
-3. m154触发语仍询问“发展到哪个阶段”，与其禁止阶段标签的边界冲突；
-4. main删除GRASPS后，m119 WHERETO卡仍保留悬空引用；
-5. catalog、SKILL-INDEX和README未同步两张已删除Skill；
-6. m85-dilemma-interview尚须补充Form A/B/C完整组合验证限制。
+1. m168：1925年初版下册第十一章印刷第11—12页已确认两名侄子观察27天、357句（甲238、乙119）；2008年《全集》270天与初版冲突。初版第4页已确认陈鹤琴转述Smith/Hall 1895年问卷收到1247件答案，须明确为外部研究答案件数，不是儿童人数。当前A1仍残留旧的270天和“1247未核”表述，必须修正。
+2. m132：七卡中仅indicator-audit的R段在PR中已正确降为蒸馏者总结；其余六卡仍把解析稿/蒸馏者语言标为原文。2002年第四版第97页和200—201页已为3—4个月隐藏物体研究、4—5岁错误信念表现提供文本锚点；六卡作者元数据仍遗漏第三作者Scott A. Miller。
+3. m154：E步骤部分修正为任务准备度与支持条件，但A2仍保留“发展到哪个阶段”等阶段诊断式触发语。
+4. m119：main已删除GRASPS，PR分支因落后仍含该文件；WHERETO依赖必须在同步main后清理。
+5. m119/m168目录：catalog仍保留两张已删除Skill；README标题仍声明129本/903张，与当前128个书目ID、895个catalog引用、893个实际Skill文件不一致。
+6. m180：当前六张卡均需修正R/I来源层级，作者元数据补充Vicki Soltz；原著页码已定位。
+7. m85：补充Colby/Kohlberg 1987标准Form A/B/C各自完整三故事组合的信效度边界。
 
 结论：PR #1不具备合并条件，保持Draft，不合并。原始教育库main未修改。所有问题已登记为EDU-DEP-0001、EDU-INV-0001、EDU-PR-0001、EDU-SRC-0001、EDU-SRC-0002、EDU-LOG-0001和EDU-MJI-0001。
 
@@ -723,3 +724,46 @@ Colby与Kohlberg 1987年评分手册前言要求Volume I/II配合使用，并指
 4. 赫尔巴特原著德文版本、译词和齐勒/莱因/凯洛夫谱系继续核验。
 5. Kohlberg正式MJI需取得Volume I/II完整评分材料并安排独立受训评分者；在此之前只承认E0。
 6. PR #1先修复所有阻断项，再进行独立复核；不合并、不向原始main写回。
+
+
+## 五十二、德雷克斯《孩子：挑战》剩余六张Skill原著页码核验（2026-12-26）
+
+新增报告：
+- `audit/sources/DREIKURS-M180-REMAINING-SIX-PRIMARY-SOURCE-RECHECK-2026-12-26.md`
+- `audit/drafts/DREIKURS-M180-REMAINING-SIX-REMEDIATION-PROPOSAL-2026-12-26.md`
+
+当前main的m180剩余六张卡逐页对照Dreikurs with Vicki Soltz, *Children: The Challenge*（1964原著，Plume 1990再版）：
+- encouragement：p.36；
+- mistaken goals：pp.58—65；
+- natural/logical consequences：pp.80—85；
+- firmness：pp.86—87；
+- action not words：p.171；
+- mind your own business：pp.224—235。
+
+六张卡均有核心概念的原著依据，但R段全部混有逐字引文、译文、分析者口号或现代操作化。两张把蒸馏者口号整体标成原文；其余四张有不同程度的拼接。统一补全Vicki Soltz作者责任信息。六张均保留但须整改，不作整组删除；此前已删除的rewards-punishments-off继续保持删除。
+
+## 五十三、Piaget m270全组数量与来源层级复核（2026-12-26）
+
+当前心理学库m270实际共有18张Skill，不是此前报告中的17张。六张发展理论相关卡已完成内容/页码复核，其余12张完成R/B结构抽查：
+- 其余12张R段仍以“原文”命名，但内容实际是解析稿摘要、蒸馏者方法、现代迁移或后续批评；须逐项改标。
+- 全18张B段均存在把解析稿的“误读/局限”类别表述为“作者在书中警告”的归属风险。
+- m270-three-level-circular-reaction的E步骤仍把初级/次级/三级循环反应写成“一级/二级/三级”，与三级循环反应属于Piaget第五阶段的理论映射冲突。
+- m270-stage-is-structure-not-calendar的固定三个月观察窗口缺乏依据。
+- m270-violation-of-expectation-check应将Baillargeon 1987论文列为独立来源，并明确当前E只是观察思路，不是可复现实验协议。
+- m270-capability-vs-performance的“当时尚未系统提出”研究史判断待证；m270-object-permanence-means-end-coin的“同一枚硬币两面”是蒸馏者模型。
+
+详细报告：`audit/sources/PIAGET-M270-SIX-CARD-SECOND-PASS-RECHECK-2026-12-26.md`。整改提案：`audit/drafts/PIAGET-M270-SIX-CARD-REMEDIATION-PROPOSAL-2026-12-26.md`。
+
+## 五十四、Flavell与福禄贝尔活动状态更新（2026-12-26）
+
+- Flavell《认知发展》2002年第四版三位作者与年龄锚点已核对；m132六卡R段来源标签和作者元数据仍待修正。
+- m105福禄贝尔七张原始Skill已于2026-12-25全部从教育库删除，当前main与PR分支均无m105活动Skill。旧的m105卡级问题不再作为活动库阻断项；六张候选稿只在总控审计库，不是正式Skill。
+- 0—3、3—7、7—14、14—21四段年龄表未在Froebel《人的教育》§22中找到依据，不得归为福禄贝尔原著。现有公开资料分别显示Froebel、Aristotle和后来的七年周期理论有不同分期，不能拼成一个作者的四阶段原说。
+
+## 当前下一步
+
+1. 先完成PR #1的m168、m132、m154、m119、m85阻断项修订提案与独立复核；原始库保持不变。
+2. 继续Piaget m270其余12张卡的R/B归属和原著锚点核验，优先修复循环反应类型/阶段编号冲突及三个月窗口。
+3. 对m180六张剩余卡进行R/I来源层级整改提案的独立复核。
+4. 完成m270剩余卡之后，继续核对m161、Herbart m137及其他发展/教学程序模型。
+5. 所有原始仓库写回与PR合并，均须在完整审计后单独决定；在此之前只更新总控审计库。
