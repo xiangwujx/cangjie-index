@@ -3249,6 +3249,114 @@
       "status": "open",
       "evidence": "Lucas et al. (2014) found children generalized an unusual conjunctive relation more readily in a specific experimental design; this does not establish children are globally better causal learners or adults generally rigid.",
       "disposition": "State the task-specific result with age groups/design; avoid a global child-over-adult ranking and include alternative explanations. See CONFLICT-0032."
+    },
+    {
+      "id": "SRC-0142",
+      "category": "source_traceability",
+      "title": "m153 declared A Mind for Numbers source manuscript and exact Chinese edition are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m153 Skills declare 《学习之道》.md, but the complete education main tree contains no matching source manuscript/book folder. The English original is A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra) (2014); exact Chinese translation/edition and page mapping are not specified.",
+      "disposition": "Restore/version the exact manuscript and Chinese edition; map internal analysis headings to original chapters/pages; add separate Cowan, Duhigg, and Scott Young sources where used; label R items P/S/O/T. See audit/conflicts/CONFLICT-0033-OAKLEY-A-MIND-FOR-NUMBERS-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "METH-0142",
+      "category": "factual_error",
+      "title": "m153 dual-mode Skill falsely links Edison's anecdotal nap technique to the discovery/inspiration for non-stick cookware",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill says multiple inventions including the non-stick pan came from Edison's half-awake state. Oakley labels the Edison ball-bearing story 'according to legend'; Teflon/PTFE was discovered by Roy J. Plunkett in 1938 through accidental polymerization in a refrigerant-gas cylinder.",
+      "disposition": "Remove the Teflon/non-stick-pan connection; preserve the Edison story as anecdote/legend; cite Plunkett separately if Teflon history is mentioned. See CONFLICT-0033."
+    },
+    {
+      "id": "METH-0143",
+      "category": "neuroscience_overstatement",
+      "title": "m153 dual-mode Skill turns focused/diffuse metaphors into two mutually exclusive neural systems",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill says the modes mutually inhibit and maps them to default-mode/focused networks. Oakley's own text says learning involves complex flickering processing across brain areas and hemispheres and is more complicated than simply switching between two modes.",
+      "disposition": "Present modes as explanatory metaphors/patterns of attention; soften mutual-inhibition claims and retain the source's explicit neural-complexity caveat. See CONFLICT-0033."
+    },
+    {
+      "id": "METH-0144",
+      "category": "quotation_integrity",
+      "title": "m153 six R blocks label distiller slogans as original Oakley quotations",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Chunking, dual-mode, illusion-of-competence, metaphor-hook, procrastination, and sleep Skills label concise synthesized slogans as '原文·短句' while anchors point to internal analysis headings, not exact book pages. Memory-palace uses '转述·推断' and shows the appropriate distinction.",
+      "disposition": "Reclassify six slogans as distiller summaries/paraphrases; reserve original quotation labels for exact text with edition/page. See CONFLICT-0033."
+    },
+    {
+      "id": "METH-0145",
+      "category": "source_example_integrity",
+      "title": "m153 second A1 engineering-presentation cases are internal application examples mislabeled as book applications",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven Skills cite '第六节九步闭环案例' for engineering presentation preparation and 90-day/three-month outcomes; these are internal project examples, not documented cases in Oakley's 2014 book.",
+      "disposition": "Move to distiller transfer/hypothetical cases; reserve book-case labels for documented examples with page references. See CONFLICT-0033."
+    },
+    {
+      "id": "METH-0146",
+      "category": "mechanism_overstatement",
+      "title": "m153 memory-palace Skill claims spatial mnemonics bypass a fixed four-slot working-memory bottleneck",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Cowan's average capacity of about four chunks under specified conditions is treated as a literal four-slot container that the method of loci bypasses. Loci supports long-term encoding and ordered retrieval but does not remove attention, encoding, interference, or retrieval limits.",
+      "disposition": "Describe spatial cues as reducing immediate working-memory load by supporting long-term encoding/retrieval; qualify the four-chunk average and avoid 'bypass'/'near-infinite' claims. See CONFLICT-0033."
+    },
+    {
+      "id": "METH-0147",
+      "category": "mechanism_accuracy",
+      "title": "m153 sleep-consolidation Skill presents hippocampal-neocortical memory consolidation as literal one-way file transfer",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The Skill says the hippocampus moves daytime memories into the neocortex. Sleep supports consolidation through replay, interaction, and reorganization; it is not simply a one-way transfer of intact files. The 'free learning software' phrase is also not Oakley's quotation.",
+      "disposition": "Describe hippocampal-cortical interaction/reorganization; label file-transfer/archiving as metaphor and cite sleep-memory research separately. See CONFLICT-0033."
+    },
+    {
+      "id": "METH-0148",
+      "category": "source_provenance",
+      "title": "m153 four-part habit loop is adopted from Duhigg and should not be presented as Oakley's original theory",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "Oakley presents cue, routine, reward, and belief and explicitly cites Charles Duhigg's habit research. The Skill's 'four buttons' intervention sequence is distiller operationalization; no separate Duhigg source record is present.",
+      "disposition": "Add Duhigg's The Power of Habit as a separate source; describe Oakley as adapting the model for learning/procrastination and label the four-button procedure as distiller application. See CONFLICT-0033."
+    },
+    {
+      "id": "METH-0149",
+      "category": "method_provenance",
+      "title": "m153 metaphor-hook Skill compresses Feynman's explanatory practice and Scott Young's named Feynman technique",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "Oakley's text distinguishes Richard Feynman's practice of demanding simple explanations from learning expert Scott Young, who developed the idea under the name 'Feynman technique'. The Skill's 'Feynman output' and metaphor workflow compress this provenance.",
+      "disposition": "State that the practice draws on Feynman's simple-explanation approach and that Scott Young named/developed the Feynman technique; label the metaphor-hook workflow as distiller method. See CONFLICT-0033."
     }
   ],
   "change_log": [
