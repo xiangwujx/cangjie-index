@@ -2383,3 +2383,35 @@ m62七张Skill全部回读并完成来源归属、理论边界和临床迁移修
 - Chapter 8, “The Sense of a Verbal Self”: https://stage.pep-web.org/content/ZBK.016.0162A
 - 2017 Chinese translation bibliographic record, ISBN 9787567562462: https://www.newton.com.tw/wiki/%E5%AC%B0%E5%B9%BC%E5%85%92%E7%9A%84%E4%BA%BA%E9%9A%9B%E4%B8%96%E7%95%8C
 - RIG as generalized representations of interaction episodes, with reference to Stern 1985: https://ebrary.net/245729/sociology/infant_analytical_work_with_adults
+
+
+## 七十二、教育学m63 Siemens《Connectivism: A Learning Theory for the Digital Age》来源与操作化边界审计（2026-12-26）
+
+### 72.1 原始文献锁定
+
+- 原文：George Siemens, “Connectivism: A Learning Theory for the Digital Age,” *International Journal of Instructional Technology and Distance Learning*, 2(1), January 2005, pp.3–9；作者于2004年12月12日先行发布在eLearnspace。
+- 原文明确包含：know-where（引言，期刊p.4）；自组织与开放系统（“An Alternative Theory”，p.6）；Networks, Small Worlds, Weak Ties（pp.6–7）；八项连通主义原则（pp.7–8）；“pipe is more important than content”的结论隐喻（p.9）。
+- 八项原则中，第1项是观点多样性，第2项是连接专门化节点/信息源，第3项是知识可存在于非人类设备，第4项强调知道更多的能力，第5项强调维护连接，第6项强调识别跨领域连接，第7项强调知识时效，第8项将决策本身视为学习过程。
+- 必须区分Siemens 2005原文、Siemens 2004年先行发布、Downes后续网络知识理论、Granovetter社会网络研究，以及蒸馏者自行构造的工具。连通主义在学习理论中的学术地位仍有争论，不能写成已获普遍共识的唯一理论。
+
+### 72.2 七卡逐项处置
+
+- **m63-connectivism-boundary-guard**：明确为蒸馏者批判扩展，不是Siemens原文方法。技能练习、认知负荷、数字不平等、平台权力与理论资格质疑均标为外部批判路径；修正“Siemens回应Sweller并提出加脚手架”的错误归属。
+- **m63-decision-trace**：原文第8项原则确实提出决策本身是学习过程；决策日志、记录理由、预期结果、撤回条件和事后校准是蒸馏者工具，不是Siemens规定的步骤。将“必须当下作唯一决定”改为允许暂定判断、延迟决定及重评条件。
+- **m63-know-where-three-step**：原文引言与结论确实提出know-where及需要时接入知识源；“定位—判真—维持”、三条可信理由、撤回条件和五分钟测试均为蒸馏者工具，不能回写成原文三步模型。
+- **m63-network-lens**：原文支持连接专门化信息源、知识可存在于组织/数据库及know-where；“节点＋连接”为最小单位、可靠度评估和“装进来还是连上去”是个人知识管理的蒸馏者框架。明确网络学习补充个体学习，不等于取消个体记忆。
+- **m63-pipeline-audit**：原文第1、7项原则支持多样性和时效性，结论有管道隐喻；“多元—更新—过滤”三因素审计为蒸馏者工具，其中“过滤”不是原文命名的模型。把“管道比内容更重要”限定在知识快速变化的语境。
+- **m63-self-org-condition-design**：原文确实讨论自组织、开放系统与组织知识流；“源—任务—汇聚”及“给条件、不定路线”是蒸馏者课程设计框架。CCK08发生于2008年，晚于2005论文，已明确标为后续实践，不再作为原文案例。
+- **m63-weak-tie-bridge**：原文第6—7页明确讨论弱连接作为桥接、偶遇与创新的作用；Granovetter（1973）是外部社会学基础。“强连接提供支持、弱连接提供新信息”的分工模型、桥图、每领域三篇文献及季度维护频率均标为蒸馏者综合或启发式，不归为Siemens原文。
+
+### 72.3 本轮结论
+
+m63七张Skill全部回读并完成来源归属修订；目录、README与SKILL-INDEX同步改为论文书目信息。未删除卡片。主要问题不是原文概念全错，而是把解析稿中构造的工具、操作步骤、后续案例和外部批判写成了Siemens原文模型。已逐项分离原文主张、外部理论和蒸馏者操作化。
+
+主要来源：
+- Siemens (2005), original journal article PDF: https://bpb-us-w2.wpmucdn.com/sites.gsu.edu/dist/4/5513/files/2017/02/Siemens_2005-28hqoif.pdf
+- January 2005 journal issue index: https://itdl.org/Journal/Jan_05/index.htm
+- Granovetter (1973), “The Strength of Weak Ties,” *American Journal of Sociology*, 78(6), 1360–1380: https://doi.org/10.1086/225469
+- Kop & Hill (2008), “Connectivism: Learning theory of the future or vestige of the past?”: https://www.irrodl.org/index.php/irrodl/article/view/523/1103
+- Bell (2011), “Connectivism: Its Place in Theory-Informed Research and Innovation in Technology-Enabled Learning”: https://www.irrodl.org/index.php/irrodl/article/view/902/1664
+- Kirschner, Sweller & Clark (2006), “Why Minimal Guidance During Instruction Does Not Work”: https://doi.org/10.1207/s15326985ep4102_1
