@@ -506,3 +506,27 @@
 - PR REST元数据changed_files=345；changed-file listing在本轮连续读取出现348项，存在数量不一致；compare接口只返回300个文件条目，不能作为完整文件数。PR正文中的m77 head/文件数描述可能滞后，待最终整库审计时统一刷新。
 - 最新head workflow runs=0，无CI结果。未执行merge、rebase或force update。
 - 下一项：教育学m78《始于家庭：关怀与社会政策》，只继续教育学库。
+
+
+## 2026-12-26｜m78 内尔·诺丁斯《始于家庭：关怀与社会政策》七卡专项审计
+
+### 版本与底本
+- 英文原著：Nel Noddings, *Starting at Home: Caring and Social Policy*，University of California Press，2002年第一版，349页，ISBN 9780520230262。
+- 中文译本：侯晶晶译，教育科学出版社2006年版，324页，ISBN 9787504134257（ISBN-10：7-5041-3425-2）。图书馆目录与出版社书目记录相互印证。
+- 原始蒸馏MD未在Library检索到；中文译本逐页核验未完成。
+
+### 七卡复核与修订
+- 七张全部复读并修订：caring-relation、concept-rebuttal、home-conditions-audit、inversion-method、needs-distinction、place-lens、relational-self。
+- caring-relation：按原著第1章校正为三项关系判据：关怀者的专注与动机移位、相应行动、被关怀者可辨认的认识/回应。所谓“四环节”是蒸馏者检查表，不是作者四步模型；不要求口头感谢，也不能要求对方必须回应。
+- needs-distinction：第3章确有表达需要与推断需要之分；删除“表达需要永远优先”的暗示。诺丁斯要求两类需要都被评估，推断需要可能必要，但需说明依据、协商并警惕家长主义。
+- home-conditions-audit：安全、连续、回应、可归四维明确为蒸馏者从原著多项最佳家庭特征中选择的审查入口，不是作者正式命名的四条件模型，也不穷尽原著关于需要协商、合作、学习、道德/审美发展、地方感和自然等内容。
+- inversion-method：原著的论证方向确实从最佳家庭向社会政策外推；“倒置法”是本卡命名的分析标签，不是作者正式命名的通用方法。四维条件属于选择性工具。
+- concept-rebuttal：概念区分、反例、类比外推三项方法标为蒸馏者对全书论证方式的重建；纠正“本书不提供经验数据/制度分析”的绝对表述，改为规范性社会政策论证而非系统经验评估或完整实施手册。
+- place-lens：避免把“家不是房子”绝对化；处所包括关系、记忆和归属，但物质住房与基本保障不可被关系性解释替代。
+- relational-self：保留关系性自我概念，删除“被关怀必然产生独立”的普遍因果暗示，并纠正把自由/平等简化成必然零和的二分说法。
+- m78七卡状态均为“修改/待核”，不验收通过；原始蒸馏MD及中文页码仍待补。
+
+### 分支与PR状态（本次核验时）
+- 教育学PR #1：Open、Draft、未合并；head cfe716f5229aa393443e975ce5d624900453e3d1；相对main ahead 1037、behind 1；changed_files=358；文件列表与PR元数据本轮一致；最新head workflow runs=0，无CI结果。
+- 未执行merge、rebase或force update。
+- 下一项：教育学m79《学会关心》，仍只审计教育学库。
