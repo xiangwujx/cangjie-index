@@ -1793,3 +1793,41 @@ CONFLICT-0003仍为in_progress。m132七卡的书目、归属、案例边界和�
 - m168相关Skill保留；现有n=1个案边界和不外推群体常模的修正继续有效。
 - 1925首版具体页码状态：待核。当前证据只足以确认首版扫描存在及其书目信息，不足以宣布逐页校勘完成。
 - 下一项转向Herbart m137原著与后续教学程序的来源边界核验；陈鹤琴页码问题保留在未结清单，不再无限追查不可访问的OCR。
+
+
+## 五十三、赫尔巴特《普通教育学》1806年原著页码与形式阶段谱系核验（2026-12-26）
+
+### 53.1 原著版本与页码
+
+已取得ETH Zürich e-rara所藏1806年Göttingen初版《Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet》的书目记录及可检索OCR文本。馆藏记录确认作者Johann Friedrich Herbart、出版地Göttingen、出版者Johann Friedrich Röwer、年份1806、全书482页，DOI为10.3931/e-rara-88018。
+
+原著定位：
+- 第二编第一章第二节，印刷页124–127：标题列“Klarheit. Association. System. Methode.”；正文将其分别联系于深化（Vertiefung）与反思（Besinnung）的静态/推进活动。
+- 第二编第四章第二节，印刷页166–172：讨论教学阶段。赫尔巴特指出兴趣的不同组成部分并非严格依次发展；但每个最小教学单元需要照顾清晰呈现、联结、组织关联内容，并练习沿该秩序推进。
+- 第二处原文使用“Klarheit、Association、Anordnung、Durchlaufen dieser Ordnung”，与前一节的“System、Methode”相关，但不能不加说明地视为同一组逐字术语。
+
+### 53.2 理论与教学应用必须分层
+
+- “Klarheit—Association—System—Methode”首先是赫尔巴特对深化/反思活动的概念分析，不应直接画成一堂课从头到尾只走一次的四段时间表。
+- 在教学应用层，原著强调最小教学单元中的四项组织要求；整体兴趣领域的形成可以并行发展，不是所有教学内容都必须严格按四段先后排列。
+- “Formalstufen”是后世概括术语，赫尔巴特本人未使用该词。
+- 齐勒将Klarheit细分为分析与综合；莱因进一步形成准备、呈现、联想、概括、应用五步程序。不得将莱因五步直接归为赫尔巴特1806年原始四项概念。
+
+### 53.3 Skill修订
+
+已在教育学整改分支修改`cangjie-m137-four-stage-cognition`：
+- source_chapter补入1806年原著精确章节与印刷页码；
+- R栏改为原著依据与概念转述，不再把解析稿概括标为作者原文；
+- 区分第二编第一章的四个概念与第二编第四章的教学组织术语；
+- 将“条件清单而非时间表”明确标为蒸馏者操作化；
+- 将A1法国大革命课例标为构造示例，删除未经实证支持的保持率/迁移效果结论；
+- 将五步程序化风险标为批判情境，不宣称其普遍发生；
+- 删除无证据的McMurry兄弟警告归属，并明确开放探究课程需补充其他方法。
+
+处置：m137核心原著来源与页码通过本轮核验；历史谱系有可靠二手来源支持。Skill保留并修改。凯洛夫与该谱系的具体传播关系仍待独立史料核验，不影响本卡核心四项概念的来源判断。
+
+来源：
+- Herbart, *Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet* (Göttingen: Johann Friedrich Röwer, 1806), ETH-Bibliothek Zürich, Rar 38744, DOI: https://doi.org/10.3931/e-rara-88018
+- Seidenfaden, “Formalstufen,” *Historisches Wörterbuch der Philosophie*.
+- “The circulation of Johann Friedrich Herbart’s ideas in North American textbooks (1893–1920),” *Educação e Pesquisa* 48 (2022), e244750.
+- Stanford Encyclopedia of Philosophy, “Johann Friedrich Herbart,” section 5.1.
