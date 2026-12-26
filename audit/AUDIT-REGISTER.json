@@ -2253,5 +2253,34 @@
     "disposition": "all_seven_require_revision; retain core research concepts but distinguish editors' synthesis, cited studies and Cangjie-created tools; no education source files changed.",
     "report": "audit/sources/BRANSFORD-M136-SEVEN-CARD-REVIEW-2026-12-26.md",
     "evidence_limits": "2000 Expanded Edition English text checked at National Academies Press; user's Chinese translation and page-specific examples not available in Library."
+  },
+  "herbart_m137_seven_card_review": {
+    "date": "2026-12-26",
+    "status": "static_content_review_complete_chinese_translation_page_collation_pending",
+    "cards": 7,
+    "severity": {
+      "severe": [
+        "apperception-bridge",
+        "deduction-chain-audit",
+        "three-means-audit"
+      ],
+      "high": [
+        "educative-teaching",
+        "interest-diagnosis",
+        "near-far-goals"
+      ],
+      "medium_high": [
+        "four-stage-cognition"
+      ]
+    },
+    "severe_findings": [
+      "Herbartian apperception is equated too directly with modern prior-knowledge activation and advance organizers, with anachronistic conceptual-change claims added.",
+      "The five-grid deduction-chain audit is a distiller-created review tool, not Herbart's original method.",
+      "The three means (Regierung, Unterricht, Zucht) are mapped to organization management/business/culture, creating a category error if treated as original meaning.",
+      "Four formal phases must be distinguished from later Herbartian formal-stage systems; Herbart himself did not use the later term Formalstufen."
+    ],
+    "disposition": "all_seven_require_revision; distinguish Herbart, later Herbartians and contemporary Cangjie operational tools; no education source files changed.",
+    "report": "audit/sources/HERBART-M137-SEVEN-CARD-REVIEW-2026-12-26.md",
+    "evidence_limits": "SEP and historical sources checked; user's Chinese translation and page-specific case sources not available in Library."
   }
 }
