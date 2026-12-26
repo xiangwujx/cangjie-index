@@ -744,3 +744,29 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 - 教育学PR #1：Open、Draft、未合并；head 12e49636cfa6003766969c3a9fb7ba484287193e；相对main ahead 1386、behind 1；changed_files=428（425张Skill路径+3个目录文件）；最新head workflow runs=0，无CI结果。
 - 未执行merge、rebase或force update。
 - 下一项：教育学m87《什么是教育》（雅斯贝尔斯1977年德文选编本；非生前编定的同名专著）。
+
+
+## 2026-12-26｜m87 雅斯贝尔斯《什么是教育》七卡专项审计
+
+### 版本与编纂性质
+- 德文 *Was ist Erziehung? Ein Lesebuch*，Piper 1977年版，388页；文本选取与编排者为Hermann Horn。它是从Jaspers著作中选编的教育思想读本，不是Jaspers生前写成的同名教育学专著；Jaspers于1969年去世。
+- 中文1991年邹进译本：三联书店，178页，ISBN 7-108-00401-1。中文2021年童可依译本：三联书店，194页，ISBN 9787108070753。两者为不同译本，页码和措辞不能混用；2021版所据德文版次待核。
+- 原始蒸馏MD未在Library定位；已在catalog、SKILL-INDEX和README中补充Hermann Horn编选身份及两种中文译本信息。
+
+### 七卡复核与修订
+- 七张全部复读并修订：authority-yielding、bildung-soaking、maieutic-questioning、nine-step-loop、outsourcing-audit、soul-signal-watch、type-diagnosis。
+- 实际章节映射：第2章教育基本类型；第3章直接/间接传达；第7章教育意义与任务；第8章教育可能性与界限；第10章真正权威；第11章教育与语言；第13—16章Bildung；第18—19章大学观念与任务。
+- authority-yielding：第10章是“真正权威”的文本锚点；“权威让渡律”是蒸馏者操作化，不是Jaspers命名规则。
+- bildung-soaking：将Bildung界定为广义文化形成、人格陶冶与精神教养；“浸润”是蒸馏者比喻，不把Bildung简化为单一慢速方法。
+- maieutic-questioning：保留读本中的苏格拉底式教育主题；具体提问清单是蒸馏者设计，不是标准化Jaspers程序。
+- nine-step-loop：明确为跨章节蒸馏者整合，不是Jaspers提出的九步模型。
+- outsourcing-audit：AI/技术外包审计是当代应用延伸，不是原著概念；参照教育界限与大学任务章节。
+- soul-signal-watch：“眼睛里有没有光”是蒸馏者观察隐喻，不是Jaspers术语或唯一学习指标；必须与学习产出、解释、参与和反馈等证据并用。
+- type-diagnosis：第2章三种教育类型为经院式、师徒式、苏格拉底式；课堂诊断表是蒸馏者应用。
+- 《岳阳楼记》公开课、师徒式课堂、研学三件套等仅为解析稿迁移示例，不作为原著案例或实证材料。
+- m87七卡均为“修改/待核”，不验收通过。
+
+### 分支与PR状态（本次核验时）
+- 教育学PR #1：Open、Draft、未合并；head bb47a1f8850885d8ede9004d282f25a24dd2f838；相对main ahead 1411、behind 1；changed_files=428（425张Skill路径+3个目录文件）；最新head workflow runs=0，无CI结果。
+- 未执行merge、rebase或force update。
+- 下一项：教育学m88 Donald O. Hebb《The Organization of Behavior: A Neuropsychological Theory》（1949）。
