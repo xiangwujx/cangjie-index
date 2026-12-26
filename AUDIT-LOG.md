@@ -37,3 +37,32 @@
 - 本轮未修改教育学Skill，未合并PR，未变更整改分支。
 - 交接机制状态：三份文件已可作为恢复入口；但教育学分支head与PR checks仍需在具备对应读取接口时核实。恢复时不得把PR正文中的旧SHA当作最新SHA。
 - 下一步唯一动作：继续教育学库审计，先解决CONFLICT-0003报告中可核验的未结事项，并在每次对话结束前更新AUDIT-CURRENT与AUDIT-LOG。
+
+
+## 2026-12-26｜教育学m132七卡与目录一致性整改记录
+
+### m132七卡审计
+- 仓库：`xiangwujx/cangjie-edu-skills`
+- 分支：`audit-remediation/conflict-0003-2026-12-25`
+- 修改文件：m132-cognitive-diagnosis-loop、m132-constraints-three-factors、m132-developmental-locator、m132-indicator-audit、m132-metacognition-os、m132-paradigm-selector、m132-theory-change-lens。
+- 书目：补齐Scott A. Miller；核对英文第四版Prentice Hall ISBN 0137915756及中文第四版2002年华东师范大学出版社、邓赐平/刘明译、ISBN 9787561729663。
+- 归属：七卡R栏的蒸馏稿概括均不再冒充Flavell原文；source_chapter明确是蒸馏稿锚点，教材页码未核验。
+- 证据边界：developmental-locator分开错误信念与外观—现实构念；明确Baillargeon 1987旋转屏幕范式及快速习惯化3½个月组条件；删除将婴幼儿年龄常模迁移到成人、团队或产品成熟度的错误触发场景。
+- 案例：将若干“书中应用”改为解析稿构造案例/理论例示；删除未附原始数据的再认比例、干预效果比例及相关系数；不把工作记忆解释、跨文化概括或认知冲突策略写成已证实的普遍因果。
+- m132七卡均已从整改分支复读；未声称教材逐页校勘完成。
+
+### 目录一致性整改
+- 核对main的README、catalog.json和SKILL-INDEX后，发现旧统计129册/903张不实。
+- m105已移除；catalog仍悬空引用m119 GRASPS与m168 nine-window observation两张已删除Skill（两条文件路径均经GitHub返回404）。
+- m119、m168、m180各仅列6张Skill。
+- 已在整改分支删除两条悬空catalog引用；更新m132第四版书目；将README改为128册/893张；按修正catalog重新生成SKILL-INDEX。
+- 该统计是catalog层面的有效引用数，不代表全库893张Skill正文已逐张完成质量审计。
+
+### PR与复核
+- 更新教育学PR #1说明：29个文件变更。
+- 最新head：`0725a42a819558d983bf18229c941b6256b3138c`。
+- 分支相对main：ahead 90、behind 1，diverged。
+- PR仍Open、Draft、未合并，mergeable=false；最新head workflow runs=0、combined status entries=0。
+- 未执行rebase、merge或force update。
+- 本轮审计报告已追加第50、51节；当前状态文件已追加第8节。
+- 下一项：继续陈鹤琴《儿童心理之研究》1925首版原始页码核验；教育学库未验收前不切换第二库。
