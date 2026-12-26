@@ -150,3 +150,26 @@
 
 ### 下一项
 继续Kohlberg m85/m86的评分与来源核验，重点是正式MJI手册/评分规则、评分者训练与一致性证据、Stage 6评分状态与哲学论证的区分。教育学库未验收前不切换第二库。
+
+
+## 11. 2026-12-26 Kohlberg m85/m86评分与样本来源复核
+
+- m85/m86共10张Skill已完成一轮来源归属与评分边界复核。
+- 正式MJI与三问理由澄清已明确区分；Kohlberg 1984所述约90%评分者间一致率只适用于充分训练或有经验的intuitive issue scorers，不能套用到简化三问。
+- Colby & Kohlberg 1987两卷评分手册与Stage 6测量边界已复核：标准化评分手册不独立区分Stage 6与Stage 5；此为评分规则，不等于哲学上的Stage 6被否定。
+- 已区分三项样本：Kohlberg 1975 “Moral Education for a Society in Moral Transition” p.48为50名芝加哥地区男孩；Kohlberg 1968 “The Child as a Moral Philosopher”为75名男孩；Blatt & Kohlberg 1975课堂干预研究是独立研究，当前摘要未给出样本数，不能混用前两项数字。
+- 已修改m85-dilemma-interview、m85-plus-one-dialogue、m85-reversibility-test、m85-stage-diagnosis-lens、m86-reason-structure-extraction、m86-stage-not-label、m86-conflict-restoration-five-step、m86-three-line-reading等卡的R/A1/B归属和边界。
+- Gilligan关怀伦理批评已标为外部理论批评；早期男性样本的范围限定为Kohlberg原始纵向样本。
+- Library未找到Colby—Kohlberg完整MJI评分手册。正式MJI模拟、双评分一致性复核未完成，仍为待核，不可宣布通过。
+- 审计报告已追加第54节。
+
+### 当前分支与PR
+- 最新head：`0499480de21e488ebee20ce3e62994b4472e33a9`
+- 相对main：ahead 103、behind 1。
+- PR #1：Open、Draft、29个变更文件，未合并。
+- GitHub对mergeable标志的连续API返回曾在true/false之间变化，状态不稳定；不把该标志作为审核或CI通过证据。
+- 最新head workflow runs=0、combined status entries=0；无CI结果。
+- 未执行rebase、merge或force update。
+
+### 下一项
+继续教育学库中Piaget相关Skill（m159/m160/m161）的来源、理论边界与方法可执行性复核；心理学库m270暂不纳入本轮，遵守逐库审计边界。
