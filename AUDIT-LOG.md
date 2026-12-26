@@ -888,3 +888,27 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 - **GitHub状态**：教育学仓库PR #1仍为Open/Draft/未合并；head为cd75340b04cc72667d1ab9ad8b7b70098b5eb71c；changed_files=504，列表与PR元数据一致；当前head无workflow runs。未执行merge、rebase或force update。
 - **下一项**：m121《儿童的一百种语言》——洛利斯·马拉古齐（卡洛琳·爱德华兹、莱拉·甘第尼、乔治·福尔曼主编）。
 
+
+
+## 2026-12-26｜m121《儿童的一百种语言》七卡专项审计
+
+- **版本核对**：The Hundred Languages of Children: The Reggio Emilia Experience in Transformation，第三版，Praeger，2012；编者为Carolyn Edwards、Lella Gandini、George Forman。该书是多人编选的论文、访谈与案例集，不是Malaguzzi个人专著。
+- **分章作者核对**：
+  - 开篇诗“No Way. The Hundred Is There”：Loris Malaguzzi，p.2。
+  - Chapter 2：Lella Gandini访谈Malaguzzi；Chapter 3：David Hawkins。
+  - Chapter 9：Carolyn Edwards；Chapter 10：Lella Gandini。
+  - Chapter 12：Gunilla Dahlberg；Chapter 13：Carlina Rinaldi；Chapter 14：George Forman与Brenda Fyfe；Chapter 15：Brenda Fyfe。
+  - Chapter 18：Lella Gandini；Chapter 19：George Forman。
+- **七卡修订**：
+  1. child-image-first：区分Malaguzzi的儿童形象观点、Gandini访谈和Hawkins章节；儿童形象是教育伦理与实践立场，不是对每个儿童能力的无条件断言。
+  2. documentation-trace：按Dahlberg、Rinaldi、Forman/Fyfe、Fyfe分章归属修正；记录—再呈现—回访—修正标为综合流程；补入记录选择权力、隐私与评估边界。
+  3. emergent-project：按Edwards与Forman/Fyfe归属修正；方案活动不是“无计划教学”，而是持续设计、观察、协商与修订。
+  4. following-leadership：教师伙伴/指导者、观察和倾听的来源分章标注；“追随式领导”明确为蒸馏者跨领域类比，不是原著领导理论。
+  5. hundred-languages-lens：开篇诗归属Malaguzzi；“一百”明确为隐喻；“不偷”伦理框架、清点流程和“八种形式”归类标为蒸馏者解释；删除“遗嘱”说法。
+  6. listening-four-moves：倾听理论归属Rinaldi，教学档案记录归属Dahlberg；四工序、五步闭环、十分钟观察和三问标为蒸馏者工具；避免把每个动作任意解释成“语言”。
+  7. third-teacher-space：空间章节归属Gandini，数字媒介章节归属Forman；“第三位教师”明确为隐喻，环境不能自动教学或取代教师。
+- **证据边界**：第三版英文目录、分章作者与页码已核；原始蒸馏MD、实际使用的中文译本/印次、内部节号与逐字引文未定位。
+- **m121状态**：七张全部修改/待核；未删除Skill；不验收通过。
+- **GitHub状态**：教育学仓库PR #1仍为Open/Draft/未合并；head为ee000768e2f7928a234a350415d7ee520ef79b87；changed_files=511，列表与PR元数据一致；当前head无workflow runs。未执行merge、rebase或force update。
+- **下一项**：m122《童年与社会》——埃里克·埃里克森。
+
