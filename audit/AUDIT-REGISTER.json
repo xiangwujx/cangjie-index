@@ -1161,6 +1161,54 @@
       "status": "accepted",
       "evidence": "m137-deduction-chain-audit labels the analyst-built three-question audit template as 【原文】; m137-apperception-bridge similarly labels a synthesized explanatory sentence about the existing '思想范围' as 【原文】; m137-interest-diagnosis labels a composite synthesis as 【原文·合成】, conflating synthesis with verbatim source text. No exact edition/page locator is supplied, and the named source book is absent from the education repository tree. See CONFLICT-0006.",
       "disposition": "Relabel analyst-built maxims as summaries/operationalizations, remove quotation marks where not verbatim, and retain original-quotation status only with exact edition/page evidence. No original Skill edits."
+    },
+    {
+      "id": "SRC-0031",
+      "category": "source_attribution",
+      "title": "m124 and m151 named source/analysis files are absent from the education repository tree and chapter anchors mix source with distillation sections",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "All seven m124 Skills declare 《论教育之宗旨》Y.md; all seven m151 Skills declare 《课程：基础、原理和问题》LY.md or a shortened variant. The complete education repository main-branch tree (1,794 paths; truncated=false) contains no matching source title, author, or named analysis file. source_chapter fields mix real source sections/chapters with internal analysis headings such as M1/M3, J7 and the seven-step procedure. See CONFLICT-0007.",
+      "disposition": "Restore/archive the named analysis files with provenance; separate primary_source_chapter/page from analysis_source_file/section; map claims and quotations to exact edition/page. No original Skill edits."
+    },
+    {
+      "id": "METH-0014",
+      "category": "method_validity",
+      "title": "m124 presents a disputed Kantian genealogy of Wang Guowei's education framework as settled fact",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted",
+      "evidence": "m124-framework-transplant-audit says Wang transplanted Kant's three Critiques / knowledge-will-feeling triad into an educational structure as a confident historical account. Academic interpretations differ: some emphasize Kant/Schiller influence, while another detailed study traces key structural components of Wang's framework to Japanese educational textbooks and translations. The Skill does not distinguish primary textual evidence, Japanese source texts, and later scholarly hypotheses. See CONFLICT-0007.",
+      "disposition": "Rewrite as a contested intellectual genealogy; distinguish Wang's text, documented Japanese sources, and scholarly hypotheses about Kant/Schiller influence. Do not state a direct Kantian derivation as settled fact without comparative source evidence. No original Skill edits."
+    },
+    {
+      "id": "METH-0015",
+      "category": "method_validity",
+      "title": "m124 invents a growth-versus-maturity weighting rule not stated by Wang Guowei",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "m124-development-harmony-balance says '成长期重发达、成熟期重调和' and operationalizes it as a stage diagnosis. Wang's primary essay defines '发达且调和' jointly but does not divide life into growth and maturity phases or assign phase-specific weights. The Skill later admits Wang did not specify weights, contradicting its earlier statement that the method gives a stage theory. See CONFLICT-0007.",
+      "disposition": "Retain phase weighting only as a clearly labelled contemporary planning heuristic, not Wang's theory or a developmental diagnostic. No original Skill edits."
+    },
+    {
+      "id": "SRC-0032",
+      "category": "source_attribution",
+      "title": "m151 analyst-built curriculum summaries are labelled as original short quotations without exact edition/page locators",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted",
+      "evidence": "m151-development-orientations labels '技术取向让课程可控，艺术取向让课程有意义' and a three-question rule as 【原文·短句】; m151-four-foundations-inquiry labels its four-question checklist as 【原文·短句】; m151-seven-step-development labels the synthesized seven-step sequence and '取向自觉' addition to Tyler as 【原文·短句】. Locators point to internal analysis structures (M1/M3, J7, table 4-1), not exact textbook wording and pages. See CONFLICT-0007.",
+      "disposition": "Relabel analyst formulations as summaries/operationalizations; retain verbatim quotation labels only with exact wording and edition/page verification. No original Skill edits."
     }
   ],
   "change_log": [
@@ -1462,6 +1510,10 @@
     {
       "date": "2026-12-26",
       "change": "Added SRC-0029 and SRC-0030 after targeted review of Herbart and Dewey education-theory clusters m137 and m141. No original Skill files modified."
+    },
+    {
+      "date": "2026-12-26",
+      "change": "Added SRC-0031, METH-0014, METH-0015 and SRC-0032 after targeted review of m124 Wang Guowei and m151 Ornstein–Hunkins clusters. No original education-library Skill files modified."
     }
   ],
   "inventory": {
