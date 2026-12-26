@@ -263,3 +263,14 @@
 - 最新head：`206a7655ff83e48a04b0d393c8524a0fca300b4c`；相对main ahead 299、behind 1。
 - PR仍Open/Draft/未合并；workflow runs=0、combined status entries=0，无CI结果。
 - mergeable=false；未执行rebase、merge或force update。
+
+
+## 2026-12-26｜教育学m58/m59全组审计与修订
+
+- m58《教育过程》7张Skill全部回读并完成修订：纠正“四原则”误归；九步闭环与四维诊断改标蒸馏者综合；构造案例不再伪装原著案例；删除无来源的对照班显著效果；纠正“守恒倒水”为布鲁纳原著案例的错误；限制结构迁移自动发生的过度推论。
+- m59《首要教学原理》7张Skill全部回读；修订6张，m59-ripple-design暂不修改。修正激活原则的零经验处理；三分钟示范时长；五问审计归属；固定三次扶撤；与维果茨基“同源”；单次迁移失败即未学会等问题。
+- 主要来源：Bruner, The Process of Education (1960)；Merrill (2002), “First Principles of Instruction,” Educational Technology Research and Development, 50(3), 43–59, DOI 10.1007/BF02505024；Merrill后续综合论文与Pebble-in-the-Pond设计论文。
+- 修订均写入教育学整改分支；本轮没有删除文件，没有合并PR。
+- 最新分支head 4f1f29aa4a32672764d03f4286cec3a96beb7679；相对main ahead 333、behind 1；比较差异99个文件。
+- PR #1仍Open/Draft/未合并；head无workflow runs及combined status，无CI结果。
+- 下一项：教育学m60《剑桥学习科学手册》七张Skill审计。教育学库未验收前不切换第二库。
