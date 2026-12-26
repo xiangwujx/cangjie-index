@@ -3357,6 +3357,90 @@
       "status": "open",
       "evidence": "Oakley's text distinguishes Richard Feynman's practice of demanding simple explanations from learning expert Scott Young, who developed the idea under the name 'Feynman technique'. The Skill's 'Feynman output' and metaphor workflow compress this provenance.",
       "disposition": "State that the practice draws on Feynman's simple-explanation approach and that Scott Young named/developed the Feynman technique; label the metaphor-hook workflow as distiller method. See CONFLICT-0033."
+    },
+    {
+      "id": "SRC-0150",
+      "category": "source_traceability",
+      "title": "m154 declared How Learning Works analysis manuscript and exact Chinese edition are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m154 Skills declare 《聪明教学7原理》.md, but the complete education main tree contains no matching source manuscript/book folder. The 2010 English edition has five authors (Ambrose, Bridges, DiPietro, Lovett, Norman); exact Chinese translation, publisher/year, and page mappings are incomplete.",
+      "disposition": "Restore/version the source manuscript and exact Chinese edition; record all five authors; map internal headings to original pages and label R items P/S/O/T. See audit/conflicts/CONFLICT-0034-AMBROSE-HOW-LEARNING-WORKS-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0151",
+      "category": "source_provenance",
+      "title": "m154 merges external theories into Ambrose source layer without consistently separating source lineage",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Skills use Gagné, Lave & Wenger, Deci/Ryan, and Roediger as comparison/extension frameworks; the full book cites Ausubel, Novak & Cañas, and Zimmerman, but searchable text/references do not cite Gagné, Lave/Wenger, or Deci/Ryan, and Roediger is absent.",
+      "disposition": "Add separate source records for external frameworks and distinguish those cited by Ambrose et al. from distiller-introduced critiques/extensions. See CONFLICT-0034."
+    },
+    {
+      "id": "METH-0150",
+      "category": "conceptual_misinterpretation",
+      "title": "m154 motivation Skill falsely says the book names SDT as an opponent and reduces its model to motivation quantity only",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The book's searchable full text does not contain self-determination theory/Deci/Ryan, while it explicitly discusses attainment, intrinsic, and instrumental value, intrinsic/extrinsic motivation, and expectancies. The Skill's 'quantity only' characterization understates the book's motivational distinctions.",
+      "disposition": "Label SDT as an external comparison; describe Ambrose's model as value, expectancies, and supportive environment without claiming it only covers quantity; preserve attainment/intrinsic/instrumental value. See CONFLICT-0034."
+    },
+    {
+      "id": "METH-0151",
+      "category": "evidence_chronology",
+      "title": "m154 practice Skill misdates retrieval-practice research and mischaracterizes Principle 5 as repetition",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill says retrieval practice revised the 2010 principle after publication and describes the book's practice as repeating another question. Roediger & Karpicke's testing-effect study appeared in 2006; Ambrose Principle 5 explicitly says goal-directed practice with targeted feedback, not mere repetition.",
+      "disposition": "Correct chronology; describe the book's actual principle accurately; present retrieval practice as compatible with goal-directed practice and feedback, not an opponent. See CONFLICT-0034."
+    },
+    {
+      "id": "METH-0152",
+      "category": "conceptual_boundary",
+      "title": "m154 prior-knowledge Skill labels chapter-opening case stories as Ausubel advance organizers without establishing technical criteria",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The book discusses advance organizers and cites Ausubel, but an engaging opening story is not automatically a technical advance organizer; the Skill does not show that every story provides an inclusive framework linking prior knowledge to new material.",
+      "disposition": "Label as a possible advance-organizer function unless criteria are demonstrated; use Ausubel's technical definition; mark the seven-question checklist as distiller tool. See CONFLICT-0034."
+    },
+    {
+      "id": "METH-0153",
+      "category": "source_attribution",
+      "title": "m154 development-climate Skill presents Lave–Wenger critique as a book application and speculates about Norman's intent",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Marie K. Norman is an anthropologist, but the full book's searchable text/references do not cite Lave or Wenger. The social-cultural critique is an external lens; the author's background does not establish that she consciously knew or intentionally omitted it.",
+      "disposition": "Label Lave & Wenger as external critique; remove unsupported claims about authorial intent; retain the social co-production argument as distiller extension. See CONFLICT-0034."
+    },
+    {
+      "id": "METH-0154",
+      "category": "source_verification_status",
+      "title": "m154 self-directed-learning principle quote is marked B-level secondary despite direct primary-book verification",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "low-medium",
+      "status": "open",
+      "evidence": "The Skill marks Principle 7 quote B-level from a secondary excerpt, but the 2010 book contains the exact five-stage self-directed-learning cycle in Figure 7.1 and surrounding text at pp. 191–192; Appendix F also contains the Exam Wrapper.",
+      "disposition": "Upgrade quote/source grade to A-level with exact Chapter 7 page/Figure 7.1 locator; retain Zimmerman (2001) as lineage, not replacement for primary citation. See CONFLICT-0034."
     }
   ],
   "change_log": [
