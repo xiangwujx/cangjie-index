@@ -4,6 +4,10 @@
 分支：`audit/cross-domain-pilot-2026-12-25`  
 定位：对原 `METH-0007-CAUSALITY-TERMINOLOGY-IMPLEMENTATION-DRAFT` 的扩展；只提供审计分支中的建议文本，不写回任何学科 Skill 仓库。
 
+## 0. 与既有术语审计的关系
+
+本草案中的反馈与校准整改是对既有 `TERM-0002` 和 `TERM-0001` 的补充，不替代其完整范围。TERM-0002覆盖10张反馈卡；TERM-0001覆盖自我评估校准与概率预测校准两张代表卡。此处只处理METH-0007选中的跨域卡及其新增发现。
+
 ## 1. 因果类
 
 ### 1.1 教育：`cangjie-m152-intervention-causal-probe`
