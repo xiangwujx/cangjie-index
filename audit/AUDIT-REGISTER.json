@@ -3069,6 +3069,102 @@
       "status": "open",
       "evidence": "Gagné's task analysis identifies prerequisite capabilities, but not every component can or should be isolated; integrated performance may be necessary. The Skill's absolute completion rule conflicts with its own warning about complex skills and fragmentation.",
       "disposition": "Identify prerequisite components and decide which need separate practice/measurement; retain integrated assessment where coordination is essential. See CONFLICT-0030."
+    },
+    {
+      "id": "SRC-0131",
+      "category": "source_traceability",
+      "title": "m150 source metadata omits Leslie Briggs and Walter Wager and the declared analysis manuscript is absent",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "All seven m150 Skills list only Robert Gagné. The 1992 fourth edition's full author list is Gagné, Leslie J. Briggs, and Walter W. Wager. The complete education main tree contains no matching source manuscript; exact Chinese translation/edition and page mapping are missing.",
+      "disposition": "Restore/version the source manuscript; identify the exact Chinese edition; record all three authors and the 1992 fourth edition; map internal anchors to original pages and label R items P/S/O/T. See audit/conflicts/CONFLICT-0031-GAGNE-BRIGGS-WAGER-PRINCIPLES-INSTRUCTIONAL-DESIGN-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0132",
+      "category": "source_history",
+      "title": "m150 ADDIE acronym and IPISD history are misattributed to Gagné–Briggs–Wager and the 1975 military system",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill calls ADDIE the book's canonical process and attributes its origin to 1975 IPISD. IPISD used Analyze, Design, Develop, Implement, Control and did not use the ADDIE acronym; the acronym's early located uses are 1995/1996 and Molenda describes it as an informal umbrella label.",
+      "disposition": "Separate 1975 IPISD history from later ADDIE acronym; cite Branson et al. and Molenda (2003); do not attribute the acronym to the 1992 book. See CONFLICT-0031."
+    },
+    {
+      "id": "METH-0131",
+      "category": "intellectual_history",
+      "title": "m150 formative evaluation is incorrectly attributed to Tyler rather than Scriven",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill says formative evaluation was borrowed from Tyler. Michael Scriven coined formative/summative evaluation in 1967; Bloom later applied the distinction to student assessment; Gagné–Briggs–Wager use it in instructional design.",
+      "disposition": "Attribute terminology to Scriven (1967), classroom assessment extension to Bloom, and the instructional-design application to Gagné–Briggs–Wager. See CONFLICT-0031."
+    },
+    {
+      "id": "METH-0132",
+      "category": "source_attribution",
+      "title": "m150 media-fit conflates Gagné's media-selection chapter with the independent Clark–Kozma debate",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Clark's 1983 article and Kozma's 1991 response predate the 1992 book; the Skill says the book's media framework ignited the debate and assumes it rests on Clark's media-neutral premise without direct evidence.",
+      "disposition": "Treat Clark/Kozma as separate sources and later comparison lens; describe Gagné–Briggs–Wager's media criteria from their own chapter before comparing. See CONFLICT-0031."
+    },
+    {
+      "id": "METH-0133",
+      "category": "method_provenance",
+      "title": "m150 performance-objective Skill uses Mager's three-part format without a separate Mager source record",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill explicitly uses condition–performance–criterion and cites Mager, but source_book lists only Gagné–Briggs–Wager. Gagné and Briggs also developed a more differentiated objective format.",
+      "disposition": "Add Mager's Preparing Instructional Objectives and distinguish it from Gagné–Briggs' format; label the three-part format as a simplified Mager-style adaptation. See CONFLICT-0031."
+    },
+    {
+      "id": "METH-0134",
+      "category": "operationalization_boundary",
+      "title": "m150 event–media matching matrix is presented as a book-provided matrix without a traceable original figure/table",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The source supports selecting media in relation to objectives/events and media capabilities, but the exact event-media matrix and removal test are anchored to internal analysis tables, not an original book figure/table.",
+      "disposition": "Label matrix/removal test as distiller operationalization unless original page/figure is supplied; cite source media-selection principles separately. See CONFLICT-0031."
+    },
+    {
+      "id": "METH-0135",
+      "category": "authorship_attribution",
+      "title": "m150 five-phase ADDIE sequence is treated as a Gagné-authored canonical process rather than a later umbrella synthesis",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Molenda's history says ADDIE is an informal label for a family of ISD models with no single author; IPISD used Control rather than Evaluation. The Skill's detailed six-step completion discipline is a distiller specification, not a universal Gagné–Briggs–Wager rule.",
+      "disposition": "Label the five phases as generic ISD/ADDIE synthesis; separate book stages from distiller completion standards and permit iteration. See CONFLICT-0031."
+    },
+    {
+      "id": "METH-0136",
+      "category": "source_example_integrity",
+      "title": "m150 labels IPISD history and the Clark–Kozma debate as book applications without source evidence",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The military IPISD history and Clark/Kozma publications are external historical contexts; the 1983 and 1991 media papers predate the 1992 book, and the IPISD was developed through Florida State University's Center for Educational Technology, not shown to be authored by Gagné–Briggs–Wager.",
+      "disposition": "Move to external historical context and cite Branson et al. (1975), Clark (1983), and Kozma (1991) separately; call them book cases only with exact in-book pages. See CONFLICT-0031."
     }
   ],
   "change_log": [
