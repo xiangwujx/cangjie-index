@@ -985,14 +985,14 @@
     {
       "id": "METH-0009",
       "category": "method_validity",
-      "title": "Kohlberg reason-extraction Skills compress six-stage structural scoring into four coarse reason labels",
+      "title": "Kohlberg reason-extraction Skills compress six-stage theory into four coarse labels and cannot replace formal scoring",
       "repositories": [
         "xiangwujx/cangjie-edu-skills"
       ],
       "risk_level": "medium",
       "status": "accepted",
-      "evidence": "The m86 reason-structure-extraction Skill codes reasons as fear of punishment, relationship, order and principle, then proposes identifying a dominant structure. These four labels merge distinct stage distinctions (notably stages 1/2 and 5/6) and do not implement issue-specific criterion judgments, structured probing, trained scoring or cross-issue aggregation. Primary-method references are recorded in audit/conflicts/CONFLICT-0003-FLAVELL-KOHLBERG-RECHECK-2026-12-26.md.",
-      "disposition": "Retain the four labels only as coarse discussion prompts. Do not use them as six-stage assessment, research coding or individual classification. Stage scoring requires a structured moral-judgment interview, issue-specific criteria, the formal scoring manual, trained raters and reliability checks. No original repository edits."
+      "evidence": "The m86 reason-structure-extraction Skill codes reasons as fear of punishment, relationship, order and principle, then proposes identifying a dominant structure. These four labels merge distinct stage distinctions (notably stages 1/2 and 5/6) and do not implement issue-specific criterion judgments, structured probing, trained scoring or cross-issue aggregation. Primary-method references are recorded in audit/conflicts/CONFLICT-0003-FLAVELL-KOHLBERG-RECHECK-2026-12-26.md. Precision note: the six-stage theory is not equivalent to a six-stage operational scoring manual; the Standard Issue Scoring System provides criteria for five stages, not all six. The four-label scheme is therefore insufficient even as a substitute for formal five-stage scoring. See the recheck report and Jean Piaget Society overview.",
+      "disposition": "Retain the four labels only as coarse discussion prompts. Do not use them as stage assessment, research coding or individual classification. Formal scoring requires a structured moral-judgment interview, issue-specific criterion judgments, the official scoring manual, trained raters and reliability checks. Do not improvise a Stage 6 score where the standard manual does not provide a corresponding criterion system. No original repository edits."
     },
     {
       "id": "SRC-0021",
