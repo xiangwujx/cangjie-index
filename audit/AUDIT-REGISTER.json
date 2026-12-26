@@ -1989,7 +1989,8 @@
       "m154 E-step partly corrected but A2 stage-diagnosis triggers remain",
       "m119 WHERETO reference must be reconciled with the main-branch GRASPS deletion after branch sync",
       "catalog/SKILL-INDEX/README still list deleted GRASPS and nine-window IDs and stale per-book counts",
-      "m85 MJI Form A/B/C specific three-dilemma validation restriction incomplete"
+      "m85 MJI Form A/B/C specific three-dilemma validation restriction incomplete",
+      "Education repository count mismatch: README headline claims 129 books/903 Skills, while current main has 128 book IDs, catalog 895 Skill references, and 893 actual Skill.md files; m180 is a catalog-consistent six-card set but conflicts with the strict-seven claim."
     ],
     "report_paths": [
       "audit/remediation/EDU-PR1-INDEPENDENT-REVIEW-2026-12-26.md",
@@ -2018,6 +2019,36 @@
         "index and dependency cleanup sequence"
       ],
       "original_education_repository_modified": false
+    },
+    "repository_count_recheck": {
+      "main_sha": "1f144f07419a664ab849b72c0d8efdcd3c87b172",
+      "readme_book_rows": 128,
+      "catalog_books": 128,
+      "catalog_skill_refs": 895,
+      "actual_skill_files": 893,
+      "underfilled_actual_vs_catalog": {
+        "m119": {
+          "catalog": 7,
+          "files": 6,
+          "deleted_id": "cangjie-m119-grasps-task-designer"
+        },
+        "m168": {
+          "catalog": 7,
+          "files": 6,
+          "deleted_id": "cangjie-m168-nine-window-observation"
+        },
+        "m180": {
+          "catalog": 6,
+          "files": 6,
+          "note": "six-card set is explicit in catalog and README table; confirm whether intentional before adding a seventh"
+        }
+      },
+      "readme_headline": {
+        "books": 129,
+        "skills": 903,
+        "rule": "each book exactly seven"
+      },
+      "disposition": "Do not infer a missing 129th book from the stale headline; reconcile README counts and the strict-seven rule after m180 source review."
     }
   },
   "edu_deleted_skill_reference_recheck": {
