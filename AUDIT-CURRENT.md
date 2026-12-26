@@ -1288,3 +1288,23 @@
 - **GitHub状态**：教育学仓库PR #1仍为Open/Draft/未合并；head为9e008dc7e2f74f5599d5022946c2c2f358f79ecc；changed_files=518，列表与PR元数据一致；当前head无workflow runs。未执行merge、rebase或force update。
 - **下一项**：m125《蒙台梭利教学法》——玛丽亚·蒙台梭利。
 
+
+
+## 2026-12-26｜m125 Maria Montessori《The Montessori Method》七卡专项审计
+
+- **版本核对**：本轮核对的是Maria Montessori, The Montessori Method: Scientific Pedagogy as Applied to Child Education in “The Children’s Houses,” with Additions and Revisions by the Author，Anne E. George英译，Henry W. Holmes导言，Frederick A. Stokes，1912年纽约版。该版译自1909年意大利文原著，1912年序言说明美国版含作者增补的两章。原始蒸馏稿所用中文译本/印次未确认。
+- **原文证据**：1912年版共22章；纠错交由教具的讨论在Chapter XII，十个圆柱体插座实例见pp.169–172；环境与教室陈设见Chapter IV p.80；纪律与教师指导见Chapter V–VI、XXI–XXII；读写教学见Chapter XVI–XVII。
+- **五卡保留与修订**：
+  1. control-of-error：删除粉红塔作为1912年原著案例的错误归属，改用原文十个圆柱体插座；明确材料只对其设计覆盖的维度提供反馈，不能取代教师。
+  2. observation-first-loop：八步闭环明确为蒸馏者综合模型；观察与当事人陈述需相互校验，环境不是唯一因果变量。
+  3. prepared-environment：“有准备的环境”标为后世概括标签；“第三位教师”属于Reggio语境，不是Montessori原著术语；五项检查表为蒸馏者工具。
+  4. sensory-foundation-first：纠正读写顺序的过度简化。原著先将读写联系并同时引入，也承认个体差异；后文又指出书写通常先于独立阅读。不得写成刚性统一顺序。
+  5. teacher-withdrawal：将教师退隐改为减少不必要干预；恢复教师示范、观察、指导和必要介入的主动角色。
+- **删除两张**：
+  - environment-mismatch-diagnosis：核心“正常化”框架及所谓第8章并不属于1912年版；原书第8章实际为儿童饮食相关内容，且原文没有该卡声称的正式“正常化”章节。该卡的核心来源错配严重，删除。
+  - sensitive-period-timing：1912年版全文和目录不支持该卡声称的敏感期系统；该概念需另据Montessori后期著作蒸馏，不能挂在本书名下，删除。
+- **索引与引用核验**：catalog.json、README.md、SKILL-INDEX.md已从7张更新为5张；保留卡之间的断链已清理。
+- **m125状态**：5张修改/待核，2张删除；原始蒸馏@.md未在资料库定位；不验收通过。
+- **GitHub状态**：教育学仓库PR #1仍为Open/Draft/未合并；head为badab5cadd6daa9064a92fe5a99a17ccaaf606a5；changed_files=525，列表与PR元数据一致；当前head无workflow runs。未执行merge、rebase或force update。
+- **下一项**：m126《培养人性》——玛莎·努斯鲍姆。
+
