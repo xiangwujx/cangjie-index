@@ -1245,6 +1245,18 @@
       "status": "accepted",
       "evidence": "m125-environment-mismatch-diagnosis states '偏离行为源于环境压抑而非儿童本性' and uses environmental change followed by improved attention/order as a confirmation rule for behaviors including confusion, aggression, dependency and procrastination. Later caveats acknowledge environmental determinism and require observation, but the opening claim and single causal test are too categorical for these heterogeneous behaviors. See CONFLICT-0008.",
       "disposition": "Treat environment mismatch as a hypothesis, compare alternative developmental, task, relational, health/sensory, safety and institutional explanations, and require repeated observations plus testable environmental changes. Do not diagnose individual children using normalization. No original Skill edits."
+    },
+    {
+      "id": "SRC-0035",
+      "category": "source_attribution",
+      "title": "m126 and m127 source texts and declared analysis files are absent, leaving direct quotations and distillation anchors unverified",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "m126 Skills declare 《培养人性》Y.md; m127 Skills declare 《把整个心灵献给孩子》.md. The complete education-library main-branch tree (1,794 paths; truncated=false) contains no matching source title, author, or named analysis file. source_chapter fields include internal analysis sections such as '论证结构审计', '五步流程', '心灵教育九步闭环' and '五育核对表', which cannot independently verify primary-text quotations or reconstructed procedures. See CONFLICT-0009.",
+      "disposition": "Restore/archive named analysis sources with provenance; separate primary-text chapter/page anchors from analysis-source sections; verify direct quotations against exact editions/pages. No original Skill edits."
     }
   ],
   "change_log": [
@@ -1554,6 +1566,10 @@
     {
       "date": "2026-12-26",
       "change": "Added SRC-0033, SRC-0034 and METH-0017 after targeted review of Montessori cluster m125 (seven Skills). No original education-library Skill files modified."
+    },
+    {
+      "date": "2026-12-26",
+      "change": "Added SRC-0035 after reviewing m126 Nussbaum and m127 Sukhomlinsky clusters (14 Skills). No original education-library Skill files modified."
     }
   ],
   "inventory": {
