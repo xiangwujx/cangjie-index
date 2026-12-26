@@ -369,3 +369,15 @@
 - 最新head a5e06ae7020b7b112ea7e6a907884f146f0f6455；相对main ahead 568、behind 1；差异155文件；无workflow runs和combined status。
 - PR #1仍Open/Draft，待同步m67审计说明；未合并。
 - 下一项：教育学m68，按目录顺序继续。
+
+
+## 2026-12-26｜教育学m68 Giroux批判教育学跨书七卡审计
+
+- 发现m68七卡并非单一本《批判教育学》来源，而是跨书蒸馏，主要涉及*Theory and Resistance in Education*、*Teachers as Intellectuals*、*Border Crossings*、*On Critical Pedagogy*及Giroux/Penna 1981隐藏课程论文；Willis《Learning to Labour》为外部民族志案例。
+- 核对主要书目和章节：*Theory and Resistance*导言及第3—6章；*Teachers as Intellectuals*第11章；*On Critical Pedagogy*第5章；*Border Crossings*及1991年border pedagogy论文。
+- 原标注《批判教育学》.md未在Library及当前仓库分支找到，底本/中文版本未明确；原文逐页核验暂缓。
+- 七张全部回读并修订：书目逐卡映射；清理解析稿内部节号与M/F/S编号；将四要素、审计流程、安全空间等标为蒸馏者模型；隐藏课程概念不归为Giroux原创；抵抗不等于一切不服从；区分Willis案例与Giroux理论；技能训练不自动等于去技能化。
+- 更新catalog、README、SKILL-INDEX，将m68标为跨书蒸馏。
+- 最新head e79cac25fc766765c8349903b6139e271ae944f4；相对main ahead 593、behind 1；差异162文件；无workflow runs和combined status。
+- PR #1仍Open/Draft，待同步m68审计说明；未合并。
+- 下一项：教育学m69，按目录顺序继续。
