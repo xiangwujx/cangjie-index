@@ -149,7 +149,7 @@ The 2000 expanded edition describes expert knowledge as (1) a deep foundation of
 3. National Academies Press, *How People Learn*, Chapter 6 (learning-environment design and four perspectives): https://www.nationalacademies.org/read/9853/chapter/10
 4. National Academies Press, *How Students Learn* (2005) overview of four lenses: https://www.nationalacademies.org/read/10126/chapter/2
 5. Vanderbilt IRIS, HPL framework and four lenses: https://iris.peabody.vanderbilt.edu/module/hpl/cresource/q1/p01/
-6. National Academies Press, *How People Learn II: Learners, Contexts, and Cultures* (2018): https://nap.nationalacademies.org/catalog/24783/how-people-learn-ii-learners-contexts-and-cultures
+6. National Academies Press, *How People Learn II: Learners, Contexts, and Cultures* (2018): https://www.nationalacademies.org/projects/DBASSE-BBCSS-13-06/publication/24783
 
 ## Disposition
 
