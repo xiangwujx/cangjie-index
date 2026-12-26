@@ -419,8 +419,8 @@
       ],
       "risk_level": "medium",
       "status": "accepted",
-      "evidence": "Method-conflict pilot 03 distinguishes developmental structural stages, age periods, individual developmental sequences, domain-specific trajectories, instructional phases, age-task fit, and developmental mechanisms. Confirmed category errors when these are collapsed under 'stage'. Internal inconsistency found in Froebel m105: B section admits coarse philosophical age periods with weak empirical basis, while E section assigns precise age bands. This is independently supported by SRC-0004 recheck; math age-stage prescription risk is separately tracked in SRC-0005.",
-      "disposition": "Retain distinct models. Require object classification before applying any stage/sequence framework; distinguish order from age of attainment, individual records from group norms, and developmental mechanisms from descriptive stages. Froebel four-age bands must not be used as individual diagnostic or mandatory curriculum gates; mathematical age guidance must be probabilistic and reversible. See audit/conflicts/method-conflict-pilot-03-developmental-stage-and-domain-fit.md, SRC-0004 and SRC-0005. No original repository edits."
+      "evidence": "Method-conflict pilot 03 distinguishes developmental structural stages, age periods, individual developmental sequences, domain-specific trajectories, instructional phases, age-task fit, and developmental mechanisms. Confirmed category errors when these are collapsed under 'stage'. Internal inconsistency found in Froebel m105: B section admits coarse philosophical age periods with weak empirical basis, while E section assigns precise age bands. This is independently supported by SRC-0004 recheck; math age-stage prescription risk is separately tracked in SRC-0005. Flavell m132 recheck further confirms that developmental age locators and measurement indicators require task/sample-specific interpretation; Kohlberg m86 is a distinct moral-judgment stage model and must not inherit general cognitive age norms. See audit/conflicts/CONFLICT-0003-FLAVELL-KOHLBERG-RECHECK-2026-12-26.md.",
+      "disposition": "Retain distinct models. Require object classification before applying any stage/sequence framework; distinguish order from age of attainment, individual records from group norms, and developmental mechanisms from descriptive stages. Froebel four-age bands must not be used as individual diagnostic or mandatory curriculum gates; mathematical age guidance must be probabilistic and reversible. See audit/conflicts/method-conflict-pilot-03-developmental-stage-and-domain-fit.md, SRC-0004 and SRC-0005. No original repository edits. Extend the boundary: do not transfer Flavell age norms or measurement assumptions into Kohlberg moral-stage judgments. Four coarse reason labels may support discussion only, not six-stage scoring."
     },
     {
       "id": "SRC-0004",
@@ -981,6 +981,30 @@
       ],
       "remediation_draft": "audit/remediation/METH-0008-EVIDENCE-QUESTION-FIT-REMEDIATION-AND-TESTS-2026-12-26.md",
       "test_status": "E0_baseline_16_cases_complete_6_pass_5_conditional_5_fail; post_remediation_regression_pending"
+    },
+    {
+      "id": "METH-0009",
+      "category": "method_validity",
+      "title": "Kohlberg reason-extraction Skills compress six-stage structural scoring into four coarse reason labels",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "The m86 reason-structure-extraction Skill codes reasons as fear of punishment, relationship, order and principle, then proposes identifying a dominant structure. These four labels merge distinct stage distinctions (notably stages 1/2 and 5/6) and do not implement issue-specific criterion judgments, structured probing, trained scoring or cross-issue aggregation. Primary-method references are recorded in audit/conflicts/CONFLICT-0003-FLAVELL-KOHLBERG-RECHECK-2026-12-26.md.",
+      "disposition": "Retain the four labels only as coarse discussion prompts. Do not use them as six-stage assessment, research coding or individual classification. Stage scoring requires a structured moral-judgment interview, issue-specific criteria, the formal scoring manual, trained raters and reliability checks. No original repository edits."
+    },
+    {
+      "id": "SRC-0021",
+      "category": "source_attribution",
+      "title": "R—Original text labels in Flavell and Kohlberg Skills blur author quotations and analyst synthesis",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "Across the m132 and m86 Skill sets, R—原文 blocks and 【原文】 labels cite parsed analysis text and analyst-built models, while some cards explicitly acknowledge that the five-step flow, three-line reading, withdrawal-condition framework and fallacy checklist are analyst syntheses rather than author-defined procedures. Original-edition page-level verification is not present in the inspected Skill bodies.",
+      "disposition": "Review all 14 cards and classify each claim as P (primary), S (synthesis), O (operationalization) or T (transfer). Retain author quotations as P only after exact-text and page verification; otherwise label them as analysis-text excerpts or unverified paraphrases. Preserve useful synthesized methods but stop presenting them as author quotations. No original repository edits."
     }
   ],
   "change_log": [
