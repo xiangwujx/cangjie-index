@@ -1065,6 +1065,54 @@
       "status": "accepted",
       "evidence": "All seven m132 Skills declare the source file as '约翰·H·弗拉维尔等《认知发展》.md'. A complete recursive tree of the education repository main branch returned truncated=false and 1,794 paths; no path matched 认知发展, Cognitive Development, Flavell or 弗拉维尔. The seven source_chapter fields cite internal analysis headings such as '六个终身可用思维模型', '认知诊断九步闭环', '核心立论' and '指标审查律', not verified fourth-edition chapter/page anchors. See audit/conflicts/CONFLICT-0003-FLAVELL-KOHLBERG-RECHECK-2026-12-26.md.",
       "disposition": "Restore/archive the claimed markdown source as an explicitly identified analysis/distillation file. Keep its internal headings separate from primary-text locations. Map each Skill claim to the fourth edition by actual chapter and page; until then, do not mark original quotations or age-specific claims verified. Classify analyst-built material as S/O/T. No original repository edits."
+    },
+    {
+      "id": "SRC-0026",
+      "category": "source_attribution",
+      "title": "Developmental-theory Skills cite missing analysis-source files and mix primary-book chapters with internal distillation headings",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "Targeted review of m122, m159–m161 and m80–m82 found source_chapter fields mixing book chapter labels with internal structures such as '模型四：八阶段', '听懂儿童的九步闭环', '五步可复用流程' and '三区定位仪'. The complete education-library main-branch tree has 1,794 paths (truncated=false) and no path matching the cited source-book names 《童年与社会》《儿童的语言和思维》《发生认识论原理》《教育科学与儿童心理学》《思维与语言》《教育心理学》《社会中的心理》. Several cards name analysis files such as 《思维与语言》@.md, 《教育心理学》Y.md and 《社会中的心理》LY.md, none present in that tree. See audit/conflicts/CONFLICT-0004-DEVELOPMENT-THEORY-SKILLS-RECHECK-2026-12-26.md.",
+      "disposition": "Restore/archive named analysis sources with explicit provenance; separate primary source chapter/page fields from analysis-source section fields; map primary claims to edition-specific pages. Until then mark direct-primary-source verification unverified. No original Skill edits."
+    },
+    {
+      "id": "SRC-0027",
+      "category": "source_attribution",
+      "title": "m80 ZPD paraphrase is labelled as an original quotation without a verifiable primary-text locator",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted",
+      "evidence": "cangjie-m80-zpd-zone-locator labels a synthesized ZPD teaching sentence as 【原文·短句】, but the attribution points to internal analysis headings and a cited 《思维与语言》@.md file absent from the complete main-branch tree. No edition/page locator is supplied. See CONFLICT-0004.",
+      "disposition": "Remove quotation marks and relabel as analyst paraphrase unless exact primary-text wording and edition/page can be verified. No original Skill edits."
+    },
+    {
+      "id": "METH-0011",
+      "category": "method_validity",
+      "title": "m159 Piaget age bands and speech-function findings are generalized into universal developmental thresholds",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "m159 cards assert '3—5岁自我中心比例过半', '7岁前主导', '观点采择…7—8岁后才逐步成熟', and '7岁前社会化滞后是成熟问题'. The cards do not consistently bind these claims to a specific study sample, task, coding method, language/cultural context and edition/page, creating a risk of converting context-bound findings into universal age cutoffs. See CONFLICT-0004.",
+      "disposition": "Attach each age claim to the exact task, sample, coding method and source page; present ranges as context-bound tendencies rather than diagnostic thresholds; remove unsupported maturity-causation claims. No original Skill edits."
+    },
+    {
+      "id": "METH-0012",
+      "category": "method_validity",
+      "title": "m80 three-zone ZPD locator and illustrative outcome are not sufficiently separated from Vygotsky's original theory",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "m80-zpd-zone-locator presents '独立区—ZPD—恐慌区' as a three-zone locator and includes a shoe-tying example with a one-/two-week outcome. The card acknowledges relationality and operationalization, but does not consistently distinguish this analyst-built taxonomy and illustrative timing from Vygotsky's original theory; the named analysis source is absent from the repository tree. See CONFLICT-0004.",
+      "disposition": "Label the three-zone scheme as a later operationalization, not Vygotsky's own three-part theory; label the shoe-tying case as illustrative unless independently documented; remove predictable timing claims. No original Skill edits."
     }
   ],
   "change_log": [
@@ -1354,6 +1402,10 @@
     {
       "date": "2026-12-26",
       "change": "Added METH-0008 cross-domain review of evidence hierarchies and question-fit: 18 Skills across eight repositories, 18/18 baseline SHAs unchanged; identified universal hierarchy overreach, evidence-type/design conflation, local grade-to-action gates, cohort causal overrestriction, and Mill near-duplicate execution flows. No original Skill files modified."
+    },
+    {
+      "date": "2026-12-26",
+      "change": "Added four developmental-theory audit findings (SRC-0026, SRC-0027, METH-0011, METH-0012) after reviewing 28 Skills across Erikson, Piaget and Vygotsky clusters in the education repository. No original Skill files modified."
     }
   ],
   "inventory": {
