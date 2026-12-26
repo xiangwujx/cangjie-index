@@ -902,3 +902,40 @@
 
 ### 下一项
 - 按目录顺序继续m75：保尔·朗格朗《终身教育引论》，先核对版本和七张Skill。教育学库仍是当前唯一审计对象。
+
+
+## 42. 2026-12-26 m75 保尔·朗格朗《终身教育引论》七卡专项审计
+
+### 本轮范围与版本核对
+- 教育学库m75，7张Skill全部回读并修订：challenge-inventory、dialogic-closure、four-forces-audit、integration-principle、learn-to-learn、multi-channel-supply、stock-flow-reframe。
+- 原著核对：Paul Lengrand, *An Introduction to Lifelong Education*，Croom Helm / UNESCO Press，1975年New Enlarged Edition；该书在1970年已有同名UNESCO版本，1975年版明确标注为增订版。
+- 中文版本：保尔·朗格朗《终身教育引论》，周南照、陈树清译，中国对外翻译出版公司，1985年，145页。中文目录包含第二部分第6章“与作者的谈话”，与1975年英文增订版结构吻合；但1985年版版权页/译者说明尚未取得，不能断言其直接底本就是1975年版。
+- 原标注《终身教育引论》.md未在当前仓库分支或Library中找到；英文1975年增订版全文与目录可核，中文逐页校勘待补。
+
+### 主要发现与修订
+- 七张原先以解析稿内部编号（第二节、第三节、第五节、第八节、F1—F9、Q等）作为来源锚点；已改为1975年英文增订版真实章节：
+  - 第一部分第1章“Challenges that face modern man”；
+  - 第一部分第2章“The forces at work”；
+  - 第一部分第3—5章终身教育的意义、内容/维度/目标与策略；
+  - 第二部分第2章“Content and methods”；
+  - 第二部分第1—5章及第一部分第6章用于多渠道教育分析；
+  - 第二部分第6章“Conversation with the author”。
+- m75-challenge-inventory：核对第一部分第1章列出的现代挑战；明确这些清单受1975年历史语境限制，不是永恒、穷尽的挑战分类。
+- m75-four-forces-audit：核对第一部分第2章四项决定性因素：政治革命、消费者的抗争（the battle of the consumer）、发展及其问题、成人教育。四项转成推力/阻力矩阵属于蒸馏者工具，不是作者原模型。
+- m75-dialogic-closure：第二部分第6章是作者访谈/问答，不是朗格朗提出的正式“对话闭合方法”；将其改为“作者对话/访谈复核”，开放对话闭环标为蒸馏者解释。
+- m75-integration-principle：保留终身教育的整合原则，避免把“非实体”当作者术语；明确终身教育需要学校、工作、家庭与社会机构支撑，不能把协调既有机构绝对化为禁止新增机构。
+- m75-learn-to-learn：依据第二部分第2章，区分“学会学习”口号与作者列出的反思、组织工作、分析/综合、对话和团队合作等能力。
+- m75-multi-channel-supply：多渠道图式明确为跨章节蒸馏者综合，不归为作者正式命名的渠道分类。
+- m75-stock-flow-reframe：“存量—流量”明确为蒸馏者借用的经济学比喻；原文支持的是对知识堆积/百科全书主义的批评及持续发展的强调。
+- 七张V1状态统一为“1975年英文增订版原文与章节结构已核；1985年中文逐页映射待补”；未删除卡片。
+
+### 分支与PR状态
+- 最新教育学整改分支head：d696758a6978360ad338a3dbb2ae99bd510411be。
+- 相对main：ahead 874、behind 1，diverged；差异文件274个。
+- 最新head workflow runs=0，combined status entries=0，无CI结果。
+- PR #1仍Open、Draft、未合并；未执行merge、rebase或force update。
+
+### 当前判定与下一步
+- m75：七张完成版本线索核对、英文增订版章节映射、作者观点与蒸馏者模型区分及第一轮修订；1985年中文译本逐页校勘仍待补。状态为“修改/待核”，不验收通过。
+- 下一项按目录顺序继续m76：保罗·弗莱雷《被压迫者教育学》。
+- 当前工作对象仍为教育学库；15个学科库的整体审计尚未完成。
