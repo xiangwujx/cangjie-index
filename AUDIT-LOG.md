@@ -669,3 +669,29 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 - 教育学PR #1：Open、Draft、未合并；head b847f19fc8a29655ef93c3b91b8a1e42c369a43f；相对main ahead 1211、behind 1；changed_files=414（411张Skill路径+3个目录文件）；最新head workflow runs=0，无CI结果。
 - 未执行merge、rebase或force update。
 - 下一项：教育学m84《童年哲学》，继续逐库审计；m83的五六岁年龄比较不自动转入m84。
+
+
+## 2026-12-26｜m84 加雷斯·B·马修斯《童年哲学》七卡专项审计
+
+### 版本与底本
+- 英文原著：Gareth B. Matthews, *The Philosophy of Childhood*，Harvard University Press，1994年，136页，ISBN 0674664809 / 9780674664807。
+- 中文版：《童年哲学》，刘晓东译，生活·读书·新知三联书店2015年版，218页，ISBN 9787108053244。
+- 原始蒸馏MD未在Library定位；本轮以书目、出版社简介和目录结构核对为主，未完成中文译本逐页核验。
+- 已将解析稿内部编号与原著章节分开，映射章节：第4章Piaget and Philosophy、第5章Piaget and Conservation、第7章Children's Rights、第8章Childhood Amnesia、第9章Childhood and Death、第10章Literature for Children、第11章Child Art。
+
+### 七卡复核与修订
+- 七张全部复读并修订：amnesia-return、gauge-domain-audit、literature-art-lens、mutual-liberation、name-first、no-standard-age、rights-subject。
+- amnesia-return：区分原著对童年健忘症的讨论与临床诊断；“存在的遗忘”和回访练习标为蒸馏者的哲学解释与操作化。
+- gauge-domain-audit：收窄对皮亚杰的批评；守恒任务测量守恒理解，不能单独裁决儿童能否进行哲学对话，也不构成对全部皮亚杰研究的否定。
+- literature-art-lens：改为将儿童文学与儿童艺术作为观察儿童经验和思考的材料；不再宣称每篇儿童文学都是哲学文本、每幅儿童画都表达认识论。
+- mutual-liberation：“双向解放律”和记录程序标为蒸馏者操作化；权利优先次序标为规范性建议，不冒充作者固定程序。
+- name-first：“正名优先律”和九步闭环标为蒸馏者工具，不归为马修斯命名的方法。
+- no-standard-age：明确“无固定年龄门槛”是反对年龄一刀切的蒸馏者概括，不否认发展差异。出版社对本书的介绍提到探究精神常在八九岁前后减弱，应视为待解释趋势，不是普遍年龄阈值或因果定律。
+- rights-subject：“当下权利持有者”为规范性概括；倾听权、参与权、游戏权是蒸馏者讨论清单，不是原著或法律的完整权利目录。
+- m83已删除的“五六岁优于十三四岁”比较没有转挂到m84；m84的八九岁探究趋势与该比较不是同一命题。
+- m84七卡均为“修改/待核”，不验收通过；本库未删除Skill。
+
+### 分支与PR状态（本次核验时）
+- 教育学PR #1：Open、Draft、未合并；head cc3bcb942430098c733a80f027eb80050e55b93f；相对main ahead 1257、behind 1；changed_files=422（419张Skill路径+3个目录文件）；最新head workflow runs=0，无CI结果。
+- 未执行merge、rebase或force update。
+- 下一项：教育学m85《道德教育的哲学》（以1981年Vol.I为理论锚点，并审计其外部材料边界）。
