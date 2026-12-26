@@ -1665,6 +1665,102 @@
       "status": "open",
       "evidence": "The Skills describe d as a universal common currency and rank effects, but standardization does not erase differences in design, comparator, outcome, population, moderators, study quality, or publication bias.",
       "disposition": "Retain design/outcome/population/comparator/uncertainty metadata; distinguish correlation-heavy influences from intervention effects and do not infer causal budget priorities from rankings alone. See CONFLICT-0016."
+    },
+    {
+      "id": "SRC-0048",
+      "category": "source_traceability",
+      "title": "m136 declared How People Learn analysis manuscript and exact edition are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m136 Skills declare 《人是如何学习的》.md, but the complete education main tree contains no matching source manuscript/book folder. Internal headings such as 一.2/四.2/六 STEP are used as source anchors; the exact 1999/2000 edition and Chinese translation are unclear.",
+      "disposition": "Restore/version the analysis manuscript and identify exact edition/translation. Separate source chapter/page anchors from internal analysis headings and label R items P/S/O/T. See audit/conflicts/CONFLICT-0017-BRANSFORD-HOW-PEOPLE-LEARN-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0049",
+      "category": "source_chronology",
+      "title": "m136 uses the separate 2018 How People Learn II volume as if it were a section or revision of the 1999/2000 source book",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The evidence-grading Skill treats HPL II self-correction as part of 《人是如何学习的》, but How People Learn II: Learners, Contexts, and Cultures is a distinct 2018 National Academies publication.",
+      "disposition": "Add HPL II as a separate source record with year and chapter/page locators; compare exact earlier and later claims before asserting revision or reversal. See CONFLICT-0017."
+    },
+    {
+      "id": "METH-0040",
+      "category": "authorship_attribution",
+      "title": "m136 deep-knowledge triad converts source concepts into an unsupported multiplication law",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The source supports factual foundation, conceptual framework, and knowledge organized for retrieval/application, but does not establish 'knowledge value = quantity × structure × conditionalization' or the zero-value rule.",
+      "disposition": "Label the formula as distiller model/metaphor; replace zero-value rule with a qualified statement about mutually important dimensions. See CONFLICT-0017."
+    },
+    {
+      "id": "METH-0041",
+      "category": "transfer_application",
+      "title": "m136 conditionalized knowledge is extended into an organizational/SOP failure theory without independent evidence",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The Skill claims most organizational procedures fail because they omit when/where conditions and adds Amazon two-pizza teams; these are distiller transfers, not findings established by the cited HPL chapters.",
+      "disposition": "Label organizational application as transfer/analogy and cite independent organizational evidence for the causal claim and Amazon example. See CONFLICT-0017."
+    },
+    {
+      "id": "METH-0042",
+      "category": "conceptual_boundary",
+      "title": "m136 four learning-environment lenses are turned into a rigid all-four-or-incomplete rule",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill states every effective environment must simultaneously satisfy all four centers and that absence of any one makes it incomplete, while the source presents four overlapping design perspectives and the Skill itself elsewhere calls them a heuristic.",
+      "disposition": "Present the four lenses as overlapping diagnostic/design perspectives requiring context-sensitive trade-offs; remove binary compliance language. See CONFLICT-0017."
+    },
+    {
+      "id": "METH-0043",
+      "category": "evidence_generalization",
+      "title": "m136 transfer Skill generalizes the Gick-Holyoak tumor/fortress cueing result into a universal no-design-no-transfer law",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The specific task shows few spontaneous solvers and over 90% success with explicit analogy cueing; the source also says all new learning involves transfer and describes transfer as dynamic, with abstract representations and varied experiences supporting it.",
+      "disposition": "Narrow the claim to spontaneous far analogical transfer in the specified task; distinguish near/far, cued transfer, abstraction, and varied practice. See CONFLICT-0017."
+    },
+    {
+      "id": "METH-0044",
+      "category": "authorship_attribution",
+      "title": "m136 evidence-grading action permissions and consensus-audit procedure are distiller governance tools, not verified HPL procedures",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The strong-evidence/direct-action, medium-evidence/pilot, weak-evidence/discussion mapping and five-step evidence-permission system are not established as formal procedures in the 2000 report; claims about learning-style exclusion and HPL II reversal need exact source comparison.",
+      "disposition": "Label action permissions as distiller framework, cite independent evidence-grading sources, and verify each historical claim against exact 2000/2018 passages. See CONFLICT-0017."
+    },
+    {
+      "id": "METH-0045",
+      "category": "method_attribution",
+      "title": "m136 metacognition and prior-knowledge procedures are presented as source-standard fixed protocols",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The five-step metacognition loop and diagnose-externalize-confront-reconstruct sequence synthesize multiple HPL principles and examples; the source does not establish these exact sequences as universal author-prescribed protocols.",
+      "disposition": "Label sequences as distiller operationalizations, not universal source protocols; retain the context of Minstrell and other cases. See CONFLICT-0017."
     }
   ],
   "change_log": [
