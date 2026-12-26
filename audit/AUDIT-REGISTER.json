@@ -2049,6 +2049,102 @@
       "status": "open",
       "evidence": "The Skill says Dewey opposed turning stages into teaching procedures. Dewey distinguishes logical analysis from fixed chronological sequencing, but the 1933 revision also criticizes unguided disconnected activity and emphasizes teacher guidance and organized educative experiences.",
       "disposition": "State that Dewey rejects mechanical fixed templates, not organized instructional supports; distinguish non-fixed logical phases from teacher-designed procedures and include the 1933 revision's guidance emphasis. See CONFLICT-0020."
+    },
+    {
+      "id": "SRC-0064",
+      "category": "source_traceability",
+      "title": "m140 declared Democracy and Education source manuscript and exact edition are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m140 Skills declare 《民主主义与教育》.md, but the complete education main tree contains no matching source manuscript/book folder. Source anchors are internal analysis labels and exact Chinese/English edition/page mapping is absent.",
+      "disposition": "Restore/version the exact source manuscript and identify the 1916/translated edition; map internal headings to original pages and label R items P/S/O/T. See audit/conflicts/CONFLICT-0021-DEWEY-DEMOCRACY-AND-EDUCATION-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0065",
+      "category": "source_chronology",
+      "title": "m140 imports 1938 miseducation theory and later institutions/Chinese history into the 1916 book's source/application layer",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The miseducative-experience definition is from Experience and Education (1938); High Tech High, Sudbury Valley, Tao Xingzhi's later adaptation, Dewey's China visit, and the 1922 system postdate Democracy and Education (1916), yet appear under its source/application layer.",
+      "disposition": "Add 1938 as a separate source; move later institutions and Chinese reception/history to later-case or transfer sections with independent evidence; never attribute post-1916 events to the 1916 book. See CONFLICT-0021."
+    },
+    {
+      "id": "METH-0064",
+      "category": "conceptual_reduction",
+      "title": "m140 experience-loop reduces Dewey's experience to tangible action/consequence and pragmatism to 'truth is effect'",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill defines experience by tangible consequence/public product and says 'truth's standard is effect', compressing Dewey's interaction, meaning, continuity, reconstruction, and inquiry into an instrumentalist slogan.",
+      "disposition": "Define experience through doing/undergoing, meaning, context, and continuity; treat tangible consequences as one design test, not a universal criterion; replace 'truth is effect' with a precise inquiry account. See CONFLICT-0021."
+    },
+    {
+      "id": "METH-0065",
+      "category": "authorship_attribution",
+      "title": "m140 five-question filter and seven-step redesign are distiller-created tools presented as Dewey's formal procedures",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The five-question and seven-step tools are built from several Deweyan principles and internal appendix materials; no evidence establishes them as author-prescribed formal procedures in the 1916 book, and they combine later 1938 concepts.",
+      "disposition": "Label as distiller operationalizations; identify which criteria derive from 1916, 1938, and the distiller; avoid universal 'all five must pass' rules that exclude exploratory/basic research. See CONFLICT-0021."
+    },
+    {
+      "id": "METH-0066",
+      "category": "measurement_boundary",
+      "title": "m140 miseducation alert turns a normative principle into an arbitrary six-month remote-measurement rule",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The six-month interval, selected remote indicators, and rule that long-term indicators always veto short-term outcomes are not Dewey's universal measurement protocol; the Skill itself notes growth/miseducation lack a complete operational measure.",
+      "disposition": "Label time horizon and indicators as evaluation choices; require baseline, comparison, reliability, context, and alternative explanations; do not privilege weak remote indicators automatically. See CONFLICT-0021."
+    },
+    {
+      "id": "METH-0067",
+      "category": "governance_attribution",
+      "title": "m140 embryonic-society design attributes a teacher last-vote and fixed governance package to Dewey without source evidence",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Equal votes, appeals, weak-member-first speaking order, and teacher as 'environment designer + last vote' are contemporary design choices, not verified Dewey institutional rules; a privileged final vote may contradict the participation principle if not bounded.",
+      "disposition": "Label governance rules as distiller-designed; define accountable intervention conditions (safety, law, power imbalance, learner capacity) and avoid equating democracy with a fixed voting procedure. See CONFLICT-0021."
+    },
+    {
+      "id": "METH-0068",
+      "category": "intellectual_history",
+      "title": "m140 theory-translation model and Tao Xingzhi narrative oversimplify a complex cross-cultural reception history",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The three-question translation model is distiller-created; the 'inversion' narrative and claims about the 1922 school system's direct origins and later decline require Tao primary texts and separate historical scholarship, not Dewey's 1916 book.",
+      "disposition": "Label the model as distiller framework; distinguish Dewey's propositions, Tao's transformations, and later institutional history; cite primary and scholarly sources and avoid single-cause narratives. See CONFLICT-0021."
+    },
+    {
+      "id": "METH-0069",
+      "category": "interpretive_boundary",
+      "title": "m140 interprets Dewey's purification/idealization of social customs as a narrow blacklist of oppressive practices",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "Dewey's 1916 formulation includes simplifying/ordering desired dispositions, purifying and idealizing existing customs, and creating a wider/better-balanced environment; the Skill narrows purification mainly to prohibitions such as humiliation, domination, and retaliation.",
+      "disposition": "Keep the source-level formulation broad; label the blacklist as contemporary operationalization and include positive selection/idealization of cooperative, inquiry-supporting practices. See CONFLICT-0021."
     }
   ],
   "change_log": [
