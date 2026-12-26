@@ -767,3 +767,19 @@ Colby与Kohlberg 1987年评分手册前言要求Volume I/II配合使用，并指
 3. 对m180六张剩余卡进行R/I来源层级整改提案的独立复核。
 4. 完成m270剩余卡之后，继续核对m161、Herbart m137及其他发展/教学程序模型。
 5. 所有原始仓库写回与PR合并，均须在完整审计后单独决定；在此之前只更新总控审计库。
+
+
+## 五十五、Herbart m137七张Skill原著核验（2026-12-26）
+
+新增报告：
+- `audit/sources/HERBART-M137-PRIMARY-SOURCE-RECHECK-2026-12-26.md`
+- `audit/drafts/HERBART-M137-REMEDIATION-PROPOSAL-2026-12-26.md`
+
+七张卡的核心概念多数有Herbart原著依据，但R段普遍将转述/合成标为“原文”，B段把解析稿归纳写成“作者警告”。主要原著锚点：
+- 1806《普通教育学》导言p.17：教育与教学关系名句。
+- 1835《教育学纲要》Lange英译1901/1904：§44 p.29（government/instruction/training）；§57 p.40（当下/未来）；§62 pp.44-45（virtue与many-sided interest）；§71 pp.60-61（interest means self-activity）；§74 pp.64-65（apperception）；§83 pp.76-77（六类兴趣）。
+- Herbart四阶段（清晰、联想、系统、方法）须与后继者五步骤（准备、呈现、联想、系统化、应用）区分。
+- McMurry 1903《The Method of the Recitation》第一章“Variety versus Uniformity”不能单独证明“McMurry兄弟警告被制度埋没”；Dewey《How We Think》(1910)第15章pp.202-206才是反对将形式步骤变成固定课堂流程的直接文本。
+
+整改结论：七张均保留；补1806与1835两部作品的准确来源；R/B分层；将McMurry历史句降为待证解释，Dewey批评归还Dewey。
+
