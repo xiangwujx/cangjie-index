@@ -542,3 +542,35 @@
 - m62：7张完成本轮修订。
 - 以上35张仅完成专项审查，不代表教育学库全库验收。
 - 下一项按目录顺序继续m63；先核对目录元数据与七张Skill清单。
+
+
+## 32. 2026-12-26 m63 Siemens连通主义论文七卡审计
+
+### 本轮范围
+- 教育学库m63，7张Skill全部回读。
+- 来源锁定为George Siemens, “Connectivism: A Learning Theory for the Digital Age,” International Journal of Instructional Technology and Distance Learning, 2(1), January 2005, pp.3–9；作者于2004年12月先行发布在线版本。
+
+### 主要发现与修订
+- 原文确实包含know-where、自组织、弱连接、八项原则及“pipe is more important than content”管道隐喻；原文页码已分别映射到p.4、p.6、pp.6–7、pp.7–8和p.9。
+- m63-connectivism-boundary-guard：改为蒸馏者批判扩展；认知负荷、数字不平等和技能练习边界不再归给Siemens。
+- m63-decision-trace：第8项原则保留；决策日志、理由留痕和事后校准标为蒸馏者工具；允许暂定判断和延迟决定。
+- m63-know-where-three-step：know-where是原文概念；“定位—判真—维持”、来源核验标准及时间阈值标为蒸馏者扩展。
+- m63-network-lens：连接专门化信息源与知识可存在于非人类设备有原文依据；“节点＋连接”最小单位和装/连判别标为个人知识管理综合。
+- m63-pipeline-audit：原文支持多样性、时效性和管道隐喻；“多元—更新—过滤”三因素模型标为蒸馏者工具。
+- m63-self-org-condition-design：原文支持自组织与开放系统；“源—任务—汇聚”是蒸馏者课程设计框架；CCK08明确标为2008年后续实践，不再伪装成2005论文案例。
+- m63-weak-tie-bridge：原文讨论弱连接桥接；Granovetter 1973为外部社会学来源；强弱连接分工、桥图和每领域三篇文献标为蒸馏者综合。
+- 更新catalog、README、SKILL-INDEX的论文书目信息；审计报告追加第72节。
+- 未删除卡片；七张全部完成本轮修订。
+
+### 分支与PR状态
+- 最新分支head：779896bc0f918f4483e4d897923488629b73ca2c。
+- 相对main：ahead 418、behind 1，diverged。
+- 差异文件127个：124张Skill及catalog.json、SKILL-INDEX.md、README.md。
+- PR #1仍Open、Draft、未合并；描述已同步更新至m58—m63，文件数127。
+- 最新head workflow runs=0，combined status entries=0；无CI结果。
+- 未执行merge、rebase或force update。
+
+### 当前判定与下一步
+- m58—m63六个材料组的专项审计已完成；其中m59七张完成审查、六张修订、一张暂不修改。
+- 共42张Skill完成本轮专项审计；教育学库仍未完成全库验收。
+- 下一项按目录顺序继续m64，先核对书名、版本与七张Skill清单。
