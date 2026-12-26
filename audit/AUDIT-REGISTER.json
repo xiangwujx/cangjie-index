@@ -2673,6 +2673,102 @@
       "status": "open",
       "evidence": "The article argues meaning depends partly on context and activity; the Skill's 'lab reasoning ≠ life reasoning' headline can be read as categorical non-equivalence and may reject formal abstraction despite its own weak/strong caveat.",
       "disposition": "Describe differing contextual cues/constraints, test which cues matter, and preserve abstract practice/formal representations and transfer across contexts. See CONFLICT-0026."
+    },
+    {
+      "id": "SRC-0105",
+      "category": "source_traceability",
+      "title": "m146 declared LY.md analysis manuscript and volume-specific editions/translations are not traceable",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m146 Skills declare the Attachment and Loss trilogy LY.md, but the complete education main tree contains no matching source manuscript/book folder. Volumes I/II/III are named, but first/second edition years, Chinese translations, and page mappings are not consistently specified; internal analysis anchors are used as source locators.",
+      "disposition": "Restore/version LY.md; record each volume separately with edition/year/translation and exact chapter/page; label R items P/S/O/T. See audit/conflicts/CONFLICT-0027-BOWLBY-ATTACHMENT-AND-LOSS-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0106",
+      "category": "historical_attribution",
+      "title": "m146 overattributes British hospital-visiting reform to Bowlby alone and omits James Robertson/Platt Report pathway",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill says Bowlby's observations directly changed hospital visiting. Historical sources show Bowlby research changed professional opinion, James Robertson's films/advocacy made distress visible, the Platt Committee's 1959 report recommended unrestricted visiting, and later groups helped implement change.",
+      "disposition": "Describe the joint research/film/committee/policy pathway; distinguish research influence, Platt recommendation, and implementation. See CONFLICT-0027."
+    },
+    {
+      "id": "METH-0105",
+      "category": "authorship_attribution",
+      "title": "m146 four-question and three-condition frameworks are distiller checklists, not Bowlby's formal diagnostic instruments",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The four questions and 'predictable/explainable/reunion' conditions are explicitly marked inference but execution makes missing one condition deterministically predict despair/detachment. No validated Bowlby diagnostic tool with these exact criteria is established.",
+      "disposition": "Label as distiller checklists, not standardized measures; replace deterministic rule with context-sensitive risk language and preserve separation duration, caregiving, relationship quality, temperament, and environment. See CONFLICT-0027."
+    },
+    {
+      "id": "METH-0106",
+      "category": "evidence_generalization",
+      "title": "m146 separation sequence is overgeneralized and detachment equated too directly with defense",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill treats protest→despair→detachment as a predictable sequence and says quietness means defense rather than recovery. Bowlby's observations do not establish a universal sequence or that every quiet child is defensively detached; separation response, defensive exclusion, and adaptation are distinct.",
+      "disposition": "Treat sequence as one observed pattern; require context, duration, prior behavior, reunion response, and alternative explanations; separate Vol. II separation response from Vol. III defensive exclusion. See CONFLICT-0027."
+    },
+    {
+      "id": "METH-0107",
+      "category": "causal_overclaim",
+      "title": "m146 mourning model overstates that prohibiting crying/talking causes chronic or delayed pathology",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill says blocked mourning through '不许哭/不许提/无人可依' turns into chronic or delayed pathology. Bowlby discusses defensive processes and pathological mourning, but social inhibition is not a sufficient or necessary cause by itself; individual history, loss context, and culture matter.",
+      "disposition": "State social prohibition can obstruct support/expression and may contribute; preserve individual/cultural variation and distinguish supportive recommendations from clinical causal claims. See CONFLICT-0027."
+    },
+    {
+      "id": "METH-0108",
+      "category": "construct_attribution",
+      "title": "m146 internal working model's three default settings are a distiller operationalization, not Bowlby's exact three-part model",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The Skill reduces internal working models to 'worth being loved, others reliable, help responded to'. Bowlby discusses models of self and attachment figure, availability/responsiveness, and consequences of seeking care; the three-question format is a useful shorthand, not an exhaustive canonical taxonomy.",
+      "disposition": "Label the three questions as operationalization; keep the source construct broader and avoid inferring a stable model from one behavior or relationship. See CONFLICT-0027."
+    },
+    {
+      "id": "METH-0109",
+      "category": "conceptual_boundary",
+      "title": "m146 secure base is expanded from an attachment figure to person/place/time and transferred to teams without a clear analogy boundary",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill defines base through people, locations, and resting places and applies it to leadership/team relationships. Bowlby's secure base primarily describes the attachment figure/relationship; environmental supports can assist but are not identical, and organizational use is analogy rather than validated direct extension.",
+      "disposition": "Separate attachment figure, environmental base, and routines; label organizational/partner transfer as analogy and specify evidence needed for domain validation. See CONFLICT-0027."
+    },
+    {
+      "id": "METH-0110",
+      "category": "diagnostic_boundary",
+      "title": "m146 defensive-process lens treats nonspecific signals as possible defensive exclusion without sufficient differential assessment",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Signals such as 'I don't care', 'I can't remember', silence, or topic changes can arise from many causes beyond defensive exclusion. The Skill's exercise to write down three unwanted memories can encourage hidden-trauma inference without adequate assessment.",
+      "disposition": "Treat defensive exclusion as one hypothesis; require context, longitudinal pattern, corroboration, and alternative explanations; remove generic memory-probing exercise absent consent and appropriate support. See CONFLICT-0027."
     }
   ],
   "change_log": [
