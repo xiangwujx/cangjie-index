@@ -2985,6 +2985,90 @@
       "status": "open",
       "evidence": "All seven Skills report V1 ✓ while also saying the source was not read page by page and page numbers remain unverified; m148-falsifiability-audit also says named counter-views depend on secondary sources not yet checked.",
       "disposition": "Downgrade V1 to partial/pending until exact edition and pages are verified; keep transfer utility V2 and counterintuitive insight V3 separate from source fidelity. See CONFLICT-0029."
+    },
+    {
+      "id": "SRC-0125",
+      "category": "source_traceability",
+      "title": "m149 declared LY.md manuscript and exact 1985 fourth-edition Chinese translation are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m149 Skills declare 《学习的条件》LY.md, but the complete education main tree contains no matching manuscript/book folder. The exact 1985 fourth-edition title is The Conditions of Learning and Theory of Instruction; the Skills do not consistently specify translator, publisher, edition, or page mapping.",
+      "disposition": "Restore/version LY.md, identify exact Chinese edition/translation and full 1985 title, map internal analysis anchors to original pages, and label R items P/S/O/T. See audit/conflicts/CONFLICT-0030-GAGNE-CONDITIONS-OF-LEARNING-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "METH-0125",
+      "category": "conceptual_boundary",
+      "title": "m149 learning-hierarchy arrows are defined as inclusion rather than prerequisite dependence",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill says upper skills literally contain lower skills and arrows mean logical inclusion; Gagné's hierarchy is a task-specific prerequisite relation, not set-theoretic inclusion.",
+      "disposition": "Change arrow semantics to prerequisite/support relation and distinguish it from inclusion, time order, and developmental stages. See CONFLICT-0030."
+    },
+    {
+      "id": "METH-0126",
+      "category": "source_attribution",
+      "title": "m149 condition-behavior-standard objective format is attributed to Gagné without distinguishing Mager and Gagné-Briggs formats",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill uses a three-part condition/performance/criterion format associated with Robert Mager, while Gagné & Briggs developed a distinct five-component format (situation, learned capability, object, action, tools/constraints). Neither is separately sourced.",
+      "disposition": "Add Mager and Gagné & Briggs as separate sources; label the three-part format as a simplification/synthesis rather than Gagné's exact method. See CONFLICT-0030."
+    },
+    {
+      "id": "METH-0127",
+      "category": "source_version_integrity",
+      "title": "m149 nine-events source note understates that the 1985 fourth edition itself includes the nine events",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill says the nine events mainly belong to Principles of Instructional Design and not the original Conditions of Learning; however, the cited 1985 fourth edition (full title includes Theory of Instruction) itself includes the events. The distinction is valid for earlier editions but too broad for the cited edition.",
+      "disposition": "Specify that the nine events are present in the 1985 fourth edition, earlier editions differ, and later Principles of Instructional Design editions further elaborate them; add exact chapter/page locators. See CONFLICT-0030."
+    },
+    {
+      "id": "METH-0128",
+      "category": "conceptual_boundary",
+      "title": "m149 internal/external condition matrix makes a useful distinction but treats internal prerequisites as too static",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The Skill says external conditions can only connect internal conditions and cannot replace them, but internal capabilities are themselves developed through prior instruction/practice; the matrix also groups learned capabilities and motivational states together as if equally stable.",
+      "disposition": "Clarify that external instruction cannot substitute for a prerequisite at the moment of target performance but can develop it over time; separate prior capabilities from motivation/attention states. See CONFLICT-0030."
+    },
+    {
+      "id": "METH-0129",
+      "category": "method_attribution",
+      "title": "m149 transfer-test variation count and prompt-fading schedule are distiller heuristics, not Gagné-prescribed protocol",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The exact 3–5 isomorphic variations, fixed prompt-fading sequence, and no-prompt test are practical operationalizations; Gagné supports transfer/generalization but does not prescribe these quantities as universal rules.",
+      "disposition": "Label as heuristics; select variation count and transfer distance based on outcome type/task complexity; distinguish near from far transfer. See CONFLICT-0030."
+    },
+    {
+      "id": "METH-0130",
+      "category": "method_boundary",
+      "title": "m149 task analysis requires every subcomponent to be independently practiced and measured",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Gagné's task analysis identifies prerequisite capabilities, but not every component can or should be isolated; integrated performance may be necessary. The Skill's absolute completion rule conflicts with its own warning about complex skills and fragmentation.",
+      "disposition": "Identify prerequisite components and decide which need separate practice/measurement; retain integrated assessment where coordination is essential. See CONFLICT-0030."
     }
   ],
   "change_log": [
