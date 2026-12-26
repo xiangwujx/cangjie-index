@@ -125,6 +125,6 @@ The book is *On the Philosophy of Higher Education* by John S. Brubacher. The 19
 ## Disposition
 
 - Reviewed: 7/7 m133 Skills.
-- Confirmed findings: 7 (2 source/quotation traceability issues and 5 method attribution/boundary issues).
+- Confirmed findings: 6 (2 source/quotation traceability issues and 4 method attribution/boundary issues).
 - Original education repository: unchanged.
 - Next action: obtain the exact `《高等教育哲学》.md` manuscript and the exact Chinese/English edition used; then collate the quoted passages and repair P/S/O/T labels. Until then, page-specific quotation certification remains partial/unverified.
