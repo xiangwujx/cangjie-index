@@ -1983,9 +1983,9 @@
     "merge_ready": false,
     "blockers": [
       "m168 theory-case-conclusion A1 still treats 270 days as a live figure although 1925 first-edition pp.11-12 verify 27 days and 357 questions (238+119)",
-      "m168 theory-case-conclusion A1 still says Smith/Hall author attribution and sample size are unverified although 1925 first-edition p.4 verifies Chen's report of 1,247 answers; wording must specify answer count and external study",
+      "m168 theory-case-conclusion A1 still says Smith/Hall attribution and sample size are unverified although 1925 first-edition p.4 verifies Chen's report of 1,247 answers; wording must specify answer count and external study",
       "m132 six of seven R sections still mislabel parsing/distiller summaries as original text; only indicator-audit is corrected in PR",
-      "m132 3-4 month and 4-5 year examples remain without task/sample/page-level anchors",
+      "m132 six cards omit third author Scott A. Miller from source metadata",
       "m154 E-step partly corrected but A2 stage-diagnosis triggers remain",
       "m119 WHERETO reference must be reconciled with the main-branch GRASPS deletion after branch sync",
       "catalog/SKILL-INDEX/README still list deleted GRASPS and nine-window IDs and stale per-book counts",
@@ -1995,7 +1995,16 @@
       "audit/remediation/EDU-PR1-INDEPENDENT-REVIEW-2026-12-26.md",
       "audit/remediation/EDU-PR1-REGRESSION-RECHECK-2026-12-26.md",
       "audit/remediation/EDU-PR1-SECOND-PASS-RECHECK-2026-12-26.md"
-    ]
+    ],
+    "m132_source_review": {
+      "status": "partial_primary_text_recheck",
+      "edition": "Flavell, John H.; Miller, Patricia H.; Miller, Scott A. Cognitive Development, 4th ed., Prentice Hall, 2002, ISBN 0-13-791575-6",
+      "anchors": {
+        "object_concept": "p.97: under non-motoric-search conditions, habituation/dishabituation research reports 3-4 month infants show some knowledge of hidden-object existence/properties; exact underlying knowledge remains uncertain",
+        "false_belief": "pp.200-201: 4-5 year-olds usually understand false belief; some 3-year-olds show understanding under specific conditions; task demands affect performance"
+      },
+      "limits": "Text copy metadata and page anchors located; scan page images not independently inspected. Six of seven R sections still mislabel distiller/parsing text as original quotation; six cards omit Scott A. Miller in source metadata."
+    }
   },
   "edu_deleted_skill_reference_recheck": {
     "date": "2026-12-26",
