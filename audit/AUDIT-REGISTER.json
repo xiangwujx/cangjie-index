@@ -2172,5 +2172,32 @@
     "disposition": "all_seven_require_revision; retain with clear labels separating Brubacher's arguments from distiller-created analytical tools; no education source files changed.",
     "report": "audit/sources/BRUBACHER-M133-SEVEN-CARD-REVIEW-2026-12-26.md",
     "evidence_limits": "The user's exact Chinese translation and source text were not found in the accessible Library; page-level collation remains pending."
+  },
+  "goodlad_m134_seven_card_review": {
+    "date": "2026-12-26",
+    "status": "static_content_review_complete_primary_page_collation_pending",
+    "cards": 7,
+    "severity": {
+      "severe": [
+        "reform-root-audit",
+        "sameness-alert",
+        "simultaneous-renewal"
+      ],
+      "high": [
+        "evaluation-depth-audit",
+        "goal-focus-audit",
+        "subject-integration-check",
+        "talk-ratio-mirror"
+      ]
+    },
+    "severe_findings": [
+      "The 38-school/1,016-classroom study is generalized beyond its maximum-diversity small sample; it was not a national random sample.",
+      "NNER launched in 1986, after A Place Called School (1984), so presenting NNER as a case in that book is chronologically wrong.",
+      "Later critics (Apple, Fullan, Cuban, Ravitch) are combined into a distiller-created four-lens critique, not established as Goodlad's own framework.",
+      "TIMSS video research is claimed to confirm Goodlad without specific study/coding evidence."
+    ],
+    "disposition": "all_seven_require_revision; distinguish original 1984 study from later renewal work and analyst-built tools; no education source files changed.",
+    "report": "audit/sources/GOODLAD-M134-SEVEN-CARD-REVIEW-2026-12-26.md",
+    "evidence_limits": "Original Chinese translation/source text not found in accessible Library; page-level quotation and coding verification pending."
   }
 }
