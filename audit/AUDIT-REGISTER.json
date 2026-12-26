@@ -1762,10 +1762,10 @@
   "last_recheck": "2026-12-25: completed static trigger/negative-misuse review of all ten Kohlberg m85/m86 Skills; formal MJI simulation, blinded double-scoring, and inter-rater reliability tests remain pending.",
   "lastRecheck": "2026-12-26: completed E0 known-answer desk test of Kohlberg m85/m86 using five published examples; independently reviewed current education PR #1 head 3bfd6be; PR remains Draft and not merge-ready due m168 source-number regressions, m132 source mislabel, m154 trigger-boundary conflict, m119 dangling GRASPS reference, stale indexes, and incomplete MJI Form A/B/C restriction. Formal MJI, trained independent double scoring, and inter-rater reliability remain pending.",
   "chen_heqin_1925_source_recheck": {
-    "status": "in_progress_primary_text_recheck",
+    "status": "1925_lower_scan_identified_page_collation_pending",
     "findings": {
-      "nephews_observation": "1933 reprint lower vol., ch.11 printed pp.11-12: 27 days, 357 questions (A=238, B=119); later secondary source's 270 days conflicts. 1925 first-edition page comparison pending.",
-      "smith_hall_questionnaire": "1933 reprint lower vol., ch.11 printed pp.4-5: Smith and Hall, 1895 questionnaire, 1,247 answers received. This is an external study cited by Chen Heqin, not his own sample; 1925 first-edition page comparison pending.",
+      "nephews_observation": "1925 lower-volume scan located; page-level collation not yet completed. Do not settle 27 vs 270 from the 1933 reprint or later secondary citation alone.",
+      "smith_hall_questionnaire": "1925 lower-volume scan located; exact source attribution and 1,247-answer figure still require page-level collation and, ideally, the original Smith/Hall study.",
       "knowledge_test": "1933 reprint lower vol., ch.14 printed pp.102-103: 568 children; grade totals 276+187+105=568. 1925 first-edition page comparison pending."
     },
     "report": "audit/sources/CONFLICT-0003-DEVELOPMENTAL-MODELS-PARTIAL-REVIEW-2026-12-25.md",
@@ -1775,7 +1775,17 @@
       "skills/cangjie-m168-continuous-observation-diary/SKILL.md",
       "skills/cangjie-m168-theory-case-conclusion/SKILL.md"
     ],
-    "limits": "The 1925 lower-volume scan metadata is verified, but page-level image collation against the 1925 copy is not yet complete. The directly readable page text used in this correction is from the 1933 reprint."
+    "limits": "The 1925 lower-volume scan metadata is verified, but page-level image collation against the 1925 copy is not yet complete. The directly readable page text used in this correction is from the 1933 reprint.",
+    "scan_identified": {
+      "title": "兒童心理之研究 下",
+      "author": "陈鹤琴",
+      "publisher": "商务印书馆",
+      "year": 1925,
+      "pages": 421,
+      "source": "Wikimedia Commons file SSID-13649283",
+      "url": "https://commons.wikimedia.org/wiki/File:SSID-13649283_%E5%85%92%E7%AB%A5%E5%BF%83%E7%90%86%E4%B9%8B%E7%A0%94%E7%A9%B6_%E4%B8%8B.pdf",
+      "status": "scan metadata verified; relevant page images not yet collated"
+    }
   },
   "chen_heqin_1930_reprint_recheck": {
     "status": "partial_primary_text_verified",
@@ -1972,17 +1982,19 @@
     "changed_files": 20,
     "merge_ready": false,
     "blockers": [
-      "m168 27/270 observation-period conflict",
-      "m168 Smith/Hall 1,247 claim unsupported and reappearing",
-      "m132 parsing-manuscript text mislabeled as original",
-      "m154 stage-label trigger contradicts boundary",
-      "m119 dangling GRASPS reference after main deletion",
-      "catalog/SKILL-INDEX/README stale after two intentional deletions",
-      "m85 MJI Form A/B/C validation restriction incomplete"
+      "m168 27/270 observation-period conflict remains unresolved; 1925 first-edition lower-volume scan has now been located, but page-level collation is pending",
+      "m168 Smith/Hall 1,247-answer claim lacks a verified primary-source page and remains stated as fact in two cards",
+      "m132 six of seven R sections still mislabel parsing/distiller summaries as original text; only indicator-audit is corrected in PR",
+      "m132 3-4 month and 4-5 year examples remain without task/sample/page-level anchors",
+      "m154 E-step partly corrected but A2 stage-diagnosis triggers remain",
+      "m119 WHERETO reference must be reconciled with the main-branch GRASPS deletion after branch sync",
+      "catalog/SKILL-INDEX/README still list deleted GRASPS and nine-window IDs and stale per-book counts",
+      "m85 MJI Form A/B/C specific three-dilemma validation restriction incomplete"
     ],
     "report_paths": [
       "audit/remediation/EDU-PR1-INDEPENDENT-REVIEW-2026-12-26.md",
-      "audit/remediation/EDU-PR1-REGRESSION-RECHECK-2026-12-26.md"
+      "audit/remediation/EDU-PR1-REGRESSION-RECHECK-2026-12-26.md",
+      "audit/remediation/EDU-PR1-SECOND-PASS-RECHECK-2026-12-26.md"
     ]
   },
   "edu_deleted_skill_reference_recheck": {
@@ -1996,12 +2008,19 @@
       "nine-window card claimed nine channels but listed eight"
     ],
     "remaining_dependencies": [
-      "cangjie-m119-whereto-planning still references deleted GRASPS Skill"
+      "cangjie-m119-whereto-planning references GRASPS; PR branch contains GRASPS only because it is behind main, while current main has deleted it"
     ],
     "pr_branch_fixes": [
       "four m168 Skills remove references to deleted nine-window Skill"
     ],
-    "index_state": "catalog.json and SKILL-INDEX.md still retain deleted IDs; regenerate after dependency cleanup",
-    "report_path": "audit/remediation/EDU-PR1-REGRESSION-RECHECK-2026-12-26.md"
+    "index_state": "catalog.json, SKILL-INDEX.md and README.md still list deleted GRASPS and nine-window IDs; counts must be regenerated after branch sync and dependency cleanup.",
+    "report_path": "audit/remediation/EDU-PR1-REGRESSION-RECHECK-2026-12-26.md",
+    "main_state": {
+      "main_has_grasps": false,
+      "main_has_nine_window": false,
+      "pr_branch_has_grasps": true,
+      "pr_branch_has_nine_window": false,
+      "note": "PR branch is behind main; reconcile dependency and regenerate catalog/index after syncing."
+    }
   }
 }
