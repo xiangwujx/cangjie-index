@@ -2769,6 +2769,114 @@
       "status": "open",
       "evidence": "Signals such as 'I don't care', 'I can't remember', silence, or topic changes can arise from many causes beyond defensive exclusion. The Skill's exercise to write down three unwanted memories can encourage hidden-trauma inference without adequate assessment.",
       "disposition": "Treat defensive exclusion as one hypothesis; require context, longitudinal pattern, corroboration, and alternative explanations; remove generic memory-probing exercise absent consent and appropriate support. See CONFLICT-0027."
+    },
+    {
+      "id": "SRC-0111",
+      "category": "source_traceability",
+      "title": "m147 declared OECD analysis manuscript and exact report/section attribution are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m147 Skills declare 《理解脑：学习科学的诞生》.md, but the complete education main tree contains no matching source manuscript/book folder. The OECD 2007 report contains multiple parts/contributed sections, while source anchors mostly point to internal analysis sections and do not consistently identify contributor/page.",
+      "disposition": "Restore/version the analysis manuscript, specify the OECD publication, map internal headings to report pages/sections, and add contributor names for Part II claims. See audit/conflicts/CONFLICT-0028-OECD-UNDERSTANDING-THE-BRAIN-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0112",
+      "category": "theory_provenance",
+      "title": "m147 neuronal-recycling theory lacks its originating Dehaene and Cohen source record",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The OECD report cites and summarizes neuronal recycling, but the hypothesis is associated with Dehaene and Cohen, including their 2007 Neuron article; m147 records only OECD and obscures the originating theory source.",
+      "disposition": "Add Dehaene & Cohen (2007) as a separate primary source; cite OECD 2007 for its synthesis and distinguish original hypothesis from later summary/refinement. See CONFLICT-0028."
+    },
+    {
+      "id": "METH-0111",
+      "category": "authorship_attribution",
+      "title": "m147 five-step inquiry loop and purported original quote are distiller-created, not OECD procedures",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The question→evidence→interpretation→test→return loop is not an OECD author-prescribed procedure in Chapter 7, and 'mechanism terms must be translated into operational variables' is not verified as a verbatim sentence in the report.",
+      "disposition": "Remove original-quote label; classify the sentence as synthesis and the five-step loop as distiller workflow inspired by reciprocal exchange. See CONFLICT-0028."
+    },
+    {
+      "id": "METH-0112",
+      "category": "model_attribution",
+      "title": "m147 five-layer black-box model is an analyst framework and conflicts with the four-layer evidence model in another Skill",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The five-layer neural/cognitive/behavior/context/institution map is not established as a formal OECD taxonomy; m147-inquiry-five-step separately uses four layers and omits institution without explaining the relationship.",
+      "disposition": "Label five-layer map as distiller operationalization, reconcile four/five layers, and do not attribute it to OECD without direct page evidence. See CONFLICT-0028."
+    },
+    {
+      "id": "METH-0113",
+      "category": "source_example_integrity",
+      "title": "m147 hypothetical scenarios are placed under book applications and may be mistaken for OECD cases",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The brain-memory training, 30-day experiment, two-group reading-score, and robotics-choice examples are analyst scenarios, some explicitly hypothetical, not cases documented in the 2007 report.",
+      "disposition": "Move to 'distiller hypothetical cases/transfer applications'; reserve source-case labels for report examples with page references. See CONFLICT-0028."
+    },
+    {
+      "id": "METH-0114",
+      "category": "conceptual_boundary",
+      "title": "m147 neuronal recycling is generalized from specific cultural skills into a universal neural-design rule",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill extends neuronal recycling from domains such as reading and number to a broad rule for all new cultural learning and suggests direct classroom mapping of new content onto old circuits. The hypothesis does not imply simple one-to-one mappings or teacher-controlled neural engineering.",
+      "disposition": "Preserve domain scope and constraints; label neural mapping as analogy, not intervention recipe; do not infer an individual's neural route from classroom behavior. See CONFLICT-0028."
+    },
+    {
+      "id": "METH-0115",
+      "category": "claim_boundary",
+      "title": "m147 plasticity summary risks turning 'no universal learning deadline' into 'no critical periods'",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The report distinguishes specific sensitive windows and developmental constraints from a single universal deadline; some compressed Skill wording 'no human critical period' may be read as denying all critical periods in human development.",
+      "disposition": "Use 'no single universal critical-period deadline for human learning'; distinguish critical/sensitive periods, systems, and abilities; avoid claiming equal plasticity at all ages. See CONFLICT-0028."
+    },
+    {
+      "id": "METH-0116",
+      "category": "evidence_freshness",
+      "title": "m147 2007 neuromyth list is used as an exhaustive current checklist without evidence updating",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skill uses the OECD 2007 neuromyth list as present-day exhaustive guidance, but evidence has evolved; sleep consolidation/targeted memory reactivation and the precise meaning of learning-styles claims need updated wording and current systematic reviews.",
+      "disposition": "Date-stamp as OECD 2007 list; distinguish disproven myths, oversimplifications, and active research; update current claims with systematic reviews. See CONFLICT-0028."
+    },
+    {
+      "id": "METH-0117",
+      "category": "method_attribution",
+      "title": "m147 reversible-choice and learning-ecology protocols are distiller policies, not OECD prescriptions",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "open",
+      "evidence": "The high-challenge/reversible-choice/support triad, five-day ecology log, and sleep-review/consolidation/retrieval cycle are practical operationalizations; the OECD report supports underlying factors but does not prescribe these exact procedures.",
+      "disposition": "Label as distiller tools; cite independent research for specific routines and avoid presenting one fixed log/cycle as universally optimal. See CONFLICT-0028."
     }
   ],
   "change_log": [
