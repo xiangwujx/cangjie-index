@@ -332,3 +332,15 @@
 - 最新分支head f6b2ae43685c7f7027cdd8ad540ee34eb5adf3fb；相对main ahead 455、behind 1；差异134个文件（131张Skill＋3个目录/索引文件）。
 - PR #1描述已同步m64范围，仍Open/Draft/未合并；workflow runs=0，combined status entries=0，无CI结果。
 - 下一项：教育学m65，继续逐库逐组审计。
+
+
+## 2026-12-26｜教育学m65《The Sovereign Child》七卡审计
+
+- 来源：Aaron Stupple with Logan Chipkin, *The Sovereign Child*, Conjecture Institute, 2025-01-13；ISBN 9781544547978 / 9781544547985。
+- 官方PDF核对：作者明确说建议来自认识论而非实证研究；家庭例子是轶事；不存在唯一最佳育儿方式；书中内容不构成医疗或精神医学建议。
+- 七张Skill全部回读并修订：知识主权、退出权、规则自反性、稀缺祛魅、第三选项、自愿行为指标、双赢解题。
+- 关键纠正：作者把规则特指为儿童无法退出的规则；Foul Four是概念分类；冰淇淋案例为连续数月的家庭轶事；删除内感受器归因；限制稀缺假设的临床迁移；“one of the best indicators”不是唯一指标；原书称四步过程并否认算法，八检查点属于蒸馏者扩展。
+- 更新m65 catalog、README、SKILL-INDEX书目信息；审计报告追加第74节。
+- 最新分支head c55232ae025e5bd42e20bd9d1b1c27d86f5a0f1e；相对main ahead 506、behind 1；差异141个文件（138张Skill＋3个目录/索引文件）。
+- PR #1描述已同步m65范围，仍Open/Draft/未合并；workflow runs=0，combined status entries=0，无CI结果。
+- 下一项：教育学m66，继续逐库逐组审计。
