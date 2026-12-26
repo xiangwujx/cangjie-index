@@ -211,3 +211,13 @@
 - 最新head：`e854fd1a119bbbd06f56a5eb9da4a45c55156e5f`；相对main ahead 250、behind 1。
 - PR仍Open/Draft/未合并；latest head workflow runs=0、combined status entries=0，无CI结果。
 - 当前mergeable=false；不执行rebase、merge或force update。
+
+
+## 2026-12-26｜Flavell m132七卡版本、章节与理论边界整改
+
+- 核对2002年第四版作者、ISBN、九章结构及页码范围；更新各Skill source_chapter。
+- 将导论九种理论视角与蒸馏者六项短名单分开；三因约束框架、九步诊断闭环标为蒸馏者综合。
+- 将发展年龄点分列到Flavell 1993、Flavell et al. 1983、Baillargeon 1987；指标审查另列Piaget 1952与Baillargeon 1987。
+- 元认知补入Flavell 1979独立论文与教材第七章Metamemory；三元操作系统标为蒸馏者框架。
+- 理论变化卡修正旧理论崩塌和认知冲突必要性等过度推论。
+- 修订m132七张Skill，更新catalog/README并重新生成SKILL-INDEX；审计报告追加第63节，当前状态文件追加第21节。
