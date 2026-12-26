@@ -2142,5 +2142,35 @@
     "disposition": "all_seven_require_revision; retain tools but relabel distiller synthesis, remove unsupported data and examples; no source repository files changed.",
     "report": "audit/sources/FLAVELL-M132-SEVEN-CARD-REVIEW-2026-12-26.md",
     "evidence_limits": "Full Cognitive Development 4th edition primary text/page images unavailable in accessible Library; book metadata checked externally; page-level quotations and case provenance remain unverified."
+  },
+  "brubacher_m133_seven_card_review": {
+    "date": "2026-12-26",
+    "status": "static_content_review_complete_edition_and_page_collation_pending",
+    "cards": 7,
+    "severity": {
+      "severe": [
+        "five-step-legitimacy-loop",
+        "meaning-community-lens"
+      ],
+      "high": [
+        "academic-freedom-boundary",
+        "common-base-point",
+        "limited-courage",
+        "two-pole-map"
+      ],
+      "medium_high": [
+        "experience-over-logic"
+      ]
+    },
+    "findings": [
+      "The five-step legitimacy loop is a distiller-created workflow, not established as Brubacher's own named procedure.",
+      "The 'University as a Church' chapter's secular-church metaphor is extended into quasi-faith and meaning-production claims beyond verified author wording.",
+      "Several R sections mix quotations, paraphrases and distiller synthesis; page numbers are not tied to a specified edition/translation.",
+      "1977 first edition and 1982 revised edition are not distinguished in source metadata.",
+      "The Holmes aphorism is a quotation by Oliver Wendell Holmes as cited by Brubacher, not Brubacher's original wording."
+    ],
+    "disposition": "all_seven_require_revision; retain with clear labels separating Brubacher's arguments from distiller-created analytical tools; no education source files changed.",
+    "report": "audit/sources/BRUBACHER-M133-SEVEN-CARD-REVIEW-2026-12-26.md",
+    "evidence_limits": "The user's exact Chinese translation and source text were not found in the accessible Library; page-level collation remains pending."
   }
 }
