@@ -3537,6 +3537,102 @@
       "status": "open",
       "evidence": "New-employee onboarding and personal entry into a field are distiller transfer scenarios; the medical-student hospital internship is not among the 1991 book's core cases. Actual book cases include midwives, tailors, quartermasters, meat cutters, and non-drinking alcoholics.",
       "disposition": "Move generic scenarios to distiller transfer/hypothetical applications; reserve book-case labels for documented examples with chapter/page references. See CONFLICT-0035."
+    },
+    {
+      "id": "SRC-0161",
+      "category": "source_traceability",
+      "title": "m156 declared Life in Classrooms manuscript and exact 1968/1990 edition are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m156 Skills declare 《课堂生活》.md, but the complete education main tree contains no matching manuscript/book folder. Internal F1-F4 and 'time structure chapter' anchors do not match the actual book structure; the Skills do not consistently distinguish 1968 first edition from 1990 reissue.",
+      "disposition": "Restore/version the source manuscript, specify edition, map internal headings to the five actual chapters and original pages, and label R items P/S/O/T. See audit/conflicts/CONFLICT-0036-JACKSON-LIFE-IN-CLASSROOMS-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0162",
+      "category": "intellectual_history",
+      "title": "m156 hidden-curriculum Skill incorrectly says the concept was not Jackson's invention",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Jackson used the term in a 1966 article and explicitly formulated it in Life in Classrooms (1968); he is widely credited with coining/first formulating the term, although broader conceptual antecedents existed.",
+      "disposition": "Distinguish the term/first explicit formulation from earlier conceptual antecedents; avoid categorical 'not invented by Jackson'; cite 1966 and 1968 sources. See CONFLICT-0036."
+    },
+    {
+      "id": "METH-0161",
+      "category": "method_attribution",
+      "title": "m156 five-step classroom-observation procedure is distiller-created, not Jackson's own observation method",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The five-step time/people/evaluation/power/hidden-curriculum protocol is anchored to internal analysis. Jackson's own introduction describes exploratory observation, no initial fixed plan, a shift from counting to immersion, and unpredictable interpretation.",
+      "disposition": "Label as distiller-created protocol and keep Jackson's actual exploratory research process distinct. See CONFLICT-0036."
+    },
+    {
+      "id": "METH-0162",
+      "category": "source_chronology",
+      "title": "m156 four critical lenses are later external critiques, not named opponents in the 1968 book",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Apple, Willis, Mehan, and Stigler/Hiebert's works postdate Jackson's 1968 book; the Skill's A1 section labels later works as book applications and source locator points to internal analysis.",
+      "disposition": "Rename as later external critiques/comparisons; add separate primary sources; do not call them Jackson's named opponents or book cases. See CONFLICT-0036."
+    },
+    {
+      "id": "METH-0163",
+      "category": "conceptual_boundary",
+      "title": "m156 praise-economy/currency framework is a distiller metaphor, not Jackson's named model",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Jackson discusses evaluation, praise/reproof, public/private judgment, and student adaptation, but does not establish a formal praise economy or use inflation/scarcity as its mechanism; those are the distiller's economic metaphors.",
+      "disposition": "Label currency/inflation/scarcity as distiller metaphors; attribute only source-grounded evaluation and praise analysis to Jackson; cite Deci separately for overjustification. See CONFLICT-0036."
+    },
+    {
+      "id": "METH-0164",
+      "category": "conceptual_misinterpretation",
+      "title": "m156 power-attention Skill shifts Jackson's command over student attention into who receives teacher attention",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Jackson's direct power claim is teacher authority as command over what students attend to; scarcity/distribution of teacher attention among students is discussed under crowds/delay. The Skill combines these distinct mechanisms.",
+      "disposition": "Distinguish power-based attention control from crowding-related scarcity of teacher attention; label allocation among students as distiller extension. See CONFLICT-0036."
+    },
+    {
+      "id": "METH-0165",
+      "category": "source_locator_integrity",
+      "title": "m156 waiting audit invents a separate time-structure chapter and overstates source status of its protocol",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The actual Chapter 1 is The Daily Grind and discusses delay, denial, interruption, social distraction, and waiting; there is no separate time-structure chapter or author-prescribed five-step waiting audit.",
+      "disposition": "Cite Chapter 1's delay/waiting discussion; label the five-step waiting audit as distiller operationalization. See CONFLICT-0036."
+    },
+    {
+      "id": "METH-0166",
+      "category": "source_example_integrity",
+      "title": "m156 A1 labels later critiques, internal procedures, and generic applications as book cases",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Meeting design, family time audit, praise-inflation examples, five-step protocol, Apple/Willis critiques are external or distiller applications. The '40 students' case is not the cited passage; Jackson describes a teacher managing approximately 25–30 children.",
+      "disposition": "Move external examples to distiller transfer/hypothetical applications or later critiques; correct or qualify the class-size figure; reserve book-case labels for original page-supported observations. See CONFLICT-0036."
     }
   ],
   "change_log": [
