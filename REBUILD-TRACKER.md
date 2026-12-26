@@ -18,7 +18,7 @@
 
 | 顺序 | 学科库 | 仓库 | 起始书目 | 起始编号/说明 | 状态 |
 |---:|---|---|---|---|---|
-| 1 | 教育学 | cangjie-edu-skills（新库目录：new-library/） | 杰罗姆·西摩·布鲁纳《教育过程》 | m58 | 原著来源已记录；7 个新 Skill 初稿已写回，待验收 |
+| 1 | 教育学 | cangjie-edu-skills（新库目录：new-library/） | 杰罗姆·西摩·布鲁纳《教育过程》 | m58 | 原著来源已记录；27 个新 Skill 候选已写回，内容级验收进行中 |
 | 2 | 心理学 | cangjie-psych-skills | B. F. 斯金纳《超越自由与尊严》 | m186 | 未开始 |
 | 3 | 哲学 | cangjie-philosophy-skills | J. B. Bury《思想自由史》 | 第 1 项 | 未开始 |
 | 4 | 经济学与金融 | cangjie-economics-skills | 阿比吉特·班纳吉、埃斯特·迪弗洛《贫穷的本质》 | 第 1 项 | 未开始 |
@@ -43,10 +43,10 @@
 - 已核实书目：Jerome S. Bruner, *The Process of Education*，初版 1960，Harvard University Press；英文原著，初版书目记录约 97 页。
 - 原文来源进展：已找到可检索的 1960 年 Vintage Books / Random House 扫描文本，版权页标示 ©1960 President and Fellows of Harvard College，并注明系经 Harvard University Press 安排重印；文件托管于非出版社域名，故记录为可读取的版本扫描件，不将托管方描述为官方馆藏。另取得 JSTOR 1977 Revised Edition 的正式章节目录与 De Gruyter / Harvard University Press 数字版信息，用于版本及目录交叉核对。
 - 已在教育学仓库建立来源记录：sources/m58-bruner-primary-source.md。
-- 当前阶段：已按用户最新指示停止旧 Skill 审计；在教育学仓库内建立独立新库目录 `new-library/`，包含 README、FRAMEWORK、SKILL-INDEX、原著来源档案及 7 个新 Skill 文件。七张均为依据 1960 年英文原著形成的首轮蒸馏稿，已写回 GitHub。
-- 当前 Skill 文件：`new-library/skills/m58/` 下 7 张；索引：`new-library/SKILL-INDEX.md`；来源：`new-library/sources/m58-bruner-the-process-of-education-1960.md`。
+- 当前阶段：已按用户最新指示停止旧 Skill 审计；在教育学仓库内建立独立新库目录 `new-library/`，包含 README、FRAMEWORK、SKILL-INDEX、原著来源档案及 27 个新 Skill 文件。七张均为依据 1960 年英文原著形成的首轮蒸馏稿，已写回 GitHub。
+- 当前 Skill 文件：`new-library/skills/m58/` 下 27 张候选；索引：`new-library/SKILL-INDEX.md`；证据矩阵：`new-library/sources/m58-claim-evidence-matrix.md`；来源：`new-library/sources/m58-bruner-the-process-of-education-1960.md`。
 - 本书尚未完成验收，不计入完成数量。待完成全书章节覆盖复核、关键主张与页码校对、文件回读检查及索引一致性检查后，才标记完成。
-- 下一步：继续按原著逐章检查新库 7 张 Skill 的覆盖与准确性；不打开、不审计旧 Skill。
+- 下一步：完成 27 张 Skill 的逐条原著证据、归属、页码、边界与覆盖验收；不打开、不审计旧 Skill。
 
 ## 待核问题
 
@@ -254,3 +254,15 @@
 - 来源档案已覆盖六章的章节方法单元补充记录。
 - Skill 5 与 Skill 27 的分工已明确：学习动机 vs 长短期目标的时间结构；Skill 12 与 Skill 26 的分工已明确：榜样示范 vs 对学生探索性错误的双重反馈；Skill 13 与 Skill 27 的分工已明确：教育目标多维平衡 vs 长短期目标双向校准。
 - 以上仅为索引和结构一致性检查，不代表 27 条原著主张与页码已全部完成内容级验收。m58 仍未完成，完成书数为 0。
+
+
+## 2026-12-27 m58 内容级验收继续
+
+- 当前书目仍为教育学 m58：Jerome S. Bruner, *The Process of Education*（1960）。候选 Skill 共 27 条；整本验收未通过，完成书数仍为 0。
+- 本轮实际回读并核对了 Skill 2、6、9、12、17、22、23、25、27 的文件内容及证据边界。该清单仅表示本轮已复核，不表示其余条目已验收。
+- Skill 9 原标题“学习事件结构与认知负荷安排”容易把后来的认知负荷理论追溯归于 Bruner。已改为“学习事件结构与信息密度设计”，并在文件与矩阵中增加术语边界。Skill 文件提交：dd9d02cea55e866af392aa59d6117668b3c3843e；索引提交：7e60e01af6d1c2fde554a5934073deea4ba9ba36。
+- Skill 12 的“教师学习空间/制度支持”与 Skill 21 有部分职责交叉。已将 Skill 12 收敛为教师如何示范持续学习行为，并明确工作条件、资源与制度保障归 Skill 21。Skill 文件提交：3cf4731c777d94cbb32aed62f55638e1ce593067。
+- Skill 17 的“适度问题”来自 David Page 的数学教学经验，由 Bruner 在报告中引用和讨论。已在证据矩阵中明确归属，防止误归为 Bruner 原创。矩阵相关提交：e08c6a8e64817b5fc61050944ed7f1ed218fe90a。
+- README 目录说明的候选数量仍写 17，已修正为 27。README 提交：733a48e2171868855e5c069585cc2399932431d6。
+- 证据矩阵同时同步了 Skill 12 与 Skill 21 的边界，最新矩阵提交：54d088a33eab3c5f078f827c7aca4b9fa6ee9ef7。
+- 当前检查结论：以上是内容与边界修订，不代表 27 条已全部验收。下一步继续核对尚未回读的 Skill，重点检查每项“原著明示”是否准确对应原文、作者/会议成员归属是否清楚、流程是否被误写为作者原文方法，以及技能间是否仍有实质重复。旧 Skills 未审计、未引用、未修改。
