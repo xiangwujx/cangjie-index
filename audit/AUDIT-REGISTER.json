@@ -2877,6 +2877,114 @@
       "status": "open",
       "evidence": "The high-challenge/reversible-choice/support triad, five-day ecology log, and sleep-review/consolidation/retrieval cycle are practical operationalizations; the OECD report supports underlying factors but does not prescribe these exact procedures.",
       "disposition": "Label as distiller tools; cite independent research for specific routines and avoid presenting one fixed log/cycle as universally optimal. See CONFLICT-0028."
+    },
+    {
+      "id": "SRC-0118",
+      "category": "source_traceability",
+      "title": "m148 declared LY.md source manuscript and exact Beyond IQ Chinese edition are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "All seven m148 Skills declare 《超越智商》LY.md, but the complete education main tree contains no matching manuscript/book folder. Metadata uses two Chinese titles without consistent translator/publisher/year/edition; Skills state pages are unverified while V1 is marked complete.",
+      "disposition": "Restore/version LY.md, identify the exact Chinese edition/translation and 1985 English edition, map original chapters/pages, label R items P/S/O/T, and downgrade V1 until page verification. See audit/conflicts/CONFLICT-0029-STERNBERG-BEYOND-IQ-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0119",
+      "category": "source_provenance",
+      "title": "m148 uses Sternberg's 1984 theory article and earlier componential research without separate source records",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Some claims in the falsifiability/novelty Skills are more directly documented in Sternberg's 1984 'Toward a Triarchic Theory' article; componential analysis originates in earlier 1977/1983 research, while the 1985 book synthesizes them. Metadata lists only the book.",
+      "disposition": "Add Sternberg 1984 and earlier componential-analysis studies as separate sources; distinguish original research, 1985 synthesis, and distiller critique. See CONFLICT-0029."
+    },
+    {
+      "id": "METH-0118",
+      "category": "conceptual_misinterpretation",
+      "title": "m148 novelty-automatization Skill reverses Sternberg's measurement logic by claiming the middle segment is most informative",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill says too-new and too-familiar tasks do not show intelligence and the middle is most informative. Sternberg says for many but not all tasks the two may form a continuum, with early novelty and later automatization both informative measurement points.",
+      "disposition": "Correct to early novelty and later automatization as distinct informative points; preserve 'many but not all' and distinguish task difficulty, novelty, automatization, and intelligence measurement. See CONFLICT-0029."
+    },
+    {
+      "id": "METH-0119",
+      "category": "cross_source_misattribution",
+      "title": "m148 mischaracterizes Cognitive Load Theory as treating automatization as the final endpoint of teaching",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill claims Sweller sees automatization as the teaching endpoint. CLT treats automatization as reducing working-memory demands and freeing resources; it does not make it the final endpoint of all teaching. The m138 source review likewise separates automatization from transfer/adaptive learning.",
+      "disposition": "Remove the false opposition; describe CLT's role accurately and label possible rigidity from overlearning as a transfer risk, not a direct Sternberg law. See CONFLICT-0029."
+    },
+    {
+      "id": "METH-0120",
+      "category": "theory_integration",
+      "title": "m148 falsifiability audit overlooks Sternberg's explicit interfaces among subtheories and overstates absence of an integration mechanism",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Sternberg's 1984 article links adaptation/shaping/selection macrocomponents to componential microprocesses and connects novelty/automatization to contextual functioning; the 1985 book includes integration chapters. This does not prove full validation, but contradicts 'no connecting mechanism'.",
+      "disposition": "Assess whether the proposed interfaces are empirically adequate rather than claiming they do not exist; distinguish proposed integration from validated integration. See CONFLICT-0029."
+    },
+    {
+      "id": "METH-0121",
+      "category": "critical_method_accuracy",
+      "title": "m148 falsifiability critique overstates circularity and underplays Sternberg's explicit testable predictions",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Sternberg's 1984 paper explicitly discusses falsifiability and gives potential predictions (e.g. shaping/selection may be more intelligent than straightforward adaptation under conditions); componential models were tested with response-time/choice data. Contextual subtheory is least specified, but the entire theory is not thereby tautological.",
+      "disposition": "Separate subtheories by evidence/operationalization; describe contextual under-specification and contested criteria without calling the full theory unfalsifiable. See CONFLICT-0029."
+    },
+    {
+      "id": "METH-0122",
+      "category": "measurement_boundary",
+      "title": "m148 tacit-knowledge Skill treats demonstration as the only entry and failure to demonstrate as evidence of luck",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Tacit knowledge is context-specific and often non-explicit; demonstration is one elicitation route, not the only one. Failure in one demonstration can reflect task mismatch, anxiety, opportunity, or communication differences and does not prove prior success was luck.",
+      "disposition": "Use demonstration alongside scenario judgment, repeated performance, observation, and context history; replace 'can't demonstrate=luck' with 'current evidence insufficient'. See CONFLICT-0029."
+    },
+    {
+      "id": "METH-0123",
+      "category": "method_attribution",
+      "title": "m148 fixed/equal/zero competing-model labels and three-model minimum are not verified as Sternberg's canonical rules",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The book supports componential model specification and testing, but no exact page/study is provided for fixed/equal/zero as canonical named models or for a universal minimum of three alternatives; these are presented as inference but execution can appear author-prescribed.",
+      "disposition": "Label the model names and three-model minimum as distiller experimental-design heuristics unless exact original studies/pages are supplied. See CONFLICT-0029."
+    },
+    {
+      "id": "METH-0124",
+      "category": "audit_integrity",
+      "title": "m148 reports V1 source verification complete while admitting the primary text was not read page by page",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "All seven Skills report V1 ✓ while also saying the source was not read page by page and page numbers remain unverified; m148-falsifiability-audit also says named counter-views depend on secondary sources not yet checked.",
+      "disposition": "Downgrade V1 to partial/pending until exact edition and pages are verified; keep transfer utility V2 and counterintuitive insight V3 separate from source fidelity. See CONFLICT-0029."
     }
   ],
   "change_log": [
