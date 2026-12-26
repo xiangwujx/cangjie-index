@@ -2,7 +2,7 @@
 
 ## Scope and method
 
-Reviewed 28 Skills indexed under education-library clusters m122 (Erikson), m159–m161 (Piaget), and m80–m82 (Vygotsky). Read the relevant SKILL.md files from the education repository main branch and inspected its complete recursive tree (truncated=false; 1,794 paths). This is a targeted cluster audit, not a complete audit of the education repository.
+Reviewed 49 Skills across seven education-library clusters: m122 (Erikson), m159–m161 (Piaget), and m80–m82 (Vygotsky). Read the relevant SKILL.md files from the education repository main branch and inspected its complete recursive tree (truncated=false; 1,794 paths). This is a targeted cluster audit, not a complete audit of the education repository.
 
 ## Findings
 
