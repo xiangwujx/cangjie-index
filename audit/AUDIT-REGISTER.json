@@ -3969,6 +3969,114 @@
       "status": "open",
       "evidence": "The nine-step workflow, plant-corner eight-week outcomes, bear prompt, and train-to-Paris example are internal or distiller applications; the Paris utterance is not found in the searchable 1923 text. A1 headings/source locators can make them appear to be Piaget cases.",
       "disposition": "Relabel as distiller transfer/hypothetical applications; keep nine-step loop as a composite tool; reserve book-case labels for original observation and explainer/reproducer experiments with page references. See CONFLICT-0039."
+    },
+    {
+      "id": "SRC-0172",
+      "category": "source_traceability",
+      "title": "m160 source manuscript and chapter locators do not match Piaget's 1970 Genetic Epistemology",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "All seven Skills declare 《发生认识论原理》Y.md, absent from the education tree. Internal anchors 2.2, 3.4, 4.4, 7.1, 7.4, and section 9 are not the 1970 book's structure, which has four numbered chapters and a conclusion. The Skills also blend in later 1975 equilibration theory.",
+      "disposition": "Restore exact Y.md/Chinese edition; map internal anchors to the four actual chapters/pages; add separate 1975 and other Piaget sources. See audit/conflicts/CONFLICT-0040-PIAGET-GENETIC-EPISTEMOLOGY-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "METH-0190",
+      "category": "epistemic_validity",
+      "title": "m160 genetic-audit Skill overstates genesis as a warrant for validity",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Piaget distinguishes factual genesis questions from normative validity questions; psychologists explain transitions, while logicians or domain specialists judge whether one state of knowledge is superior. The Skill treats source tracing/self-construction as a reliability warrant.",
+      "disposition": "Use genetic analysis to explain formation, not certify truth; validate separately through logic, evidence, and domain expertise. See CONFLICT-0040."
+    },
+    {
+      "id": "METH-0191",
+      "category": "conceptual_misinterpretation",
+      "title": "m160 convergence-decision Skill turns developmental epistemology into a group-consensus rule",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Piaget's parallelism between logical/rational organization and psychological formative processes is recast as independent team judgments converging to prove validity; the 1970 book does not prescribe a group decision method or treat consensus as proof.",
+      "disposition": "Label independent-first/convergent-later as distiller decision protocol; separate from Piaget's developmental convergence and add sources for group decision methods. See CONFLICT-0040."
+    },
+    {
+      "id": "METH-0192",
+      "category": "theory_chronology",
+      "title": "m160 equilibration Skill imports later theory and contradicts itself about validity",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Detailed perturbation/regulation/compensation theory is developed more fully in Piaget's 1975 equilibration work, not as the m160 Skill's detailed mechanism in the 1970 lecture book. R calls equilibration a validity guarantee while I denies that it guarantees truth.",
+      "disposition": "Add the 1975 primary source; describe equilibration as cognitive reorganization, not validity guarantee; distinguish structural coordination from empirical/logical truth. See CONFLICT-0040."
+    },
+    {
+      "id": "METH-0193",
+      "category": "method_boundary",
+      "title": "m160 conflict-design Skill mistakes a research task for a teaching intervention and overstates contradiction as the only driver",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Conservation tasks are experimental/clinical probes of children's reasoning, not automatically pedagogical interventions. Later equilibration includes perturbations and compensations, not only explicit contradiction; the 'free exploration is betrayal' claim is polemical and unsupported.",
+      "disposition": "Label conflict design as a distiller pedagogical application; distinguish assessment from instruction; describe perturbation/compensation more accurately and do not require manufactured conflict in every lesson. See CONFLICT-0040."
+    },
+    {
+      "id": "METH-0194",
+      "category": "method_attribution",
+      "title": "m160 five-step genesis loop is a distiller synthesis, not a five-step method in Piaget's book",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The classify→schema→conflict→direction→validity workflow is marked as inference in R, but I calls it the book's method; the 1970 book has four lecture chapters and no such educational workflow. Its final validity step also conflicts with Piaget's distinction between genesis and normativity.",
+      "disposition": "Label as distiller synthesis; separate from Piaget's genetic method; replace validity confirmation with independent logical, empirical, and transfer checks. See CONFLICT-0040."
+    },
+    {
+      "id": "METH-0195",
+      "category": "method_attribution",
+      "title": "m160 schema-governance Skill presents distiller metaphors and routines as Piaget's model",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "'Assimilation as consumption/accommodation as production', the learning-ceiling formula, and the schema-obituary ritual are distiller metaphors/tools, not an author-provided governance method in the 1970 lecture book.",
+      "disposition": "Label metaphors and routines as distiller operationalizations; cite specific Piaget sources for schema/assimilation/accommodation; retain boundaries on when schema reconstruction is needed. See CONFLICT-0040."
+    },
+    {
+      "id": "METH-0196",
+      "category": "taxonomy_boundary",
+      "title": "m160 knowledge-dichotomy Skill makes physical/logico-mathematical forms too exhaustive and separate",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The 1970 book distinguishes physical abstraction from objects and logico-mathematical abstraction from coordinated actions, but they are interdependent in actual inquiry. Piaget's broader work also distinguishes social/conventional knowledge; the Skill applies a two-bin taxonomy to any knowledge claim.",
+      "disposition": "Present the two forms as important analytic distinctions, not exhaustive universal bins; allow mixed knowledge and add social/conventional knowledge when relevant. See CONFLICT-0040."
+    },
+    {
+      "id": "METH-0197",
+      "category": "source_example_integrity",
+      "title": "m160 A1 workflows and modern applications are presented as Piaget book cases or methods",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "Monthly conflict quotas, team convergence decisions, schema obituaries, personal source audits, learning-method cards, and the five-step genesis loop are distiller tools/modern applications; some genuine examples such as pebble counting and simultaneity should be separated.",
+      "disposition": "Relabel modern workflows as distiller applications; reserve book-case labels for examples actually in the 1970 lectures with page references; distinguish 1970 source, later Piagetian theory, and implementation tools. See CONFLICT-0040."
     }
   ],
   "change_log": [
