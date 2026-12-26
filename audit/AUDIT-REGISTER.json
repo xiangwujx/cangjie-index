@@ -1281,6 +1281,42 @@
       "status": "accepted",
       "evidence": "m128-mirror-moment frames a child's emotional outburst as a reflection of a parent's unconscious/unprocessed emotions and attributes a six-year-old child's aggression to the mother's layoff anxiety. Although the Skill cautions that the mirror is not a verdict, its worked explanation privileges the parent's state without independently testing child-developmental, relational, sensory, health, school or situational explanations. See CONFLICT-0010.",
       "disposition": "Use the mirror as an adult self-reflection prompt, not a causal verdict. Separate observable behavior, adult emotional response, interaction hypotheses and independent evidence about the child. No original Skill edits."
+    },
+    {
+      "id": "SRC-0037",
+      "category": "source_attribution",
+      "title": "m129 analyst summaries and operational rules are repeatedly labelled as original quotations without exact edition/page evidence",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted",
+      "evidence": "m129-mistaken-goal-decoder, democratic-meeting-ritual, encouragement-not-praise, solution-focus-3r1h and repair-over-blame contain synthesized formulations labelled 【原文】. Their locators point to internal analysis headings; no exact edition/page is supplied, and the declared 《正面管教》.md source file is absent from the complete main-branch tree (1,794 paths; truncated=false). See CONFLICT-0011.",
+      "disposition": "Retain 【原文】 only for exact wording verified against the specified edition/page; relabel summaries and operational rules as 【转述·推断】 or 【分析者操作化】. No original Skill edits."
+    },
+    {
+      "id": "METH-0019",
+      "category": "method_validity",
+      "title": "m129 treats workshop memory anecdotes and a two-week case result as empirical evidence of long-term punishment effects",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "accepted",
+      "evidence": "m129-connect-before-correct calls a lecture comparison of adults' forty-year-old memories of humiliation versus encouragement '经验证据' and generalizes about lifelong punishment costs; it also reports a child's throwing behavior disappeared after two weeks without punishment. No research design, sample, control, measurement or follow-up is identified. See CONFLICT-0011.",
+      "disposition": "Label as illustrative anecdotes/practitioner observations; remove empirical-evidence language and population-level causal claims unless identifiable studies support them. Specify case source, baseline, outcome measure and follow-up for the two-week result. No original Skill edits."
+    },
+    {
+      "id": "METH-0020",
+      "category": "method_validity",
+      "title": "m129 four mistaken goals risk being presented as a universal causal taxonomy for all misbehavior",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium",
+      "status": "accepted",
+      "evidence": "m129-mistaken-goal-decoder states '一切不当行为' is a mistaken pursuit of belonging and significance and treats adult feelings/first reactions as fingerprints of the child's goal. Later caveats correctly call the model heuristic, not clinical, and note mixed goals plus neurodevelopmental/trauma exceptions. The categorical opening is broader than the safeguards. See CONFLICT-0011.",
+      "disposition": "Present the four goals as one Adlerian interpretive framework for some recurring interaction patterns, not an exhaustive taxonomy. Treat adult feelings as hypothesis prompts, not diagnostic fingerprints; test alternative explanations. No original Skill edits."
     }
   ],
   "change_log": [
@@ -1598,6 +1634,10 @@
     {
       "date": "2026-12-26",
       "change": "Added SRC-0036 and METH-0018 after targeted review of m128 Ferrucci cluster (seven Skills). No original education-library Skill files modified."
+    },
+    {
+      "date": "2026-12-26",
+      "change": "Added SRC-0037, METH-0019 and METH-0020 after targeted review of m129 Jane Nelsen cluster (seven Skills). No original education-library Skill files modified."
     }
   ],
   "inventory": {
