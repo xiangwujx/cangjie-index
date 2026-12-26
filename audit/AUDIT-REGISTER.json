@@ -1569,6 +1569,102 @@
       "status": "open",
       "evidence": "The execution procedure requires no more than 3–5 core goals and mandates further merging above five, but this numeric threshold is not established as Goodlad's source prescription.",
       "disposition": "Label 3–5 as an optional facilitation heuristic; judge goal focus by hierarchy and coherence rather than a universal numeric cutoff. See CONFLICT-0015."
+    },
+    {
+      "id": "SRC-0046",
+      "category": "source_traceability",
+      "title": "m135 declared Hattie analysis manuscript and exact edition are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "All seven m135 Skills declare 《可见的学习》.md, but the complete education main tree contains no matching source manuscript/book folder. Cards cite internal analysis headings rather than stable original-book page anchors; exact Chinese/English edition and page mapping are absent.",
+      "disposition": "Restore/version the exact analysis manuscript and identify the 2009 edition/translation. Separate original-book material from later sources and label R items P/S/O/T. See audit/conflicts/CONFLICT-0016-HATTIE-VISIBLE-LEARNING-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0047",
+      "category": "source_attribution",
+      "title": "m135 feedback and know-thy-impact claims rely on separate/later Hattie works but are sourced only to Visible Learning 2009",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The feedback triplet derives from Hattie & Timperley 2007 The Power of Feedback; know-thy-impact framing is elaborated in Hattie's 2012 Visible Learning for Teachers. Current metadata declares only Visible Learning (2009).",
+      "disposition": "Add 2007 and 2012 works as separate source records with exact page anchors; distinguish each work's contribution. See CONFLICT-0016."
+    },
+    {
+      "id": "METH-0034",
+      "category": "construct_validity",
+      "title": "m135 interprets the d≈1.44 self-reported-grades influence as a causal self-assessment intervention effect",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The 2009 influence is self-reported grades/students' predictions or expectations of achievement, not a direct estimate of the causal effect of teaching self-assessment. The Skill upgrades predictive association into a manipulable intervention claim.",
+      "disposition": "Use '学生对自身成绩的预测/预期'; separate predictive validity/correlation from causal intervention effects and provide independent evidence for self-assessment teaching. See CONFLICT-0016."
+    },
+    {
+      "id": "METH-0035",
+      "category": "conceptual_boundary",
+      "title": "m135 conflates the three feedback questions with the four feedback levels and mislabels self-regulation",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Hattie & Timperley (2007) distinguish three questions from four levels: task, process, self-regulation, and self/person. The Skill collapses levels into task/process/self-feedback and confuses self-regulation with person-level feedback.",
+      "disposition": "Separate feed-up/feedback/feed-forward questions from the four levels; do not translate self-regulation as self-feedback; label the Chinese phrase as paraphrase. See CONFLICT-0016."
+    },
+    {
+      "id": "METH-0036",
+      "category": "decision_boundary",
+      "title": "m135 turns d≈0.40 hinge point into a rigid universal adoption threshold",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skills use d≈0.40 as a hard gate for prioritization, while Hattie's later explanation frames it as a starting point for discussion and requires consideration of variability, moderators, study quality, and implementation costs.",
+      "disposition": "Treat d≈0.40 as a heuristic reference, not a universal threshold; review context, design, uncertainty, outcome relevance, population, moderators, and costs. See CONFLICT-0016."
+    },
+    {
+      "id": "METH-0037",
+      "category": "decision_boundary",
+      "title": "m135 fixed resource-priority order is not established as Hattie's universal budget prescription",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The Skill presents teacher development > feedback > curriculum > hardware/class size as a default allocation order. An effect-size ranking does not establish a universal cost-effectiveness or budget order.",
+      "disposition": "Label the order as a provisional distiller heuristic and require local costs, baseline needs, implementation capacity, subgroup effects, and outcome priorities. See CONFLICT-0016."
+    },
+    {
+      "id": "METH-0038",
+      "category": "authorship_attribution",
+      "title": "m135 five-step evidence loop and four-question evidence audit are distiller-created operationalizations",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The five-step loop and four-question checklist are anchored to internal analysis headings; no evidence reviewed establishes these exact procedures as formal Hattie-prescribed methods.",
+      "disposition": "Relabel as distiller-created frameworks based on Hattie's evidence stance; cite independent methods sources for evidence freshness, subgroup analysis, and design appraisal. See CONFLICT-0016."
+    },
+    {
+      "id": "METH-0039",
+      "category": "statistical_comparability",
+      "title": "m135 treats standardized effect sizes as directly exchangeable across different research designs and outcomes",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "The Skills describe d as a universal common currency and rank effects, but standardization does not erase differences in design, comparator, outcome, population, moderators, study quality, or publication bias.",
+      "disposition": "Retain design/outcome/population/comparator/uncertainty metadata; distinguish correlation-heavy influences from intervention effects and do not infer causal budget priorities from rankings alone. See CONFLICT-0016."
     }
   ],
   "change_log": [
