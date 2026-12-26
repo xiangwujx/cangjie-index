@@ -3741,6 +3741,126 @@
       "status": "open",
       "evidence": "The three questions who benefits, who pays, and who controls access are a later political-economy lens, not a question set in Papert's 1980 book; A1 labels them as a book application while source_book lists only Papert.",
       "disposition": "Add the exact Selwyn source/year/page; label the three questions as a later distiller extension and keep separate from Papert's Proteus argument. See CONFLICT-0037."
+    },
+    {
+      "id": "SRC-0168",
+      "category": "source_traceability",
+      "title": "m158 declared Emile Y.md manuscript and exact Chinese edition are absent from the education repository tree",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "All seven m158 Skills declare 《爱弥儿》Y.md, but the complete education main tree contains no matching manuscript/book folder. Internal analysis headings are used as source locators; exact Chinese translation, translator, publisher/year, and page mapping are missing.",
+      "disposition": "Restore/version Y.md and exact Chinese edition; map internal headings to Books I–V and original pages; separate source propositions, later scholarship, and distiller operationalizations. See audit/conflicts/CONFLICT-0038-ROUSSEAU-EMILE-SKILLS-RECHECK-2026-12-26.md."
+    },
+    {
+      "id": "SRC-0169",
+      "category": "quotation_integrity",
+      "title": "m158 all seven R blocks label distiller formulas/summaries as original without original-page locators",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Capacity≥desire, consequence-feedback loop, negative education first principle, inner/outer diagnosis, premise review, three-education alignment, and maturity-window statements are summaries or distiller formulations anchored to internal analysis headings rather than exact original pages.",
+      "disposition": "Reclassify as paraphrase/distiller synthesis; reserve original quote labels for exact text with translation and page; preserve Rousseau's actual equilibrium and three-education wording. See CONFLICT-0038."
+    },
+    {
+      "id": "METH-0175",
+      "category": "conceptual_misinterpretation",
+      "title": "m158 freedom=capacity≥desire formula distorts Rousseau's equilibrium argument",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Rousseau says happiness consists in decreasing the difference between desires and powers and establishing equilibrium; a conscious being whose powers equal desires would be happy. The Skill's capacity≥desire inequality and annual ratio are distiller operationalizations, not exact source formula.",
+      "disposition": "Use equilibrium/balance as source claim; label inequality, FIRE, and organizational ratios as distiller heuristics. See CONFLICT-0038."
+    },
+    {
+      "id": "METH-0176",
+      "category": "source_example_integrity",
+      "title": "m158 consequence-feedback Skill misattributes watch disassembly and sanitizes Rousseau's engineered consequences",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The full Emile text has no watch-disassembly episode; the actual bean-planting case is a staged property-rights lesson, and the broken-window episode includes engineered confinement in a dark room. These are not simply benign natural consequences; Toyota Andon is a modern analogy.",
+      "disposition": "Remove unsupported watch case; accurately contextualize bean and broken-window episodes; distinguish dependence on things, natural consequences, and deliberately engineered consequences; label Toyota as analogy. See CONFLICT-0038."
+    },
+    {
+      "id": "METH-0177",
+      "category": "conceptual_boundary",
+      "title": "m158 negative education is overgeneralized into no teaching/no knowledge and assigned an overly narrow age range",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Rousseau defines negative education as protecting the heart from vice and mind from error before reason matures; he still prescribes physical, sensory, practical, and experiential education. The Skill's 'no morality/no books/no teaching' and 'only 2–12' formulation is too broad and conflates Book I infancy with Book II childhood.",
+      "disposition": "Define negative education narrowly; distinguish Book I birth–2 and Book II 2–12; preserve practical/sensory education and delay premature moral/abstract instruction. See CONFLICT-0038."
+    },
+    {
+      "id": "METH-0178",
+      "category": "causal_overgeneralization",
+      "title": "m158 pollution-source Skill turns Rousseau's social critique into a universal inner/outer diagnostic and misrepresents Louv 2005 as empirical evidence",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "The universal inner-defect/environment-illness binary is a distiller heuristic, not Rousseau's stated diagnostic method. Louv explicitly says Nature-Deficit Disorder is not a medical diagnosis; the Skill presents it as a study showing significant symptom correlations without a named controlled study.",
+      "disposition": "Label inner/outer attribution as a heuristic; require multiple causal hypotheses; describe Louv's term as nonmedical and remove unsupported causal/statistical claim. See CONFLICT-0038."
+    },
+    {
+      "id": "METH-0179",
+      "category": "historical_inference",
+      "title": "m158 premise-audit Skill treats Rousseau's child abandonment as a failed implementation of Emile and claims historical implementations mostly failed without evidence",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Rousseau's five children were sent to the foundling hospital in the 1740s–1750s, before Emile was published in 1762. This is a biographical/moral contradiction, not an implementation trial; the claim that historical attempts almost all failed is unsupported.",
+      "disposition": "Describe biography as a credibility contradiction, not failed implementation; remove or source named historical implementation failures; label premise review/double-bookmark as distiller method. See CONFLICT-0038."
+    },
+    {
+      "id": "METH-0180",
+      "category": "conceptual_misinterpretation",
+      "title": "m158 three-educations Skill reverses Rousseau's hierarchy by making education of things the governing principle",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Rousseau says education of men and things should follow the lead of education of nature. The Skill says education of things should integrate and dominate the three; it also narrows education of men to adult curriculum/sermon and education of things to objective consequences.",
+      "disposition": "Restore nature as the governing goal; broaden definitions to match Book I; label things-as-dominant-teacher as distiller interpretation. See CONFLICT-0038."
+    },
+    {
+      "id": "METH-0181",
+      "category": "developmental_science_boundary",
+      "title": "m158 window-timing Skill treats Rousseau's age divisions as modern sensitive periods and falsely says Piaget proved Rousseau",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "high",
+      "status": "open",
+      "evidence": "Rousseau's five-book age divisions are a philosophical/normative narrative, not modern validated critical periods. Piaget's stages do not map one-to-one, and empirical stage theory does not prove Rousseau's specific age prescriptions or educational program.",
+      "disposition": "Present ages as historical model; qualify comparison with Piaget; treat stage gates as distiller tools requiring domain-specific evidence. See CONFLICT-0038."
+    },
+    {
+      "id": "METH-0182",
+      "category": "source_example_integrity",
+      "title": "m158 A1 sections label modern analogies, distiller scenarios, and external research as book applications",
+      "repositories": [
+        "xiangwujx/cangjie-edu-skills"
+      ],
+      "risk_level": "medium-high",
+      "status": "open",
+      "evidence": "FIRE, laid-off manager, Toyota Andon, Louv, early academic training fadeout, autism/early intervention, Piaget comparison, honesty/cheating hypothetical, and 5:2:3 ratio are modern analogies or distiller scenarios, not cases in Emile.",
+      "disposition": "Separate book cases, external research, and distiller transfer cases; add primary sources for empirical claims and label modern analogies clearly. See CONFLICT-0038."
     }
   ],
   "change_log": [
