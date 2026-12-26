@@ -770,3 +770,26 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 - 教育学PR #1：Open、Draft、未合并；head bb47a1f8850885d8ede9004d282f25a24dd2f838；相对main ahead 1411、behind 1；changed_files=428（425张Skill路径+3个目录文件）；最新head workflow runs=0，无CI结果。
 - 未执行merge、rebase或force update。
 - 下一项：教育学m88 Donald O. Hebb《The Organization of Behavior: A Neuropsychological Theory》（1949）。
+
+
+## 2026-12-26｜m88 Donald O. Hebb《The Organization of Behavior》七卡专项审计
+
+### 版本与底本
+- Donald O. Hebb, *The Organization of Behavior: A Neuropsychological Theory*，New York: John Wiley & Sons，1949年，335页。
+- 本组所用中文译本/翻译稿版本未确认；原始蒸馏MD未在Library定位。解析稿内部编号（2.2、3.1、4.1—4.3、6.3、7.5、8.3等）不是原著章节编号，原文引句须以1949英文版逐页核验。
+
+### 七卡复核与修订
+- 七张全部复读并修订：bridging-construction、cell-assembly-lens、dual-trace-memory、falsifiability-audit、hebbian-coactivation、perceptual-learning-window、phase-sequence-attention。
+- bridging-construction：五步理论建构流程明确为蒸馏者回顾性重建，不是Hebb命名的方法；解释范围增加理论吸引力，但不能单独证明实体为真，仍须独立证据、竞争解释与可检验预测。
+- cell-assembly-lens：纠正Lashley归因。Lashley未定位单一固定记忆印迹并讨论整体作用/等势性，不等于否定一切突触机制；细胞集合仍是Hebb提出的理论假设，不是1949年已直接观测的解剖实体。
+- dual-trace-memory：将Hebb原文“growth process or metabolic change”保留为结构/代谢变化假设，不缩窄为已确定的突触生长机制；睡眠重放是后续比较证据，不证明双痕迹理论整体。
+- falsifiability-audit：“一起放电一起连接”不是Hebb原话；Shatz约1992年的常见归属仍待精确首出处核验。1973年LTP是相关后续证据，不是对Hebb全部理论的证明。
+- hebbian-coactivation：保留方向性条件——突触前A细胞反复或持续参与激发突触后B细胞；不简化为任何同时共现。间隔练习是后来的教育应用，不是Hebb 1949年提出的教学法。
+- perceptual-learning-window：核实Hebb讨论先天失明/白内障术后视觉学习，引用von Senden（1932）与Riesen（1947）；该案例不建立普遍关键期，须区分任务特异敏感性与成人残余可塑性。
+- phase-sequence-attention：相位序列是细胞集合的相继激活；中央易化是注意的一种原型模型，不是注意的唯一机制或完整解释。
+- m88七卡均为“修改/待核”，不验收通过。
+
+### 分支与PR状态（本次核验时）
+- 教育学PR #1：Open、Draft、未合并；head c4ffab5006facd63f2a588e141349c2284ddefd0；相对main ahead 1449、behind 1；changed_files=428（425张Skill路径+3个目录文件）；最新head workflow runs=0，无CI结果。
+- 未执行merge、rebase或force update。
+- 下一项：教育学m89 D. W. Winnicott《The Child, the Family and the Outside World》（1964），并审计其1953、1958、1960、1971相关概念来源。
