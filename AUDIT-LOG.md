@@ -453,3 +453,18 @@
 - 最新head d696758a6978360ad338a3dbb2ae99bd510411be；相对main ahead 874、behind 1；差异274文件；无workflow runs和combined status。
 - PR #1仍Open/Draft、未合并；未执行merge。
 - 下一项：教育学m76《被压迫者教育学》，按目录顺序继续。
+
+
+## 2026-12-26｜教育学m76 保罗·弗莱雷《被压迫者教育学》七卡审计
+
+- 版本核对：葡萄牙语原著1968年、英语版1970年；英语30周年纪念版Continuum 2000，Myra Bergman Ramos英译，ISBN 9780826412768。中文《被压迫者教育学》顾建新、赵友华、何曙荣译，华东师范大学出版社2001年30周年纪念版，133页，ISBN 7-5617-2792-5 / 978-7-5617-2792-8；2014年修订版ISBN 9787567516281，正文177页。实际蒸馏底本未确认。
+- 原标注《被压迫者教育学》@.md未在Library及当前分支找到；英文版章节结构可核，中文逐页校勘待补。
+- 七卡全部回读修订：banking-diagnostic、consciousness-ladder、dialogue-five-conditions、domination-compass、liberation-nine-step、praxis-spiral、thematic-investigation。
+- 重要归属纠正：魔幻/非通达、朴素通达、批判通达意识三分主要来自Freire *Education for Critical Consciousness*（1973），并非《被压迫者教育学》正式三阶梯；m76意识卡已改为跨文本综合。
+- 原著章节核对：第2章储蓄式教育；第3章对话条件与生成主题调查；第4章反对话行动四特征（征服、分而治之、操纵、文化侵略）。十项储蓄关系特征、五条件检查表、四方位罗盘均区分原著概念与蒸馏者工具。
+- 九步解放闭环、praxis螺旋、主题调查五步清单及数量阈值均明确为蒸馏者操作化，不伪装成作者固定流程。
+- Angicos拼写纠正；外部项目史记录380人开始课程、40小时后约300人被评为具备识读能力。该案例不再被当作《被压迫者教育学》章节的独立效果验证。
+- 更新catalog、README、SKILL-INDEX；七卡V1均标记为版本/章节来源已核、中文页码与原始MD待补。
+- 最新head 108c23e504586cc6d737ec8ae738ad10ce54720c；相对main ahead 956、behind 1；差异300文件；无workflow runs和combined status。
+- PR #1仍Open/Draft，未合并；未执行merge。
+- 下一项：教育学m77《我们如何学习》，按目录顺序继续。
