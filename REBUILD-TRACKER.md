@@ -409,3 +409,12 @@
 - 2009年章节提出的structure–guidance–coaching–reflection循环列为待核对候选方法单元，必须在2012年相关章节正文中确认后，才能决定是否新增Skill。
 - 再次检查11份工作稿：11/11均为draft；11/11具备RIA++六段结构、quality_checks、产出和证据边界；11/11字面换行符问题已清零。旧Skills继续保持不审计、不引用、不修改。
 - 索引已修正m59来源年份及来源列表。2012年目标书直接可读正文仍仅第1章印刷pp.5–18；第2–22章正文未取得，m59不能验收，不能进入下一本书。
+
+
+## 2026-12-27 m59电子版标识与新增候选方法线索
+
+- 核对出同一2012年作品的电子版ISBN：9781118235027（EPUB）、9781118221198（PDF）、9781118259580（MOBI）；YES24确认EPUB为DRM格式、50.42MB、2012-10-06发行，但当前页面显示停售，未提供免费正文。2020年修订版ISBN 9780997075557、267页，明确排除，不得替代2012年第一版。
+- Google Books有限预览新增可见目录/页面标题：Content for WhatHappens Component Skill Interview、Prescribed Instructional Events for Whole-Problem Application、Coached Problem Application Using Structural Framework、Identify Content Goal and Learner Population、Acquire a Sample of Problem Portrayals、Design a Problem Prototype、Design a Problem Progression、Design Strategies for Component Skills、Design Structural Framework and Peer-interaction Strategy、Teaching and Learning Quality Scales。
+- 上述标题仅作为待核验线索，不能凭标题生成Skill。当前11项仍是候选工作稿，不是全书最终清单；取得相应章节正文后需判断新增标题属于独立方法、章节子程序、案例还是评价工具。
+- Wiley产品页确认公开资料只有Table of Contents、Index和Chapter 1 PDF；配套站逐章有“Syllabus and Outlines of Heuristic Procedures”入口，但资产需注册/登录。继续搜索未找到这些配套附件的公开副本。
+- m59仍未完成：2012年目标书可直接核验正文仍仅第1章pp.5–18；第2–22章正文不足，不得验收或进入下一本。
