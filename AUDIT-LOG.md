@@ -1124,3 +1124,29 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 - **实际m110**：David N. Perkins, Future Wise: Educating Our Children for a Changing World（Jossey-Bass, 2014, ISBN 9781118844083）；中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015，ISBN 9787213068041。
 - m110七项Skill：driver-culture-handover、future-wise-lens、future-wise-nine-steps、hidden-games-reveal、lifeworthy-audit、understanding-performance、whole-game-design。
 - 《Understanding by Design》不属于当前目录的m110，本轮不以其为审计对象。后续编号严格以catalog.json为准。
+
+
+## 2026-12-27｜m110《Future Wise》七项Skill审计
+
+- **核验源本**：David N. Perkins, Future Wise: Educating Our Children for a Changing World（Jossey-Bass, 2014 first edition, ISBN 9781118844083）。可访问Wiley官方第1章节选及目录；未取得全书完整出版社文本。中文译本《为未知而教，为未来而学》（2015）底本与版权页未独立核验。
+- **目录结构**：10章，依次涉及Lifeworthy Learning、Learning Agendas、Big Understandings、Big Questions、Lifeready Learning、The Seven Seas of Knowledge、Ways of Knowing、Buckets of Knowledge、Big Know-How、Knowledge on the Way to Wisdom。source_chapter已改为实际书章与页码锚点，不再把现代解析稿内部“4.2/9.1”等编号当成原著章次。
+- **七项Skill**：driver-culture-handover、future-wise-lens、future-wise-nine-steps、hidden-games-reveal、lifeworthy-audit、understanding-performance、whole-game-design。
+- **来源归属纠正**：
+  1. future-wise-lens、lifeworthy-audit：直接围绕Future Wise 2014；确认“expert amateur”概念和第一章四个育人方向curiosity、enlightenment、empowerment、responsibility。二次方程式例子是原书“Try This”读者/课堂提问练习，不是听证会或校友统计。
+  2. future-wise-nine-steps：九步闭环是蒸馏者多源综合，不是Perkins原著固定九步；来源包含Future Wise 2014、Making Learning Whole 2009、UbD 1998、Teaching for Understanding 1998。
+  3. driver-culture-handover：驾驶员/乘客文化二分是蒸馏者操作化隐喻，不作为Perkins原著术语；参照Future Wise第9章Big Know-How与Making Learning Whole第7原则Learn the Game of Learning。
+  4. hidden-games-reveal：主要来源是Making Learning Whole（2009）第5章“Uncover the Hidden Game”，不是Future Wise 2014；策略/因果/探究/权力四类是蒸馏者分类。
+  5. whole-game-design：主要来源是Making Learning Whole（2009）第1章“Play the Whole Game”，不是Future Wise 2014；真实目标/可见过程/可改进结果三项是蒸馏者操作化。
+  6. understanding-performance：组合Blythe（1998）Teaching for Understanding四要素与Wiggins/McTighe（1998）UbD六侧面；不是Future Wise或Perkins个人原创框架。
+- **其他关键修订**：
+  - Future Wise第一章的四个方向改按原著英文词汇核对，中文表述标明是转译。
+  - 生活价值审计不用于否定基础读写、基本数理能力和必要数学思维；审查重点是专门内容的教学深度、时间配置和真实载体，不是简单删课。
+  - 先行全局任务允许初级版与脚手架；不把“全局游戏”理解为一开始就交付完整复杂任务。
+  - 九步流程允许缩小任务、分阶段试点；资源有限不等于必须放弃框架。
+- **内部逻辑验收**：七项R/I/A1/A2/E/B结构完整，name字段正常，related_skills全部有效；内部逻辑全部通过，七项保留。
+- **来源限制**：Future Wise官方完整原著未取得，现有证据为官方第1章节选、目录及二手章节引述；Making Learning Whole、UbD与Teaching for Understanding亦以书目、目录和框架资料交叉核对，未完成各书逐页全文校勘；原始解析MD未在Library定位。七项均保留部分核验/来源受限，不宣称原著全文验收。
+- **教育学仓库提交**：最后提交f8b9d69fead84393930c67c4fa89bf69204c6761。
+- **PR状态**：PR #1仍Open/Draft/未合并；workflow runs=0、combined status=0。未merge、未rebase、未force update。
+
+### 下一项
+- **m111**：David Bessis, Mathematica: Une aventure au cœur de nous-mêmes（Éditions du Seuil, 2022，法文原著，ISBN 9782021493979）。英文版Mathematica: A Secret World of Intuition and Curiosity（Yale University Press, 2024）与中文译本均作辅助，不替代法文原著。7项Skill：child-pose、fear-diagnosis、mental-image-anchor、motor-skill-practice、official-secret-lens、system3-loop、writing-as-thinking。
