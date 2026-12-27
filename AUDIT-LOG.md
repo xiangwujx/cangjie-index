@@ -1173,3 +1173,27 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 - **来源限制**：Future Wise官方完整原著未取得，现有证据为官方第1章节选、目录及二手章节引述；Making Learning Whole、UbD与Teaching for Understanding亦以书目、目录和框架资料交叉核对，未完成各书逐页全文校勘；原始解析MD未在Library定位。七项均保留部分核验/来源受限，不宣称原著全文验收。
 - **教育学仓库提交**：最后提交f8b9d69fead84393930c67c4fa89bf69204c6761。
 - **PR状态**：PR #1仍Open/Draft/未合并；workflow runs=0、combined status=0。未merge、未rebase、未force update。
+
+
+
+## 2026-12-27｜m111《Mathematica》法文原著核验与七项Skill审计
+
+- **源本与版本链**：David Bessis, Mathematica: Une aventure au cœur de nous-mêmes（Éditions du Seuil, 2022，ISBN 9782021493979，法文原著）。英文版由Kevin Frey翻译，Yale University Press 2024，ISBN 9780300270884。中文译本《数学觉醒：学会更清晰地思考》（赵晓蕊译，人民邮电出版社，2026，ISBN 9787115690463）；版权页注明译自Yale英文版，故中文本不能替代法文原著。
+- **原著目录**：法文版共20章。七项source_chapter已按2022法文版实际章名映射，避免用英文译本页码或标题替代法文原著。法文版页码尚未独立核实。
+- **七项Skill**：child-pose、fear-diagnosis、mental-image-anchor、motor-skill-practice、official-secret-lens、system3-loop、writing-as-thinking。
+- **主要修订**：
+  1. 七项source_chapter全部改为法文原著章名与章节号；明确M1–M7、五步流程等为蒸馏者模型，不是作者章次或固定程序。
+  2. fear-diagnosis：第15章法文原题为“Même pas peur”；英文版译为“Awe and Magic”，中文译本为“克服恐惧”。三版标题差异已明确。第1章百米赛跑论证改为双层类比：先说明真实赛跑时间差，再用“一秒跑完/一周仍未完成”的夸张假设类比数学能力差距；不再将其写成实际成绩。
+  3. mental-image-anchor：将第8章“La théorie du toucher”、第10章“Apprendre à voir”、第19章“Abstrait et mou”映射为法文原章；Thurston 1994的导数多重理解属于外部来源。
+  4. motor-skill-practice：映射第2、8、11、14章法文原题；Ryle 1949的knowing-that/knowing-how区分为外部理论来源。
+  5. official-secret-lens：明确“官方/秘密双层透镜”为蒸馏者分析框架，不冒充作者正式命名。
+  6. system3-loop：定位到第11章“La balle et la batte”；英文版将相关段落呈现为“System 3”，但法文原文的确切用词/大小写尚未取得全文核验；流程和检查表属于蒸馏者操作化，不是作者规定的训练程序。
+  7. writing-as-thinking：映射第7、11、16章；Feynman相关论点明确为跨作者参照，不归为Bessis原著案例。
+  8. child-pose：以第7章“La posture du petit enfant”为原章名，区分英文译名“The Child’s Pose”；知识诅咒概念来自Camerer、Loewenstein与Weber 1989，不归为Bessis首创。
+- **内部逻辑验收**：七项R/I/A1/A2/E/B结构完整，name字段正确，related_skills全部有效；七项内部逻辑通过，全部保留。
+- **来源限制**：法文原著书目、20章目录及章名已核；法文正文未取得。2024英文译本仅作辅助文本核对，且部分文本来自第三方镜像；中文译本据版权页译自英文。原始解析MD未在Library定位。七项均保留部分核验/来源受限，不宣称完成法文原著逐页审计。
+- **教育学仓库提交**：最后提交8bddc12d6ea5085fef6cc6067d3afd4de7961413。
+- **PR状态**：PR #1 Open/Draft/未合并；changed file listing 539项（m111七项已在现有清单内）；workflow runs=0、combined status=0。未merge、未rebase、未force update。
+
+### 下一项
+- **m112**：《P.E.T.父母效能训练》——Thomas Gordon。先核对英文原著的初版/修订版及其章节结构，再按catalog.json七项Skill顺序审计；中文译本仅作辅助。
