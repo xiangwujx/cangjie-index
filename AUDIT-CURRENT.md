@@ -1367,3 +1367,11 @@
 - 教育学仓库分支：audit-remediation/conflict-0003-2026-12-25；m107最后提交fae48d76a62f997bd7dfdfa8938907f8c29afc9e。PR #1 Open/Draft/未合并；changed file listing 539项；PR正文计数428与文件列表539不一致，待合并前核对。最新提交无workflow runs、无combined status。未merge、未rebase、未force update。
 - 当前唯一工作对象：m108《礼记·学记》一篇。先核对原文、篇章结构和注疏传统，再逐项审计7张Skill；不把传统作者归属或现代蒸馏模型冒充原文作者方法。
 - 连续执行约束：一本书未完成前不因阶段性汇报停工；来源不足则保留来源受限，不无限追查；没有必须由用户判断或授权的事项就继续推进。
+
+
+## 目录编号纠正｜m110实际为《Future Wise》
+
+- 上一版交接记录将m110误写为《Understanding by Design》，属于目录编号读取错误，已按教育学仓库catalog.json纠正。
+- **当前工作对象**：David N. Perkins, Future Wise: Educating Our Children for a Changing World（Jossey-Bass, 2014）；中文译本《为未知而教，为未来而学》（浙江人民出版社，2015）。
+- 七项Skill：driver-culture-handover、future-wise-lens、future-wise-nine-steps、hidden-games-reveal、lifeworthy-audit、understanding-performance、whole-game-design。
+- 《Understanding by Design》不是当前m110，不在本轮审计范围。接下来按catalog.json核对m110原著与七项Skill。
