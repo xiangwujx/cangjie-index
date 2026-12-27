@@ -1386,3 +1386,15 @@
 - 教育学仓库最新提交f8b9d69fead84393930c67c4fa89bf69204c6761；PR #1 Open/Draft/未合并；workflow runs=0、combined status=0。未merge、未rebase、未force update。
 - **当前唯一工作对象**：m111《Mathematica: Une aventure au cœur de nous-mêmes》——David Bessis，2022年法文原著。英文2024版与中文译本仅作辅助。七项Skill按catalog.json顺序审计。
 - 连续执行约束不变：本书未完成前不因阶段性汇报停工；原著不可得时明确记录来源限制；不把译本或二手资料冒充原著。
+
+
+
+## 2026-12-27｜m111完成，进入m112
+
+- m111《Mathematica》：七项内部逻辑全部通过，source_chapter改为2022年法文原著20章中的实际章名，related_skills全部有效。
+- 版本链：2022年Seuil法文原著 → 2024年Yale英文版（Kevin Frey译）→ 2026年中文译本（版权页注明译自英文版）。英文和中文版本不替代法文原著。
+- 关键修订：第15章法文原题“Même pas peur”，英文“Awe and Magic”，中文“克服恐惧”；百米赛跑类比改为真实比赛差距与夸张数学差距的双层结构；System 3定位到第11章，但法文原词尚未核验；“官方/秘密双层透镜”、五步训练程序和写作闭环均明确为蒸馏者模型或外部框架，不冒充作者固定方法。
+- 来源状态：法文原著书目、20章目录和章名已核；法文正文未取得，英文译本仅作辅助，中文译本译自英文，原始解析MD未定位。七项均保留部分核验/来源受限。
+- 教育学仓库最新提交8bddc12d6ea5085fef6cc6067d3afd4de7961413；PR #1 Open/Draft/未合并；changed file listing 539项；workflow runs=0、combined status=0。未merge、未rebase、未force update。
+- **当前唯一工作对象**：m112《P.E.T.父母效能训练》——Thomas Gordon。按catalog.json七项Skill顺序审计，先核对英文原著版本与章节。
+- 连续执行约束不变：本书未完成前不因阶段性汇报停工；原著不可得时明确记录来源限制；不把译本或二手资料冒充原著。
