@@ -1346,3 +1346,14 @@
 - **GitHub状态**：教育学仓库PR #1仍为Open/Draft/未合并；head为3568d47d10292ead0defde26c53b685f2201e118；changed_files=539，列表与PR元数据一致；当前head无workflow runs。未执行merge、rebase或force update。
 - **下一项**：m128《孩子是个哲学家》——皮耶罗·费鲁奇。
 
+
+
+## 2026-12-27｜最新恢复状态：m104已结项，m106已完成内部逻辑审计
+
+- **用户确认的上一项**：m104《国际学习科学手册》11项Skill全部通过内部逻辑验收，均保留来源受限状态。DBR、DBIR、参与式设计、协作调节、群体意识工具、移动协作学习已拆分；三个本库综合框架不冒充原著作者方法。
+- **当前教育学库接续**：m105目录项不存在；m106《认知天性：让学习轻而易举的心理学规律》已完成本轮内部逻辑审计；下一项m107《Radical Constructivism: A Way of Knowing and Learning》——Ernst von Glasersfeld。
+- **m106状态**：7项Skill全部保留；全部完成R/I/A1/A2/E/B结构检查、相邻Skill关系检查和内部逻辑修订；内部逻辑通过，来源受限。未删除Skill。
+- **m106证据边界**：2014年英文原著书目与章节目录已由出版社记录核对；2018年中文译本书目信息已由馆藏记录核对；Hall、Domingues与Cavazos（1994）棒球击球论文摘要已核。原始蒸馏MD未在Library定位；完整英文原著和完整中文译本未完成逐页校勘，故原文引句、解析稿内部节号及中文页码仍待核。
+- **教育学仓库**：xiangwujx/cangjie-edu-skills；分支audit-remediation/conflict-0003-2026-12-25；本轮最后提交7353fc8dccd34bbf3f1c8021ee909814be9675ef。PR #1 Open/Draft/未合并；changed file list 539项，含m106七张Skill；最后提交无workflow runs、无combined status。
+- **执行约束**：不合并PR、不rebase、不强推；来源受限不等于内部逻辑失败，也不等于原著逐页核验通过。继续逐本推进，只有必须由用户作出判断或授权时才暂停。
+- **下一步唯一动作**：进入m107，先锁定1995年英文原著版本与目录，再逐张审计其7项Skill。
