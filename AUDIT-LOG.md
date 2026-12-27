@@ -1053,3 +1053,26 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 - **PR状态**：教育学PR #1仍Open/Draft/未合并；当前changed file list为539项，其中m106七张Skill均在列表中。最后提交对应workflow runs=0、combined status entries=0，无CI结果。未执行merge、rebase或force update。
 - **m106结论**：7项Skill内部逻辑通过；来源受限；不标记原著逐页核验通过。
 - **下一项**：m107 Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning（Falmer Press, 1995；Routledge重印2013）。先核对原著版本与10章结构，再逐卡审计7项Skill。
+
+
+## 2026-12-27｜m107 von Glasersfeld《Radical Constructivism》七项Skill审计
+
+- **原著版本**：Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning，Falmer Press 1995，ISBN 0-7507-0387-3；Routledge 2013重印/电子版ISBN 9780203454220。已核出版社目录、ERIC书目记录、2013预览本版权页与完整目录。原著共10章，页码分布：Ch1 pp.1–23；Ch2 pp.24–52；Ch3 pp.53–75；Ch4 pp.76–88；Ch5 pp.89–112；Ch6 pp.113–128；Ch7 pp.129–145；Ch8 pp.146–159；Ch9 pp.160–175；Ch10 pp.176–192。
+- **作者自述的重要边界**：序言明确说明Ch1为作者思想经历；Ch2为哲学史回顾；Ch3–5阐释其对Piaget的阅读与概念分析；Ch6–8介绍自我/他者、语言和控制论模型；Ch9为单位、复数和数的假设模型；Ch10是作者的教育观，许多教学建议来自其他研究者，并非作者原创。该说明已用于修正Skill归属。
+- **七项Skill**：construct-audit、construct-five-steps、error-archaeology、meaning-not-transferred、productive-disequilibrium、second-order-observation、viability-over-truth。
+- **主要修订**：
+  1. 七张卡的source_chapter统一改为原著真实章节标题与页码，并将解析稿“第二节/第三节框架/第四节五步/第七节模型”等与原著章节分开。
+  2. construct-audit：明确两问审计和跨场景审计表是蒸馏者工具；把对话许可、社会文化工具等标为蒸馏者操作规范或外部比较；移除固定数量作为理论阈值。
+  3. construct-five-steps：明确察、询、设、促、验五步为蒸馏者依据第10章整理，不是作者原著方法；纠正“教师只给问题、不提供答案”的绝对化；保留必要讲解、示范、提示与纠错；将作者与Steffe的数概念研究及两年以上教学实践，限定为研究项目/作者序言报告，不冒充随机对照试验或普遍优越性证明。
+  4. error-archaeology：明确“错误考古/化石”为蒸馏者隐喻；将错误解释为既有图式的可能线索，同时保留疏忽、信息不足、歧义等替代解释；修复英文混入和诊断阈值。
+  5. meaning-not-transferred：将“语言不搬运意义”限定为反对包裹式传输模型，不等于沟通不可能；合同、操作手册改为使用明确定义、版本控制、测试与签收核验，不再误写成“精确形式传递可以不经解释”。
+  6. productive-disequilibrium：明确生产性失衡教学流程是蒸馏者综合，不是作者固定程序；避免要求旧图式必然失败；补入适当支架、讲解和纠错；不把“新数学”改革史当作该流程成败的因果证据。
+  7. second-order-observation：将二阶控制论/观察观察者归于Heinz von Foerster等控制论传统，不归为von Glasersfeld原创模型；把“他者如何带来新信息”标为蒸馏者外部质疑，不冒充作者承认的漏洞。
+  8. viability-over-truth：把生存力与“有用即真”区分；将钥匙—锁比喻锚定到第1章约p.14；补入康德认识边界检查，区分认识限制与本体论否定；补入蒯因式“诊断不等于裁决”及图式选择标准，避免滑向相对主义。
+- **内部逻辑验收**：七张均保留R/I/A1/A2/E/B结构；related_skills均指向目录中存在的Skill；source_chapter均含真实原著章目/页码；七张回读通过。判定：内部逻辑通过；来源受限；未删除Skill。
+- **来源限制**：已取得出版社2013预览本版权页、目录、序言和第1章部分正文；原始蒸馏MD未在Library定位，完整原著其余章节未取得可逐页核对的全文，中文译本/实际底本未确认。第1章约p.14–15的引文页码仍待完整底本逐页复核；其余Skill的章节范围已由目录核实，但不能记作逐页全文核验通过。
+- **方法论Skill调用**：调用教育学库的结构化审计规范；调用哲学库《纯粹理性批判》“现象/物自身界限”与蒯因《论何物存在》“图式相对化”“标准只诊断不裁决”方法，检查认识论边界、图式选择和证据/裁决分层。
+- **教育学仓库写入**：分支audit-remediation/conflict-0003-2026-12-25；本轮七张Skill均已写回。最后提交fae48d76a62f997bd7dfdfa8938907f8c29afc9e。
+- **PR状态**：PR #1仍Open/Draft/未合并；changed file listing 539项，含m106七张和m107七张Skill；PR正文的旧计数428与当前文件列表539不一致，保留为合并前待核事项。最后提交workflow runs=0、combined status=0；无CI结果。未合并、未rebase、未强推。
+- **m107结论**：7项Skill内部逻辑通过；来源受限；不标记原著逐页核验通过。
+- **下一项**：m108《礼记·学记》一篇。作者与成篇年代不可确指；传统归属乐正克有争议。先核对《礼记》原文与早期注疏，再审计7项Skill。
