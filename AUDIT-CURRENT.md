@@ -1398,3 +1398,15 @@
 - 教育学仓库最新提交8bddc12d6ea5085fef6cc6067d3afd4de7961413；PR #1 Open/Draft/未合并；changed file listing 539项；workflow runs=0、combined status=0。未merge、未rebase、未force update。
 - **当前唯一工作对象**：m112《P.E.T.父母效能训练》——Thomas Gordon。按catalog.json七项Skill顺序审计，先核对英文原著版本与章节。
 - 连续执行约束不变：本书未完成前不因阶段性汇报停工；原著不可得时明确记录来源限制；不把译本或二手资料冒充原著。
+
+
+
+## 2026-12-27｜m112完成，进入m113
+
+- m112《P.E.T.父母效能训练》：七项内部逻辑全部通过，related_skills全部有效；source_chapter映射至2000年修订版16章及附录。
+- 工作底本为Thomas Gordon 2000年修订版；1970年为奠基初版，2019年50周年修订版另列。2015年中文译本目录与2000年版16章结构相符，版权页所据英文版本尚未独立核实。
+- 关键来源边界：Active Listening根源于Carl Rogers，Gordon作亲子教育改编；Method III吸收John Dewey问题解决传统；Gordon创制Confrontive I-Message，其他I-Message类型有后续GTI发展；“Shifting Gears”是后期GTI命名；明确Values Collisions模型属于后期GTI材料，不倒置为2000年原著固定章节方法。
+- 来源状态：2000年版书目、目录、页码及GTI官方模型说明已核；完整英文正文、1970初版全文、2015中文版权页和原始解析MD未取得。七项均保留部分核验。
+- 教育学仓库最新提交55d22232ac5209ce919ecbdcc75c303c858d8b74；PR #1 Open/Draft/未合并；changed file listing 539项；workflow runs=0、combined status=0。未merge、未rebase、未force update。
+- **当前唯一工作对象**：m113《Basic Principles of Curriculum and Instruction》——Ralph W. Tyler，1949年英文原著。七项Skill按catalog.json顺序审计；2014中文中英双语版仅作辅助。
+- 连续执行约束不变：本书未完成前不因阶段性汇报停工；原著不可得时明确记录来源限制；不把译本或二手资料冒充原著。
