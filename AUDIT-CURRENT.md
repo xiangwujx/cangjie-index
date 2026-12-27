@@ -1357,3 +1357,13 @@
 - **教育学仓库**：xiangwujx/cangjie-edu-skills；分支audit-remediation/conflict-0003-2026-12-25；本轮最后提交7353fc8dccd34bbf3f1c8021ee909814be9675ef。PR #1 Open/Draft/未合并；changed file list 539项，含m106七张Skill；最后提交无workflow runs、无combined status。
 - **执行约束**：不合并PR、不rebase、不强推；来源受限不等于内部逻辑失败，也不等于原著逐页核验通过。继续逐本推进，只有必须由用户作出判断或授权时才暂停。
 - **下一步唯一动作**：进入m107，先锁定1995年英文原著版本与目录，再逐张审计其7项Skill。
+
+
+## 2026-12-27｜最新状态：m107完成，进入m108
+
+- m104《国际学习科学手册》：按用户确认，11项Skill内部逻辑全部通过，来源受限状态保留。
+- m106《认知天性》：7项Skill内部逻辑通过，来源受限；真实原著章节映射已修正。
+- m107《Radical Constructivism》：7项Skill内部逻辑通过，来源受限；原著为Falmer Press 1995，10章；七张卡已把解析稿内部结构映射到原著真实章节，并修正作者归属、教学流程、沟通、失衡、二阶控制论与生存力边界。原始蒸馏MD未定位，完整原著其余章节和中文译本未逐页核验。
+- 教育学仓库分支：audit-remediation/conflict-0003-2026-12-25；m107最后提交fae48d76a62f997bd7dfdfa8938907f8c29afc9e。PR #1 Open/Draft/未合并；changed file listing 539项；PR正文计数428与文件列表539不一致，待合并前核对。最新提交无workflow runs、无combined status。未merge、未rebase、未force update。
+- 当前唯一工作对象：m108《礼记·学记》一篇。先核对原文、篇章结构和注疏传统，再逐项审计7张Skill；不把传统作者归属或现代蒸馏模型冒充原文作者方法。
+- 连续执行约束：一本书未完成前不因阶段性汇报停工；来源不足则保留来源受限，不无限追查；没有必须由用户判断或授权的事项就继续推进。
