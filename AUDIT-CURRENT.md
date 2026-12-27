@@ -1375,3 +1375,14 @@
 - **当前工作对象**：David N. Perkins, Future Wise: Educating Our Children for a Changing World（Jossey-Bass, 2014）；中文译本《为未知而教，为未来而学》（浙江人民出版社，2015）。
 - 七项Skill：driver-culture-handover、future-wise-lens、future-wise-nine-steps、hidden-games-reveal、lifeworthy-audit、understanding-performance、whole-game-design。
 - 《Understanding by Design》不是当前m110，不在本轮审计范围。接下来按catalog.json核对m110原著与七项Skill。
+
+
+## 2026-12-27｜m110完成，进入m111
+
+- m110《Future Wise》：7项内部逻辑全部通过；source_chapter已映射实际章节，related_skills全部有效，七项保留。
+- 来源归属：future-wise-lens、lifeworthy-audit直接围绕Future Wise 2014；future-wise-nine-steps为多源综合；driver-culture-handover为蒸馏者隐喻并参照2009《Making Learning Whole》；hidden-games-reveal与whole-game-design实际来自《Making Learning Whole》2009；understanding-performance组合Blythe 1998 TfU与Wiggins/McTighe 1998 UbD。以上均已明确标注，不再把跨书方法冒充Future Wise原著。
+- 关键修订：Future Wise四个育人方向按原著英文核对；二次方程式为“Try This”练习，不是听证会或统计调查；生活价值审计不得否定基础读写、数理能力；全局任务允许初级版和脚手架；九步闭环明确为蒸馏者综合流程。
+- 来源状态：Future Wise官方第1章节选和目录可核，未取得完整原著；2009/1998跨书来源仅完成书目、目录与框架归属核验；原始解析MD未定位。七项均保留部分核验/来源受限。
+- 教育学仓库最新提交f8b9d69fead84393930c67c4fa89bf69204c6761；PR #1 Open/Draft/未合并；workflow runs=0、combined status=0。未merge、未rebase、未force update。
+- **当前唯一工作对象**：m111《Mathematica: Une aventure au cœur de nous-mêmes》——David Bessis，2022年法文原著。英文2024版与中文译本仅作辅助。七项Skill按catalog.json顺序审计。
+- 连续执行约束不变：本书未完成前不因阶段性汇报停工；原著不可得时明确记录来源限制；不把译本或二手资料冒充原著。
