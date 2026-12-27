@@ -1410,3 +1410,15 @@
 - 教育学仓库最新提交55d22232ac5209ce919ecbdcc75c303c858d8b74；PR #1 Open/Draft/未合并；changed file listing 539项；workflow runs=0、combined status=0。未merge、未rebase、未force update。
 - **当前唯一工作对象**：m113《Basic Principles of Curriculum and Instruction》——Ralph W. Tyler，1949年英文原著。七项Skill按catalog.json顺序审计；2014中文中英双语版仅作辅助。
 - 连续执行约束不变：本书未完成前不因阶段性汇报停工；原著不可得时明确记录来源限制；不把译本或二手资料冒充原著。
+
+
+
+## 2026-12-27｜m113完成，进入m114
+
+- m113《Basic Principles of Curriculum and Instruction》：七项内部逻辑全部通过，related_skills全部有效；source_chapter映射至1949年英文原著五章结构。
+- 原著结构：第1–4章对应四个核心课程问题，第5章讨论学校/学院教职员如何开展课程建设。2013年重印版另有Peter S. Hlebowitsh导言；2014中英双语版包含英文文本，但版权页所据具体底本尚未独立核实。
+- 关键边界：双过滤、评价对照、四问循环、二维目标矩阵均明确为蒸馏者简写或可视化；目标三来源与课程组织三原则为Tyler原著明确内容。
+- 来源状态：1949书目、五章结构、章名和关键小节已核；未取得1949完整原文或2014双语本文件，原始解析MD未定位。七项均保留部分核验。
+- 教育学仓库最新提交27899e45b2051311f2805bc5ecac67947d1e57ca；PR #1 Open/Draft/未合并；changed file listing 539项；workflow runs=0、combined status=0。未merge、未rebase、未force update。
+- **当前唯一工作对象**：m114《Values and Teaching: Working with Values in the Classroom》——Raths、Harmin、Simon，优先核对1978年英文第二版，并与1966年初版区分。七项Skill按catalog.json顺序审计。
+- 连续执行约束不变：本书未完成前不因阶段性汇报停工；原著不可得时明确记录来源限制；不把译本或二手资料冒充原著。
