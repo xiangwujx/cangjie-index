@@ -1116,3 +1116,11 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 
 ### 下一项
 - **m110**：Grant Wiggins与Jay McTighe, Understanding by Design（1998初版）。先核对1998初版与后续第二版/扩展版差异，再逐项审计7项Skill。
+
+
+## 2026-12-27｜目录编号纠正：m110实际为Future Wise
+
+- 前一条交接记录将m110误写为Grant Wiggins/Jay McTighe《Understanding by Design》，这是编号读取错误，现以教育学仓库catalog.json为准更正。
+- **实际m110**：David N. Perkins, Future Wise: Educating Our Children for a Changing World（Jossey-Bass, 2014, ISBN 9781118844083）；中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015，ISBN 9787213068041。
+- m110七项Skill：driver-culture-handover、future-wise-lens、future-wise-nine-steps、hidden-games-reveal、lifeworthy-audit、understanding-performance、whole-game-design。
+- 《Understanding by Design》不属于当前目录的m110，本轮不以其为审计对象。后续编号严格以catalog.json为准。
