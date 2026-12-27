@@ -1030,3 +1030,26 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 - **GitHub状态**：教育学仓库PR #1仍为Open/Draft/未合并；head为3568d47d10292ead0defde26c53b685f2201e118；changed_files=539，列表与PR元数据一致；当前head无workflow runs。未执行merge、rebase或force update。
 - **下一项**：m128《孩子是个哲学家》——皮耶罗·费鲁奇。
 
+
+
+## 2026-12-27｜m104结项确认与m106《认知天性》审计
+
+- **前项结项依据**：用户确认m104《国际学习科学手册》已结项，共11项Skill；全部通过内部逻辑验收，均保留来源受限状态。重点拆分DBR、DBIR、参与式设计、协作调节、群体意识工具及移动协作学习；三个本库综合框架明确不冒充原著作者方法。本条为用户确认，不声称本轮重新复核m104的11张文件。
+- **编号接续**：教育学库目录中m105不存在；m106为《认知天性：让学习轻而易举的心理学规律》，下一有效条目为m107 Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning（1995）。
+- **m106书目核验**：Peter C. Brown、Henry L. Roediger III、Mark A. McDaniel, Make It Stick: The Science of Successful Learning，Harvard University Press，2014；英文原著8章。中文译本《认知天性：让学习轻而易举的心理学规律》，邓峰译，中信出版集团2018，ISBN 9787508694672。出版社目录确认：第2章检索、第3章混合练习、第4章合意困难、第5章知识错觉。中文译本书目信息由高校馆藏记录核对。
+- **m106七项Skill**：desirable-difficulties、elaboration-generation、fluency-calibration、interleaving-variation、retrieval-practice、science-learning-loop、spacing-schedule。
+- **主要修订**：
+  1. 将source_chapter从解析稿内部编号改为英文原著真实章节与页码范围；同时保留解析稿内部定位，并明确两者不能混同。
+  2. 合意困难：将概念归属修正为Elizabeth Ligon Bjork与Robert A. Bjork的研究传统；把“谁来监督监督者”等循环质疑标为蒸馏者评注；删除统一成功率阈值。
+  3. 细化与生成：放宽“零基础不可用”的绝对边界；区分低门槛生成与复杂自由生成；比喻改为可选工具；反馈时机不作绝对规定。
+  4. 流畅性校准：限制“元认知系统性不可靠”的过度概括；将39%/28%研究限定为测试效应证据，不冒充直接证明流畅性错觉；把1—5分自评量表标为蒸馏者可选工具。
+  5. 穿插与多样化：核对Hall、Domingues与Cavazos（1994）棒球击球研究：30名大学球员，随机、分块、对照三组各10人，额外训练6周、12次、每次45球；56.7%、24.8%、6.2%为相对前测提升幅度，结论限定于该技能和迁移测验。删除每相邻两题必须不同、固定三种变式、一周固定延迟等伪阈值；数学刷题案例标为设计假设。
+  6. 检索练习：纠正“延迟反馈”一刀切表述；改为完成提取后核对，反馈具体时机依据任务、错误风险和目标调整；不把低风险测验效果无条件外推到高风险淘汰考试。
+  7. 科学学习九步闭环：明确是蒸馏者综合框架，不是作者提出的固定九步模型；删除职场培训“浪费率腰斩”等无依据结果表达；全真模考仅用于考试目标。
+  8. 间隔排程：明确1天/3天/1周/1月只是可调整示例；删除“Anki普及使作者手工排程过时”等无来源时代批评；不把“快要遗忘时”当作固定最优时点。
+- **内部逻辑验收**：七张Skill均保留R/I/A1/A2/E/B结构；related_skills均指向目录中真实存在的Skill；七项均已修改并回读。未发现需要删除的Skill。判定：内部逻辑通过；来源仍受限。
+- **来源限制**：已核对英文原著出版社书目与目录、可访问的原著章节摘录、Hall等人的原始论文摘要，以及2018年中文译本馆藏书目。资料库检索未定位本书原始蒸馏MD；未取得可逐页校勘的完整中文译本和完整英文原著文本。因此，解析稿内部节号、逐字引文和中文页码不记为通过；七项均保留来源受限状态。
+- **教育学仓库写入**：xiangwujx/cangjie-edu-skills，分支audit-remediation/conflict-0003-2026-12-25。本轮七张Skill已写入并复核；最后一笔提交7353fc8dccd34bbf3f1c8021ee909814be9675ef（2026-12-27）。
+- **PR状态**：教育学PR #1仍Open/Draft/未合并；当前changed file list为539项，其中m106七张Skill均在列表中。最后提交对应workflow runs=0、combined status entries=0，无CI结果。未执行merge、rebase或force update。
+- **m106结论**：7项Skill内部逻辑通过；来源受限；不标记原著逐页核验通过。
+- **下一项**：m107 Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning（Falmer Press, 1995；Routledge重印2013）。先核对原著版本与10章结构，再逐卡审计7项Skill。
