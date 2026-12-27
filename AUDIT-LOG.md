@@ -1221,3 +1221,26 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 
 ### 下一项
 - **m113**：Ralph W. Tyler, Basic Principles of Curriculum and Instruction（University of Chicago Press, 1949）。七项Skill：double-filter、evaluation-as-contrast、experience-not-content、four-questions-loop、objective-three-sources、organization-three-principles、two-dimension-objective。中文2014中英双语版仅作辅助，先核对1949年英文原著及其实际章节结构。
+
+
+
+## 2026-12-27｜m113《Basic Principles of Curriculum and Instruction》七项Skill审计
+
+- **源本**：Ralph W. Tyler, Basic Principles of Curriculum and Instruction（University of Chicago Press, 1949；最初以Syllabus for Education 360流通，128页）。2013年芝加哥大学出版社重印版增加Peter S. Hlebowitsh导言（ISBN 9780226086507 / 9780226086644）。2014年中英双语版《课程与教学的基本原理》（罗康、张阅译，中国轻工业出版社，ISBN 9787501994564）包含五章结构及英文文本；其版权页所依据的具体重印底本尚未独立检查。
+- **原著结构**：五章。第1–4章分别提出教育目标、学习经验选择、学习经验组织、评价四个核心问题；第5章“How a School or College Staff May Work on Curriculum Building”讨论学校/学院教职员如何开展课程建设。source_chapter已映射至1949年英文原著的实际章名及小节，不再只用中文概括或现代解析稿内部编号。
+- **七项Skill**：double-filter、evaluation-as-contrast、experience-not-content、four-questions-loop、objective-three-sources、organization-three-principles、two-dimension-objective。
+- **归属与边界**：
+  1. double-filter：对应第1章“哲学筛选”和“学习心理筛选”；“双过滤”是蒸馏者简写，不是Tyler正式命名的独立模型。
+  2. evaluation-as-contrast：对应第4章评价问题及第5章课程改进；“评价即对照”是解释性简称，Tyler原问题是确定教育目标在多大程度上达成。
+  3. experience-not-content：对应第2章，保留学习经验是学习者与外部条件互动的定义。
+  4. four-questions-loop：第1–4章为四个核心问题，第5章为教职员使用流程；循环图是蒸馏者操作化，不能把四问误写成固定线性步骤。
+  5. objective-three-sources：第1章明确列出学习者研究、校外当代生活研究、学科专家建议三类目标来源。
+  6. organization-three-principles：第3章明确提出连续性、顺序性、整合性三项组织原则。
+  7. two-dimension-objective：第1章讨论目标的行为方面与内容方面；二维矩阵是蒸馏者可视化，不是Tyler另行命名的模型。
+- **内部逻辑验收**：七项R/I/A1/A2/E/B结构完整，name字段正确，related_skills全部有效；七项内部逻辑通过，全部保留。
+- **来源限制**：1949年原著书目、五章结构、章节标题及关键小节已核；现有全文证据为部分原文节选和目录资料，未取得1949年版完整文本及2014年中英双语本文件；原始解析MD未在Library定位。七项均标记部分核验，不宣称完成逐页全文校勘。
+- **教育学仓库提交**：最后提交27899e45b2051311f2805bc5ecac67947d1e57ca。
+- **PR状态**：PR #1 Open/Draft/未合并；changed file listing 539项（m113七项已在现有清单内）；workflow runs=0、combined status=0。未merge、未rebase、未force update。
+
+### 下一项
+- **m114**：Louis E. Raths, Merrill Harmin, Sidney B. Simon, Values and Teaching: Working with Values in the Classroom, 2nd ed. (Charles E. Merrill, 1978; first edition 1966; ISBN 9780675085144)。中文译本《价值与教学》（谭松贤译，浙江教育出版社，2003，ISBN 7-5338-4652-4）。七项Skill按catalog.json顺序审计；优先核对1978年英文第二版原著，并与1966年初版区分。
