@@ -1422,3 +1422,15 @@
 - 教育学仓库最新提交27899e45b2051311f2805bc5ecac67947d1e57ca；PR #1 Open/Draft/未合并；changed file listing 539项；workflow runs=0、combined status=0。未merge、未rebase、未force update。
 - **当前唯一工作对象**：m114《Values and Teaching: Working with Values in the Classroom》——Raths、Harmin、Simon，优先核对1978年英文第二版，并与1966年初版区分。七项Skill按catalog.json顺序审计。
 - 连续执行约束不变：本书未完成前不因阶段性汇报停工；原著不可得时明确记录来源限制；不把译本或二手资料冒充原著。
+
+
+
+## 2026-12-27｜m114完成，进入m115
+
+- m114《Values and Teaching》：七项内部逻辑全部通过，related_skills全部有效；source_chapter映射到1978年第二版Part Two及可核实小节。
+- 工作底本为1978年第二版（1966初版另列）；2003年中文译本版权页所据英文底本尚未确认。
+- 关键修订：七项valuing criteria为原著框架；八类表现只是观察线索，不作临床诊断；value indicators覆盖多种表达/行为，不限于态度、兴趣、信念和目标；撤回未经逐页核实的中文译本漏译断言；教师澄清角色、四类追问、概念手术、程序性定义及行动复盘中的蒸馏者补充均已标明。
+- 来源状态：1978书目、部分Part Two标题/小节及作者资料已核；完整英文正文、1966初版全文、2003中文译本正文和原始解析MD未取得。七项均保留部分核验。
+- 教育学仓库最新提交7c5bce5508ed655d649ba8e8b7857350d065b5c0；PR #1 Open/Draft/未合并；changed file listing 539项；workflow runs=0、combined status=0。未merge、未rebase、未force update。
+- **当前唯一工作对象**：m115《偉人たちのブレイクスルー勉強術》——斋藤孝，2010年日文原著。先核对日文原著版本与章节；中文2016版仅作辅助。七项Skill按catalog.json顺序审计。
+- 连续执行约束不变：本书未完成前不因阶段性汇报停工；原著不可得时明确记录来源限制；不把译本或二手资料冒充原著。
