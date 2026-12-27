@@ -1244,3 +1244,26 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 
 ### 下一项
 - **m114**：Louis E. Raths, Merrill Harmin, Sidney B. Simon, Values and Teaching: Working with Values in the Classroom, 2nd ed. (Charles E. Merrill, 1978; first edition 1966; ISBN 9780675085144)。中文译本《价值与教学》（谭松贤译，浙江教育出版社，2003，ISBN 7-5338-4652-4）。七项Skill按catalog.json顺序审计；优先核对1978年英文第二版原著，并与1966年初版区分。
+
+
+
+## 2026-12-27｜m114《Values and Teaching》七项Skill审计
+
+- **工作底本**：Louis E. Raths, Merrill Harmin, Sidney B. Simon, Values and Teaching: Working with Values in the Classroom, 2nd ed. (Charles E. Merrill Publishing Co., 1978, 353 pp., ISBN 9780675085144)。初版为1966年版（275页）；1978年版为作者修订版。2003年中文译本《价值与教学》（谭松贤译，浙江教育出版社，ISBN 7-5338-4652-4）；版权页所据英文底本尚未独立检查。
+- **七项Skill**：clarifier-boundary、clarifying-questions、concept-surgery、seven-criteria-test、value-confusion-symptoms、value-indicators-split、verifiable-action。
+- **来源映射**：已将source_chapter改为1978年第二版Part Two“A Theory of Values”及可核实的相关小节，包括“The Difficulty of Developing Values”（p.15）、“Distinguishing Values and Valuing”（p.25）、七项valuing criteria与value indicators讨论。教师澄清角色及四类追问的精确章节/页码未能确认，已明确标注限制。
+- **关键归属与修订**：
+  1. 七项valuing criteria是原著核心框架；七项评分表是蒸馏者操作工具。
+  2. 八类价值困惑表现是观察线索，不是临床诊断或人格分类；执行流程改为提出竞争性解释，不由症状直接反推病根。
+  3. value indicators是接近价值但尚未满足全部判据的表达/行为；例子不限于态度、兴趣、信念、目标，还包括目的、愿望、活动、感受及担忧/问题/障碍等。
+  4. 2003年中文译本对value indicators的具体译词尚未逐页核验，已撤回“确定漏译/误译”的断言，改为术语核验风险。
+  5. “概念手术”“程序性定义”是蒸馏者分析标签，不是作者正式命名的方法。
+  6. 教师在价值澄清中承担引导者角色，不等于在所有教育情境中只做澄清者；事实教学、课程评价、安全责任和制度边界仍存在。“谁承担后果”的外部性规则是蒸馏者补充。
+  7. 四类追问、每周行动/两周复盘等均标为蒸馏者操作化，不冒充原著固定程序。
+- **内部逻辑验收**：七项R/I/A1/A2/E/B结构完整，name字段正确，related_skills全部有效；七项内部逻辑通过，全部保留。
+- **来源限制**：1978年第二版书目、部分Part Two标题/小节和作者资料已核；未取得1978年版完整正文、1966年初版全文及2003年中文译本正文；中文译本底本尚未确认，原始解析MD未定位。七项均保留部分核验，不宣称完成逐页全文校勘。
+- **教育学仓库提交**：最后提交7c5bce5508ed655d649ba8e8b7857350d065b5c0。
+- **PR状态**：PR #1 Open/Draft/未合并；changed file listing 539项（m114七项已在现有清单内）；workflow runs=0、combined status=0。未merge、未rebase、未force update。
+
+### 下一项
+- **m115**：斋藤孝《偉人たちのブレイクスルー勉強術》（文藝春秋，2010，ISBN 9784163723501）。先核对日文原著及实际章节结构；中文译本《学会学习：从认知自我到高效学习》（张祎诺译，江西人民出版社，2016，ISBN 9787210081708）仅作辅助。七项Skill按catalog.json顺序审计。
