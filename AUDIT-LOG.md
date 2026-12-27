@@ -1197,3 +1197,27 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 
 ### 下一项
 - **m112**：《P.E.T.父母效能训练》——Thomas Gordon。先核对英文原著的初版/修订版及其章节结构，再按catalog.json七项Skill顺序审计；中文译本仅作辅助。
+
+
+
+## 2026-12-27｜m112《P.E.T.父母效能训练》七项Skill审计
+
+- **工作底本**：Thomas Gordon, Parent Effectiveness Training: The Proven Program for Raising Responsible Children, revised edition (Harmony, 2000, ISBN 9780609806937, 384 pp.)。奠基初版为P.H. Wyden 1970年版（338页，标题为The Tested New Way to Raise Responsible Children）。2019年50周年修订版为后续独立版本，不与2000年版混用。
+- **中文版本线索**：2015年《P.E.T.父母效能训练：让亲子沟通如此高效而简单》（琼林译，中国发展出版社，ISBN 9787517703822）的16章目录与2000年修订版结构相符；版权页所据英文版本尚未独立检查。
+- **七项Skill**：active-listening、behavior-window、i-message、no-lose-method、roadblock-scan、shifting-gears、values-vs-needs。
+- **章节映射**：七项source_chapter均已改为2000年修订版实际16章标题与页码；active listening映射第3–5章，Behavior Window映射第2章及相关应用章，I-Message映射第6–8、15章，Method III映射第9–13章，12个沟通绊脚石映射第3–4章及Appendix，Shifting Gears映射第7章与第3–4章，values/needs映射第9–13、15–16章并另列后期GTI来源。
+- **来源归属纠正**：
+  1. Active Listening的理论根源是Carl Rogers的反映式/以人为中心倾听，Gordon将其改编进亲子沟通训练。
+  2. Behavior Window是Gordon的P.E.T.模型，后续GTI材料进一步说明四区域与问题归属。
+  3. Gordon创制的是Confrontive I-Message；预防性、宣告性、欣赏性等后续类型属于后来的GTI发展（包括Linda Adams），不全部归给Gordon或2000年版。
+  4. Method III吸收John Dewey的问题解决传统，Gordon将其整合进P.E.T.亲子需求协商。
+  5. 12个沟通绊脚石对应2000年版Appendix及倾听章节；中文译名须按具体版本逐条核对。
+  6. “Shifting Gears”是后期GTI对书中I-Message与Active Listening切换行为的命名；不把它写成2000年版独立章节或原始固定术语。
+  7. 明确的“需求冲突/价值观碰撞（Values Collisions）”区分及处理选项来自后期GTI培训材料；2000年版主要展开需求冲突、权力与Method III，不把后期模型倒置为2000年原著的完整章节方法。
+- **内部逻辑验收**：七项R/I/A1/A2/E/B结构完整，name字段正确，related_skills全部有效；七项内部逻辑通过，全部保留。
+- **来源限制**：2000年版书目、16章目录与页码锚点已核；Gordon Training International关于Behavior Window、I-Message、Shifting Gears、Values Collisions的官方说明已核；Dewey/Rogers理论归属有资料支持。未取得2000年英文版完整正文、1970年初版全文、2015年中文版权页及原始解析MD。七项均标记部分核验，不宣称完成逐页全文校勘。
+- **教育学仓库提交**：最后提交55d22232ac5209ce919ecbdcc75c303c858d8b74。
+- **PR状态**：PR #1 Open/Draft/未合并；changed file listing 539项（m112七项已在现有清单内）；workflow runs=0、combined status=0。未merge、未rebase、未force update。
+
+### 下一项
+- **m113**：Ralph W. Tyler, Basic Principles of Curriculum and Instruction（University of Chicago Press, 1949）。七项Skill：double-filter、evaluation-as-contrast、experience-not-content、four-questions-loop、objective-three-sources、organization-three-principles、two-dimension-objective。中文2014中英双语版仅作辅助，先核对1949年英文原著及其实际章节结构。
