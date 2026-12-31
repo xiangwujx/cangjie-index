@@ -2,13 +2,13 @@
 
 > **统一总目录：** [MASTER-INDEX.md](MASTER-INDEX.md)（15 个学科仓库、13,704 张 Skill、跨学科任务路由、统一调用流程与本轮审查边界）。
 
-十五个学科库，13,694 张可执行方法论卡，取自「名著简牍」解析稿的逐本蒸馏。每张卡是一个独立目录里的 `SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）与边界，可单独复制使用，不依赖任何外部文件。
+十五个学科库，13,687 张可执行方法论卡，取自「名著简牍」解析稿的逐本蒸馏。每张卡是一个独立目录里的 `SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）与边界，可单独复制使用，不依赖任何外部文件。
 
 ## 总表
 
 | # | 库 | 学科范围 | 册 | 卡 | 仓库 | 框架 | 索引 |
 |---|---|---|---|---|---|---|---|
-| 1 | 哲学 | 哲学、宗教学、跨传统比较 | 3,055 | 3401 | [cangjie-philosophy-skills](https://github.com/xiangwujx/cangjie-philosophy-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-philosophy-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-philosophy-skills/blob/main/SKILL-INDEX.md) |
+| 1 | 哲学 | 哲学、宗教学、跨传统比较 | 3,048 | 3401 | [cangjie-philosophy-skills](https://github.com/xiangwujx/cangjie-philosophy-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-philosophy-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-philosophy-skills/blob/main/SKILL-INDEX.md) |
 | 2 | 心理学 | 临床、发展、社会、认知、人格 | 1,097 | 1166 | [cangjie-psych-skills](https://github.com/xiangwujx/cangjie-psych-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-psych-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-psych-skills/blob/main/SKILL-INDEX.md) |
 | 3 | 思想与交流 | 思维方法、语言学、传播与媒介 | 695 | 696 | [cangjie-thought-communication-skills](https://github.com/xiangwujx/cangjie-thought-communication-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-thought-communication-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-thought-communication-skills/blob/main/SKILL-INDEX.md) |
 | 4 | 管理与组织行为 | 管理、组织、战略、决策 | 518 | 518 | [cangjie-management-skills](https://github.com/xiangwujx/cangjie-management-skills) | [FRAMEWORK](https://github.com/xiangwujx/cangjie-management-skills/blob/main/FRAMEWORK.md) | [INDEX](https://github.com/xiangwujx/cangjie-management-skills/blob/main/SKILL-INDEX.md) |
