@@ -1,7 +1,7 @@
 {
  "schema": "cangjie-skill-index/1",
  "total_books": 1381,
- "total_skills": 13712,
+ "total_skills": 13704,
  "format": "RIA++ (R/I/A1/A2/E/B)",
  "license": "CC BY 4.0",
  "libraries": [
@@ -11,7 +11,7 @@
    "repo": "cangjie-philosophy-skills",
    "url": "https://github.com/xiangwujx/cangjie-philosophy-skills",
    "books": 268,
-   "skills": 3073,
+   "skills": 3065,
    "layout": "books",
    "framework": "FRAMEWORK.md",
    "index": "SKILL-INDEX.md",
