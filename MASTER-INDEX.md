@@ -9,7 +9,7 @@
 - **可访问仓库：16 个**
 - **学科 Skill 仓库：15 个**
 - **总索引仓库：1 个（本仓库）**
-- **Skill 卡：13,704 张**
+- **Skill 卡：13,700 张**
 - **书目数：1,381 册**（来自各库目录元数据；本次未逐册重新核算）
 - **统一卡片格式：RIA++：R / I / A1 / A2 / E / B**
 
@@ -19,7 +19,7 @@
 
 | 序号 | 学科库 | 学科范围 | Skill 数 | 书目数* | GitHub 仓库 | 入口文件 |
 |---:|---|---|---:|---:|---|---|
-| 1 | 哲学 | 哲学、宗教学、跨传统比较 | 3,065 | 268 | [cangjie-philosophy-skills](https://github.com/xiangwujx/cangjie-philosophy-skills) | [框架](https://github.com/xiangwujx/cangjie-philosophy-skills/blob/main/FRAMEWORK.md) · [索引](https://github.com/xiangwujx/cangjie-philosophy-skills/blob/main/SKILL-INDEX.md) |
+| 1 | 哲学 | 哲学、宗教学、跨传统比较 | 3,061 | 268 | [cangjie-philosophy-skills](https://github.com/xiangwujx/cangjie-philosophy-skills) | [框架](https://github.com/xiangwujx/cangjie-philosophy-skills/blob/main/FRAMEWORK.md) · [索引](https://github.com/xiangwujx/cangjie-philosophy-skills/blob/main/SKILL-INDEX.md) |
 | 2 | 心理学 | 临床、发展、社会、认知、人格 | 1,097 | 99 | [cangjie-psych-skills](https://github.com/xiangwujx/cangjie-psych-skills) | [框架](https://github.com/xiangwujx/cangjie-psych-skills/blob/main/FRAMEWORK.md) · [索引](https://github.com/xiangwujx/cangjie-psych-skills/blob/main/SKILL-INDEX.md) |
 | 3 | 思想与交流 | 思维方法、语言学、传播与媒介 | 695 | 56 | [cangjie-thought-communication-skills](https://github.com/xiangwujx/cangjie-thought-communication-skills) | [框架](https://github.com/xiangwujx/cangjie-thought-communication-skills/blob/main/FRAMEWORK.md) · [索引](https://github.com/xiangwujx/cangjie-thought-communication-skills/blob/main/SKILL-INDEX.md) |
 | 4 | 管理与组织行为 | 管理、组织、战略、决策 | 518 | 27 | [cangjie-management-skills](https://github.com/xiangwujx/cangjie-management-skills) | [框架](https://github.com/xiangwujx/cangjie-management-skills/blob/main/FRAMEWORK.md) · [索引](https://github.com/xiangwujx/cangjie-management-skills/blob/main/SKILL-INDEX.md) |
@@ -34,7 +34,7 @@
 | 13 | 历史学与文学 | 史学、文学、考古与文化遗产 | 422 | 92 | [cangjie-history-literature-skills](https://github.com/xiangwujx/cangjie-history-literature-skills) | [框架](https://github.com/xiangwujx/cangjie-history-literature-skills/blob/main/FRAMEWORK.md) · [索引](https://github.com/xiangwujx/cangjie-history-literature-skills/blob/main/SKILL-INDEX.md) |
 | 14 | 计算机与信息科学 | 计算机、软件工程、数据科学 | 384 | 48 | [cangjie-computer-information-skills](https://github.com/xiangwujx/cangjie-computer-information-skills) | [框架](https://github.com/xiangwujx/cangjie-computer-information-skills/blob/main/FRAMEWORK.md) · [索引](https://github.com/xiangwujx/cangjie-computer-information-skills/blob/main/SKILL-INDEX.md) |
 | 15 | 系统与工程 | 系统科学、复杂性、工程技术 | 346 | 43 | [cangjie-systems-engineering-skills](https://github.com/xiangwujx/cangjie-systems-engineering-skills) | [框架](https://github.com/xiangwujx/cangjie-systems-engineering-skills/blob/main/FRAMEWORK.md) · [索引](https://github.com/xiangwujx/cangjie-systems-engineering-skills/blob/main/SKILL-INDEX.md) |
-| | **合计** | **15 个学科库** | **13,704** | **1,381** | | |
+| | **合计** | **15 个学科库** | **13,700** | **1,381** | | |
 
 *书目数采用各仓库现有 README / catalog 元数据口径；Skill 数按本次 GitHub 实际文件树重新计数。
 
