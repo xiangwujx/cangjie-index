@@ -15,10 +15,12 @@
     "book_level_skill_indexes": 269,
     "index_path_audit": "passed_with_two_repairs",
     "index_path_audit_report": "PHILOSOPHY-INDEX-PATH-AUDIT-2027-01-02.md",
-    "declared_project_tool_items": 113,
     "separate_project_application_skill_files": 2,
-    "project_tools_audit": "passed_with_one_metadata_repair_and_P230_inventory_added",
-    "project_tools_audit_report": "PHILOSOPHY-PROJECT-TOOLS-AUDIT-2027-01-02.md"
+    "project_tools_audit": "separate_inventory_files_passed; inline_project_tool_total_pending",
+    "project_tools_audit_report": "PHILOSOPHY-PROJECT-TOOLS-AUDIT-2027-01-02.md",
+    "project_tool_items_in_inventory_files": 113,
+    "inline_project_tool_classification": "identified_but_not_fully_counted",
+    "global_project_tool_count": null
   },
   "rules": {
     "primary_key": "book_key",
