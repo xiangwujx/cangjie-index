@@ -4,30 +4,29 @@
   "source": {
     "repository": "xiangwujx/cangjie-philosophy-skills",
     "branch": "main",
-    "tree_sha": "c9e2ffd4da7bc18f9046bdaad781722179e2112e",
-    "ledger": "xiangwujx/cangjie-index/PHILOSOPHY-MASTER-LEDGER.json"
+    "tree_sha": "c349c255cbfeea0bc2a9dda8c6965695d90892f1",
+    "ledger": "xiangwujx/cangjie-index/PHILOSOPHY-MASTER-LEDGER.json",
+    "commit_sha": "0876a79c7453bb59776124fb105527c4f05d64dc"
   },
-  "scope": "Counts physical SKILL.md files by repository path only. Does not assert author-method acceptance or distinguish project tools from method Skills without inspecting indexes/audits.",
+  "scope": "Counts physical SKILL.md files by repository path only. Book-directory and top-level Skill-index counts are also recorded. Physical files do not by themselves establish author-method acceptance; nested/rebuild and project-tool classifications require index/audit evidence.",
   "summary": {
     "ledger_book_records": 269,
-    "book_readmes": 272,
+    "book_readmes": 269,
     "skill_md_total": 2836,
     "direct_skills_folder_files": 2566,
     "cross_book_folder_files": 85,
     "nested_or_other_skill_md_files": 185,
     "records_without_readme": 0,
-    "readme_dirs_not_in_ledger": 3,
+    "readme_dirs_not_in_ledger": 0,
     "categorized_file_totals": {
       "direct-skills": 2566,
       "cross-book": 85,
       "nested-or-other": 185
-    }
+    },
+    "book_skill_indexes": 269,
+    "nested_rebuild_skill_indexes": 14
   },
-  "readme_dirs_not_in_ledger": [
-    "books/p070-ren-lei-zhi-yan-jiu",
-    "books/p164-ren-lei-jie-lun",
-    "books/p173-ke-jian-de-yu-bu-jian"
-  ],
+  "readme_dirs_not_in_ledger": [],
   "records_without_readme": [],
   "records": [
     {
