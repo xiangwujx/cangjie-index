@@ -2303,15 +2303,19 @@
       ],
       "display_order": 107,
       "source_display_order": 107,
-      "reported_skill_text": "18项；已校正科学思维Skill的章节映射：1953年英译本第十章对应德文第十二章；第八章独立论文的1948年为原始校样/计划出版年份，2005年正式出版，2025年重刊；第十六章1944年原始论文全文访问仍受限",
+      "reported_skill_text": "18项（8项作者方法Skill＋10项项目级工具）",
       "production_status": "skills_or_tools_recorded",
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
-      "last_verified": null,
+      "last_verified": "2027-01-02",
       "notes": null,
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
-      "ledger_imported_at": "2027-01-02"
+      "ledger_imported_at": "2027-01-02",
+      "skill_count": 8,
+      "cross_book_skill_count": 0,
+      "project_tool_count": 10,
+      "archived_skill_count": 0
     },
     {
       "book_key": "phil:books/p086-li-xing-zhen-li-he-li/",
@@ -2559,11 +2563,15 @@
       "production_status": "skills_or_tools_recorded",
       "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
-      "last_verified": null,
-      "notes": null,
+      "last_verified": "2027-01-02",
+      "notes": "现行4项均为项目级操作化工具；2项待核候选不计入有效数量；6项旧卡已归档。按用户2026-12-31决定结案，不恢复原著检索。",
       "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown",
-      "ledger_imported_at": "2027-01-02"
+      "ledger_imported_at": "2027-01-02",
+      "skill_count": 0,
+      "cross_book_skill_count": 0,
+      "project_tool_count": 4,
+      "archived_skill_count": 6
     },
     {
       "book_key": "phil:books/p098-fan-e-di-pu-si/",
