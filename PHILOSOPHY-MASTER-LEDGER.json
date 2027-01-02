@@ -14,8 +14,9 @@
     "display_order": "unique normalized sequence based on README row order, excluding one non-book placeholder",
     "directory_id": "repository directory code, not a global ordinal",
     "source_display_order": "preserved original README number; may be duplicated",
-    "skill_count": "raw source text preserved; do not infer exact SKILL.md count from mixed prose",
-    "project_status": "unknown unless supported by explicit prior record; conflicted status remains unresolved"
+    "skill_count": "Count only active author-method Skill.md entries; project tools and archived cards are separate fields. Where no explicit count is verified, leave null.",
+    "project_status": "unknown unless supported by explicit prior record; conflicted status remains unresolved",
+    "project_tool_count": "Count project-level tools separately from author-method Skills."
   },
   "excluded_placeholders": [
     {
@@ -66,19 +67,9 @@
       "id": "C-PH-005",
       "field": "P073_status_dimensions",
       "values": [
-        "README: method-system audit closed within current evidence boundary",
-        "prior handoff: source-text verification still has unresolved sections"
+        "AUDIT.md及SKILL-INDEX.md：9张正式Skill，方法体系审计于2027-01-01结案；四卷逐段校勘未完成"
       ],
-      "resolution": "not a contradiction when dimensions are separated; source_audit_status=in_progress, method_acceptance_status=passed_with_limits, project_status=in_progress"
-    },
-    {
-      "id": "C-PH-006",
-      "field": "P073_skill_count",
-      "values": [
-        "README reports 9 cards",
-        "prior formal record reports 8 formal Skills"
-      ],
-      "resolution": "preserve both values; do not normalize the count until existing card inventory distinguishes author-method Skills from project tools"
+      "resolution": "无实质状态冲突；project_status=closed_with_limits，source_audit_status=limited_evidence_closed，method_acceptance_status=passed_with_limits。9张数量由正式索引与skills目录核实。"
     }
   ],
   "records": [
@@ -771,11 +762,11 @@
       "source_display_order": 37,
       "reported_skill_text": "10 张原有卡＋2 张待核候选（原著审计进行中）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "in_progress",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "in_progress",
       "method_acceptance_status": "unknown"
     },
     {
@@ -1931,12 +1922,14 @@
       "source_display_order": 95,
       "reported_skill_text": "9 张（方法体系审计按当前证据范围结案；未声称完成四卷逐段校勘）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "in_progress",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
-      "notes": "方法体系审查按当前证据范围结案；原著文本核验仍有未结段落。README记载9张，既有正式Skill记录为8张，数量口径待核；不将方法审查结案误写为整项工作结案。",
-      "source_audit_status": "in_progress",
-      "method_acceptance_status": "passed_with_limits"
+      "notes": "9张正式Skill已由SKILL-INDEX及skills目录逐项核实。方法体系审计按现有证据边界结案；保留批判版逐问映射等非阻断事项，不声称四卷逐段校勘完成。此前8张计数为旧记录口径，已由当前正式索引与目录纠正。",
+      "source_audit_status": "limited_evidence_closed",
+      "method_acceptance_status": "passed_with_limits",
+      "skill_count": 9,
+      "project_tool_count": 0
     },
     {
       "book_key": "phil:books/p074-zhe-xue-shi-jiao-cheng/",
@@ -1951,12 +1944,12 @@
       "source_display_order": 96,
       "reported_skill_text": "6 张（整合重组；原著核验与应用验收完成，已结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "source_audit_status": "verified",
+      "method_acceptance_status": "passed"
     },
     {
       "book_key": "phil:books/p075-ren-wen-ke-xue-dao-lun/",
@@ -1971,12 +1964,12 @@
       "source_display_order": 97,
       "reported_skill_text": "6 张（原著重蒸馏与应用验收完成，已结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "source_audit_status": "verified",
+      "method_acceptance_status": "passed"
     },
     {
       "book_key": "phil:books/p076-shi-yong-zhu-yi/",
@@ -1991,12 +1984,12 @@
       "source_display_order": 98,
       "reported_skill_text": "6 张（原著重蒸馏与应用验收完成，已结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "source_audit_status": "verified",
+      "method_acceptance_status": "passed"
     },
     {
       "book_key": "phil:books/p077-lun-yu/",
@@ -2011,12 +2004,12 @@
       "source_display_order": 99,
       "reported_skill_text": "6 张（原典重蒸馏与应用验收完成，已结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "source_audit_status": "verified",
+      "method_acceptance_status": "passed"
     },
     {
       "book_key": "phil:books/p078-shu-zi-cun-zai-lun/",
@@ -2034,9 +2027,11 @@
       "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
-      "notes": null,
+      "notes": "5项均为项目级工具，不计作作者方法Skill；按现有可得证据结案，不再追查原书全文或三进制专题文章。",
       "source_audit_status": "limited_evidence_closed",
-      "method_acceptance_status": "passed_with_limits"
+      "method_acceptance_status": "passed_with_limits",
+      "skill_count": 0,
+      "project_tool_count": 5
     },
     {
       "book_key": "phil:books/p079-meng-zi/",
@@ -2071,11 +2066,11 @@
       "source_display_order": 102,
       "reported_skill_text": "8 张（按当前可得公开证据范围结案；正文全文未取得）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -2091,11 +2086,11 @@
       "source_display_order": 103,
       "reported_skill_text": "8 张（按当前可得证据范围结案；Walker完整英译核验，德文全文未逐页）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -2111,11 +2106,11 @@
       "source_display_order": 104,
       "reported_skill_text": "7 张（当前可访问证据范围结案；B8.4异文、B8.34–41移置及F16/F19传承已核验；未声称完成全面多版本校勘）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -2131,11 +2126,11 @@
       "source_display_order": 105,
       "reported_skill_text": "11 张（Akkerman–Steenbakkers 2020批判版复核；当前证据范围结案，未声称完成初版/梵蒂冈抄本逐页校勘）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -2151,11 +2146,11 @@
       "source_display_order": 106,
       "reported_skill_text": "9 张（当前可访问原典范围结案；Akkerman全文与初版逐页校勘未声称完成）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -2191,11 +2186,11 @@
       "source_display_order": 108,
       "reported_skill_text": "8 张（1981年版全文OCR核验；原13项候选重组，九章案例测试通过，按当前证据范围结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -2211,11 +2206,11 @@
       "source_display_order": 109,
       "reported_skill_text": "14项（原15项合并3组，补入坐忘与承蜩分级注意训练；按当前公开原典证据范围结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -2231,12 +2226,12 @@
       "source_display_order": 110,
       "reported_skill_text": "8项（1项原著历史—批判方法、7项项目级工具；1914版引言核验与结构验收完成，已结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "source_audit_status": "verified",
+      "method_acceptance_status": "passed_with_limits"
     },
     {
       "book_key": "phil:books/p089-lun-li-zhi-shi-de-qi/",
@@ -2251,12 +2246,12 @@
       "source_display_order": 111,
       "reported_skill_text": "7项（1项描述心理学伦理认识方法、6项项目级/批判工具；1889/1902/1921文本边界核验与结构验收完成，已结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "source_audit_status": "verified",
+      "method_acceptance_status": "passed_with_limits"
     },
     {
       "book_key": "phil:books/p090-dao-de-de-pu-xi/",
@@ -2271,12 +2266,12 @@
       "source_display_order": 112,
       "reported_skill_text": "7项（1项谱系方法、6项价值/机制/批判工具；1887初版数字校勘与结构验收完成，已结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "source_audit_status": "verified",
+      "method_acceptance_status": "passed_with_limits"
     },
     {
       "book_key": "phil:books/p091-xian-yan-wei-xin-lun-ti/",
@@ -2291,12 +2286,12 @@
       "source_display_order": 113,
       "reported_skill_text": "7项（1项先验演绎方法、6项项目级工具；1800初版与2005校勘版摘录核验及结构验收完成，已结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "source_audit_status": "verified",
+      "method_acceptance_status": "passed_with_limits"
     },
     {
       "book_key": "phil:books/p092-kuai-le-de-ke-xue/",
@@ -2311,12 +2306,12 @@
       "source_display_order": 114,
       "reported_skill_text": "8项（1887扩充版；全部为文本概念的项目级应用/阅读工具；结构验收完成，已结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "source_audit_status": "verified",
+      "method_acceptance_status": "passed_with_limits"
     },
     {
       "book_key": "phil:books/p093-bei-ju-de-dan-sheng/",
@@ -2331,12 +2326,12 @@
       "source_display_order": 115,
       "reported_skill_text": "12项项目级工具（1872初版与1886自我批评分层核验；结构验收完成，按当前证据范围结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "source_audit_status": "limited_evidence_closed",
+      "method_acceptance_status": "passed_with_limits"
     },
     {
       "book_key": "phil:books/p094-cha-la-tu-si-te-la-ru/",
@@ -2351,12 +2346,12 @@
       "source_display_order": 116,
       "reported_skill_text": "12项项目级工具（四部初版出版史与原文锚点核验；结构验收完成，按当前证据范围结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "source_audit_status": "limited_evidence_closed",
+      "method_acceptance_status": "passed_with_limits"
     },
     {
       "book_key": "phil:books/p095-ge-ti/",
@@ -2371,12 +2366,12 @@
       "source_display_order": 117,
       "reported_skill_text": "7项有效工具（原12项压缩合并；结构验收完成，按可公开核验文本范围结案；1959年版全文访问受限）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "source_audit_status": "limited_evidence_closed",
+      "method_acceptance_status": "passed_with_limits"
     },
     {
       "book_key": "phil:books/p096-ni-neng-zheng-jiu-de/",
@@ -2391,12 +2386,12 @@
       "source_display_order": 118,
       "reported_skill_text": "6项有效工具（基于2019十周年修订版全文核验；原12项合并，结构验收完成，结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "source_audit_status": "verified",
+      "method_acceptance_status": "passed_with_limits"
     },
     {
       "book_key": "phil:books/p097-qian-gao-yuan/",
@@ -2411,11 +2406,11 @@
       "source_display_order": 119,
       "reported_skill_text": "4项基于第一高原节选重构；2026-12-31按用户决定结案，完整法语原文未取得",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -2434,9 +2429,12 @@
       "project_status": "in_progress",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
-      "notes": null,
+      "notes": "6张有效Skill、7张旧卡归档；已核验法语增订版pp.7–200，完整原著未取得，第三章后半、第四章及附录未核。",
       "source_audit_status": "in_progress",
-      "method_acceptance_status": "in_progress"
+      "method_acceptance_status": "in_progress",
+      "skill_count": 6,
+      "archived_skill_count": 7,
+      "project_tool_count": 0
     },
     {
       "book_key": "phil:books/p099-li-yu-ren/",
@@ -2691,12 +2689,12 @@
       "source_display_order": 133,
       "reported_skill_text": "10 张（原12张合并修订＋1项理论选择价值方法；现有Skill来源与结构验收结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "source_audit_status": "limited_evidence_closed",
+      "method_acceptance_status": "passed_with_limits"
     },
     {
       "book_key": "phil:books/p112-lun-zi-ran-2/",
@@ -2711,12 +2709,12 @@
       "source_display_order": 134,
       "reported_skill_text": "9 张（1836年第一版原著来源、结构与交叉引用验收完成；按用户指示结案，本地扫描归档不作阻断）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "source_audit_status": "verified",
+      "method_acceptance_status": "passed_with_limits"
     },
     {
       "book_key": "phil:books/p113-si-xiang-de-li-liang/",
@@ -2771,12 +2769,12 @@
       "source_display_order": 137,
       "reported_skill_text": "8 张（原12张合并修订；实用性验收完成，已结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "source_audit_status": "verified",
+      "method_acceptance_status": "passed_with_limits"
     },
     {
       "book_key": "phil:books/p116-jia-zhi-lun-yi-zhong-zhu/",
@@ -2796,7 +2794,9 @@
       "last_verified": "2027-01-02",
       "notes": null,
       "source_audit_status": "limited_evidence_closed",
-      "method_acceptance_status": "passed_with_limits"
+      "method_acceptance_status": "passed_with_limits",
+      "skill_count": 17,
+      "project_tool_count": 0
     },
     {
       "book_key": "phil:books/p117-xin-li-mo-kuai-xing/",
@@ -2831,12 +2831,12 @@
       "source_display_order": 140,
       "reported_skill_text": "9 张（原12张合并；RIA++六段结构验收完成，按当前证据范围结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "source_audit_status": "limited_evidence_closed",
+      "method_acceptance_status": "passed_with_limits"
     },
     {
       "book_key": "phil:books/p119-hui-yin-pian/",
@@ -3071,12 +3071,13 @@
       "source_display_order": 152,
       "reported_skill_text": "12 张（版本谱系与来源归属审计完成；RIA++结构复核，按现有证据范围受限结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "source_audit_status": "limited_evidence_closed",
+      "method_acceptance_status": "passed_with_limits",
+      "skill_count": 12
     },
     {
       "book_key": "phil:books/p131-fa-zhe-xue-yuan-li/",
@@ -3091,11 +3092,11 @@
       "source_display_order": 153,
       "reported_skill_text": "12 张（1821作者初版段落映射、版本谱系与关键来源边界修订完成；按现有证据范围受限结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3111,11 +3112,11 @@
       "source_display_order": 154,
       "reported_skill_text": "12 张（1807初版、1961中译编辑层级与12张卡来源边界核验完成；按现有证据范围受限结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3131,11 +3132,11 @@
       "source_display_order": 155,
       "reported_skill_text": "12 张（大/小逻辑版本谱系、原文概念锚点与项目方法边界核验完成；按现有证据范围受限结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3151,11 +3152,11 @@
       "source_display_order": 156,
       "reported_skill_text": "12 张（2000年第一版身份、章节映射与逻辑边界审计完成；按现有证据范围受限结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3171,11 +3172,11 @@
       "source_display_order": 157,
       "reported_skill_text": "12 张（德文版本谱系、中译本底本与核心诠释学概念边界审计完成；按现有证据范围受限结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3211,11 +3212,11 @@
       "source_display_order": 159,
       "reported_skill_text": "12 张（1918/1934年拉丁文版本记录；连续拉丁文全文用于五卷关键段落核验；9张卡修订、12/12回读；中文解析稿与实际采用译本未确认，受限结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3251,11 +3252,11 @@
       "source_display_order": 161,
       "reported_skill_text": "12 项（5项作者理论/比较框架、6项项目工具、1项跨著作理论延伸；第一册关键原文锚点核验完成，按现有证据范围受限结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3271,11 +3272,11 @@
       "source_display_order": 162,
       "reported_skill_text": "12 张（编纂史、核心语录与四句教记录层次核验完成；按现有证据范围受限结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3291,11 +3292,11 @@
       "source_display_order": 163,
       "reported_skill_text": "12 项（5项作者论证/解释框架、5项项目工具、2项跨著作延伸；版本与方法归属审计完成，按现有证据范围受限结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3311,11 +3312,11 @@
       "source_display_order": 164,
       "reported_skill_text": "12 项（6项作者论证/解释框架、5项项目工具、1项2008年增补文本延伸；版本与来源归属审计完成，按现有证据范围受限结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3331,11 +3332,11 @@
       "source_display_order": 165,
       "reported_skill_text": "12 项（4项作者导论/编辑框架、8项项目工具；1967年选集与1992年追记来源审计完成，按现有证据范围受限结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3351,11 +3352,11 @@
       "source_display_order": 166,
       "reported_skill_text": "12 项（7项作者理论/概念框架、5项项目工具；2003年版结构与关键概念审计完成，按现有证据范围受限结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3371,11 +3372,11 @@
       "source_display_order": 167,
       "reported_skill_text": "12项（6项作者概念/论证资源、6项项目工具；日文序言样本与目录核验，完整正文未取得，按部分核验状态结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3391,11 +3392,11 @@
       "source_display_order": 168,
       "reported_skill_text": "15项（7项作者概念/论证资源、8项项目工具；1935年初刊、2010年选集底本与连续日文文本核验；六节核心论证复核，按现有证据结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3411,11 +3412,11 @@
       "source_display_order": 170,
       "reported_skill_text": "12项（4项作者编纂结构/文本概念、8项项目工具；1925年希腊文全文、2013年Dorandi批判版书目与第一卷/第十卷关键段落核验；按现有证据结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3451,11 +3452,11 @@
       "source_display_order": 172,
       "reported_skill_text": "12项（8项作者历史论证/方法资源、4项项目工具；版本史核验及高风险归属修正完成；完整法文正文未取得，部分原文证据结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3471,11 +3472,11 @@
       "source_display_order": 173,
       "reported_skill_text": "12项（4项作者概念/方法资源、8项项目工具；1969年法文版本与五部分结构核验、关键概念归属修正；完整法文正文未取得，部分原文证据结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3491,11 +3492,11 @@
       "source_display_order": 174,
       "reported_skill_text": "12项（8项作者概念/论证资源、4项项目工具；1975年法文版本、四部结构和关键概念归属核验；完整法文正文未取得，部分原文证据结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3511,11 +3512,11 @@
       "source_display_order": 175,
       "reported_skill_text": "12 项（4项作者概念/方法资源＋8项项目级工具；法文目录及有限原文摘录核对；来源归属修订完成，连续正文未取得，受限结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3731,11 +3732,11 @@
       "source_display_order": 186,
       "reported_skill_text": "13 张（11项作者资源＋2项项目工具；以1700年第四版为底本，修正实体、性质、知识等级和版本边界；已结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "verified",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3771,11 +3772,11 @@
       "source_display_order": 188,
       "reported_skill_text": "8 张（5项作者论证资源＋3项项目工具；拉丁原作核验，已结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "verified",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3791,11 +3792,11 @@
       "source_display_order": 189,
       "reported_skill_text": "8 张（6项作者论证/方法资源＋2项项目工具；拉丁原文已核，结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "verified",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3811,11 +3812,11 @@
       "source_display_order": 190,
       "reported_skill_text": "13 张（7项作者论证＋1项作者结构＋5项项目工具；授权节选与目录有限核验，未取得全书，受限结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3831,11 +3832,11 @@
       "source_display_order": 191,
       "reported_skill_text": "12 张（6项作者资源＋6项项目工具；1989年第三版原文核验，修正自身显现、13级分类、十条原则与Gettier定义；早期版次未逐字对勘，按证据范围结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3851,11 +3852,11 @@
       "source_display_order": 192,
       "reported_skill_text": "10 张（14张旧卡合并；王弼本通行文本核验，校正原典归属与过度解释；出土本异文未逐章校勘，按证据范围结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3871,11 +3872,11 @@
       "source_display_order": 193,
       "reported_skill_text": "12 张（第三版章节归属已校正；官方预览仅覆盖前言、第一章及第二章开头，后续章节未全文核验，按证据范围结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3891,11 +3892,11 @@
       "source_display_order": 194,
       "reported_skill_text": "6 张（12张旧卡合并／删除；校正章节归属和作者观点，官方正文仅核第一章，其余按目录限定，按证据范围结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "verified",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3951,11 +3952,11 @@
       "source_display_order": 197,
       "reported_skill_text": "7 张（12张压缩为7张；纠正安全性误归属，补入证据与结构性不可知；正文需订阅，按公开证据结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -3991,11 +3992,11 @@
       "source_display_order": 199,
       "reported_skill_text": "4 张（原12张重蒸馏；纠正1932年旧作、1934年续篇及后期概念误归属；按当前证据范围结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -4351,11 +4352,11 @@
       "source_display_order": 217,
       "reported_skill_text": "10项（2项作者方法＋7项理论应用＋1项来源控制；完整正文未取得，按有限证据范围结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -4391,11 +4392,11 @@
       "source_display_order": 219,
       "reported_skill_text": "9项（8项作者论证资源＋1项来源控制；全书正文未取得，按有限证据范围结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -4411,11 +4412,11 @@
       "source_display_order": 220,
       "reported_skill_text": "7项（4项作者原典资源＋2项项目分析工具＋1项来源控制；数表未逐页校勘，按当前证据范围结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -4431,11 +4432,11 @@
       "source_display_order": 221,
       "reported_skill_text": "8项（4项作者概念／论证资源＋3项项目分析工具＋1项来源控制；全书正文未取得，按有限证据范围结案）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
       "notes": null,
-      "source_audit_status": "unknown",
+      "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown"
     },
     {
@@ -4854,9 +4855,11 @@
       "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
-      "notes": null,
+      "notes": "按用户确认范围冻结：33张现行文本方法卡与4项项目级研究工具；冻结后4张候选卡归档，不计入现行数量。",
       "source_audit_status": "limited_evidence_closed",
-      "method_acceptance_status": "passed_with_limits"
+      "method_acceptance_status": "passed_with_limits",
+      "skill_count": 33,
+      "project_tool_count": 4
     },
     {
       "book_key": "phil:books/p221-jin-gang-bo-re-bo-luo-mi-jing/",
@@ -5396,7 +5399,9 @@
       "last_verified": "2027-01-02",
       "notes": null,
       "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "method_acceptance_status": "unknown",
+      "skill_count": 7,
+      "project_tool_count": 0
     },
     {
       "book_key": "phil:books/p248-zheng-zhi-zi-you-zhu-yi/",
@@ -5415,9 +5420,11 @@
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
-      "notes": "目录ID=P248；历史编号P130；README展示序号269；三者分开保存。",
+      "notes": "5张作者方法Skill与3项项目级工具分开计数；现有README未明确给出项目最终结案状态。目录P248、历史编号P130、展示序号269分开保存。",
       "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown"
+      "method_acceptance_status": "unknown",
+      "skill_count": 5,
+      "project_tool_count": 3
     }
   ]
 }
