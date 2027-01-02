@@ -1,0 +1,4876 @@
+{
+  "schema": "cangjie-philosophy-master-ledger/1",
+  "created_at": "2027-01-02",
+  "source_repository": "xiangwujx/cangjie-philosophy-skills",
+  "source_branch": "main",
+  "source_file": "README.md",
+  "baseline": {
+    "book_count": 269,
+    "skill_count": 2836,
+    "skill_count_basis": "cangjie-index/MASTER-INDEX.md and catalog.json, 2027-01-02"
+  },
+  "rules": {
+    "primary_key": "book_key",
+    "display_order": "unique normalized sequence based on README row order, excluding one non-book placeholder",
+    "directory_id": "repository directory code, not a global ordinal",
+    "source_display_order": "preserved original README number; may be duplicated",
+    "skill_count": "raw source text preserved; do not infer exact SKILL.md count from mixed prose",
+    "project_status": "unknown unless supported by explicit prior record; conflicted status remains unresolved"
+  },
+  "excluded_placeholders": [
+    {
+      "source_display_order": 169,
+      "title": "《目录索引》",
+      "reason": "README marks it 未开工 and has no directory; not an actual book."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "C-PH-001",
+      "field": "source_display_order",
+      "values": [
+        "241: p219《小宇宙》",
+        "241: p220《圣经》"
+      ],
+      "resolution": "normalized display_order is unique; preserve both source values"
+    },
+    {
+      "id": "C-PH-002",
+      "field": "directory_id_vs_display_order",
+      "values": [
+        "宗教学卷p220-p247",
+        "README display_order 241-268"
+      ],
+      "resolution": "store separately"
+    },
+    {
+      "id": "C-PH-003",
+      "field": "P248",
+      "values": [
+        "directory p248",
+        "historical ID P130",
+        "README display_order 269"
+      ],
+      "resolution": "book_key is primary; preserve all as aliases/attributes"
+    },
+    {
+      "id": "C-PH-004",
+      "field": "P130",
+      "values": [
+        "directory p130《历史哲学》",
+        "historical ID for《政治自由主义》"
+      ],
+      "resolution": "never use P130 alone"
+    },
+    {
+      "id": "C-PH-005",
+      "field": "P073 project_status",
+      "values": [
+        "README says method-system audit closed within evidence limits",
+        "prior handoff records P073 as unresolved"
+      ],
+      "resolution": "status=conflicted pending existing record reconciliation"
+    }
+  ],
+  "records": [
+    {
+      "book_key": "phil:books/bury-history-of-freedom-of-thought/",
+      "canonical_title": "J. B. Bury《思想自由史》",
+      "author_or_compiler": null,
+      "directory_path": "books/bury-history-of-freedom-of-thought/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 1,
+      "source_display_order": 1,
+      "reported_skill_text": "15 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/freud-general-introduction-to-psychoanalysis/",
+      "canonical_title": "弗洛伊德《精神分析概论》",
+      "author_or_compiler": null,
+      "directory_path": "books/freud-general-introduction-to-psychoanalysis/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 2,
+      "source_display_order": 2,
+      "reported_skill_text": "13 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/hegel-logic/",
+      "canonical_title": "黑格尔《逻辑学》",
+      "author_or_compiler": null,
+      "directory_path": "books/hegel-logic/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 3,
+      "source_display_order": 3,
+      "reported_skill_text": "23 张（含跨书 5）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/hegel-phenomenology-of-spirit/",
+      "canonical_title": "黑格尔《精神现象学》",
+      "author_or_compiler": null,
+      "directory_path": "books/hegel-phenomenology-of-spirit/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 4,
+      "source_display_order": 4,
+      "reported_skill_text": "26 张（含跨书 6）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/hegel-philosophy-of-fine-art/",
+      "canonical_title": "黑格尔《美术哲学》四卷",
+      "author_or_compiler": null,
+      "directory_path": "books/hegel-philosophy-of-fine-art/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 5,
+      "source_display_order": 5,
+      "reported_skill_text": "23 张（含跨书 4）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/hegel-philosophy-of-mind/",
+      "canonical_title": "黑格尔《精神哲学》",
+      "author_or_compiler": null,
+      "directory_path": "books/hegel-philosophy-of-mind/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 6,
+      "source_display_order": 6,
+      "reported_skill_text": "25 张（含跨书 5）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/kant-critique-of-judgement/",
+      "canonical_title": "康德《判断力批判》Skill 子库",
+      "author_or_compiler": null,
+      "directory_path": "books/kant-critique-of-judgement/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 7,
+      "source_display_order": 7,
+      "reported_skill_text": "17 张（含跨书 4）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/kant-critique-of-practical-reason/",
+      "canonical_title": "康德《实践理性批判》Skill 子库",
+      "author_or_compiler": null,
+      "directory_path": "books/kant-critique-of-practical-reason/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 8,
+      "source_display_order": 8,
+      "reported_skill_text": "18 张（含跨书 4）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/kant-critique-of-pure-reason/",
+      "canonical_title": "康德《纯粹理性批判》方法论项目",
+      "author_or_compiler": null,
+      "directory_path": "books/kant-critique-of-pure-reason/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 9,
+      "source_display_order": 9,
+      "reported_skill_text": "26 张（含跨书 6）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/kant-power-of-mind-dietetics/",
+      "canonical_title": "康德《论心灵的力量》",
+      "author_or_compiler": null,
+      "directory_path": "books/kant-power-of-mind-dietetics/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 10,
+      "source_display_order": 10,
+      "reported_skill_text": "13 张（含跨书 3）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/locke-second-treatise/",
+      "canonical_title": "洛克《政府论》第二篇：项目",
+      "author_or_compiler": null,
+      "directory_path": "books/locke-second-treatise/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 11,
+      "source_display_order": 11,
+      "reported_skill_text": "21 张（含跨书 5）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/locke-some-thoughts-concerning-education/",
+      "canonical_title": "洛克《教育漫谈》项目",
+      "author_or_compiler": null,
+      "directory_path": "books/locke-some-thoughts-concerning-education/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 12,
+      "source_display_order": 12,
+      "reported_skill_text": "24 张（含跨书 6）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/mill-on-liberty/",
+      "canonical_title": "密尔《论自由》",
+      "author_or_compiler": null,
+      "directory_path": "books/mill-on-liberty/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 13,
+      "source_display_order": 13,
+      "reported_skill_text": "24 张（含跨书 6）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/mill-principles-of-political-economy/",
+      "canonical_title": "密尔《政治经济学原理》项目",
+      "author_or_compiler": null,
+      "directory_path": "books/mill-principles-of-political-economy/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 14,
+      "source_display_order": 14,
+      "reported_skill_text": "26 张（含跨书 6）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/mill-system-of-logic/",
+      "canonical_title": "密尔《逻辑学体系：演绎与归纳》",
+      "author_or_compiler": null,
+      "directory_path": "books/mill-system-of-logic/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 15,
+      "source_display_order": 15,
+      "reported_skill_text": "30 张（含跨书 6）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/mill-utilitarianism/",
+      "canonical_title": "密尔《功利主义》",
+      "author_or_compiler": null,
+      "directory_path": "books/mill-utilitarianism/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 16,
+      "source_display_order": 16,
+      "reported_skill_text": "23 张（含跨书 6）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/montesquieu-spirit-of-laws/",
+      "canonical_title": "孟德斯鸠《论法的精神》",
+      "author_or_compiler": null,
+      "directory_path": "books/montesquieu-spirit-of-laws/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 17,
+      "source_display_order": 17,
+      "reported_skill_text": "23 张（含跨书 5）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/mozi/",
+      "canonical_title": "《墨子》方法论",
+      "author_or_compiler": null,
+      "directory_path": "books/mozi/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 18,
+      "source_display_order": 18,
+      "reported_skill_text": "16 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/robertson-short-history-freethought/",
+      "canonical_title": "J. M. Robertson《古今自由思想简史》",
+      "author_or_compiler": null,
+      "directory_path": "books/robertson-short-history-freethought/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 19,
+      "source_display_order": 19,
+      "reported_skill_text": "16 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/rousseau-emile/",
+      "canonical_title": "卢梭《爱弥儿》",
+      "author_or_compiler": null,
+      "directory_path": "books/rousseau-emile/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 20,
+      "source_display_order": 20,
+      "reported_skill_text": "24 张（含跨书 5）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/rousseau-social-contract-discourses/",
+      "canonical_title": "卢梭《社会契约论与论说》方法论项目",
+      "author_or_compiler": null,
+      "directory_path": "books/rousseau-social-contract-discourses/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 21,
+      "source_display_order": 21,
+      "reported_skill_text": "23 张（含跨书 5）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/us-constitution-analysis-interpretation/",
+      "canonical_title": "《美利坚合众国宪法：分析与解释》",
+      "author_or_compiler": null,
+      "directory_path": "books/us-constitution-analysis-interpretation/",
+      "directory_id": null,
+      "legacy_ids": [],
+      "display_order": 22,
+      "source_display_order": 22,
+      "reported_skill_text": "15 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p001-xian-dai-dao-de-zhe-xue/",
+      "canonical_title": "G.E.M.安斯康姆《现代道德哲学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p001-xian-dai-dao-de-zhe-xue/",
+      "directory_id": "p001",
+      "legacy_ids": [
+        "P001"
+      ],
+      "display_order": 23,
+      "source_display_order": 23,
+      "reported_skill_text": "7 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p002-ni-cai-zhe-xue/",
+      "canonical_title": "H.L.门肯《尼采哲学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p002-ni-cai-zhe-xue/",
+      "directory_id": "p002",
+      "legacy_ids": [
+        "P002"
+      ],
+      "display_order": 24,
+      "source_display_order": 24,
+      "reported_skill_text": "10 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p003-gong-li-zhu-yi-lun-li/",
+      "canonical_title": "J. J. C. 斯玛特《功利主义伦理学体系纲要》",
+      "author_or_compiler": null,
+      "directory_path": "books/p003-gong-li-zhu-yi-lun-li/",
+      "directory_id": "p003",
+      "legacy_ids": [
+        "P003"
+      ],
+      "display_order": 25,
+      "source_display_order": 25,
+      "reported_skill_text": "11 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p004-lun-he-wu-cun-zai/",
+      "canonical_title": "W.V.O. 蒯因《论何物存在》",
+      "author_or_compiler": null,
+      "directory_path": "books/p004-lun-he-wu-cun-zai/",
+      "directory_id": "p004",
+      "legacy_ids": [
+        "P004"
+      ],
+      "display_order": 26,
+      "source_display_order": 26,
+      "reported_skill_text": "10 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p005-yu-ci-yu-dui-xiang/",
+      "canonical_title": "W.V.O. 蒯因《语词与对象》",
+      "author_or_compiler": null,
+      "directory_path": "books/p005-yu-ci-yu-dui-xiang/",
+      "directory_id": "p005",
+      "legacy_ids": [
+        "P005"
+      ],
+      "display_order": 27,
+      "source_display_order": 27,
+      "reported_skill_text": "8 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p006-yi-shi-de-jie-shi/",
+      "canonical_title": "丹尼尔·丹尼特《意识的解释》",
+      "author_or_compiler": null,
+      "directory_path": "books/p006-yi-shi-de-jie-shi/",
+      "directory_id": "p006",
+      "legacy_ids": [
+        "P006"
+      ],
+      "display_order": 28,
+      "source_display_order": 28,
+      "reported_skill_text": "10 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p007-zhi-jue-beng/",
+      "canonical_title": "丹尼尔·丹尼特《直觉泵》",
+      "author_or_compiler": null,
+      "directory_path": "books/p007-zhi-jue-beng/",
+      "directory_id": "p007",
+      "legacy_ids": [
+        "P007"
+      ],
+      "display_order": 29,
+      "source_display_order": 29,
+      "reported_skill_text": "11 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p008-lun-ren-de-zun-yan/",
+      "canonical_title": "乔万尼·皮科·德拉·米兰多拉《论人的尊严》",
+      "author_or_compiler": null,
+      "directory_path": "books/p008-lun-ren-de-zun-yan/",
+      "directory_id": "p008",
+      "legacy_ids": [
+        "P008"
+      ],
+      "display_order": 30,
+      "source_display_order": 30,
+      "reported_skill_text": "10 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p009-lun-li-xue-yuan-li/",
+      "canonical_title": "乔治·爱德华·摩尔《伦理学原理》",
+      "author_or_compiler": null,
+      "directory_path": "books/p009-lun-li-xue-yuan-li/",
+      "directory_id": "p009",
+      "legacy_ids": [
+        "P009"
+      ],
+      "display_order": 31,
+      "source_display_order": 31,
+      "reported_skill_text": "11 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p010-ren-lei-zhi-shi-yuan-li/",
+      "canonical_title": "乔治·贝克莱《人类知识原理》",
+      "author_or_compiler": null,
+      "directory_path": "books/p010-ren-lei-zhi-shi-yuan-li/",
+      "directory_id": "p010",
+      "legacy_ids": [
+        "P010"
+      ],
+      "display_order": 32,
+      "source_display_order": 32,
+      "reported_skill_text": "10 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p011-shi-jue-xin-lun/",
+      "canonical_title": "乔治·贝克莱《视觉新论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p011-shi-jue-xin-lun/",
+      "directory_id": "p011",
+      "legacy_ids": [
+        "P011"
+      ],
+      "display_order": 33,
+      "source_display_order": 33,
+      "reported_skill_text": "10 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p012-shi-jiu-shi-ji-de-si/",
+      "canonical_title": "乔治·赫伯特·米德《十九世纪的思想运动》",
+      "author_or_compiler": null,
+      "directory_path": "books/p012-shi-jiu-shi-ji-de-si/",
+      "directory_id": "p012",
+      "legacy_ids": [
+        "P012"
+      ],
+      "display_order": 34,
+      "source_display_order": 34,
+      "reported_skill_text": "8 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p013-cui-de-gou-zao/",
+      "canonical_title": "九鬼周造《「粹」的构造》",
+      "author_or_compiler": null,
+      "directory_path": "books/p013-cui-de-gou-zao/",
+      "directory_id": "p013",
+      "legacy_ids": [
+        "P013"
+      ],
+      "display_order": 35,
+      "source_display_order": 35,
+      "reported_skill_text": "11 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p014-jiu-gui-zhou-zao-zhu-zuo/",
+      "canonical_title": "九鬼周造《九鬼周造著作精粹》",
+      "author_or_compiler": null,
+      "directory_path": "books/p014-jiu-gui-zhou-zao-zhu-zuo/",
+      "directory_id": "p014",
+      "legacy_ids": [
+        "P014"
+      ],
+      "display_order": 36,
+      "source_display_order": 36,
+      "reported_skill_text": "10 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p015-ri-ben-gu-xue-pai-zhi/",
+      "canonical_title": "井上哲次郎《日本古学派之哲学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p015-ri-ben-gu-xue-pai-zhi/",
+      "directory_id": "p015",
+      "legacy_ids": [
+        "P015"
+      ],
+      "display_order": 37,
+      "source_display_order": 37,
+      "reported_skill_text": "10 张原有卡＋2 张待核候选（原著审计进行中）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p016-ri-ben-zhu-zi-xue-pai/",
+      "canonical_title": "井上哲次郎《日本朱子学派之哲学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p016-ri-ben-zhu-zi-xue-pai/",
+      "directory_id": "p016",
+      "legacy_ids": [
+        "P016"
+      ],
+      "display_order": 38,
+      "source_display_order": 38,
+      "reported_skill_text": "11 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p017-ri-ben-yang-ming-xue-pai/",
+      "canonical_title": "井上哲次郎《日本阳明学派之哲学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p017-ri-ben-yang-ming-xue-pai/",
+      "directory_id": "p017",
+      "legacy_ids": [
+        "P017"
+      ],
+      "display_order": 39,
+      "source_display_order": 39,
+      "reported_skill_text": "11 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p018-jia-zhi-lun-dian-ji/",
+      "canonical_title": "亚历克修斯·迈农《价值论奠基》",
+      "author_or_compiler": null,
+      "directory_path": "books/p018-jia-zhi-lun-dian-ji/",
+      "directory_id": "p018",
+      "legacy_ids": [
+        "P018"
+      ],
+      "display_order": 40,
+      "source_display_order": 40,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p019-dao-de-qing-cao-lun/",
+      "canonical_title": "亚当·斯密《道德情操论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p019-dao-de-qing-cao-lun/",
+      "directory_id": "p019",
+      "legacy_ids": [
+        "P019"
+      ],
+      "display_order": 41,
+      "source_display_order": 41,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p020-ren-sheng-de-zhi-hui/",
+      "canonical_title": "亚瑟·叔本华《人生的智慧》",
+      "author_or_compiler": null,
+      "directory_path": "books/p020-ren-sheng-de-zhi-hui/",
+      "directory_id": "p020",
+      "legacy_ids": [
+        "P020"
+      ],
+      "display_order": 42,
+      "source_display_order": 42,
+      "reported_skill_text": "13 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p021-zuo-wei-yi-zhi-he-biao/",
+      "canonical_title": "亚瑟·叔本华《作为意志和表象的世界》",
+      "author_or_compiler": null,
+      "directory_path": "books/p021-zuo-wei-yi-zhi-he-biao/",
+      "directory_id": "p021",
+      "legacy_ids": [
+        "P021"
+      ],
+      "display_order": 43,
+      "source_display_order": 43,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p022-lun-zhe-xue-yu-zhi-hui/",
+      "canonical_title": "亚瑟·叔本华《论哲学与智慧》",
+      "author_or_compiler": null,
+      "directory_path": "books/p022-lun-zhe-xue-yu-zhi-hui/",
+      "directory_id": "p022",
+      "legacy_ids": [
+        "P022"
+      ],
+      "display_order": 44,
+      "source_display_order": 44,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p023-ni-ge-ma-ke-lun-li-xue/",
+      "canonical_title": "亚里士多德《尼各马可伦理学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p023-ni-ge-ma-ke-lun-li-xue/",
+      "directory_id": "p023",
+      "legacy_ids": [
+        "P023"
+      ],
+      "display_order": 45,
+      "source_display_order": 45,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p024-gong-ju-lun/",
+      "canonical_title": "亚里士多德《工具论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p024-gong-ju-lun/",
+      "directory_id": "p024",
+      "legacy_ids": [
+        "P024"
+      ],
+      "display_order": 46,
+      "source_display_order": 46,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p025-xing-er-shang-xue/",
+      "canonical_title": "亚里士多德《形而上学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p025-xing-er-shang-xue/",
+      "directory_id": "p025",
+      "legacy_ids": [
+        "P025"
+      ],
+      "display_order": 47,
+      "source_display_order": 47,
+      "reported_skill_text": "13 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p026-fan-chou-pian/",
+      "canonical_title": "亚里士多德《范畴篇》",
+      "author_or_compiler": null,
+      "directory_path": "books/p026-fan-chou-pian/",
+      "directory_id": "p026",
+      "legacy_ids": [
+        "P026"
+      ],
+      "display_order": 48,
+      "source_display_order": 48,
+      "reported_skill_text": "9 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p027-lun-ling-hun/",
+      "canonical_title": "亚里士多德《论灵魂》",
+      "author_or_compiler": null,
+      "directory_path": "books/p027-lun-ling-hun/",
+      "directory_id": "p027",
+      "legacy_ids": [
+        "P027"
+      ],
+      "display_order": 49,
+      "source_display_order": 49,
+      "reported_skill_text": "10 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p028-chuang-zao-jin-hua-lun/",
+      "canonical_title": "亨利·柏格森《创造进化论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p028-chuang-zao-jin-hua-lun/",
+      "directory_id": "p028",
+      "legacy_ids": [
+        "P028"
+      ],
+      "display_order": 50,
+      "source_display_order": 50,
+      "reported_skill_text": "10 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p029-shi-jian-yu-zi-you-yi/",
+      "canonical_title": "亨利·柏格森《时间与自由意志》",
+      "author_or_compiler": null,
+      "directory_path": "books/p029-shi-jian-yu-zi-you-yi/",
+      "directory_id": "p029",
+      "legacy_ids": [
+        "P029"
+      ],
+      "display_order": 51,
+      "source_display_order": 51,
+      "reported_skill_text": "10 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p030-jing-fang-yi-xue-jing/",
+      "canonical_title": "《京房易学（京氏易）解析》",
+      "author_or_compiler": null,
+      "directory_path": "books/p030-jing-fang-yi-xue-jing/",
+      "directory_id": "p030",
+      "legacy_ids": [
+        "P030"
+      ],
+      "display_order": 52,
+      "source_display_order": 52,
+      "reported_skill_text": "10 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p031-e-guo-si-xiang-jia/",
+      "canonical_title": "以赛亚·伯林《俄国思想家》",
+      "author_or_compiler": null,
+      "directory_path": "books/p031-e-guo-si-xiang-jia/",
+      "directory_id": "p031",
+      "legacy_ids": [
+        "P031"
+      ],
+      "display_order": 53,
+      "source_display_order": 53,
+      "reported_skill_text": "10 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p032-shi-jian-li-xing-pi-pan/",
+      "canonical_title": "伊曼努尔·康德《实践理性批判》",
+      "author_or_compiler": null,
+      "directory_path": "books/p032-shi-jian-li-xing-pi-pan/",
+      "directory_id": "p032",
+      "legacy_ids": [
+        "P032"
+      ],
+      "display_order": 54,
+      "source_display_order": 54,
+      "reported_skill_text": "12 张（新蒸馏）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p033-chun-cui-li-xing-pi-pan/",
+      "canonical_title": "伊曼努尔·康德《纯粹理性批判》",
+      "author_or_compiler": null,
+      "directory_path": "books/p033-chun-cui-li-xing-pi-pan/",
+      "directory_id": "p033",
+      "legacy_ids": [
+        "P033"
+      ],
+      "display_order": 55,
+      "source_display_order": 55,
+      "reported_skill_text": "12 张（新蒸馏）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p034-dao-de-xing-er-shang-xue/",
+      "canonical_title": "伊曼努尔·康德《道德形而上学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p034-dao-de-xing-er-shang-xue/",
+      "directory_id": "p034",
+      "legacy_ids": [
+        "P034"
+      ],
+      "display_order": 56,
+      "source_display_order": 56,
+      "reported_skill_text": "12 张（新蒸馏）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p035-dao-de-xing-er-shang-xue-2/",
+      "canonical_title": "伊曼努尔·康德《道德形而上学奠基》",
+      "author_or_compiler": null,
+      "directory_path": "books/p035-dao-de-xing-er-shang-xue-2/",
+      "directory_id": "p035",
+      "legacy_ids": [
+        "P035"
+      ],
+      "display_order": 57,
+      "source_display_order": 57,
+      "reported_skill_text": "12 张（新蒸馏）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p036-zhe-xue-tong-xin/",
+      "canonical_title": "伏尔泰《哲学通信》",
+      "author_or_compiler": null,
+      "directory_path": "books/p036-zhe-xue-tong-xin/",
+      "directory_id": "p036",
+      "legacy_ids": [
+        "P036"
+      ],
+      "display_order": 58,
+      "source_display_order": 58,
+      "reported_skill_text": "12 张（新蒸馏）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p037-lun-kuan-rong/",
+      "canonical_title": "伏尔泰《论宽容》",
+      "author_or_compiler": null,
+      "directory_path": "books/p037-lun-kuan-rong/",
+      "directory_id": "p037",
+      "legacy_ids": [
+        "P037"
+      ],
+      "display_order": 59,
+      "source_display_order": 59,
+      "reported_skill_text": "12 张（新蒸馏）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p038-zhe-xue-wen-ti/",
+      "canonical_title": "伯特兰·罗素《哲学问题》",
+      "author_or_compiler": null,
+      "directory_path": "books/p038-zhe-xue-wen-ti/",
+      "directory_id": "p038",
+      "legacy_ids": [
+        "P038"
+      ],
+      "display_order": 60,
+      "source_display_order": 60,
+      "reported_skill_text": "12 张（新蒸馏）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p039-xin-de-fen-xi/",
+      "canonical_title": "伯特兰·罗素《心的分析》",
+      "author_or_compiler": null,
+      "directory_path": "books/p039-xin-de-fen-xi/",
+      "directory_id": "p039",
+      "legacy_ids": [
+        "P039"
+      ],
+      "display_order": 61,
+      "source_display_order": 61,
+      "reported_skill_text": "12 张（新蒸馏）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p040-xi-fang-zhe-xue-shi/",
+      "canonical_title": "伯特兰·罗素《西方哲学史》",
+      "author_or_compiler": null,
+      "directory_path": "books/p040-xi-fang-zhe-xue-shi/",
+      "directory_id": "p040",
+      "legacy_ids": [
+        "P040"
+      ],
+      "display_order": 62,
+      "source_display_order": 62,
+      "reported_skill_text": "12 张（新蒸馏）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p041-lun-li-xue-yu-zhe-xue-de/",
+      "canonical_title": "伯纳德·威廉姆斯《伦理学与哲学的限度》",
+      "author_or_compiler": null,
+      "directory_path": "books/p041-lun-li-xue-yu-zhe-xue-de/",
+      "directory_id": "p041",
+      "legacy_ids": [
+        "P041"
+      ],
+      "display_order": 63,
+      "source_display_order": 63,
+      "reported_skill_text": "13 张（新蒸馏）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p042-dao-de-yun-qi/",
+      "canonical_title": "伯纳德·威廉姆斯《道德运气》",
+      "author_or_compiler": null,
+      "directory_path": "books/p042-dao-de-yun-qi/",
+      "directory_id": "p042",
+      "legacy_ids": [
+        "P042"
+      ],
+      "display_order": 64,
+      "source_display_order": 64,
+      "reported_skill_text": "13 张（新蒸馏；部分原文可得）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p043-zhou-yi/",
+      "canonical_title": "佚名《周易》",
+      "author_or_compiler": null,
+      "directory_path": "books/p043-zhou-yi/",
+      "directory_id": "p043",
+      "legacy_ids": [
+        "P043"
+      ],
+      "display_order": 65,
+      "source_display_order": 65,
+      "reported_skill_text": "12 张（本经与传文分层重蒸馏）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p044-zi-shi-yu-fan-si-jin/",
+      "canonical_title": "倪梁康《自识与反思：近现代西方哲学的基本问题》",
+      "author_or_compiler": null,
+      "directory_path": "books/p044-zi-shi-yu-fan-si-jin/",
+      "directory_id": "p044",
+      "legacy_ids": [
+        "P044"
+      ],
+      "display_order": 66,
+      "source_display_order": 66,
+      "reported_skill_text": "8 张作者方法Skill（另有2项项目级工具；完整正文未取得）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p045-zhong-guo-de-shi-jian/",
+      "canonical_title": "克里斯蒂安·沃尔夫《中国的实践哲学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p045-zhong-guo-de-shi-jian/",
+      "directory_id": "p045",
+      "legacy_ids": [
+        "P045"
+      ],
+      "display_order": 67,
+      "source_display_order": 67,
+      "reported_skill_text": "7 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p046-li-xing-zhe-xue/",
+      "canonical_title": "克里斯蒂安·沃尔夫《理性哲学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p046-li-xing-zhe-xue/",
+      "directory_id": "p046",
+      "legacy_ids": [
+        "P046"
+      ],
+      "display_order": 68,
+      "source_display_order": 68,
+      "reported_skill_text": "6 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p047-zhong-guo-zhe-xue-shi/",
+      "canonical_title": "冯友兰《中国哲学史》",
+      "author_or_compiler": null,
+      "directory_path": "books/p047-zhong-guo-zhe-xue-shi/",
+      "directory_id": "p047",
+      "legacy_ids": [
+        "P047"
+      ],
+      "display_order": 69,
+      "source_display_order": 69,
+      "reported_skill_text": "5 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p048-di-yi-zhe-xue-chen-si-ji/",
+      "canonical_title": "勒内·笛卡尔《第一哲学沉思集》",
+      "author_or_compiler": null,
+      "directory_path": "books/p048-di-yi-zhe-xue-chen-si-ji/",
+      "directory_id": "p048",
+      "legacy_ids": [
+        "P048"
+      ],
+      "display_order": 70,
+      "source_display_order": 70,
+      "reported_skill_text": "6 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p049-tan-tan-fang-fa/",
+      "canonical_title": "勒内·笛卡尔《谈谈方法》",
+      "author_or_compiler": null,
+      "directory_path": "books/p049-tan-tan-fang-fa/",
+      "directory_id": "p049",
+      "legacy_ids": [
+        "P049"
+      ],
+      "display_order": 71,
+      "source_display_order": 71,
+      "reported_skill_text": "2 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p050-li-shi-jue-ding-lun-de/",
+      "canonical_title": "卡尔·波普尔《历史决定论的贫困》",
+      "author_or_compiler": null,
+      "directory_path": "books/p050-li-shi-jue-ding-lun-de/",
+      "directory_id": "p050",
+      "legacy_ids": [
+        "P050"
+      ],
+      "display_order": 72,
+      "source_display_order": 72,
+      "reported_skill_text": "5 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p051-cai-xiang-yu-fan-bo/",
+      "canonical_title": "卡尔·波普尔《猜想与反驳》",
+      "author_or_compiler": null,
+      "directory_path": "books/p051-cai-xiang-yu-fan-bo/",
+      "directory_id": "p051",
+      "legacy_ids": [
+        "P051"
+      ],
+      "display_order": 73,
+      "source_display_order": 73,
+      "reported_skill_text": "4 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p052-di-si-ci-ge-ming/",
+      "canonical_title": "卢西亚诺·弗洛里迪《第四次革命》",
+      "author_or_compiler": null,
+      "directory_path": "books/p052-di-si-ci-ge-ming/",
+      "directory_id": "p052",
+      "legacy_ids": [
+        "P052"
+      ],
+      "display_order": 74,
+      "source_display_order": 74,
+      "reported_skill_text": "2 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p053-cha-yi-yu-chong-fu/",
+      "canonical_title": "吉勒·德勒兹《差异与重复》",
+      "author_or_compiler": null,
+      "directory_path": "books/p053-cha-yi-yu-chong-fu/",
+      "directory_id": "p053",
+      "legacy_ids": [
+        "P053"
+      ],
+      "display_order": 75,
+      "source_display_order": 75,
+      "reported_skill_text": "1 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p054-shen-me-shi-zhe-xue/",
+      "canonical_title": "吉奥乔·阿甘本《什么是哲学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p054-shen-me-shi-zhe-xue/",
+      "directory_id": "p054",
+      "legacy_ids": [
+        "P054"
+      ],
+      "display_order": 76,
+      "source_display_order": 76,
+      "reported_skill_text": "2 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p055-bu-xian-xian-xing-xian/",
+      "canonical_title": "君特·菲加尔《不显现性：现象学的空间》",
+      "author_or_compiler": null,
+      "directory_path": "books/p055-bu-xian-xian-xing-xian/",
+      "directory_id": "p055",
+      "legacy_ids": [
+        "P055"
+      ],
+      "display_order": 77,
+      "source_display_order": 77,
+      "reported_skill_text": "1 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p056-kong-zi/",
+      "canonical_title": "和辻哲郎《孔子》",
+      "author_or_compiler": null,
+      "directory_path": "books/p056-kong-zi/",
+      "directory_id": "p056",
+      "legacy_ids": [
+        "P056"
+      ],
+      "display_order": 78,
+      "source_display_order": 78,
+      "reported_skill_text": "2 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p057-ri-ben-lun-li-si-xiang/",
+      "canonical_title": "和辻哲郎《日本伦理思想史》",
+      "author_or_compiler": null,
+      "directory_path": "books/p057-ri-ben-lun-li-si-xiang/",
+      "directory_id": "p057",
+      "legacy_ids": [
+        "P057"
+      ],
+      "display_order": 79,
+      "source_display_order": 79,
+      "reported_skill_text": "1 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p058-feng-tu/",
+      "canonical_title": "和辻哲郎《风土》",
+      "author_or_compiler": null,
+      "directory_path": "books/p058-feng-tu/",
+      "directory_id": "p058",
+      "legacy_ids": [
+        "P058"
+      ],
+      "display_order": 80,
+      "source_display_order": 80,
+      "reported_skill_text": "1 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p059-ji-shu-yu-sheng-huo-shi/",
+      "canonical_title": "唐·伊德《技术与生活世界》",
+      "author_or_compiler": null,
+      "directory_path": "books/p059-ji-shu-yu-sheng-huo-shi/",
+      "directory_id": "p059",
+      "legacy_ids": [
+        "P059"
+      ],
+      "display_order": 81,
+      "source_display_order": 81,
+      "reported_skill_text": "4 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p060-zhen-li-yu-yi-yi/",
+      "canonical_title": "唐纳德·戴维森《真理与意义》",
+      "author_or_compiler": null,
+      "directory_path": "books/p060-zhen-li-yu-yi-yi/",
+      "directory_id": "p060",
+      "legacy_ids": [
+        "P060"
+      ],
+      "display_order": 82,
+      "source_display_order": 82,
+      "reported_skill_text": "3 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p061-sheng-wu-zhe-xue-di-er/",
+      "canonical_title": "埃利奥特·索伯《生物哲学（第二版）》",
+      "author_or_compiler": null,
+      "directory_path": "books/p061-sheng-wu-zhe-xue-di-er/",
+      "directory_id": "p061",
+      "legacy_ids": [
+        "P061"
+      ],
+      "display_order": 83,
+      "source_display_order": 83,
+      "reported_skill_text": "7 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p062-ou-zhou-ke-xue-de-wei-ji/",
+      "canonical_title": "埃德蒙德·胡塞尔《欧洲科学的危机与超越论的现象学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p062-ou-zhou-ke-xue-de-wei-ji/",
+      "directory_id": "p062",
+      "legacy_ids": [
+        "P062"
+      ],
+      "display_order": 84,
+      "source_display_order": 84,
+      "reported_skill_text": "1 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p063-jing-yan-yu-pan-duan/",
+      "canonical_title": "埃德蒙德·胡塞尔《经验与判断》",
+      "author_or_compiler": null,
+      "directory_path": "books/p063-jing-yan-yu-pan-duan/",
+      "directory_id": "p063",
+      "legacy_ids": [
+        "P063"
+      ],
+      "display_order": 85,
+      "source_display_order": 85,
+      "reported_skill_text": "3 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p064-guan-nian-i/",
+      "canonical_title": "埃德蒙德·胡塞尔《观念 I》",
+      "author_or_compiler": null,
+      "directory_path": "books/p064-guan-nian-i/",
+      "directory_id": "p064",
+      "legacy_ids": [
+        "P064"
+      ],
+      "display_order": 86,
+      "source_display_order": 86,
+      "reported_skill_text": "5 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p065-luo-ji-yan-jiu/",
+      "canonical_title": "埃德蒙德·胡塞尔《逻辑研究》",
+      "author_or_compiler": null,
+      "directory_path": "books/p065-luo-ji-yan-jiu/",
+      "directory_id": "p065",
+      "legacy_ids": [
+        "P065"
+      ],
+      "display_order": 87,
+      "source_display_order": 87,
+      "reported_skill_text": "6 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p066-zhi-xu-yu-li-shi/",
+      "canonical_title": "埃里克·沃格林《秩序与历史》",
+      "author_or_compiler": null,
+      "directory_path": "books/p066-zhi-xu-yu-li-shi/",
+      "directory_id": "p066",
+      "legacy_ids": [
+        "P066"
+      ],
+      "display_order": 88,
+      "source_display_order": 88,
+      "reported_skill_text": "3 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p067-pi-lang-zhu-yi-gang-yao/",
+      "canonical_title": "塞克斯都·恩披里柯《皮浪主义纲要》",
+      "author_or_compiler": null,
+      "directory_path": "books/p067-pi-lang-zhu-yi-gang-yao/",
+      "directory_id": "p067",
+      "legacy_ids": [
+        "P067"
+      ],
+      "display_order": 89,
+      "source_display_order": 89,
+      "reported_skill_text": "4 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p068-mo-zi/",
+      "canonical_title": "墨子《墨子》",
+      "author_or_compiler": null,
+      "directory_path": "books/p068-mo-zi/",
+      "directory_id": "p068",
+      "legacy_ids": [
+        "P068"
+      ],
+      "display_order": 90,
+      "source_display_order": 90,
+      "reported_skill_text": "4 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p069-ren-xing-lun/",
+      "canonical_title": "大卫·休谟《人性论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p069-ren-xing-lun/",
+      "directory_id": "p069",
+      "legacy_ids": [
+        "P069"
+      ],
+      "display_order": 91,
+      "source_display_order": 91,
+      "reported_skill_text": "6 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p070-ren-lei-li-zhi-yan-jiu/",
+      "canonical_title": "大卫·休谟《人类理智研究》",
+      "author_or_compiler": null,
+      "directory_path": "books/p070-ren-lei-li-zhi-yan-jiu/",
+      "directory_id": "p070",
+      "legacy_ids": [
+        "P070"
+      ],
+      "display_order": 92,
+      "source_display_order": 92,
+      "reported_skill_text": "5 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p071-dao-de-yuan-ze-yan-jiu/",
+      "canonical_title": "大卫·休谟《道德原则研究》",
+      "author_or_compiler": null,
+      "directory_path": "books/p071-dao-de-yuan-ze-yan-jiu/",
+      "directory_id": "p071",
+      "legacy_ids": [
+        "P071"
+      ],
+      "display_order": 93,
+      "source_display_order": 93,
+      "reported_skill_text": "3 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p072-luo-ji-da-quan/",
+      "canonical_title": "奥卡姆的威廉《逻辑大全》",
+      "author_or_compiler": null,
+      "directory_path": "books/p072-luo-ji-da-quan/",
+      "directory_id": "p072",
+      "legacy_ids": [
+        "P072"
+      ],
+      "display_order": 94,
+      "source_display_order": 94,
+      "reported_skill_text": "5 张（重组后）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p073-zhen-yan-shu-zhu/",
+      "canonical_title": "威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》（Ordinatio I 与 Reportatio II–IV）",
+      "author_or_compiler": null,
+      "directory_path": "books/p073-zhen-yan-shu-zhu/",
+      "directory_id": "p073",
+      "legacy_ids": [
+        "P073"
+      ],
+      "display_order": 95,
+      "source_display_order": 95,
+      "reported_skill_text": "9 张（方法体系审计按当前证据范围结案；未声称完成四卷逐段校勘）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "conflicted",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": "README结案表述与既有交接状态冲突；以conflict register为准，暂不覆盖。"
+    },
+    {
+      "book_key": "phil:books/p074-zhe-xue-shi-jiao-cheng/",
+      "canonical_title": "威廉·文德尔班《哲学史》",
+      "author_or_compiler": null,
+      "directory_path": "books/p074-zhe-xue-shi-jiao-cheng/",
+      "directory_id": "p074",
+      "legacy_ids": [
+        "P074"
+      ],
+      "display_order": 96,
+      "source_display_order": 96,
+      "reported_skill_text": "6 张（整合重组；原著核验与应用验收完成，已结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p075-ren-wen-ke-xue-dao-lun/",
+      "canonical_title": "威廉·狄尔泰《人文科学导论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p075-ren-wen-ke-xue-dao-lun/",
+      "directory_id": "p075",
+      "legacy_ids": [
+        "P075"
+      ],
+      "display_order": 97,
+      "source_display_order": 97,
+      "reported_skill_text": "6 张（原著重蒸馏与应用验收完成，已结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p076-shi-yong-zhu-yi/",
+      "canonical_title": "威廉·詹姆斯《实用主义》",
+      "author_or_compiler": null,
+      "directory_path": "books/p076-shi-yong-zhu-yi/",
+      "directory_id": "p076",
+      "legacy_ids": [
+        "P076"
+      ],
+      "display_order": 98,
+      "source_display_order": 98,
+      "reported_skill_text": "6 张（原著重蒸馏与应用验收完成，已结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p077-lun-yu/",
+      "canonical_title": "孔子及其门人《论语》",
+      "author_or_compiler": null,
+      "directory_path": "books/p077-lun-yu/",
+      "directory_id": "p077",
+      "legacy_ids": [
+        "P077"
+      ],
+      "display_order": 99,
+      "source_display_order": 99,
+      "reported_skill_text": "6 张（原典重蒸馏与应用验收完成，已结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p078-shu-zi-cun-zai-lun/",
+      "canonical_title": "孙周兴《数字存在论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p078-shu-zi-cun-zai-lun/",
+      "directory_id": "p078",
+      "legacy_ids": [
+        "P078"
+      ],
+      "display_order": 100,
+      "source_display_order": 100,
+      "reported_skill_text": "5 项项目级工具（按现有可得证据范围结案；原书全文未取得，不声称完成逐章核验）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "closed_with_limits",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p079-meng-zi/",
+      "canonical_title": "孟子《孟子》",
+      "author_or_compiler": null,
+      "directory_path": "books/p079-meng-zi/",
+      "directory_id": "p079",
+      "legacy_ids": [
+        "P079"
+      ],
+      "display_order": 101,
+      "source_display_order": 101,
+      "reported_skill_text": "14 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p080-theoriginofthequestion/",
+      "canonical_title": "安德鲁·巴雷特《The Origin of the Question》",
+      "author_or_compiler": null,
+      "directory_path": "books/p080-theoriginofthequestion/",
+      "directory_id": "p080",
+      "legacy_ids": [
+        "P080"
+      ],
+      "display_order": 102,
+      "source_display_order": 102,
+      "reported_skill_text": "8 张（按当前可得公开证据范围结案；正文全文未取得）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p081-xian-dai-xing-yi-ge-wei/",
+      "canonical_title": "尤尔根·哈贝马斯《现代性：一个未完成的方案》",
+      "author_or_compiler": null,
+      "directory_path": "books/p081-xian-dai-xing-yi-ge-wei/",
+      "directory_id": "p081",
+      "legacy_ids": [
+        "P081"
+      ],
+      "display_order": 103,
+      "source_display_order": 103,
+      "reported_skill_text": "8 张（按当前可得证据范围结案；Walker完整英译核验，德文全文未逐页）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p082-lun-zi-ran/",
+      "canonical_title": "巴门尼德《论自然》",
+      "author_or_compiler": null,
+      "directory_path": "books/p082-lun-zi-ran/",
+      "directory_id": "p082",
+      "legacy_ids": [
+        "P082"
+      ],
+      "display_order": 104,
+      "source_display_order": 104,
+      "reported_skill_text": "7 张（当前可访问证据范围结案；B8.4异文、B8.34–41移置及F16/F19传承已核验；未声称完成全面多版本校勘）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p083-lun-li-xue/",
+      "canonical_title": "巴鲁赫·斯宾诺莎《伦理学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p083-lun-li-xue/",
+      "directory_id": "p083",
+      "legacy_ids": [
+        "P083"
+      ],
+      "display_order": 105,
+      "source_display_order": 105,
+      "reported_skill_text": "11 张（Akkerman–Steenbakkers 2020批判版复核；当前证据范围结案，未声称完成初版/梵蒂冈抄本逐页校勘）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p084-shen-xue-zheng-zhi-lun/",
+      "canonical_title": "巴鲁赫·斯宾诺莎《神学政治论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p084-shen-xue-zheng-zhi-lun/",
+      "directory_id": "p084",
+      "legacy_ids": [
+        "P084"
+      ],
+      "display_order": 106,
+      "source_display_order": 106,
+      "reported_skill_text": "9 张（当前可访问原典范围结案；Akkerman全文与初版逐页校勘未声称完成）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p085-jing-shen-de-fa-xian/",
+      "canonical_title": "布鲁诺·斯内尔《精神的发现》",
+      "author_or_compiler": null,
+      "directory_path": "books/p085-jing-shen-de-fa-xian/",
+      "directory_id": "p085",
+      "legacy_ids": [
+        "P085"
+      ],
+      "display_order": 107,
+      "source_display_order": 107,
+      "reported_skill_text": "18项；已校正科学思维Skill的章节映射：1953年英译本第十章对应德文第十二章；第八章独立论文的1948年为原始校样/计划出版年份，2005年正式出版，2025年重刊；第十六章1944年原始论文全文访问仍受限",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p086-li-xing-zhen-li-he-li/",
+      "canonical_title": "希拉里·普特南《理性、真理和历史》",
+      "author_or_compiler": null,
+      "directory_path": "books/p086-li-xing-zhen-li-he-li/",
+      "directory_id": "p086",
+      "legacy_ids": [
+        "P086"
+      ],
+      "display_order": 108,
+      "source_display_order": 108,
+      "reported_skill_text": "8 张（1981年版全文OCR核验；原13项候选重组，九章案例测试通过，按当前证据范围结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p087-zhuang-zi/",
+      "canonical_title": "传世本《庄子》（传统归于庄周）",
+      "author_or_compiler": null,
+      "directory_path": "books/p087-zhuang-zi/",
+      "directory_id": "p087",
+      "legacy_ids": [
+        "P087"
+      ],
+      "display_order": 109,
+      "source_display_order": 109,
+      "reported_skill_text": "14项（原15项合并3组，补入坐忘与承蜩分级注意训练；按当前公开原典证据范围结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p088-xi-fang-zhe-xue-shi-2/",
+      "canonical_title": "弗兰克·梯利《西方哲学史》",
+      "author_or_compiler": null,
+      "directory_path": "books/p088-xi-fang-zhe-xue-shi-2/",
+      "directory_id": "p088",
+      "legacy_ids": [
+        "P088"
+      ],
+      "display_order": 110,
+      "source_display_order": 110,
+      "reported_skill_text": "8项（1项原著历史—批判方法、7项项目级工具；1914版引言核验与结构验收完成，已结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p089-lun-li-zhi-shi-de-qi/",
+      "canonical_title": "弗朗茨·布伦塔诺《伦理知识的起源》",
+      "author_or_compiler": null,
+      "directory_path": "books/p089-lun-li-zhi-shi-de-qi/",
+      "directory_id": "p089",
+      "legacy_ids": [
+        "P089"
+      ],
+      "display_order": 111,
+      "source_display_order": 111,
+      "reported_skill_text": "7项（1项描述心理学伦理认识方法、6项项目级/批判工具；1889/1902/1921文本边界核验与结构验收完成，已结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p090-dao-de-de-pu-xi/",
+      "canonical_title": "弗里德里希·威廉·尼采《道德的谱系》",
+      "author_or_compiler": null,
+      "directory_path": "books/p090-dao-de-de-pu-xi/",
+      "directory_id": "p090",
+      "legacy_ids": [
+        "P090"
+      ],
+      "display_order": 112,
+      "source_display_order": 112,
+      "reported_skill_text": "7项（1项谱系方法、6项价值/机制/批判工具；1887初版数字校勘与结构验收完成，已结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p091-xian-yan-wei-xin-lun-ti/",
+      "canonical_title": "弗里德里希·威廉·约瑟夫·谢林《先验唯心论体系》",
+      "author_or_compiler": null,
+      "directory_path": "books/p091-xian-yan-wei-xin-lun-ti/",
+      "directory_id": "p091",
+      "legacy_ids": [
+        "P091"
+      ],
+      "display_order": 113,
+      "source_display_order": 113,
+      "reported_skill_text": "7项（1项先验演绎方法、6项项目级工具；1800初版与2005校勘版摘录核验及结构验收完成，已结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p092-kuai-le-de-ke-xue/",
+      "canonical_title": "弗里德里希·尼采《快乐的科学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p092-kuai-le-de-ke-xue/",
+      "directory_id": "p092",
+      "legacy_ids": [
+        "P092"
+      ],
+      "display_order": 114,
+      "source_display_order": 114,
+      "reported_skill_text": "8项（1887扩充版；全部为文本概念的项目级应用/阅读工具；结构验收完成，已结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p093-bei-ju-de-dan-sheng/",
+      "canonical_title": "弗里德里希·尼采《悲剧的诞生》",
+      "author_or_compiler": null,
+      "directory_path": "books/p093-bei-ju-de-dan-sheng/",
+      "directory_id": "p093",
+      "legacy_ids": [
+        "P093"
+      ],
+      "display_order": 115,
+      "source_display_order": 115,
+      "reported_skill_text": "12项项目级工具（1872初版与1886自我批评分层核验；结构验收完成，按当前证据范围结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p094-cha-la-tu-si-te-la-ru/",
+      "canonical_title": "弗里德里希·尼采《查拉图斯特拉如是说》",
+      "author_or_compiler": null,
+      "directory_path": "books/p094-cha-la-tu-si-te-la-ru/",
+      "directory_id": "p094",
+      "legacy_ids": [
+        "P094"
+      ],
+      "display_order": 116,
+      "source_display_order": 116,
+      "reported_skill_text": "12项项目级工具（四部初版出版史与原文锚点核验；结构验收完成，按当前证据范围结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p095-ge-ti/",
+      "canonical_title": "彼得·F·斯特劳森《个体》",
+      "author_or_compiler": null,
+      "directory_path": "books/p095-ge-ti/",
+      "directory_id": "p095",
+      "legacy_ids": [
+        "P095"
+      ],
+      "display_order": 117,
+      "source_display_order": 117,
+      "reported_skill_text": "7项有效工具（原12项压缩合并；结构验收完成，按可公开核验文本范围结案；1959年版全文访问受限）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p096-ni-neng-zheng-jiu-de/",
+      "canonical_title": "彼得·辛格《你能拯救的生命》",
+      "author_or_compiler": null,
+      "directory_path": "books/p096-ni-neng-zheng-jiu-de/",
+      "directory_id": "p096",
+      "legacy_ids": [
+        "P096"
+      ],
+      "display_order": 118,
+      "source_display_order": 118,
+      "reported_skill_text": "6项有效工具（基于2019十周年修订版全文核验；原12项合并，结构验收完成，结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p097-qian-gao-yuan/",
+      "canonical_title": "德勒兹·加塔利《千高原》",
+      "author_or_compiler": null,
+      "directory_path": "books/p097-qian-gao-yuan/",
+      "directory_id": "p097",
+      "legacy_ids": [
+        "P097"
+      ],
+      "display_order": 119,
+      "source_display_order": 119,
+      "reported_skill_text": "4项基于第一高原节选重构；2026-12-31按用户决定结案，完整法语原文未取得",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p098-fan-e-di-pu-si/",
+      "canonical_title": "德勒兹·加塔利《反俄狄浦斯》",
+      "author_or_compiler": null,
+      "directory_path": "books/p098-fan-e-di-pu-si/",
+      "directory_id": "p098",
+      "legacy_ids": [
+        "P098"
+      ],
+      "display_order": 120,
+      "source_display_order": 120,
+      "reported_skill_text": "6张有效卡，7张旧卡归档；已核验法语增订版pp.7–200（第三方扫描授权未确认），完整原著仍未取得，项目未结案",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "in_progress",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p099-li-yu-ren/",
+      "canonical_title": "德里克·帕菲特《理与人》",
+      "author_or_compiler": null,
+      "directory_path": "books/p099-li-yu-ren/",
+      "directory_id": "p099",
+      "legacy_ids": [
+        "P099"
+      ],
+      "display_order": 121,
+      "source_display_order": 121,
+      "reported_skill_text": "11 张作者方法Skill + 2 项项目工具",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p100-ren-lun-ren-lei-wen-hua/",
+      "canonical_title": "恩斯特·卡西尔《人论：人类文化哲学导引》",
+      "author_or_compiler": null,
+      "directory_path": "books/p100-ren-lun-ren-lei-wen-hua/",
+      "directory_id": "p100",
+      "legacy_ids": [
+        "P100"
+      ],
+      "display_order": 122,
+      "source_display_order": 122,
+      "reported_skill_text": "4 张作者方法Skill（另有6项项目级研究工具，不计入作者方法卡）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p101-ren-lei-li-zhi-xin-lun/",
+      "canonical_title": "戈特弗里德·莱布尼茨《人类理智新论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p101-ren-lei-li-zhi-xin-lun/",
+      "directory_id": "p101",
+      "legacy_ids": [
+        "P101"
+      ],
+      "display_order": 123,
+      "source_display_order": 123,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p102-dan-zi-lun/",
+      "canonical_title": "戈特弗里德·莱布尼茨《单子论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p102-dan-zi-lun/",
+      "directory_id": "p102",
+      "legacy_ids": [
+        "P102"
+      ],
+      "display_order": 124,
+      "source_display_order": 124,
+      "reported_skill_text": "6 张（原著原则与论证核心2张、理论重建4张）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p103-gai-nian-yu-dui-xiang/",
+      "canonical_title": "戈特洛布·弗雷格《概念与对象》",
+      "author_or_compiler": null,
+      "directory_path": "books/p103-gai-nian-yu-dui-xiang/",
+      "directory_id": "p103",
+      "legacy_ids": [
+        "P103"
+      ],
+      "display_order": 125,
+      "source_display_order": 125,
+      "reported_skill_text": "5 张作者方法 Skill + 1 项项目级写作工具",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p104-gai-nian-wen-zi/",
+      "canonical_title": "戈特洛布·弗雷格《概念文字》",
+      "author_or_compiler": null,
+      "directory_path": "books/p104-gai-nian-wen-zi/",
+      "directory_id": "p104",
+      "legacy_ids": [
+        "P104"
+      ],
+      "display_order": 126,
+      "source_display_order": 126,
+      "reported_skill_text": "7 张作者方法 Skill + 1 项项目级工具",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p105-suan-shu-ji-chu/",
+      "canonical_title": "戈特洛布·弗雷格《算术基础》",
+      "author_or_compiler": null,
+      "directory_path": "books/p105-suan-shu-ji-chu/",
+      "directory_id": "p105",
+      "legacy_ids": [
+        "P105"
+      ],
+      "display_order": 127,
+      "source_display_order": 127,
+      "reported_skill_text": "9 张作者方法 Skill + 2 项项目级工具",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p106-you-yi-shi-de-xin-ling/",
+      "canonical_title": "戴维·查尔默斯《有意识的心灵》",
+      "author_or_compiler": null,
+      "directory_path": "books/p106-you-yi-shi-de-xin-ling/",
+      "directory_id": "p106",
+      "legacy_ids": [
+        "P106"
+      ],
+      "display_order": 128,
+      "source_display_order": 128,
+      "reported_skill_text": "6 张作者方法 Skill + 5 项项目级工具",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p107-meng-zi-zi-yi-shu-zheng/",
+      "canonical_title": "戴震《孟子字义疏证》",
+      "author_or_compiler": null,
+      "directory_path": "books/p107-meng-zi-zi-yi-shu-zheng/",
+      "directory_id": "p107",
+      "legacy_ids": [
+        "P107"
+      ],
+      "display_order": 129,
+      "source_display_order": 129,
+      "reported_skill_text": "5 张作者方法 Skill + 3 项项目级工具",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p108-shen-yuan/",
+      "canonical_title": "托比·奥德《深渊》",
+      "author_or_compiler": null,
+      "directory_path": "books/p108-shen-yuan/",
+      "directory_id": "p108",
+      "legacy_ids": [
+        "P108"
+      ],
+      "display_order": 130,
+      "source_display_order": 130,
+      "reported_skill_text": "2 张作者方法 Skill + 8 项项目级工具",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p109-fen-xi-zhe-xue-yu-ren/",
+      "canonical_title": "托马斯·内格尔《分析哲学与人类生活》",
+      "author_or_compiler": null,
+      "directory_path": "books/p109-fen-xi-zhe-xue-yu-ren/",
+      "directory_id": "p109",
+      "legacy_ids": [
+        "P109"
+      ],
+      "display_order": 131,
+      "source_display_order": 131,
+      "reported_skill_text": "13 张（含1张准确归属Scheffler方法的研究卡）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p110-xin-ling-yu-yu-zhou/",
+      "canonical_title": "托马斯·内格尔《心灵与宇宙》",
+      "author_or_compiler": null,
+      "directory_path": "books/p110-xin-ling-yu-yu-zhou/",
+      "directory_id": "p110",
+      "legacy_ids": [
+        "P110"
+      ],
+      "display_order": 132,
+      "source_display_order": 132,
+      "reported_skill_text": "13 张（1项作者明确提出的比较哲学方法＋12项项目迁移工具）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p111-bi-yao-de-zhang-li/",
+      "canonical_title": "托马斯·塞缪尔·库恩《必要的张力》",
+      "author_or_compiler": null,
+      "directory_path": "books/p111-bi-yao-de-zhang-li/",
+      "directory_id": "p111",
+      "legacy_ids": [
+        "P111"
+      ],
+      "display_order": 133,
+      "source_display_order": 133,
+      "reported_skill_text": "10 张（原12张合并修订＋1项理论选择价值方法；现有Skill来源与结构验收结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p112-lun-zi-ran-2/",
+      "canonical_title": "拉尔夫·沃尔多·爱默生《论自然》",
+      "author_or_compiler": null,
+      "directory_path": "books/p112-lun-zi-ran-2/",
+      "directory_id": "p112",
+      "legacy_ids": [
+        "P112"
+      ],
+      "display_order": 134,
+      "source_display_order": 134,
+      "reported_skill_text": "9 张（1836年第一版原著来源、结构与交叉引用验收完成；按用户指示结案，本地扫描归档不作阻断）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p113-si-xiang-de-li-liang/",
+      "canonical_title": "摩尔、布鲁德《思想的力量》",
+      "author_or_compiler": null,
+      "directory_path": "books/p113-si-xiang-de-li-liang/",
+      "directory_id": "p113",
+      "legacy_ids": [
+        "P113"
+      ],
+      "display_order": 135,
+      "source_display_order": 135,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p114-ren-lei-shi-de-zi-ben/",
+      "canonical_title": "斋藤幸平《人类世的“资本论”》",
+      "author_or_compiler": null,
+      "directory_path": "books/p114-ren-lei-shi-de-zi-ben/",
+      "directory_id": "p114",
+      "legacy_ids": [
+        "P114"
+      ],
+      "display_order": 136,
+      "source_display_order": 136,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p115-si-shu-zhang-ju-ji-zhu/",
+      "canonical_title": "朱熹《四书章句集注》",
+      "author_or_compiler": null,
+      "directory_path": "books/p115-si-shu-zhang-ju-ji-zhu/",
+      "directory_id": "p115",
+      "legacy_ids": [
+        "P115"
+      ],
+      "display_order": 137,
+      "source_display_order": 137,
+      "reported_skill_text": "8 张（原12张合并修订；实用性验收完成，已结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p116-jia-zhi-lun-yi-zhong-zhu/",
+      "canonical_title": "李德顺《价值论：一种主体性的研究》",
+      "author_or_compiler": null,
+      "directory_path": "books/p116-jia-zhi-lun-yi-zhong-zhu/",
+      "directory_id": "p116",
+      "legacy_ids": [
+        "P116"
+      ],
+      "display_order": 138,
+      "source_display_order": 138,
+      "reported_skill_text": "17 张（实用体系验收通过；含作者论文/自述及授权英译本章节摘要支持的补充卡；中文全文未取得，证据范围已注明）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "closed_with_limits",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p117-xin-li-mo-kuai-xing/",
+      "canonical_title": "杰里·福多《心理模块性》",
+      "author_or_compiler": null,
+      "directory_path": "books/p117-xin-li-mo-kuai-xing/",
+      "directory_id": "p117",
+      "legacy_ids": [
+        "P117"
+      ],
+      "display_order": 139,
+      "source_display_order": 139,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p118-xin-de-yu-yan/",
+      "canonical_title": "杰里·福多《心的语言》",
+      "author_or_compiler": null,
+      "directory_path": "books/p118-xin-de-yu-yan/",
+      "directory_id": "p118",
+      "legacy_ids": [
+        "P118"
+      ],
+      "display_order": 140,
+      "source_display_order": 140,
+      "reported_skill_text": "9 张（原12张合并；RIA++六段结构验收完成，按当前证据范围结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p119-hui-yin-pian/",
+      "canonical_title": "柏拉图《会饮篇》",
+      "author_or_compiler": null,
+      "directory_path": "books/p119-hui-yin-pian/",
+      "directory_id": "p119",
+      "legacy_ids": [
+        "P119"
+      ],
+      "display_order": 141,
+      "source_display_order": 141,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p120-ke-li-tong-pian/",
+      "canonical_title": "柏拉图《克力同篇》",
+      "author_or_compiler": null,
+      "directory_path": "books/p120-ke-li-tong-pian/",
+      "directory_id": "p120",
+      "legacy_ids": [
+        "P120"
+      ],
+      "display_order": 142,
+      "source_display_order": 142,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p121-wen-yi-dui-hua-ji/",
+      "canonical_title": "柏拉图《文艺对话集》",
+      "author_or_compiler": null,
+      "directory_path": "books/p121-wen-yi-dui-hua-ji/",
+      "directory_id": "p121",
+      "legacy_ids": [
+        "P121"
+      ],
+      "display_order": 143,
+      "source_display_order": 143,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p122-fei-duo-pian/",
+      "canonical_title": "柏拉图《斐多篇》",
+      "author_or_compiler": null,
+      "directory_path": "books/p122-fei-duo-pian/",
+      "directory_id": "p122",
+      "legacy_ids": [
+        "P122"
+      ],
+      "display_order": 144,
+      "source_display_order": 144,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p123-tai-a-tai-de-pian/",
+      "canonical_title": "柏拉图《泰阿泰德篇》",
+      "author_or_compiler": null,
+      "directory_path": "books/p123-tai-a-tai-de-pian/",
+      "directory_id": "p123",
+      "legacy_ids": [
+        "P123"
+      ],
+      "display_order": 145,
+      "source_display_order": 145,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p124-li-xiang-guo/",
+      "canonical_title": "柏拉图《理想国》",
+      "author_or_compiler": null,
+      "directory_path": "books/p124-li-xiang-guo/",
+      "directory_id": "p124",
+      "legacy_ids": [
+        "P124"
+      ],
+      "display_order": 146,
+      "source_display_order": 146,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p125-su-ge-la-di-de-shen-bian/",
+      "canonical_title": "柏拉图《苏格拉底的申辩》",
+      "author_or_compiler": null,
+      "directory_path": "books/p125-su-ge-la-di-de-shen-bian/",
+      "directory_id": "p125",
+      "legacy_ids": [
+        "P125"
+      ],
+      "display_order": 147,
+      "source_display_order": 147,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p126-xin-nian-di-que-li/",
+      "canonical_title": "查尔斯·桑德斯·皮尔士《信念的确立》",
+      "author_or_compiler": null,
+      "directory_path": "books/p126-xin-nian-di-que-li/",
+      "directory_id": "p126",
+      "legacy_ids": [
+        "P126"
+      ],
+      "display_order": 148,
+      "source_display_order": 148,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p127-ru-he-shi-wo-men-de-guan/",
+      "canonical_title": "查尔斯·桑德斯·皮尔士《如何使我们的观念清楚》",
+      "author_or_compiler": null,
+      "directory_path": "books/p127-ru-he-shi-wo-men-de-guan/",
+      "directory_id": "p127",
+      "legacy_ids": [
+        "P127"
+      ],
+      "display_order": 149,
+      "source_display_order": 149,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p128-zi-wo-de-gen-yuan/",
+      "canonical_title": "查尔斯·泰勒《自我的根源》",
+      "author_or_compiler": null,
+      "directory_path": "books/p128-zi-wo-de-gen-yuan/",
+      "directory_id": "p128",
+      "legacy_ids": [
+        "P128"
+      ],
+      "display_order": 150,
+      "source_display_order": 150,
+      "reported_skill_text": "12 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p129-li-shi-yu-jie-ji-yi-shi/",
+      "canonical_title": "格奥尔格·卢卡奇《历史与阶级意识》",
+      "author_or_compiler": null,
+      "directory_path": "books/p129-li-shi-yu-jie-ji-yi-shi/",
+      "directory_id": "p129",
+      "legacy_ids": [
+        "P129"
+      ],
+      "display_order": 151,
+      "source_display_order": 151,
+      "reported_skill_text": "10 张（实用验收通过；2张重复卡已合并；主要方法依据英译本在线全文核读）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p130-li-shi-zhe-xue/",
+      "canonical_title": "格奥尔格·黑格尔《历史哲学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p130-li-shi-zhe-xue/",
+      "directory_id": "p130",
+      "legacy_ids": [
+        "P130"
+      ],
+      "display_order": 152,
+      "source_display_order": 152,
+      "reported_skill_text": "12 张（版本谱系与来源归属审计完成；RIA++结构复核，按现有证据范围受限结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p131-fa-zhe-xue-yuan-li/",
+      "canonical_title": "格奥尔格·黑格尔《法哲学原理》",
+      "author_or_compiler": null,
+      "directory_path": "books/p131-fa-zhe-xue-yuan-li/",
+      "directory_id": "p131",
+      "legacy_ids": [
+        "P131"
+      ],
+      "display_order": 153,
+      "source_display_order": 153,
+      "reported_skill_text": "12 张（1821作者初版段落映射、版本谱系与关键来源边界修订完成；按现有证据范围受限结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p132-jing-shen-xian-xiang-xue/",
+      "canonical_title": "格奥尔格·黑格尔《精神现象学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p132-jing-shen-xian-xiang-xue/",
+      "directory_id": "p132",
+      "legacy_ids": [
+        "P132"
+      ],
+      "display_order": 154,
+      "source_display_order": 154,
+      "reported_skill_text": "12 张（1807初版、1961中译编辑层级与12张卡来源边界核验完成；按现有证据范围受限结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p133-luo-ji-xue/",
+      "canonical_title": "格奥尔格·黑格尔《逻辑学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p133-luo-ji-xue/",
+      "directory_id": "p133",
+      "legacy_ids": [
+        "P133"
+      ],
+      "display_order": 155,
+      "source_display_order": 155,
+      "reported_skill_text": "12 张（大/小逻辑版本谱系、原文概念锚点与项目方法边界核验完成；按现有证据范围受限结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p134-luo-ji-xue-jian-shi/",
+      "canonical_title": "格雷厄姆·普里斯特《简明逻辑学》（书单题名《逻辑学简史》）",
+      "author_or_compiler": null,
+      "directory_path": "books/p134-luo-ji-xue-jian-shi/",
+      "directory_id": "p134",
+      "legacy_ids": [
+        "P134"
+      ],
+      "display_order": 156,
+      "source_display_order": 156,
+      "reported_skill_text": "12 张（2000年第一版身份、章节映射与逻辑边界审计完成；按现有证据范围受限结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p135-zhen-li-yu-fang-fa/",
+      "canonical_title": "汉斯-格奥尔格·伽达默尔《真理与方法》",
+      "author_or_compiler": null,
+      "directory_path": "books/p135-zhen-li-yu-fang-fa/",
+      "directory_id": "p135",
+      "legacy_ids": [
+        "P135"
+      ],
+      "display_order": 157,
+      "source_display_order": 157,
+      "reported_skill_text": "12 张（德文版本谱系、中译本底本与核心诠释学概念边界审计完成；按现有证据范围受限结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p136-sheng-ming-de-xian-xiang/",
+      "canonical_title": "汉斯·约纳斯《生命的现象：迈向一种哲学生物学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p136-sheng-ming-de-xian-xiang/",
+      "directory_id": "p136",
+      "legacy_ids": [
+        "P136"
+      ],
+      "display_order": 158,
+      "source_display_order": 158,
+      "reported_skill_text": "8 张作者方法Skill（另有4项项目级研究工具；完整原文借阅受限）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p137-zhe-xue-de-wei-jie/",
+      "canonical_title": "波爱修斯《哲学的慰藉》",
+      "author_or_compiler": null,
+      "directory_path": "books/p137-zhe-xue-de-wei-jie/",
+      "directory_id": "p137",
+      "legacy_ids": [
+        "P137"
+      ],
+      "display_order": 159,
+      "source_display_order": 159,
+      "reported_skill_text": "12 张（1918/1934年拉丁文版本记录；连续拉丁文全文用于五卷关键段落核验；9张卡修订、12/12回读；中文解析稿与实际采用译本未确认，受限结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p138-wen-hua-ke-xue-he-zi-ran/",
+      "canonical_title": "海因里希·李凯尔特《文化科学和自然科学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p138-wen-hua-ke-xue-he-zi-ran/",
+      "directory_id": "p138",
+      "legacy_ids": [
+        "P138"
+      ],
+      "display_order": 160,
+      "source_display_order": 160,
+      "reported_skill_text": "6 张作者方法Skill（另有5项项目级研究工具）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p139-xin-ti-yu-xing-ti/",
+      "canonical_title": "牟宗三《心体与性体》",
+      "author_or_compiler": null,
+      "directory_path": "books/p139-xin-ti-yu-xing-ti/",
+      "directory_id": "p139",
+      "legacy_ids": [
+        "P139"
+      ],
+      "display_order": 161,
+      "source_display_order": 161,
+      "reported_skill_text": "12 项（5项作者理论/比较框架、6项项目工具、1项跨著作理论延伸；第一册关键原文锚点核验完成，按现有证据范围受限结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p140-chuan-xi-lu/",
+      "canonical_title": "王阳明《传习录》",
+      "author_or_compiler": null,
+      "directory_path": "books/p140-chuan-xi-lu/",
+      "directory_id": "p140",
+      "legacy_ids": [
+        "P140"
+      ],
+      "display_order": 162,
+      "source_display_order": 162,
+      "reported_skill_text": "12 张（编纂史、核心语录与四句教记录层次核验完成；按现有证据范围受限结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p141-shan-de-cui-ruo-xing/",
+      "canonical_title": "玛莎·努斯鲍姆《善的脆弱性》",
+      "author_or_compiler": null,
+      "directory_path": "books/p141-shan-de-cui-ruo-xing/",
+      "directory_id": "p141",
+      "legacy_ids": [
+        "P141"
+      ],
+      "display_order": 163,
+      "source_display_order": 163,
+      "reported_skill_text": "12 项（5项作者论证/解释框架、5项项目工具、2项跨著作延伸；版本与方法归属审计完成，按现有证据范围受限结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p142-zhe-xue-yu-zi-ran-zhi/",
+      "canonical_title": "理查德·罗蒂《哲学与自然之镜》",
+      "author_or_compiler": null,
+      "directory_path": "books/p142-zhe-xue-yu-zi-ran-zhi/",
+      "directory_id": "p142",
+      "legacy_ids": [
+        "P142"
+      ],
+      "display_order": 164,
+      "source_display_order": 164,
+      "reported_skill_text": "12 项（6项作者论证/解释框架、5项项目工具、1项2008年增补文本延伸；版本与来源归属审计完成，按现有证据范围受限结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p143-yu-yan-xue-de-zhuan/",
+      "canonical_title": "理查德·罗蒂编《语言学的转向》",
+      "author_or_compiler": null,
+      "directory_path": "books/p143-yu-yan-xue-de-zhuan/",
+      "directory_id": "p143",
+      "legacy_ids": [
+        "P143"
+      ],
+      "display_order": 165,
+      "source_display_order": 165,
+      "reported_skill_text": "12 项（4项作者导论/编辑框架、8项项目工具；1967年选集与1992年追记来源审计完成，按现有证据范围受限结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p144-zhi-shi-lun/",
+      "canonical_title": "理查德·费尔德曼《知识论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p144-zhi-shi-lun/",
+      "directory_id": "p144",
+      "legacy_ids": [
+        "P144"
+      ],
+      "display_order": 166,
+      "source_display_order": 166,
+      "reported_skill_text": "12 项（7项作者理论/概念框架、5项项目工具；2003年版结构与关键概念审计完成，按现有证据范围受限结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p145-zuo-wei-chan-hui-dao-de/",
+      "canonical_title": "田边元《作为忏悔道的哲学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p145-zuo-wei-chan-hui-dao-de/",
+      "directory_id": "p145",
+      "legacy_ids": [
+        "P145"
+      ],
+      "display_order": 167,
+      "source_display_order": 167,
+      "reported_skill_text": "12项（6项作者概念/论证资源、6项项目工具；日文序言样本与目录核验，完整正文未取得，按部分核验状态结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p146-zhong-de-luo-ji-de-shi/",
+      "canonical_title": "田边元《种的逻辑的世界图式》",
+      "author_or_compiler": null,
+      "directory_path": "books/p146-zhong-de-luo-ji-de-shi/",
+      "directory_id": "p146",
+      "legacy_ids": [
+        "P146"
+      ],
+      "display_order": 168,
+      "source_display_order": 168,
+      "reported_skill_text": "15项（7项作者概念/论证资源、8项项目工具；1935年初刊、2010年选集底本与连续日文文本核验；六节核心论证复核，按现有证据结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p148-ming-zhe-yan-xing-lu/",
+      "canonical_title": "第欧根尼·拉尔修《名哲言行录》",
+      "author_or_compiler": null,
+      "directory_path": "books/p148-ming-zhe-yan-xing-lu/",
+      "directory_id": "p148",
+      "legacy_ids": [
+        "P148"
+      ],
+      "display_order": 169,
+      "source_display_order": 170,
+      "reported_skill_text": "12项（4项作者编纂结构/文本概念、8项项目工具；1925年希腊文全文、2013年Dorandi批判版书目与第一卷/第十卷关键段落核验；按现有证据结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p149-zhe-xue-ren-lei-xue/",
+      "canonical_title": "米夏埃尔·兰德曼《哲学人类学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p149-zhe-xue-ren-lei-xue/",
+      "directory_id": "p149",
+      "legacy_ids": [
+        "P149"
+      ],
+      "display_order": 170,
+      "source_display_order": 171,
+      "reported_skill_text": "9 张作者方法Skill（另有3项项目级工具；完整正文未取得）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p150-feng-dian-yu-wen-ming/",
+      "canonical_title": "米歇尔·福柯《疯癫与文明》",
+      "author_or_compiler": null,
+      "directory_path": "books/p150-feng-dian-yu-wen-ming/",
+      "directory_id": "p150",
+      "legacy_ids": [
+        "P150"
+      ],
+      "display_order": 171,
+      "source_display_order": 172,
+      "reported_skill_text": "12项（8项作者历史论证/方法资源、4项项目工具；版本史核验及高风险归属修正完成；完整法文正文未取得，部分原文证据结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p151-zhi-shi-kao-gu-xue/",
+      "canonical_title": "米歇尔·福柯《知识考古学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p151-zhi-shi-kao-gu-xue/",
+      "directory_id": "p151",
+      "legacy_ids": [
+        "P151"
+      ],
+      "display_order": 172,
+      "source_display_order": 173,
+      "reported_skill_text": "12项（4项作者概念/方法资源、8项项目工具；1969年法文版本与五部分结构核验、关键概念归属修正；完整法文正文未取得，部分原文证据结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p152-gui-xun-yu-cheng-fa/",
+      "canonical_title": "米歇尔·福柯《规训与惩罚》",
+      "author_or_compiler": null,
+      "directory_path": "books/p152-gui-xun-yu-cheng-fa/",
+      "directory_id": "p152",
+      "legacy_ids": [
+        "P152"
+      ],
+      "display_order": 173,
+      "source_display_order": 174,
+      "reported_skill_text": "12项（8项作者概念/论证资源、4项项目工具；1975年法文版本、四部结构和关键概念归属核验；完整法文正文未取得，部分原文证据结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p153-ci-yu-wu/",
+      "canonical_title": "米歇尔·福柯《词与物》",
+      "author_or_compiler": null,
+      "directory_path": "books/p153-ci-yu-wu/",
+      "directory_id": "p153",
+      "legacy_ids": [
+        "P153"
+      ],
+      "display_order": 174,
+      "source_display_order": 175,
+      "reported_skill_text": "12 项（4项作者概念/方法资源＋8项项目级工具；法文目录及有限原文摘录核对；来源归属修订完成，连续正文未取得，受限结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p154-zhe-xue-pian-duan/",
+      "canonical_title": "索伦·克尔凯郭尔《哲学片段》",
+      "author_or_compiler": null,
+      "directory_path": "books/p154-zhe-xue-pian-duan/",
+      "directory_id": "p154",
+      "legacy_ids": [
+        "P154"
+      ],
+      "display_order": 175,
+      "source_display_order": 176,
+      "reported_skill_text": "12 项（10项作者概念/文本结构资源＋2项项目级工具；SKS第4卷丹麦文全文核读；12张卡来源与概念边界修订、回读验收完成；未逐字校勘1844年初版）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p155-kong-ju-yu-zhan-li/",
+      "canonical_title": "索伦·克尔凯郭尔《恐惧与战栗》",
+      "author_or_compiler": null,
+      "directory_path": "books/p155-kong-ju-yu-zhan-li/",
+      "directory_id": "p155",
+      "legacy_ids": [
+        "P155"
+      ],
+      "display_order": 176,
+      "source_display_order": 177,
+      "reported_skill_text": "11 项（8项作者概念/文本结构资源＋3项项目级工具；1843年丹麦文初版全文核读；修订11张卡并删除1张重复卡，回读验收完成）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p156-ming-ming-yu-bi-ran-xing/",
+      "canonical_title": "索尔·克里普克《命名与必然性》",
+      "author_or_compiler": null,
+      "directory_path": "books/p156-ming-ming-yu-bi-ran-xing/",
+      "directory_id": "p156",
+      "legacy_ids": [
+        "P156"
+      ],
+      "display_order": 177,
+      "source_display_order": 178,
+      "reported_skill_text": "12 项（7项作者概念资源＋5项项目级工具；1972年三讲英文原文全文核读；修订来源归属与模态概念，移出1977年独立论文卡；1980年增补内容有限核验）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p157-dao-de-de-ding-yi/",
+      "canonical_title": "Joshua Gert、Bernard Gert《The Definition of Morality》（SEP学术条目，Spring 2025）",
+      "author_or_compiler": null,
+      "directory_path": "books/p157-dao-de-de-ding-yi/",
+      "directory_id": "p157",
+      "legacy_ids": [
+        "P157"
+      ],
+      "display_order": 178,
+      "source_display_order": 179,
+      "reported_skill_text": "12 项（7项作者概念/结构资源＋5项项目工具；按2025版全文重蒸馏；合并重复卡，来源归属修订完成）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p158-ru-he-yi-yan-xing-shi/",
+      "canonical_title": "J. L. Austin《如何以言行事》",
+      "author_or_compiler": null,
+      "directory_path": "books/p158-ru-he-yi-yan-xing-shi/",
+      "directory_id": "p158",
+      "legacy_ids": [
+        "P158"
+      ],
+      "display_order": 179,
+      "source_display_order": 180,
+      "reported_skill_text": "13 项（10项作者概念资源＋3项项目工具；1975年第二版12讲正文核读；修订适切条件、失误/滥用、施事力量与总体现象章节定位；附录未核）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p159-xin-ling-yu-yan-he-she/",
+      "canonical_title": "约翰·塞尔《心灵、语言和社会》",
+      "author_or_compiler": null,
+      "directory_path": "books/p159-xin-ling-yu-yan-he-she/",
+      "directory_id": "p159",
+      "legacy_ids": [
+        "P159"
+      ],
+      "display_order": 180,
+      "source_display_order": 181,
+      "reported_skill_text": "12 项（10项作者概念资源＋2项项目工具；纠正七章误计和“三种本体论”误归属；第一章全文核读，其余章节按可得材料有限核验）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p160-lun-li-xue-ti-xi/",
+      "canonical_title": "约翰·戈特利布·费希特《伦理学体系》",
+      "author_or_compiler": null,
+      "directory_path": "books/p160-lun-li-xue-ti-xi/",
+      "directory_id": "p160",
+      "legacy_ids": [
+        "P160"
+      ],
+      "display_order": 181,
+      "source_display_order": 182,
+      "reported_skill_text": "11 项（8项作者概念/结构资源＋3项项目工具；1798年德文初版核读；修正道德原则、良心、义务体系和驱力结构，合并重复演绎卡）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p161-quan-bu-zhi-shi-xue-de/",
+      "canonical_title": "J. G. Fichte《全部知识学的基础》",
+      "author_or_compiler": null,
+      "directory_path": "books/p161-quan-bu-zhi-shi-xue-de/",
+      "directory_id": "p161",
+      "legacy_ids": [
+        "P161"
+      ],
+      "display_order": 182,
+      "source_display_order": 183,
+      "reported_skill_text": "8 项（6项作者概念/结构资源＋2项项目工具；核对1794/95初版结构与1802改进版德文文本；修正Tathandlung、三原理、想象力和版本归属）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p162-gong-li-zhu-yi/",
+      "canonical_title": "约翰·斯图亚特·密尔《功利主义》",
+      "author_or_compiler": null,
+      "directory_path": "books/p162-gong-li-zhu-yi/",
+      "directory_id": "p162",
+      "legacy_ids": [
+        "P162"
+      ],
+      "display_order": 183,
+      "source_display_order": 184,
+      "reported_skill_text": "10 张（8项作者概念资源＋2项项目工具；按1863年首个单行本英文原著核对五章；纠正1879年第七版误标和关键概念边界）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p163-jing-yan-yu-zi-ran/",
+      "canonical_title": "约翰·杜威《经验与自然》",
+      "author_or_compiler": null,
+      "directory_path": "books/p163-jing-yan-yu-zi-ran/",
+      "directory_id": "p163",
+      "legacy_ids": [
+        "P163"
+      ],
+      "display_order": 184,
+      "source_display_order": 185,
+      "reported_skill_text": "11 张（9项作者资源＋2项项目工具；1925初版重蒸馏，1929修订版边界已记录）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p164-ren-lei-li-jie-lun/",
+      "canonical_title": "约翰·洛克《人类理解论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p164-ren-lei-li-jie-lun/",
+      "directory_id": "p164",
+      "legacy_ids": [
+        "P164"
+      ],
+      "display_order": 185,
+      "source_display_order": 186,
+      "reported_skill_text": "13 张（11项作者资源＋2项项目工具；以1700年第四版为底本，修正实体、性质、知识等级和版本边界；已结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p165-lun-ren-lei-de-ren-shi/",
+      "canonical_title": "约翰·洛克《论人类的认识》",
+      "author_or_compiler": null,
+      "directory_path": "books/p165-lun-ren-lei-de-ren-shi/",
+      "directory_id": "p165",
+      "legacy_ids": [
+        "P165"
+      ],
+      "display_order": 186,
+      "source_display_order": 187,
+      "reported_skill_text": "1 张项目级重复题名卡（作者方法已并入P164）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p166-lun-kuan-rong-2/",
+      "canonical_title": "约翰·洛克《论宽容》",
+      "author_or_compiler": null,
+      "directory_path": "books/p166-lun-kuan-rong-2/",
+      "directory_id": "p166",
+      "legacy_ids": [
+        "P166"
+      ],
+      "display_order": 187,
+      "source_display_order": 188,
+      "reported_skill_text": "8 张（5项作者论证资源＋3项项目工具；拉丁原作核验，已结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p167-lun-di-yi-yuan-li/",
+      "canonical_title": "约翰·邓斯·司各脱《论第一原理》",
+      "author_or_compiler": null,
+      "directory_path": "books/p167-lun-di-yi-yuan-li/",
+      "directory_id": "p167",
+      "legacy_ids": [
+        "P167"
+      ],
+      "display_order": 188,
+      "source_display_order": 189,
+      "reported_skill_text": "8 张（6项作者论证/方法资源＋2项项目工具；拉丁原文已核，结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p168-ren-xing-de-fa-ze/",
+      "canonical_title": "罗伯特·格林《人性的法则》",
+      "author_or_compiler": null,
+      "directory_path": "books/p168-ren-xing-de-fa-ze/",
+      "directory_id": "p168",
+      "legacy_ids": [
+        "P168"
+      ],
+      "display_order": 189,
+      "source_display_order": 190,
+      "reported_skill_text": "13 张（7项作者论证＋1项作者结构＋5项项目工具；授权节选与目录有限核验，未取得全书，受限结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p169-zhi-shi-lun-2/",
+      "canonical_title": "罗德里克·奇泽姆《知识论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p169-zhi-shi-lun-2/",
+      "directory_id": "p169",
+      "legacy_ids": [
+        "P169"
+      ],
+      "display_order": 190,
+      "source_display_order": 191,
+      "reported_skill_text": "12 张（6项作者资源＋6项项目工具；1989年第三版原文核验，修正自身显现、13级分类、十条原则与Gettier定义；早期版次未逐字对勘，按证据范围结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p170-dao-de-jing/",
+      "canonical_title": "老子《道德经》",
+      "author_or_compiler": null,
+      "directory_path": "books/p170-dao-de-jing/",
+      "directory_id": "p170",
+      "legacy_ids": [
+        "P170"
+      ],
+      "display_order": 191,
+      "source_display_order": 192,
+      "reported_skill_text": "10 张（14张旧卡合并；王弼本通行文本核验，校正原典归属与过度解释；出土本异文未逐章校勘，按证据范围结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p171-xian-xiang-xue-de-xin/",
+      "canonical_title": "肖恩·加拉格尔、丹·扎哈维《现象学的心灵》",
+      "author_or_compiler": null,
+      "directory_path": "books/p171-xian-xiang-xue-de-xin/",
+      "directory_id": "p171",
+      "legacy_ids": [
+        "P171"
+      ],
+      "display_order": 192,
+      "source_display_order": 193,
+      "reported_skill_text": "12 张（第三版章节归属已校正；官方预览仅覆盖前言、第一章及第二章开头，后续章节未全文核验，按证据范围结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p172-lv-xing-de-yi-yi/",
+      "canonical_title": "艾米莉·托马斯《旅行的意义》",
+      "author_or_compiler": null,
+      "directory_path": "books/p172-lv-xing-de-yi-yi/",
+      "directory_id": "p172",
+      "legacy_ids": [
+        "P172"
+      ],
+      "display_order": 193,
+      "source_display_order": 194,
+      "reported_skill_text": "6 张（12张旧卡合并／删除；校正章节归属和作者观点，官方正文仅核第一章，其余按目录限定，按证据范围结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p173-ke-jian-de-yu-bu-ke-jian/",
+      "canonical_title": "莫里斯·梅洛-庞蒂《可见的与不可见的》",
+      "author_or_compiler": null,
+      "directory_path": "books/p173-ke-jian-de-yu-bu-ke-jian/",
+      "directory_id": "p173",
+      "legacy_ids": [
+        "P173"
+      ],
+      "display_order": 194,
+      "source_display_order": 195,
+      "reported_skill_text": "6 张（13张合并／删除为6张；以1964年法文出版文本核验，区分作者手稿、工作笔记和编者整理；受版权地域限制，未本地归档）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p174-zhi-jue-xian-xiang-xue/",
+      "canonical_title": "莫里斯·梅洛-庞蒂《知觉现象学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p174-zhi-jue-xian-xiang-xue/",
+      "directory_id": "p174",
+      "legacy_ids": [
+        "P174"
+      ],
+      "display_order": 195,
+      "source_display_order": 196,
+      "reported_skill_text": "12 张（15张合并为12张；以1945年法文原典核验，修正身体图式、习惯、言语和自由等章节锚点；未本地归档）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p175-zhi-shi-ji-qi-xian-du/",
+      "canonical_title": "蒂莫西·威廉姆森《知识及其限度》",
+      "author_or_compiler": null,
+      "directory_path": "books/p175-zhi-shi-ji-qi-xian-du/",
+      "directory_id": "p175",
+      "legacy_ids": [
+        "P175"
+      ],
+      "display_order": 196,
+      "source_display_order": 197,
+      "reported_skill_text": "7 张（12张压缩为7张；纠正安全性误归属，补入证据与结构性不可知；正文需订阅，按公开证据结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p176-bai-yi-xin-lun/",
+      "canonical_title": "西周《百一新论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p176-bai-yi-xin-lun/",
+      "directory_id": "p176",
+      "legacy_ids": [
+        "P176"
+      ],
+      "display_order": 197,
+      "source_display_order": 198,
+      "reported_skill_text": "7 张（12张压缩为7张；纠正哲学术语、百教一致、物理／心理、法／教及学／术来源归属；原版影像入口已确认）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p177-zhe-xue-de-gen-ben-wen/",
+      "canonical_title": "西田几多郎《哲学的根本问题（行為の世界）》",
+      "author_or_compiler": null,
+      "directory_path": "books/p177-zhe-xue-de-gen-ben-wen/",
+      "directory_id": "p177",
+      "legacy_ids": [
+        "P177"
+      ],
+      "display_order": 198,
+      "source_display_order": 199,
+      "reported_skill_text": "4 张（原12张重蒸馏；纠正1932年旧作、1934年续篇及后期概念误归属；按当前证据范围结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p178-shan-de-yan-jiu/",
+      "canonical_title": "西田几多郎《善的研究》",
+      "author_or_compiler": null,
+      "directory_path": "books/p178-shan-de-yan-jiu/",
+      "directory_id": "p178",
+      "legacy_ids": [
+        "P178"
+      ],
+      "display_order": 199,
+      "source_display_order": 200,
+      "reported_skill_text": "8 张（原14张重蒸馏；以1911年日文初版为版本锚点；区分1936年后期自我评价）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p179-wu-de-zi-jue-de-xian/",
+      "canonical_title": "西田几多郎《无的自觉的限定》",
+      "author_or_compiler": null,
+      "directory_path": "books/p179-wu-de-zi-jue-de-xian/",
+      "directory_id": "p179",
+      "legacy_ids": [
+        "P179"
+      ],
+      "display_order": 200,
+      "source_display_order": 201,
+      "reported_skill_text": "6 张（原11张重蒸馏；以1932年日文初版为锚点，参照2002年校订本；未取得全文）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p180-ri-ben-wen-hua-de-wen-ti/",
+      "canonical_title": "西田几多郎《日本文化的问题》",
+      "author_or_compiler": null,
+      "directory_path": "books/p180-ri-ben-wen-hua-de-wen-ti/",
+      "directory_id": "p180",
+      "legacy_ids": [
+        "P180"
+      ],
+      "display_order": 201,
+      "source_display_order": 202,
+      "reported_skill_text": "4 张（原12张重蒸馏；核对1940年出版文本、1938年讲演手稿及1937年附录来源）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p181-xi-meng-si-ke-li-wen/",
+      "canonical_title": "《预测的自反性（文献群）》",
+      "author_or_compiler": null,
+      "directory_path": "books/p181-xi-meng-si-ke-li-wen/",
+      "directory_id": "p181",
+      "legacy_ids": [
+        "P181"
+      ],
+      "display_order": 202,
+      "source_display_order": 203,
+      "reported_skill_text": "6 张（原13张重蒸馏；以Merton、Popper、Simon、Scriven四组原始文献为依据）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p182-di-er-xing/",
+      "canonical_title": "西蒙娜·德·波伏瓦《第二性》",
+      "author_or_compiler": null,
+      "directory_path": "books/p182-di-er-xing/",
+      "directory_id": "p182",
+      "legacy_ids": [
+        "P182"
+      ],
+      "display_order": 203,
+      "source_display_order": 204,
+      "reported_skill_text": "6 张（原11张重蒸馏；以1949年法文两卷本为锚点，核正中文译本来源）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p183-zhi-shi/",
+      "canonical_title": "詹妮弗·内格尔《知识》",
+      "author_or_compiler": null,
+      "directory_path": "books/p183-zhi-shi/",
+      "directory_id": "p183",
+      "legacy_ids": [
+        "P183"
+      ],
+      "display_order": 204,
+      "source_display_order": 205,
+      "reported_skill_text": "5 张（原12张重蒸馏；OUP授权预览与官方目录范围，未取得全文）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p184-cun-zai-yu-xu-wu/",
+      "canonical_title": "让-保罗·萨特《存在与虚无》",
+      "author_or_compiler": null,
+      "directory_path": "books/p184-cun-zai-yu-xu-wu/",
+      "directory_id": "p184",
+      "legacy_ids": [
+        "P184"
+      ],
+      "display_order": 205,
+      "source_display_order": 206,
+      "reported_skill_text": "6 张（原13张重蒸馏；以1943年法文初版为锚点，区分1994年校订版；未取得合法全文）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p185-cun-zai-zhu-yi-shi-yi/",
+      "canonical_title": "让-保罗·萨特《存在主义是一种人道主义》",
+      "author_or_compiler": null,
+      "directory_path": "books/p185-cun-zai-zhu-yi-shi-yi/",
+      "directory_id": "p185",
+      "legacy_ids": [
+        "P185"
+      ],
+      "display_order": 206,
+      "source_display_order": 207,
+      "reported_skill_text": "5 张（原12张重蒸馏；核清1945年讲演、1946年速记出版与1996年校订版边界）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p186-lun-luo-ji-yu-ke-xue-li/",
+      "canonical_title": "让·卡瓦耶斯《论逻辑与科学理论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p186-lun-luo-ji-yu-ke-xue-li/",
+      "directory_id": "p186",
+      "legacy_ids": [
+        "P186"
+      ],
+      "display_order": 207,
+      "source_display_order": 208,
+      "reported_skill_text": "3 张（原11张重蒸馏；明确1947年遗著、编者命名与其他文本边界）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p187-luo-ji-yu-zhe-xue/",
+      "canonical_title": "豪斯曼&博德曼&卡哈尼《逻辑与哲学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p187-luo-ji-yu-zhe-xue/",
+      "directory_id": "p187",
+      "legacy_ids": [
+        "P187"
+      ],
+      "display_order": 208,
+      "source_display_order": 209,
+      "reported_skill_text": "14 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p188-dan-xiang-du-de-ren/",
+      "canonical_title": "赫伯特·马尔库塞《单向度的人》",
+      "author_or_compiler": null,
+      "directory_path": "books/p188-dan-xiang-du-de-ren/",
+      "directory_id": "p188",
+      "legacy_ids": [
+        "P188"
+      ],
+      "display_order": 209,
+      "source_display_order": 210,
+      "reported_skill_text": "7 张（原12张重蒸馏；核读1964年英文版全文转录，移除误归属的“新感性”）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p189-chun-cui-ren-shi-de-luo/",
+      "canonical_title": "赫尔曼·柯亨《纯粹认识的逻辑》",
+      "author_or_compiler": null,
+      "directory_path": "books/p189-chun-cui-ren-shi-de-luo/",
+      "directory_id": "p189",
+      "legacy_ids": [
+        "P189"
+      ],
+      "display_order": 210,
+      "source_display_order": 211,
+      "reported_skill_text": "4 张作者方法Skill（另有5项项目级研究工具）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p190-you-ji-ti-he-ren-de-jie/",
+      "canonical_title": "赫尔穆特·普列斯纳《有机体和人的阶段》",
+      "author_or_compiler": null,
+      "directory_path": "books/p190-you-ji-ti-he-ren-de-jie/",
+      "directory_id": "p190",
+      "legacy_ids": [
+        "P190"
+      ],
+      "display_order": 211,
+      "source_display_order": 212,
+      "reported_skill_text": "10项Skill（8项作者理论资源＋2项项目应用），另有3项项目级研究工具；取得17页原文选页及2017年系统注释本，完整正文未取得",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p191-qian-su-ge-la-di-can/",
+      "canonical_title": "Diels–Kranz《前苏格拉底残篇》选段（赫拉克利特、巴门尼德、德谟克利特）",
+      "author_or_compiler": null,
+      "directory_path": "books/p191-qian-su-ge-la-di-can/",
+      "directory_id": "p191",
+      "legacy_ids": [
+        "P191"
+      ],
+      "display_order": 212,
+      "source_display_order": 213,
+      "reported_skill_text": "10 张（6项作者理论资源＋4项项目研究工具）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p192-zhe-xue-yan-jiu/",
+      "canonical_title": "路德维希·维特根斯坦《哲学研究》",
+      "author_or_compiler": null,
+      "directory_path": "books/p192-zhe-xue-yan-jiu/",
+      "directory_id": "p192",
+      "legacy_ids": [
+        "P192"
+      ],
+      "display_order": 213,
+      "source_display_order": 214,
+      "reported_skill_text": "12 张（10项作者概念／方法资源＋2项项目级工具）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p193-luo-ji-zhe-xue-lun/",
+      "canonical_title": "路德维希·维特根斯坦《逻辑哲学论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p193-luo-ji-zhe-xue-lun/",
+      "directory_id": "p193",
+      "legacy_ids": [
+        "P193"
+      ],
+      "display_order": 214,
+      "source_display_order": 215,
+      "reported_skill_text": "10 张（7项作者理论／方法资源＋3项项目级工具）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p194-ji-du-jiao-de-ben-zhi/",
+      "canonical_title": "路德维希·费尔巴哈《基督教的本质》",
+      "author_or_compiler": null,
+      "directory_path": "books/p194-ji-du-jiao-de-ben-zhi/",
+      "directory_id": "p194",
+      "legacy_ids": [
+        "P194"
+      ],
+      "display_order": 215,
+      "source_display_order": 216,
+      "reported_skill_text": "3 张作者方法Skill（另有5项项目级研究工具）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p195-gong-zheng-gai-ru-he-zuo/",
+      "canonical_title": "迈克尔·桑德尔《公正：该如何做是好？》",
+      "author_or_compiler": null,
+      "directory_path": "books/p195-gong-zheng-gai-ru-he-zuo/",
+      "directory_id": "p195",
+      "legacy_ids": [
+        "P195"
+      ],
+      "display_order": 216,
+      "source_display_order": 217,
+      "reported_skill_text": "10项（2项作者方法＋7项理论应用＋1项来源控制；完整正文未取得，按有限证据范围结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p196-zi-you-zhu-yi-yu-zheng/",
+      "canonical_title": "迈克尔·桑德尔《自由主义与正义的局限》",
+      "author_or_compiler": null,
+      "directory_path": "books/p196-zi-you-zhu-yi-yu-zheng/",
+      "directory_id": "p196",
+      "legacy_ids": [
+        "P196"
+      ],
+      "display_order": 217,
+      "source_display_order": 218,
+      "reported_skill_text": "9项（5项作者理论／方法资源＋4项项目级工具；1998年第二版为主，保留1982年第一版边界）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p197-xing-er-shang-xue-de-luo/",
+      "canonical_title": "迈克尔·达米特《形而上学的逻辑基础》",
+      "author_or_compiler": null,
+      "directory_path": "books/p197-xing-er-shang-xue-de-luo/",
+      "directory_id": "p197",
+      "legacy_ids": [
+        "P197"
+      ],
+      "display_order": 218,
+      "source_display_order": 219,
+      "reported_skill_text": "9项（8项作者论证资源＋1项来源控制；全书正文未取得，按有限证据范围结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p198-huang-ji-jing-shi/",
+      "canonical_title": "邵雍《皇极经世》",
+      "author_or_compiler": null,
+      "directory_path": "books/p198-huang-ji-jing-shi/",
+      "directory_id": "p198",
+      "legacy_ids": [
+        "P198"
+      ],
+      "display_order": 219,
+      "source_display_order": 220,
+      "reported_skill_text": "7项（4项作者原典资源＋2项项目分析工具＋1项来源控制；数表未逐页校勘，按当前证据范围结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p199-xin-ling-zhe-xue/",
+      "canonical_title": "金在权《心灵哲学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p199-xin-ling-zhe-xue/",
+      "directory_id": "p199",
+      "legacy_ids": [
+        "P199"
+      ],
+      "display_order": 220,
+      "source_display_order": 221,
+      "reported_skill_text": "8项（4项作者概念／论证资源＋3项项目分析工具＋1项来源控制；全书正文未取得，按有限证据范围结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p200-zhi-shi-lun-3/",
+      "canonical_title": "金岳霖《知识论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p200-zhi-shi-lun-3/",
+      "directory_id": "p200",
+      "legacy_ids": [
+        "P200"
+      ],
+      "display_order": 221,
+      "source_display_order": 222,
+      "reported_skill_text": "12项（6项作者论证资源＋1项作者理论的项目应用＋4项项目分析工具＋1项来源控制）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p201-cun-zai-yu-shi-jian/",
+      "canonical_title": "阿兰·巴迪欧《存在与事件》",
+      "author_or_compiler": null,
+      "directory_path": "books/p201-cun-zai-yu-shi-jian/",
+      "directory_id": "p201",
+      "legacy_ids": [
+        "P201"
+      ],
+      "display_order": 222,
+      "source_display_order": 223,
+      "reported_skill_text": "10项（7项作者概念资源＋3项项目级分析／来源工具）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p202-guo-cheng-yu-shi-zai/",
+      "canonical_title": "阿尔弗雷德·诺思·怀特海《过程与实在》",
+      "author_or_compiler": null,
+      "directory_path": "books/p202-guo-cheng-yu-shi-zai/",
+      "directory_id": "p202",
+      "legacy_ids": [
+        "P202"
+      ],
+      "display_order": 223,
+      "source_display_order": 224,
+      "reported_skill_text": "8项（6项作者概念／方法资源＋1项项目比较工具＋1项来源控制）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p203-xi-xi-fu-shen-hua/",
+      "canonical_title": "阿尔贝·加缪《西西弗神话》",
+      "author_or_compiler": null,
+      "directory_path": "books/p203-xi-xi-fu-shen-hua/",
+      "directory_id": "p203",
+      "legacy_ids": [
+        "P203"
+      ],
+      "display_order": 224,
+      "source_display_order": 225,
+      "reported_skill_text": "9 项（7项作者概念／论证资源＋2项项目级工具；按法文可核读文本与版本边界重蒸馏）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p204-zhui-xun-mei-de/",
+      "canonical_title": "阿拉斯戴尔·麦金太尔《追寻美德》",
+      "author_or_compiler": null,
+      "directory_path": "books/p204-zhui-xun-mei-de/",
+      "directory_id": "p204",
+      "legacy_ids": [
+        "P204"
+      ],
+      "display_order": 225,
+      "source_display_order": 226,
+      "reported_skill_text": "11 项（9项作者理论／论证资源＋2项项目级工具；以第三版目录与可核读原文节选审计）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p205-jian-ming-yu-yan-zhe-xue/",
+      "canonical_title": "陈嘉映《简明语言哲学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p205-jian-ming-yu-yan-zhe-xue/",
+      "directory_id": "p205",
+      "legacy_ids": [
+        "P205"
+      ],
+      "display_order": 226,
+      "source_display_order": 227,
+      "reported_skill_text": "11 项（9项作者理论／概念资源＋2项项目级工具；按正式版本目录纠正章节锚点）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p206-sheng-yin-yu-xian-xiang/",
+      "canonical_title": "雅克·德里达《声音与现象》",
+      "author_or_compiler": null,
+      "directory_path": "books/p206-sheng-yin-yu-xian-xiang/",
+      "directory_id": "p206",
+      "legacy_ids": [
+        "P206"
+      ],
+      "display_order": 227,
+      "source_display_order": 228,
+      "reported_skill_text": "16 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p207-lun-wen-zi-xue/",
+      "canonical_title": "雅克·德里达《论文字学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p207-lun-wen-zi-xue/",
+      "directory_id": "p207",
+      "legacy_ids": [
+        "P207"
+      ],
+      "display_order": 228,
+      "source_display_order": 229,
+      "reported_skill_text": "10 项（6项作者概念／论证资源＋4项项目级工具；基于完整法文扫描重蒸馏）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p208-qi-meng-bian-zheng-fa/",
+      "canonical_title": "霍克海默、阿多诺《启蒙辩证法》",
+      "author_or_compiler": null,
+      "directory_path": "books/p208-qi-meng-bian-zheng-fa/",
+      "directory_id": "p208",
+      "legacy_ids": [
+        "P208"
+      ],
+      "display_order": 229,
+      "source_display_order": 230,
+      "reported_skill_text": "8项（5项作者概念／论证资源＋3项项目级工具；基于1947年德文正文重蒸馏）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p209-guan-yu-ji-shu-de-zhui/",
+      "canonical_title": "马丁·海德格尔《关于技术的追问》",
+      "author_or_compiler": null,
+      "directory_path": "books/p209-guan-yu-ji-shu-de-zhui/",
+      "directory_id": "p209",
+      "legacy_ids": [
+        "P209"
+      ],
+      "display_order": 230,
+      "source_display_order": 231,
+      "reported_skill_text": "9项（6项作者概念／论证资源＋2项项目级工具＋1项来源控制；基于1954原始印本与GA7校订文本重蒸馏）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p210-cun-zai-yu-shi-jian-2/",
+      "canonical_title": "马丁·海德格尔《存在与时间》",
+      "author_or_compiler": null,
+      "directory_path": "books/p210-cun-zai-yu-shi-jian-2/",
+      "directory_id": "p210",
+      "legacy_ids": [
+        "P210"
+      ],
+      "display_order": 231,
+      "source_display_order": 232,
+      "reported_skill_text": "23 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p211-xing-er-shang-xue-dao/",
+      "canonical_title": "马丁·海德格尔《形而上学导论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p211-xing-er-shang-xue-dao/",
+      "directory_id": "p211",
+      "legacy_ids": [
+        "P211"
+      ],
+      "display_order": 232,
+      "source_display_order": 233,
+      "reported_skill_text": "16 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p212-lin-zhong-lu/",
+      "canonical_title": "马丁·海德格尔《林中路》",
+      "author_or_compiler": null,
+      "directory_path": "books/p212-lin-zhong-lu/",
+      "directory_id": "p212",
+      "legacy_ids": [
+        "P212"
+      ],
+      "display_order": 233,
+      "source_display_order": 234,
+      "reported_skill_text": "15 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p213-thenatureoflife/",
+      "canonical_title": "马克·贝道、卡罗尔·克莱兰《The Nature of Life》",
+      "author_or_compiler": null,
+      "directory_path": "books/p213-thenatureoflife/",
+      "directory_id": "p213",
+      "legacy_ids": [
+        "P213"
+      ],
+      "display_order": 234,
+      "source_display_order": 235,
+      "reported_skill_text": "17 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p214-yu-zhou-zhong-de-ren-lei/",
+      "canonical_title": "马克斯·舍勒《宇宙中的人类位置》",
+      "author_or_compiler": null,
+      "directory_path": "books/p214-yu-zhou-zhong-de-ren-lei/",
+      "directory_id": "p214",
+      "legacy_ids": [
+        "P214"
+      ],
+      "display_order": 235,
+      "source_display_order": 236,
+      "reported_skill_text": "9 张作者方法Skill（另有4项项目级工具、1份关键概念记录）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p215-chen-si-lu/",
+      "canonical_title": "马可·奥勒留《沉思录》",
+      "author_or_compiler": null,
+      "directory_path": "books/p215-chen-si-lu/",
+      "directory_id": "p215",
+      "legacy_ids": [
+        "P215"
+      ],
+      "display_order": 236,
+      "source_display_order": 237,
+      "reported_skill_text": "18 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p216-lun-yi-wu/",
+      "canonical_title": "马尔库斯·图利乌斯·西塞罗《论义务》",
+      "author_or_compiler": null,
+      "directory_path": "books/p216-lun-yi-wu/",
+      "directory_id": "p216",
+      "legacy_ids": [
+        "P216"
+      ],
+      "display_order": 237,
+      "source_display_order": 238,
+      "reported_skill_text": "18 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p217-lun-zhan-bu/",
+      "canonical_title": "马尔库斯·图利乌斯·西塞罗《论占卜》",
+      "author_or_compiler": null,
+      "directory_path": "books/p217-lun-zhan-bu/",
+      "directory_id": "p217",
+      "legacy_ids": [
+        "P217"
+      ],
+      "display_order": 238,
+      "source_display_order": 239,
+      "reported_skill_text": "16 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p218-shi-jie-de-luo-ji-gou/",
+      "canonical_title": "鲁道夫·卡尔纳普《世界的逻辑构造》",
+      "author_or_compiler": null,
+      "directory_path": "books/p218-shi-jie-de-luo-ji-gou/",
+      "directory_id": "p218",
+      "legacy_ids": [
+        "P218"
+      ],
+      "display_order": 239,
+      "source_display_order": 240,
+      "reported_skill_text": "16 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p219-xiao-yu-zhou/",
+      "canonical_title": "鲁道夫·赫尔曼·陆宰《小宇宙》",
+      "author_or_compiler": null,
+      "directory_path": "books/p219-xiao-yu-zhou/",
+      "directory_id": "p219",
+      "legacy_ids": [
+        "P219"
+      ],
+      "display_order": 240,
+      "source_display_order": 241,
+      "reported_skill_text": "17 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p220-sheng-jing/",
+      "canonical_title": "《圣经》",
+      "author_or_compiler": null,
+      "directory_path": "books/p220-sheng-jing/",
+      "directory_id": "p220",
+      "legacy_ids": [
+        "P220"
+      ],
+      "display_order": 241,
+      "source_display_order": 241,
+      "reported_skill_text": "33 张文本方法卡＋4 项项目级研究工具（已结案）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "closed_with_limits",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p221-jin-gang-bo-re-bo-luo-mi-jing/",
+      "canonical_title": "《金刚般若波罗蜜经》",
+      "author_or_compiler": null,
+      "directory_path": "books/p221-jin-gang-bo-re-bo-luo-mi-jing/",
+      "directory_id": "p221",
+      "legacy_ids": [
+        "P221"
+      ],
+      "display_order": 242,
+      "source_display_order": 242,
+      "reported_skill_text": "6 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p222-zhong-hua-zong-jiao-si-xiang-tong-shi-bian/",
+      "canonical_title": "中国社会科学院《中华宗教思想通史编》",
+      "author_or_compiler": null,
+      "directory_path": "books/p222-zhong-hua-zong-jiao-si-xiang-tong-shi-bian/",
+      "directory_id": "p222",
+      "legacy_ids": [
+        "P222"
+      ],
+      "display_order": 243,
+      "source_display_order": 243,
+      "reported_skill_text": "4 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p223-ren-de-zong-jiao/",
+      "canonical_title": "休斯顿·史密斯《人的宗教》",
+      "author_or_compiler": null,
+      "directory_path": "books/p223-ren-de-zong-jiao/",
+      "directory_id": "p223",
+      "legacy_ids": [
+        "P223"
+      ],
+      "display_order": 244,
+      "source_display_order": 244,
+      "reported_skill_text": "5 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p224-gu-lan-jing/",
+      "canonical_title": "传统编纂《古兰经》",
+      "author_or_compiler": null,
+      "directory_path": "books/p224-gu-lan-jing/",
+      "directory_id": "p224",
+      "legacy_ids": [
+        "P224"
+      ],
+      "display_order": 245,
+      "source_display_order": 245,
+      "reported_skill_text": "3 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p225-ao-yi-shu/",
+      "canonical_title": "传统编纂《奥义书》",
+      "author_or_compiler": null,
+      "directory_path": "books/p225-ao-yi-shu/",
+      "directory_id": "p225",
+      "legacy_ids": [
+        "P225"
+      ],
+      "display_order": 246,
+      "source_display_order": 246,
+      "reported_skill_text": "4 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p226-lun-shen-sheng-ming-hao/",
+      "canonical_title": "伪狄奥尼修斯《论神圣名号》",
+      "author_or_compiler": null,
+      "directory_path": "books/p226-lun-shen-sheng-ming-hao/",
+      "directory_id": "p226",
+      "legacy_ids": [
+        "P226"
+      ],
+      "display_order": 247,
+      "source_display_order": 247,
+      "reported_skill_text": "4 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p227-xin-yang-de-dong-li/",
+      "canonical_title": "保罗·蒂利希《信仰的动力》",
+      "author_or_compiler": null,
+      "directory_path": "books/p227-xin-yang-de-dong-li/",
+      "directory_id": "p227",
+      "legacy_ids": [
+        "P227"
+      ],
+      "display_order": 248,
+      "source_display_order": 248,
+      "reported_skill_text": "5 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p228-cun-zai-de-yong-qi/",
+      "canonical_title": "保罗·蒂利希《存在的勇气》",
+      "author_or_compiler": null,
+      "directory_path": "books/p228-cun-zai-de-yong-qi/",
+      "directory_id": "p228",
+      "legacy_ids": [
+        "P228"
+      ],
+      "display_order": 249,
+      "source_display_order": 249,
+      "reported_skill_text": "3 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p229-shen-de-li-shi/",
+      "canonical_title": "凯伦·阿姆斯特朗《神的历史》",
+      "author_or_compiler": null,
+      "directory_path": "books/p229-shen-de-li-shi/",
+      "directory_id": "p229",
+      "legacy_ids": [
+        "P229"
+      ],
+      "display_order": 250,
+      "source_display_order": 250,
+      "reported_skill_text": "4 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p230-chan-hui-lu/",
+      "canonical_title": "奥古斯丁《忏悔录》",
+      "author_or_compiler": null,
+      "directory_path": "books/p230-chan-hui-lu/",
+      "directory_id": "p230",
+      "legacy_ids": [
+        "P230"
+      ],
+      "display_order": 251,
+      "source_display_order": 251,
+      "reported_skill_text": "4 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p231-lun-mei-yu-shi-yi/",
+      "canonical_title": "奥古斯丁《论美与适宜》",
+      "author_or_compiler": null,
+      "directory_path": "books/p231-lun-mei-yu-shi-yi/",
+      "directory_id": "p231",
+      "legacy_ids": [
+        "P231"
+      ],
+      "display_order": 252,
+      "source_display_order": 252,
+      "reported_skill_text": "2 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p232-zong-jiao-jing-yan-zhi-zhong-zhong/",
+      "canonical_title": "威廉·詹姆斯《宗教经验之种种》",
+      "author_or_compiler": null,
+      "directory_path": "books/p232-zong-jiao-jing-yan-zhi-zhong-zhong/",
+      "directory_id": "p232",
+      "legacy_ids": [
+        "P232"
+      ],
+      "display_order": 253,
+      "source_display_order": 253,
+      "reported_skill_text": "4 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p233-lun-xuan-ze-de-zi-you/",
+      "canonical_title": "安瑟尔谟《论选择的自由》",
+      "author_or_compiler": null,
+      "directory_path": "books/p233-lun-xuan-ze-de-zi-you/",
+      "directory_id": "p233",
+      "legacy_ids": [
+        "P233"
+      ],
+      "display_order": 254,
+      "source_display_order": 254,
+      "reported_skill_text": "5 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p234-shi-yu-fou/",
+      "canonical_title": "彼得·阿伯拉尔《是与否》",
+      "author_or_compiler": null,
+      "directory_path": "books/p234-shi-yu-fou/",
+      "directory_id": "p234",
+      "legacy_ids": [
+        "P234"
+      ],
+      "display_order": 255,
+      "source_display_order": 255,
+      "reported_skill_text": "3 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p235-liu-zu-tan-jing/",
+      "canonical_title": "慧能《六祖坛经》",
+      "author_or_compiler": null,
+      "directory_path": "books/p235-liu-zu-tan-jing/",
+      "directory_id": "p235",
+      "legacy_ids": [
+        "P235"
+      ],
+      "display_order": 256,
+      "source_display_order": 256,
+      "reported_skill_text": "3 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p236-lun-zhong-guo-ren-de-zi-ran-shen-xue/",
+      "canonical_title": "戈特弗里德·莱布尼茨《论中国人的自然神学》",
+      "author_or_compiler": null,
+      "directory_path": "books/p236-lun-zhong-guo-ren-de-zi-ran-shen-xue/",
+      "directory_id": "p236",
+      "legacy_ids": [
+        "P236"
+      ],
+      "display_order": 257,
+      "source_display_order": 257,
+      "reported_skill_text": "5 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p237-zhan-xing-si-shu/",
+      "canonical_title": "托勒密《占星四书》",
+      "author_or_compiler": null,
+      "directory_path": "books/p237-zhan-xing-si-shu/",
+      "directory_id": "p237",
+      "legacy_ids": [
+        "P237"
+      ],
+      "display_order": 258,
+      "source_display_order": 258,
+      "reported_skill_text": "4 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p238-shen-xue-da-quan/",
+      "canonical_title": "托马斯·阿奎那《神学大全》",
+      "author_or_compiler": null,
+      "directory_path": "books/p238-shen-xue-da-quan/",
+      "directory_id": "p238",
+      "legacy_ids": [
+        "P238"
+      ],
+      "display_order": 259,
+      "source_display_order": 259,
+      "reported_skill_text": "5 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p239-lun-ai-ji-mi-yi/",
+      "canonical_title": "扬布利科斯《论埃及秘仪》",
+      "author_or_compiler": null,
+      "directory_path": "books/p239-lun-ai-ji-mi-yi/",
+      "directory_id": "p239",
+      "legacy_ids": [
+        "P239"
+      ],
+      "display_order": 260,
+      "source_display_order": 260,
+      "reported_skill_text": "5 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p240-bao-ga-fan-ge/",
+      "canonical_title": "毗耶娑《薄伽梵歌》",
+      "author_or_compiler": null,
+      "directory_path": "books/p240-bao-ga-fan-ge/",
+      "directory_id": "p240",
+      "legacy_ids": [
+        "P240"
+      ],
+      "display_order": 261,
+      "source_display_order": 261,
+      "reported_skill_text": "5 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p241-bo-re-bo-luo-duo-xin-jing/",
+      "canonical_title": "玄奘《般若波罗蜜多心经》",
+      "author_or_compiler": null,
+      "directory_path": "books/p241-bo-re-bo-luo-duo-xin-jing/",
+      "directory_id": "p241",
+      "legacy_ids": [
+        "P241"
+      ],
+      "display_order": 262,
+      "source_display_order": 262,
+      "reported_skill_text": "4 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p242-cheng-wei-shi-lun/",
+      "canonical_title": "护法等造、玄奘奉诏译《成唯识论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p242-cheng-wei-shi-lun/",
+      "directory_id": "p242",
+      "legacy_ids": [
+        "P242"
+      ],
+      "display_order": 263,
+      "source_display_order": 263,
+      "reported_skill_text": "5 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p243-shen-sheng-yu-shi-su/",
+      "canonical_title": "米尔恰·伊利亚德《神圣与世俗》",
+      "author_or_compiler": null,
+      "directory_path": "books/p243-shen-sheng-yu-shi-su/",
+      "directory_id": "p243",
+      "legacy_ids": [
+        "P243"
+      ],
+      "display_order": 264,
+      "source_display_order": 264,
+      "reported_skill_text": "4 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p244-da-fu-ding-shou-leng-yan-jing/",
+      "canonical_title": "《大佛顶首楞严经》T19 No.945",
+      "author_or_compiler": null,
+      "directory_path": "books/p244-da-fu-ding-shou-leng-yan-jing/",
+      "directory_id": "p244",
+      "legacy_ids": [
+        "P244"
+      ],
+      "display_order": 265,
+      "source_display_order": 265,
+      "reported_skill_text": "4 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p245-mi-tu-zhi-jin/",
+      "canonical_title": "迈蒙尼德《迷途指津》",
+      "author_or_compiler": null,
+      "directory_path": "books/p245-mi-tu-zhi-jin/",
+      "directory_id": "p245",
+      "legacy_ids": [
+        "P245"
+      ],
+      "display_order": 266,
+      "source_display_order": 266,
+      "reported_skill_text": "4 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p246-chan-xue-ru-men/",
+      "canonical_title": "铃木大拙《禅学入门》",
+      "author_or_compiler": null,
+      "directory_path": "books/p246-chan-xue-ru-men/",
+      "directory_id": "p246",
+      "legacy_ids": [
+        "P246"
+      ],
+      "display_order": 267,
+      "source_display_order": 267,
+      "reported_skill_text": "4 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p247-zhong-lun/",
+      "canonical_title": "龙树《中论》",
+      "author_or_compiler": null,
+      "directory_path": "books/p247-zhong-lun/",
+      "directory_id": "p247",
+      "legacy_ids": [
+        "P247"
+      ],
+      "display_order": 268,
+      "source_display_order": 268,
+      "reported_skill_text": "7 张",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "recorded_complete_not_reaudited",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": null
+    },
+    {
+      "book_key": "phil:books/p248-zheng-zhi-zi-you-zhu-yi/",
+      "canonical_title": "约翰·罗尔斯《政治自由主义》",
+      "author_or_compiler": null,
+      "directory_path": "books/p248-zheng-zhi-zi-you-zhu-yi/",
+      "directory_id": "p248",
+      "legacy_ids": [
+        "P248",
+        "P130 (historical book-list ID; collides with p130 directory ID)"
+      ],
+      "display_order": 269,
+      "source_display_order": 269,
+      "reported_skill_text": "5 张作者方法Skill（另有3项项目级工具；1993年正文通过借阅/正版电子书获取）",
+      "production_status": "skills_or_tools_recorded",
+      "project_status": "unknown",
+      "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
+      "last_verified": "2027-01-02",
+      "notes": "目录ID=P248；历史编号P130；README展示序号269；三者分开保存。"
+    }
+  ]
+}
