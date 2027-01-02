@@ -25,7 +25,7 @@
 | 总索引仓库 | `xiangwujx/cangjie-index` | GitHub默认分支 `main` |
 | 卡片结构 | RIA++（R/I/A1/A2/E/B） | 既有统一规范 |
 
-以上基准已于2027-01-02通过完整、未截断的Git Tree重新计数。2,836个 `SKILL.md` 物理文件分为：书目直接Skill文件2,565个、书目级跨书目Skill 85个、重建/归档等其他嵌套文件186个。另有269个书目级索引和25个 `PROJECT-TOOLS.md`。物理文件数不代表有效作者方法Skill数或正文质量验收通过数。详见[哲学库书目索引与Skill路径对账报告](PHILOSOPHY-INDEX-PATH-AUDIT-2027-01-02.md)。
+以上基准已于2027-01-02通过完整、未截断的Git Tree重新计数。2,836个 `SKILL.md` 物理文件分为：书目直接Skill文件2,565个、书目级跨书目Skill 85个、重建/归档等其他嵌套文件186个。另有269个书目级索引和26个 `PROJECT-TOOLS.md`，共列113项项目级工具；P190另有2项项目应用Skill，单独识别。物理文件数不代表有效作者方法Skill数或正文质量验收通过数。详见[书目索引与路径对账报告](PHILOSOPHY-INDEX-PATH-AUDIT-2027-01-02.md)及[项目工具分类与索引审计报告](PHILOSOPHY-PROJECT-TOOLS-AUDIT-2027-01-02.md)。
 
 ## 3. 唯一身份与编号字段
 
