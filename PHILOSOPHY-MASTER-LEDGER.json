@@ -5244,11 +5244,13 @@
       "production_status": "skills_or_tools_recorded",
       "project_status": "recorded_complete_not_reaudited",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
-      "last_verified": null,
-      "notes": null,
+      "last_verified": "2027-01-02",
+      "notes": "2027-01-02仅完成5张卡的分类、README与索引同步：1项作者理论资源（常青哲学纲领）＋4项项目级工具（书体审查、版本谱系、比较方法、引文纪律）。全书正文未取得，source_audit_status与method_acceptance_status维持unknown，project_status维持recorded_complete_not_reaudited。",
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
-      "ledger_imported_at": "2027-01-02"
+      "ledger_imported_at": "2027-01-02",
+      "skill_count": 1,
+      "project_tool_count": 4
     },
     {
       "book_key": "phil:books/p224-gu-lan-jing/",
