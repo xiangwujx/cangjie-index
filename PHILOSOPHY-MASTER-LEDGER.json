@@ -7,7 +7,14 @@
   "baseline": {
     "book_count": 269,
     "skill_count": 2836,
-    "skill_count_basis": "Physical SKILL.md file count reported by MASTER-INDEX.md and catalog.json, 2027-01-02; not the count of accepted author-method Skills."
+    "skill_count_basis": "Recounted from complete, untruncated recursive Git Tree on main, 2027-01-02. Physical SKILL.md files only; not accepted author-method Skill count.",
+    "direct_book_skill_files": 2565,
+    "book_cross_book_skill_files": 85,
+    "nested_rebuild_or_archived_skill_files": 186,
+    "book_level_project_tools_indexes": 25,
+    "book_level_skill_indexes": 269,
+    "index_path_audit": "passed_with_two_repairs",
+    "index_path_audit_report": "PHILOSOPHY-INDEX-PATH-AUDIT-2027-01-02.md"
   },
   "rules": {
     "primary_key": "book_key",
@@ -3647,13 +3654,15 @@
       "source_display_order": 171,
       "reported_skill_text": "9 张作者方法Skill（另有3项项目级工具；完整正文未取得）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
-      "last_verified": null,
-      "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown",
-      "ledger_imported_at": "2027-01-02"
+      "last_verified": "2027-01-02",
+      "notes": "SOURCE-AUDIT.md明确实用验收通过（有限文本范围）；完整正文未取得，保留证据限制。SKILL-INDEX与实际9个作者方法Skill目录核对，修复首卡slug；README改为9张作者方法Skill+3项项目工具。",
+      "source_audit_status": "limited_evidence_closed",
+      "method_acceptance_status": "passed_with_limits",
+      "ledger_imported_at": "2027-01-02",
+      "skill_count": 9,
+      "project_tool_count": 3
     },
     {
       "book_key": "phil:books/p150-feng-dian-yu-wen-ming/",
