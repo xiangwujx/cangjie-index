@@ -32,9 +32,10 @@
     "religion_volume_active_skill_files": 152,
     "religion_volume_declared_subtotal": 72,
     "religion_volume_count_reconciliation": "unresolved_scope_difference; likely method-resources vs all active cards, not yet proven",
-    "religion_volume_known_project_tools": 49,
+    "religion_volume_known_project_tools": 59,
     "religion_volume_count_audit_report": "PHILOSOPHY-PROJECT-TOOLS-AUDIT-2027-01-02.md",
-    "skill_structure_latest_tree_sha": "67c4a0378d96d3b1002c12a73eca7bd355a9ff37"
+    "skill_structure_latest_tree_sha": "67c4a0378d96d3b1002c12a73eca7bd355a9ff37",
+    "religion_volume_project_tool_basis": "index_classification_and_explicit_project-tool_frontmatter_tags; minimum_confirmed"
   },
   "rules": {
     "primary_key": "book_key",
