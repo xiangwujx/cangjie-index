@@ -21,8 +21,8 @@
     "project_tool_items_in_inventory_files": 113,
     "inline_project_tool_classification": "identified_but_not_fully_counted",
     "global_project_tool_count": null,
-    "skill_structure_sample_audit": "15_sampled_cards_passed; P04_all_18_structurally_passed; P164_frontmatter_repaired",
-    "skill_structure_sample_size": 15,
+    "skill_structure_sample_audit": "25_sampled_cards_passed; P04_all_18_structurally_passed; P164_frontmatter_repaired",
+    "skill_structure_sample_size": 25,
     "skill_structure_sample_report": "PHILOSOPHY-SKILL-STRUCTURE-SAMPLE-AUDIT-2027-01-02.md",
     "p04_structure_audit": "18_of_18_RIA++_and_metadata_passed",
     "p164_structural_repair": "frontmatter_delimiter_fixed; 3_related_refs_resolved; representative_invocation_passed",
@@ -33,7 +33,8 @@
     "religion_volume_declared_subtotal": 72,
     "religion_volume_count_reconciliation": "unresolved_scope_difference; likely method-resources vs all active cards, not yet proven",
     "religion_volume_known_project_tools": 49,
-    "religion_volume_count_audit_report": "PHILOSOPHY-PROJECT-TOOLS-AUDIT-2027-01-02.md"
+    "religion_volume_count_audit_report": "PHILOSOPHY-PROJECT-TOOLS-AUDIT-2027-01-02.md",
+    "skill_structure_latest_tree_sha": "67c4a0378d96d3b1002c12a73eca7bd355a9ff37"
   },
   "rules": {
     "primary_key": "book_key",
