@@ -263,7 +263,11 @@
         "project_tools": 2
       },
       "representative_dry_runs": "language_games_concept_passed; posthumous_edition_control_passed"
-    }
+    },
+    "p124_p127_direct_skill_files": 36,
+    "p124_p127_structure_audit": "36_of_36_frontmatter_source_related_and_RIA++_passed",
+    "p124_p127_related_references": 216,
+    "p124_p127_broken_related_references": 0
   },
   "rules": {
     "primary_key": "book_key",
@@ -3401,7 +3405,7 @@
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": null,
-      "notes": null,
+      "notes": " 直接Skill结构抽查通过：12/12 frontmatter、source_book、related_skills及RIA++六段齐全，72条关联引用全部解析；本轮仅为结构与路径检查，不改变项目状态。",
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
       "ledger_imported_at": "2027-01-02"
@@ -3422,7 +3426,7 @@
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": null,
-      "notes": null,
+      "notes": " 直接Skill结构抽查通过：12/12 frontmatter、source_book、related_skills及RIA++六段齐全，72条关联引用全部解析；本轮仅为结构与路径检查，不改变项目状态。",
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
       "ledger_imported_at": "2027-01-02"
@@ -3464,7 +3468,7 @@
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": null,
-      "notes": null,
+      "notes": " 直接Skill结构抽查通过：12/12 frontmatter、source_book、related_skills及RIA++六段齐全，72条关联引用全部解析；本轮仅为结构与路径检查，不改变项目状态。",
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
       "ledger_imported_at": "2027-01-02"
