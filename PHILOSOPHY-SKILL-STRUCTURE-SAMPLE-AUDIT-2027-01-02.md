@@ -224,3 +224,51 @@
 - 结果：步骤可执行，跨作者归属边界清楚，通过。
 
 以上3项均为合成场景的结构性干跑，不代表真实教育或临床场景的实证验证。
+
+
+## 14. P085《精神的发现》18张直接Skill全量结构与关联检查（2027-01-02）
+
+- 检查仓库：`xiangwujx/cangjie-philosophy-skills`，分支`main`。
+- 检查范围：P085书目直接活动Skill 18张；README与索引分类为8项作者方法Skill＋10项项目级工具。
+- 来源字段口径：作者方法卡使用`source_book`；项目级工具使用`source_analysis`及`method_origin`，不得把项目工具缺少`source_book`误判为来源缺失。
+
+| 检查项 | 结果 |
+|---|---:|
+| 实际Skill文件 | 18/18 |
+| frontmatter闭合 | 18/18 |
+| 来源归属字段（source_book或source_analysis） | 18/18 |
+| frontmatter `related_skills` | 18/18 |
+| R/I/A1/A2/E/B六段 | 18/18 |
+| frontmatter关联引用 | 51条，全部解析 |
+| 正文“相关 Skills”引用 | 24条，全部解析 |
+| 修复后悬空引用 | 0 |
+
+### 本轮修复
+
+1. 将项目级工具卡中已删除的`cangjie-snell-reconstruct-intellectual-discovery`引用更新为现行`cangjie-snell-discovery-semantic-field`。
+2. 将两张作者方法卡中的旧slug`cangjie-snell-discovery-genre-comparison-of-self-presentation`更新为现行`cangjie-snell-genre-comparison-of-self-presentation`。
+3. 将“词汇缺席与概念缺席”正文相关清单中的已归并旧卡`cangjie-snell-discovery-negative-evidence-strength`更新为现行`cangjie-snell-discovery-elite-corpus-bias`，与frontmatter关系保持一致。
+
+修复后重新扫描18张卡的frontmatter与正文相关清单，75条引用全部指向现行Skill文件，无悬空引用。
+
+**结论：P085的18张直接Skill基础结构与关联路径检查通过。** 此项不替代原著版本核验、作者方法忠实度或10项项目工具的实际质量审查；P085整本书仍保持进行中。
+
+## 15. P085代表性Skill调用干跑
+
+### 作者方法：历时语义辨析
+
+- Skill：`cangjie-snell-discovery-semantic-field`
+- 场景：判断荷马语境中的`derkesthai`是否可一律译作一般意义的“看见”。
+- 调用结果：先限定荷马语料和具体诗句；再对照同一词形在荷马与古典希腊语中的用法；记录其搭配、句法位置及“凝视/目光姿态”等语义侧重；最后把文本事实与思想史解释分开。
+- 边界：不能把词义分析扩张成所有荷马人物具有统一心理结构的结论；具体诗句未核验时，不给出单一固定译词。
+- 结果：流程可执行，证据边界明确，通过。
+
+### 项目级工具：词汇缺席与概念缺席审查
+
+- Skill：`cangjie-snell-discovery-word-absence-five-check`
+- 场景：有人主张“荷马没有一个统一对应现代‘自我’的专门词，因此荷马人物没有自我意识”。
+- 调用结果：先区分专门词缺席、统摄性范畴缺席、反思性概念缺席和经验缺席；再检查代词、动词、人物决策、叙事行动、不同体裁及语料保存偏差；最后把结论限制在实际证据能够支持的层级，并写出可改变结论的反证条件。
+- 边界：该卡是项目级证据审查工具，不能归为Snell原著方法；没有完整语料覆盖时不得从未检出一个词推出经验不存在。
+- 结果：步骤可执行，归属与推论边界清楚，通过。
+
+以上2项为结构性干跑，不等于完成P085全部Skill的真实场景验证，也不改变整本书项目的进行中状态。
