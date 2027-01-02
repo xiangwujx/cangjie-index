@@ -205,7 +205,11 @@
       "ria_plus_plus_six_sections": "12/12",
       "related_target_resolution": "not_checked",
       "project_tool_classification": "mixed_author_topic_and_project_argument_mapping; not counted"
-    }
+    },
+    "p171_p173_direct_skill_files": 18,
+    "p171_p173_structure_audit": "18_of_18_frontmatter_source_related_and_RIA++_passed",
+    "p171_p173_related_references": 51,
+    "p171_p173_broken_related_references": 0
   },
   "rules": {
     "primary_key": "book_key",
