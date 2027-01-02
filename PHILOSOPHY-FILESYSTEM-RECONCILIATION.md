@@ -2,8 +2,8 @@
 
 - 日期：2027-01-02
 - 来源仓库：`xiangwujx/cangjie-philosophy-skills`（`main`）
-- Git commit：`0876a79c7453bb59776124fb105527c4f05d64dc`
-- Git Tree：`c349c255cbfeea0bc2a9dda8c6965695d90892f1`
+- Git commit： `fe2977c2a1d4e4003961c600b229d8595556eee2`
+- Git Tree： `27d66c73d2ed38b0239417dd3fb7e2c4990a927f`
 - 书目主账：`xiangwujx/cangjie-index/PHILOSOPHY-MASTER-LEDGER.json`
 
 > 更正：上一版报告将提交SHA误填为Git Tree SHA；本版分别记录commit和tree标识。复核后，3个仅含重复README的孤立目录已清理，相关有效项目README已同步到主目录。
