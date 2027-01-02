@@ -21,7 +21,7 @@
     "project_tool_items_in_inventory_files": 113,
     "inline_project_tool_classification": "324_confirmed_minimum; all_243_direct_book_indexes_scanned; P171_and_P173_mixed_classifications_resolved; other ambiguous mixed cards not counted",
     "global_project_tool_count": null,
-    "skill_structure_sample_audit": "25_sampled_cards_passed; P04_all_18_structurally_passed; P164_frontmatter_repaired; P171_all_12_frontmatter_repaired_and_rechecked; P173_all_6_frontmatter_repaired_and_rechecked; P134_all_12_structurally_passed; P195_all_10_RIA++_and_links_passed",
+    "skill_structure_sample_audit": "25_sampled_cards_passed; P04_all_18_structurally_passed; P164_frontmatter_repaired; P171_all_12_frontmatter_repaired_and_rechecked; P173_all_6_frontmatter_repaired_and_rechecked; P134_all_12_structurally_passed; P195_all_10_RIA++_and_links_passed; P169_all_12_frontmatter_repaired_and_rechecked",
     "skill_structure_sample_size": 25,
     "skill_structure_sample_report": "PHILOSOPHY-SKILL-STRUCTURE-SAMPLE-AUDIT-2027-01-02.md",
     "p04_structure_audit": "18_of_18_RIA++_and_metadata_passed",
@@ -230,7 +230,15 @@
     "p134_direct_skill_files": 12,
     "p134_structure_audit": "12_of_12_frontmatter_source_related_and_RIA++_passed",
     "p134_related_references": 72,
-    "p134_broken_related_references": 0
+    "p134_broken_related_references": 0,
+    "p169_frontmatter_repair": {
+      "active_skills": 12,
+      "frontmatter_closed": "12/12",
+      "source_book": "12/12",
+      "related_skills_field": "12/12",
+      "ria_plus_plus_six_sections": "12/12",
+      "related_links": "35/35_resolved"
+    }
   },
   "rules": {
     "primary_key": "book_key",
