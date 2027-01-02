@@ -209,7 +209,10 @@
     "p171_p173_direct_skill_files": 18,
     "p171_p173_structure_audit": "18_of_18_frontmatter_source_related_and_RIA++_passed",
     "p171_p173_related_references": 51,
-    "p171_p173_broken_related_references": 0
+    "p171_p173_broken_related_references": 0,
+    "p171_p173_invocation_dry_runs": 2,
+    "p171_p173_invocation_result": "2_of_2_representative_synthetic_project_tool_scenarios_passed",
+    "p171_p173_invocation_boundary": "synthetic dry runs only; not real-world deployment validation"
   },
   "rules": {
     "primary_key": "book_key",
