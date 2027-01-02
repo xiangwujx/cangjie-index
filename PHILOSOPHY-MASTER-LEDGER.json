@@ -16,18 +16,18 @@
     "index_path_audit": "passed_with_two_repairs",
     "index_path_audit_report": "PHILOSOPHY-INDEX-PATH-AUDIT-2027-01-02.md",
     "separate_project_application_skill_files": 2,
-    "project_tools_audit": "separate_inventory_files_113_passed; inline_confirmed_minimum_317; all_243_direct_indexes_scanned; global_total_unknown_due_to_ambiguous_mixed_cards",
+    "project_tools_audit": "separate_inventory_files_113_passed; inline_confirmed_minimum_324; all_243_direct_indexes_scanned; semantic_followup_P171_5_P173_2; global_total_pending_due_to_mixed_cards",
     "project_tools_audit_report": "PHILOSOPHY-PROJECT-TOOLS-AUDIT-2027-01-02.md",
     "project_tool_items_in_inventory_files": 113,
-    "inline_project_tool_classification": "317_confirmed_minimum; all_243_direct_book_indexes_without_separate_PROJECT-TOOLS.md scanned; ambiguous mixed cards not counted",
+    "inline_project_tool_classification": "324_confirmed_minimum; all_243_direct_book_indexes scanned; seven further cards confirmed by semantic review of P171 and P173; mixed cards remain pending",
     "global_project_tool_count": null,
     "skill_structure_sample_audit": "25_sampled_cards_passed; P04_all_18_structurally_passed; P164_frontmatter_repaired",
     "skill_structure_sample_size": 25,
     "skill_structure_sample_report": "PHILOSOPHY-SKILL-STRUCTURE-SAMPLE-AUDIT-2027-01-02.md",
     "p04_structure_audit": "18_of_18_RIA++_and_metadata_passed",
     "p164_structural_repair": "frontmatter_delimiter_fixed; 3_related_refs_resolved; representative_invocation_passed",
-    "inline_project_tool_items_confirmed_minimum": 317,
-    "known_project_tool_items_confirmed_minimum": 430,
+    "inline_project_tool_items_confirmed_minimum": 324,
+    "known_project_tool_items_confirmed_minimum": 437,
     "religion_volume_books": 28,
     "religion_volume_active_skill_files": 152,
     "religion_volume_declared_subtotal": 72,
@@ -110,7 +110,7 @@
       "passed": 4
     },
     "status_count_basis": "Recounted directly from 269 records in PHILOSOPHY-MASTER-LEDGER.json on 2027-01-02; dimensions are independent and must not be added across columns.",
-    "inline_project_tool_additional_scan_scope": "243_of_243_direct_SKILL-INDEX.md_files_without_separate_PROJECT-TOOLS.md scanned",
+    "inline_project_tool_additional_scan_scope": "243_of_243_direct_SKILL-INDEX.md_files_without_separate_PROJECT-TOOLS.md scanned; semantic follow-up completed for P171 and P173; P134 mixed cards excluded",
     "inline_project_tool_newly_confirmed": 13,
     "inline_project_tool_newly_confirmed_books": {
       "P078": 5,
@@ -180,7 +180,9 @@
       "P207": 4,
       "P208": 3,
       "P209": 3,
-      "P220-P247": 70
+      "P220-P247": 70,
+      "P171": 5,
+      "P173": 2
     },
     "inline_project_tool_newly_confirmed_since_226_baseline": 91,
     "inline_project_tool_newly_confirmed_since_255_baseline": 26
