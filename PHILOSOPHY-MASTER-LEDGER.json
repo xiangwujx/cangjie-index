@@ -248,7 +248,9 @@
     "p115_related_references": 17,
     "p115_broken_related_references": 0,
     "p115_ria_plus_plus_complete": 0,
-    "p115_structure_exception": "8_of_8_use_legacy_R_I_E_B; missing_A1_A2; defer_upgrade_until_original_text_audit_complete"
+    "p115_structure_exception": "legacy_R_I_E_B_format_accepted_at_practical_closure_2027-01-01; do_not_reopen_or_auto_migrate",
+    "p115_legacy_format_accepted_at_closure": true,
+    "p115_whole_project_status": "closed_with_limits_under_2027-01-01_practical_acceptance"
   },
   "rules": {
     "primary_key": "book_key",
@@ -3195,7 +3197,7 @@
       "project_status": "closed",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": null,
-      "notes": " 8张活动卡中索引明确分类的3项计入项目工具；其余5项作者内容与项目迁移混合卡不另拆计。 P115 8张直接Skill：frontmatter、source_book、related_skills及17条关联引用通过；当前仍为旧式R/I/E/B四段，缺A1/A2，RIA++六段完整度0/8。原著核验未结案，待完成原文核验后再补齐A1/A2，不机械填充。",
+      "notes": " 8张活动卡中索引明确分类的3项计入项目工具；其余5项作者内容与项目迁移混合卡不另拆计。 P115 8张直接Skill：frontmatter、source_book、related_skills及17条关联引用通过；当前仍为旧式R/I/E/B四段，缺A1/A2，RIA++六段完整度0/8。按2027-01-01实用性验收结案（project_status=closed，method_acceptance_status=passed_with_limits）；旧式R/I/E/B四段、未单列A1/A2记为已接受的历史格式例外，不重新开启、不自动迁移。",
       "source_audit_status": "verified",
       "method_acceptance_status": "passed_with_limits",
       "ledger_imported_at": "2027-01-02"
