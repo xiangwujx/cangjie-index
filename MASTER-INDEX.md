@@ -44,6 +44,7 @@
 - 机器可读目录：[`catalog.json`](catalog.json)
 - 人类可读总目录：[`README.md`](README.md)
 - 本文件：跨学科检索与任务路由总表。
+- **哲学库唯一主账**：[PHILOSOPHY-MASTER-LEDGER.md](PHILOSOPHY-MASTER-LEDGER.md)（人类可读）· [PHILOSOPHY-MASTER-LEDGER.json](PHILOSOPHY-MASTER-LEDGER.json)（269条书目记录，机器可读）。
 
 总索引仓库本身不存放 Skill 卡片；它负责登记 15 个学科仓库、统一入口、书目数、卡片数与通用格式。
 
