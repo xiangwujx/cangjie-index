@@ -78,7 +78,19 @@
       "moral-autonomy-and-empirical-self-regulation",
       "cangjie-cross-book-locke-education-03-locke-montessori-observation"
     ],
-    "cross_book_invocation_boundary": "synthetic structural dry runs only; not empirical validation in real education or clinical settings"
+    "cross_book_invocation_boundary": "synthetic structural dry runs only; not empirical validation in real education or clinical settings",
+    "p085_direct_skill_files": 18,
+    "p085_author_method_skills": 8,
+    "p085_project_tool_cards": 10,
+    "p085_structure_audit": "18_of_18_frontmatter_source_provenance_related_field_and_RIA++_passed",
+    "p085_related_references_frontmatter": 51,
+    "p085_related_references_body": 24,
+    "p085_related_references_broken_after_repair": 0,
+    "p085_stale_related_references_repaired": 4,
+    "p085_invocation_dry_runs": 2,
+    "p085_invocation_result": "2_of_2_representative_synthetic_scenarios_passed",
+    "p085_article_1952_retrieval_subtask": "closed_by_user_2026-12-31_full_text_not_obtained_do_not_repeat_old_search_paths",
+    "p085_whole_book_project_status": "in_progress_not_closed"
   },
   "rules": {
     "primary_key": "book_key",
@@ -2379,7 +2391,7 @@
       "project_status": "in_progress",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
-      "notes": "项目README与SKILL-INDEX确认审计持续推进：已审读1953年英译本13章及相关材料；后期德文定型版与未收入英译本的章节仍有原文核验缺口。保留8项作者方法Skill和10项项目级工具，不据此结案。 另：1952年独立论文“Homer und die Entstehung des geschichtlichen Bewußtseins bei den Griechen”（pp.2–12）全文检索子任务已按用户2026-12-31指示结案，全文未取得；书目身份、页码、五所日本大学馆藏线索、京都大学等馆校外阅览/复制规则及实体购买线索已记录。不得重复旧检索路径。此子任务结案不等于《精神的发现》整本书结案；整本书仍因后期定型版全文及若干章节未核验而保持进行中。详见SOURCE-AUDIT.md第95节。",
+      "notes": "项目README与SKILL-INDEX确认审计持续推进：已审读1953年英译本13章及相关材料；后期德文定型版与未收入英译本的章节仍有原文核验缺口。保留8项作者方法Skill和10项项目级工具，不据此结案。 另：1952年独立论文“Homer und die Entstehung des geschichtlichen Bewußtseins bei den Griechen”（pp.2–12）全文检索子任务已按用户2026-12-31指示结案，全文未取得；书目身份、页码、五所日本大学馆藏线索、京都大学等馆校外阅览/复制规则及实体购买线索已记录。不得重复旧检索路径。此子任务结案不等于《精神的发现》整本书结案；整本书仍因后期定型版全文及若干章节未核验而保持进行中。详见SOURCE-AUDIT.md第95节。 P085直接Skill 18/18已完成结构检查：8项作者方法卡有source_book，10项项目工具有source_analysis/method_origin；18/18具备related_skills及RIA++六段；51条frontmatter和24条正文关联引用全部解析，4处旧引用已修复。两项代表性调用干跑通过。1952年独立论文检索子任务已单独结案，不改变整本书进行中状态。",
       "source_audit_status": "in_progress",
       "method_acceptance_status": "unknown",
       "ledger_imported_at": "2027-01-02",
