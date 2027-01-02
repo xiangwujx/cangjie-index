@@ -25,7 +25,7 @@
 | 总索引仓库 | `xiangwujx/cangjie-index` | GitHub默认分支 `main` |
 | 卡片结构 | RIA++（R/I/A1/A2/E/B） | 既有统一规范 |
 
-以上基准已于2027-01-02通过完整、未截断的Git Tree重新计数。2,836个 `SKILL.md` 物理文件分为：书目直接Skill文件2,565个、书目级跨书目Skill 85个、重建/归档等其他嵌套文件186个。另有269个书目级索引和26个独立 `PROJECT-TOOLS.md` 清单，清单内共列113项工具；另已确认52项内嵌项目级工具，故当前有明确证据的项目工具至少165项。P190另有2项项目应用Skill，单独识别。部分书目项目工具尚未逐卡分类，全库项目工具总数仍未知。物理文件数不代表有效作者方法Skill数或正文质量验收通过数。详见[书目索引与路径对账报告](PHILOSOPHY-INDEX-PATH-AUDIT-2027-01-02.md)及[项目工具分类与索引审计报告](PHILOSOPHY-PROJECT-TOOLS-AUDIT-2027-01-02.md)。Skill结构抽样另见[结构抽样审计记录](PHILOSOPHY-SKILL-STRUCTURE-SAMPLE-AUDIT-2027-01-02.md)：10张跨书目/直接Skill抽样通过，P04的18张卡完成专项结构整改，P164修复一处frontmatter错误。该结果不代表2,565张书目直接Skill已完成全量结构扫描。
+以上基准已于2027-01-02通过完整、未截断的Git Tree重新计数。2,836个 `SKILL.md` 物理文件分为：书目直接Skill文件2,565个、书目级跨书目Skill 85个、重建/归档等其他嵌套文件186个。另有269个书目级索引和26个独立 `PROJECT-TOOLS.md` 清单，清单内共列113项工具；另已确认55项内嵌项目级工具，故当前有明确证据的项目工具至少168项。P190另有2项项目应用Skill，单独识别。部分书目项目工具尚未逐卡分类，全库项目工具总数仍未知。物理文件数不代表有效作者方法Skill数或正文质量验收通过数。详见[书目索引与路径对账报告](PHILOSOPHY-INDEX-PATH-AUDIT-2027-01-02.md)及[项目工具分类与索引审计报告](PHILOSOPHY-PROJECT-TOOLS-AUDIT-2027-01-02.md)。Skill结构抽样另见[结构抽样审计记录](PHILOSOPHY-SKILL-STRUCTURE-SAMPLE-AUDIT-2027-01-02.md)：10张跨书目/直接Skill抽样通过，P04的18张卡完成专项结构整改，P164修复一处frontmatter错误。该结果不代表2,565张书目直接Skill已完成全量结构扫描。
 
 ## 3. 唯一身份与编号字段
 
