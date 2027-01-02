@@ -1283,3 +1283,11 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 - 验证：复读JSON并解析，记录数269、唯一book_key 269、唯一display_order 269、展示序号范围1–269；P219/P220/P248与P073记录抽查通过。
 - 本阶段边界：书目身份与编号归一已完成；状态冲突尚未全部裁定；尚未将哲学库README中所有旧索引改为自动引用主账，也未开展新的书目/Skill数量盘点或正文审计。
 - 下一步唯一动作：基于既有交接记录完成状态字段归一，优先解决P073状态冲突；随后才同步其他索引。
+
+
+### 2027-01-02｜P073状态维度拆分补充
+
+- 对照既有交接记录后，确认P073的“方法体系审查结案”与“原著文本核验仍进行中”属于不同维度，不应简单二选一。
+- 主账现登记：`source_audit_status=in_progress`、`method_acceptance_status=passed_with_limits`、`project_status=in_progress`。
+- 同时发现数量口径差异：README记载9张，既有正式Skill记录为8张。两者均保留，暂不擅自修改计数；后续仅需利用已有卡片目录/审计记录厘清是否包含项目工具或其他非正式卡。
+- 该修正已写入 `PHILOSOPHY-MASTER-LEDGER.json` 与 `PHILOSOPHY-MASTER-LEDGER.md`；未重新检索原著，也未重做P073已完成的审计。
