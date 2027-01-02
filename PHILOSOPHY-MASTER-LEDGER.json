@@ -16,7 +16,8 @@
     "source_display_order": "preserved original README number; may be duplicated",
     "skill_count": "Count only active author-method Skill.md entries; project tools and archived cards are separate fields. Where no explicit count is verified, leave null.",
     "project_status": "unknown unless supported by explicit prior record; conflicted status remains unresolved",
-    "project_tool_count": "Count project-level tools separately from author-method Skills."
+    "project_tool_count": "Count project-level tools separately from author-method Skills.",
+    "cross_book_skill_count": "Count cross-book comparison Skills separately from author-method Skills; do not mix them into skill_count."
   },
   "excluded_placeholders": [
     {
@@ -86,11 +87,13 @@
       "production_status": "skills_or_tools_recorded",
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
-      "last_verified": null,
+      "last_verified": "2027-01-02",
       "notes": null,
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
-      "ledger_imported_at": "2027-01-02"
+      "ledger_imported_at": "2027-01-02",
+      "skill_count": 15,
+      "cross_book_skill_count": 0
     },
     {
       "book_key": "phil:books/freud-general-introduction-to-psychoanalysis/",
@@ -105,11 +108,13 @@
       "production_status": "skills_or_tools_recorded",
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
-      "last_verified": null,
+      "last_verified": "2027-01-02",
       "notes": null,
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
-      "ledger_imported_at": "2027-01-02"
+      "ledger_imported_at": "2027-01-02",
+      "skill_count": 13,
+      "cross_book_skill_count": 0
     },
     {
       "book_key": "phil:books/hegel-logic/",
@@ -124,11 +129,13 @@
       "production_status": "skills_or_tools_recorded",
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
-      "last_verified": null,
+      "last_verified": "2027-01-02",
       "notes": null,
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
-      "ledger_imported_at": "2027-01-02"
+      "ledger_imported_at": "2027-01-02",
+      "skill_count": 18,
+      "cross_book_skill_count": 5
     },
     {
       "book_key": "phil:books/hegel-phenomenology-of-spirit/",
@@ -143,11 +150,13 @@
       "production_status": "skills_or_tools_recorded",
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
-      "last_verified": null,
+      "last_verified": "2027-01-02",
       "notes": null,
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
-      "ledger_imported_at": "2027-01-02"
+      "ledger_imported_at": "2027-01-02",
+      "skill_count": 20,
+      "cross_book_skill_count": 6
     },
     {
       "book_key": "phil:books/hegel-philosophy-of-fine-art/",
@@ -162,11 +171,13 @@
       "production_status": "skills_or_tools_recorded",
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
-      "last_verified": null,
+      "last_verified": "2027-01-02",
       "notes": null,
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
-      "ledger_imported_at": "2027-01-02"
+      "ledger_imported_at": "2027-01-02",
+      "skill_count": 19,
+      "cross_book_skill_count": 4
     },
     {
       "book_key": "phil:books/hegel-philosophy-of-mind/",
