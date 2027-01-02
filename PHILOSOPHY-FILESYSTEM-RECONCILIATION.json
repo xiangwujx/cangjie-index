@@ -4,9 +4,9 @@
   "source": {
     "repository": "xiangwujx/cangjie-philosophy-skills",
     "branch": "main",
-    "tree_sha": "c349c255cbfeea0bc2a9dda8c6965695d90892f1",
+    "tree_sha": "27d66c73d2ed38b0239417dd3fb7e2c4990a927f",
     "ledger": "xiangwujx/cangjie-index/PHILOSOPHY-MASTER-LEDGER.json",
-    "commit_sha": "0876a79c7453bb59776124fb105527c4f05d64dc"
+    "commit_sha": "fe2977c2a1d4e4003961c600b229d8595556eee2"
   },
   "scope": "Counts physical SKILL.md files by repository path only. Book-directory and top-level Skill-index counts are also recorded. Physical files do not by themselves establish author-method acceptance; nested/rebuild and project-tool classifications require index/audit evidence.",
   "summary": {
