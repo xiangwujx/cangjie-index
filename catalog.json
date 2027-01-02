@@ -15,7 +15,9 @@
       "layout": "books",
       "framework": "FRAMEWORK.md",
       "index": "SKILL-INDEX.md",
-      "license": "LICENSE"
+      "license": "LICENSE",
+      "master_ledger": "PHILOSOPHY-MASTER-LEDGER.json",
+      "master_ledger_readable": "PHILOSOPHY-MASTER-LEDGER.md"
     },
     {
       "short": "psych",
