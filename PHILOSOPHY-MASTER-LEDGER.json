@@ -4132,16 +4132,17 @@
       "source_display_order": 195,
       "reported_skill_text": "6 张（13张合并／删除为6张；以1964年法文出版文本核验，区分作者手稿、工作笔记和编者整理；受版权地域限制，未本地归档）",
       "production_status": "skills_or_tools_recorded",
-      "project_status": "unknown",
+      "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
-      "notes": null,
-      "source_audit_status": "unknown",
-      "method_acceptance_status": "unknown",
+      "notes": "依据2027-01-01 SOURCE-AUDIT.md：6张卡按现有证据范围完成审查，其中4项作者概念/方法资源、2项项目级工具；不得表述为作者完成的全书体系。",
+      "source_audit_status": "limited_evidence_closed",
+      "method_acceptance_status": "passed_with_limits",
       "ledger_imported_at": "2027-01-02",
       "skill_count": 4,
       "cross_book_skill_count": 0,
-      "project_tool_count": 2
+      "project_tool_count": 2,
+      "evidence_boundary": "取得1964年法文出版文本的完整数字转录与工作笔记；不是原始手稿影印件。原始手稿、未刊笔记及不同译本逐字对勘未完成。"
     },
     {
       "book_key": "phil:books/p174-zhi-jue-xian-xiang-xue/",
