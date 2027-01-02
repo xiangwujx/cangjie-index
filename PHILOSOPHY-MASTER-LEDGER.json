@@ -21,7 +21,7 @@
     "project_tool_items_in_inventory_files": 113,
     "inline_project_tool_classification": "324_confirmed_minimum; all_243_direct_book_indexes_scanned; P171_and_P173_mixed_classifications_resolved; other ambiguous mixed cards not counted",
     "global_project_tool_count": null,
-    "skill_structure_sample_audit": "25_sampled_cards_passed; P04_all_18_structurally_passed; P164_frontmatter_repaired; P171_all_12_frontmatter_repaired_and_rechecked; P173_all_6_frontmatter_repaired_and_rechecked; P134_all_12_structurally_passed; P195_all_10_RIA++_and_links_passed; P169_all_12_frontmatter_repaired_and_rechecked; P192_all_12_RIA++_and_links_passed; P193_all_10_RIA++_and_links_passed; P196_all_9_RIA++_and_links_passed",
+    "skill_structure_sample_audit": "25_sampled_cards_passed; P04_all_18_structurally_passed; P164_frontmatter_repaired; P171_all_12_frontmatter_repaired_and_rechecked; P173_all_6_frontmatter_repaired_and_rechecked; P134_all_12_structurally_passed; P195_all_10_RIA++_and_links_passed; P169_all_12_frontmatter_repaired_and_rechecked; P192_all_12_RIA++_and_links_passed; P193_all_10_RIA++_and_links_passed; P196_all_9_RIA++_and_links_passed; P197_all_9_RIA++_and_27_links_passed",
     "skill_structure_sample_size": 25,
     "skill_structure_sample_report": "PHILOSOPHY-SKILL-STRUCTURE-SAMPLE-AUDIT-2027-01-02.md",
     "p04_structure_audit": "18_of_18_RIA++_and_metadata_passed",
@@ -298,7 +298,22 @@
     "p154_p156_frontmatter_repaired": 35,
     "p154_p156_frontmatter_source_related_ria_plus_plus_passed": 35,
     "p154_p156_related_references": 140,
-    "p154_p156_broken_related_references": 0
+    "p154_p156_broken_related_references": 0,
+    "p197_skill_restructure": {
+      "active_skills": 9,
+      "frontmatter_closed": "9/9",
+      "source_book": "9/9",
+      "source_chapter": "9/9",
+      "related_skills_field": "9/9",
+      "ria_plus_plus_six_sections": "9/9",
+      "related_links": "27/27_resolved",
+      "provenance_classification": {
+        "author_resources": 8,
+        "project_tools": 1
+      },
+      "representative_dry_runs": "metaphysics_from_meaning_passed; source_control_passed",
+      "evidence_boundary": "full_text_not_obtained; direct_text_check_limited_to_ch12_pp264-278"
+    }
   },
   "rules": {
     "primary_key": "book_key",
