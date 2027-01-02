@@ -21,7 +21,7 @@
     "project_tool_items_in_inventory_files": 113,
     "inline_project_tool_classification": "324_confirmed_minimum; all_243_direct_book_indexes_scanned; P171_and_P173_mixed_classifications_resolved; other ambiguous mixed cards not counted",
     "global_project_tool_count": null,
-    "skill_structure_sample_audit": "25_sampled_cards_passed; P04_all_18_structurally_passed; P164_frontmatter_repaired; P171_all_12_frontmatter_repaired_and_rechecked; P173_all_6_frontmatter_repaired_and_rechecked; P134_all_12_structurally_passed; P195_all_10_RIA++_and_links_passed; P169_all_12_frontmatter_repaired_and_rechecked; P192_all_12_RIA++_and_links_passed; P193_all_10_RIA++_and_links_passed; P196_all_9_RIA++_and_links_passed; P197_all_9_RIA++_and_27_links_passed; P194_3_RIA++_repaired; P191_10_RIA++_passed; P197_9_RIA++_passed; P199_8_RIA++_passed; P198_all_7_RIA++_and_20_links_passed",
+    "skill_structure_sample_audit": "25_sampled_cards_passed; P04_all_18_structurally_passed; P164_frontmatter_repaired; P171_all_12_frontmatter_repaired_and_rechecked; P173_all_6_frontmatter_repaired_and_rechecked; P134_all_12_structurally_passed; P195_all_10_RIA++_and_links_passed; P169_all_12_frontmatter_repaired_and_rechecked; P192_all_12_RIA++_and_links_passed; P193_all_10_RIA++_and_links_passed; P196_all_9_RIA++_and_links_passed; P197_all_9_RIA++_and_27_links_passed; P194_3_RIA++_repaired; P191_10_RIA++_passed; P197_9_RIA++_passed; P199_8_RIA++_passed; P198_all_7_RIA++_and_20_links_passed; P199_all_8_RIA++_22_links_and_source_metadata_passed",
     "skill_structure_sample_size": 25,
     "skill_structure_sample_report": "PHILOSOPHY-SKILL-STRUCTURE-SAMPLE-AUDIT-2027-01-02.md",
     "p04_structure_audit": "18_of_18_RIA++_and_metadata_passed",
@@ -365,6 +365,25 @@
       },
       "change_scope": "one_skill_received_missing_A1_A2_sections; six_other_skills_unchanged",
       "evidence_boundary": "limited_four_ku_text_and_selected_chapters; table_transcription_not_fully_collated_against_facsimile"
+    },
+    "p199_skill_structure_audit": {
+      "active_skills": 8,
+      "frontmatter_closed": "8/8",
+      "source_book": "8/8",
+      "source_chapter": "8/8",
+      "source_edition": "8/8",
+      "provenance": "8/8",
+      "related_skills_field": "8/8",
+      "ria_plus_plus_six_sections": "8/8",
+      "related_links": "22/22_resolved",
+      "provenance_classification": {
+        "author_resources": 4,
+        "project_analysis_tools": 3,
+        "source_control": 1
+      },
+      "change_scope": "four_project_tools_received_source_book_and_source_edition_metadata; existing_RIA_sections_and_skill_slugs_unchanged",
+      "representative_dry_runs": "ai_application_passed; edition_anchor_control_passed",
+      "evidence_boundary": "full_text_not_obtained; authorized_preview_and_chapter_excerpt_only"
     }
   },
   "rules": {
