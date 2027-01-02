@@ -27,7 +27,13 @@
     "p04_structure_audit": "18_of_18_RIA++_and_metadata_passed",
     "p164_structural_repair": "frontmatter_delimiter_fixed; 3_related_refs_resolved; representative_invocation_passed",
     "inline_project_tool_items_confirmed_minimum": 59,
-    "known_project_tool_items_confirmed_minimum": 172
+    "known_project_tool_items_confirmed_minimum": 172,
+    "religion_volume_books": 28,
+    "religion_volume_active_skill_files": 152,
+    "religion_volume_declared_subtotal": 72,
+    "religion_volume_count_reconciliation": "unresolved_scope_difference; likely method-resources vs all active cards, not yet proven",
+    "religion_volume_known_project_tools": 49,
+    "religion_volume_count_audit_report": "PHILOSOPHY-PROJECT-TOOLS-AUDIT-2027-01-02.md"
   },
   "rules": {
     "primary_key": "book_key",
