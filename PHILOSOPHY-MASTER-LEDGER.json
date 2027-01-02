@@ -3131,7 +3131,7 @@
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": null,
-      "notes": null,
+      "notes": " 12张活动卡中索引明确分类的6项计入项目工具；其余卡片的项目操作化成分保留为混合资源，不另拆计。",
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
       "ledger_imported_at": "2027-01-02"
@@ -3152,7 +3152,7 @@
       "project_status": "closed",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": null,
-      "notes": null,
+      "notes": " 8张活动卡中索引明确分类的3项计入项目工具；其余5项作者内容与项目迁移混合卡不另拆计。",
       "source_audit_status": "verified",
       "method_acceptance_status": "passed_with_limits",
       "ledger_imported_at": "2027-01-02"
@@ -3554,7 +3554,7 @@
       "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": null,
-      "notes": null,
+      "notes": " 12张活动卡均为作者逻辑主题与项目级论证/训练流程的混合卡；未见独立项目工具分类，不将卡内项目步骤另计为项目工具。",
       "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown",
       "ledger_imported_at": "2027-01-02"
