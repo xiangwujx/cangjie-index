@@ -84,6 +84,15 @@
 
 P001–P010的10份书目级索引，其索引行数与各自直接`skills/<skill>/SKILL.md`文件数逐本一致。本轮已直接读取全部269份唯一书目级索引及全部14份嵌套重建索引；索引未读项为0。主账仅补录有明确索引分类和审计依据的数量与状态，不从物理文件数推断作者方法数量。
 
+
+## 审计文件盘点
+
+- 识别到183份正式审计类Markdown文件，分布在179本书目中。
+- 90本书目没有独立的正式审计文件。其当前项目状态分布为：unknown 58、closed 3、closed_with_limits 2、recorded_complete_not_reaudited 27；没有处于in_progress但缺少审计文件的项目。
+- 其余179本至少有一份正式审计记录。常见文件包括`SOURCE-AUDIT.md`（100份）、`source-and-quality-audit.md`（38份）、`12-skill-source-attribution-audit.md`（33份）及其他审计记录。
+- **处理原则：** 没有独立审计文件不等于项目必然未完成。58本状态为unknown的旧项目保持unknown，不根据文件缺失推断未完成，也不自动重开；27本`recorded_complete_not_reaudited`继续冻结。3本进行中项目均有审计记录，后续只按真实待办推进。
+- 90本缺少正式审计文件的逐书清单及其当前状态保存在本报告JSON的`audit_document_inventory.books_without_audit_doc`字段。
+
 ## 下一步
 
 下一阶段转入269本书的审计记录与方法卡质量检查：先批量盘点审计文件存在性、状态字段和来源边界，再对异常书目集中人工检查；不重复已结案项目的原著核验。索引与数量对账阶段已完成，但这不代表269本书的内容质量均已验收。
