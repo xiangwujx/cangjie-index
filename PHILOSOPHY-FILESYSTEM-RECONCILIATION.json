@@ -24,7 +24,10 @@
       "nested-or-other": 185
     },
     "book_skill_indexes": 269,
-    "nested_rebuild_skill_indexes": 14
+    "nested_rebuild_skill_indexes": 14,
+    "rebuild_nested_skill_md_files": 178,
+    "retired_archived_skill_md_files": 7,
+    "unclassified_nested_skill_md_files": 0
   },
   "readme_dirs_not_in_ledger": [],
   "records_without_readme": [],
@@ -358,7 +361,8 @@
         "books/p001-xian-dai-dao-de-zhe-xue/rebuild-1958-original/skills/cangjie-anscombe-anscombe-needs-flourishing-bridge/SKILL.md",
         "books/p001-xian-dai-dao-de-zhe-xue/rebuild-1958-original/skills/cangjie-anscombe-anscombe-particular-justice-exemplar-reasoning/SKILL.md",
         "books/p001-xian-dai-dao-de-zhe-xue/rebuild-1958-original/skills/cangjie-anscombe-anscombe-virtue-psychology-prerequisite/SKILL.md"
-      ]
+      ],
+      "main_index_check": "index row count matches direct skills/SKILL.md count"
     },
     {
       "book_key": "phil:books/p002-ni-cai-zhe-xue/",
@@ -383,7 +387,8 @@
         "books/p002-ni-cai-zhe-xue/rebuild-1913-third-edition/skills/cangjie-mencken-morality-historical-adaptation/SKILL.md",
         "books/p002-ni-cai-zhe-xue/rebuild-1913-third-edition/skills/cangjie-mencken-primary-text-verification-reading/SKILL.md",
         "books/p002-ni-cai-zhe-xue/rebuild-1913-third-edition/skills/cangjie-mencken-superman-ideal-type-analysis/SKILL.md"
-      ]
+      ],
+      "main_index_check": "index row count matches direct skills/SKILL.md count"
     },
     {
       "book_key": "phil:books/p003-gong-li-zhu-yi-lun-li/",
@@ -408,7 +413,8 @@
         "books/p003-gong-li-zhu-yi-lun-li/rebuild-1973-cambridge-edition/skills/cangjie-smart-rightness-consequences-two-stage/SKILL.md",
         "books/p003-gong-li-zhu-yi-lun-li/rebuild-1973-cambridge-edition/skills/cangjie-smart-rules-within-act-utilitarianism/SKILL.md",
         "books/p003-gong-li-zhu-yi-lun-li/rebuild-1973-cambridge-edition/skills/cangjie-smart-utilitarianism-justice-boundary/SKILL.md"
-      ]
+      ],
+      "main_index_check": "index row count matches direct skills/SKILL.md count"
     },
     {
       "book_key": "phil:books/p004-lun-he-wu-cun-zai/",
@@ -432,7 +438,8 @@
         "books/p004-lun-he-wu-cun-zai/rebuild-1948-original/skills/cangjie-quine-ontological-dispute/SKILL.md",
         "books/p004-lun-he-wu-cun-zai/rebuild-1948-original/skills/cangjie-quine-ontological-tolerance/SKILL.md",
         "books/p004-lun-he-wu-cun-zai/rebuild-1948-original/skills/cangjie-quine-universals-predicates/SKILL.md"
-      ]
+      ],
+      "main_index_check": "index row count matches direct skills/SKILL.md count"
     },
     {
       "book_key": "phil:books/p005-yu-ci-yu-dui-xiang/",
@@ -459,7 +466,8 @@
         "books/p005-yu-ci-yu-dui-xiang/rebuild-1960-original/skills/cangjie-quine-word-object-stimulus-meaning-observation-sentences/SKILL.md",
         "books/p005-yu-ci-yu-dui-xiang/rebuild-1960-original/skills/cangjie-quine-word-object-synonymy-analyticity-hypotheses/SKILL.md",
         "books/p005-yu-ci-yu-dui-xiang/rebuild-1960-original/skills/cangjie-quine-word-object-theory-web-evidence-posit/SKILL.md"
-      ]
+      ],
+      "main_index_check": "index row count matches direct skills/SKILL.md count"
     },
     {
       "book_key": "phil:books/p006-yi-shi-de-jie-shi/",
@@ -488,7 +496,8 @@
         "books/p006-yi-shi-de-jie-shi/rebuild-1991-original/skills/cangjie-dennett-consciousness-explained-self-narrative-center-gravity/SKILL.md",
         "books/p006-yi-shi-de-jie-shi/rebuild-1991-original/skills/cangjie-dennett-consciousness-explained-temporal-editing-consciousness/SKILL.md",
         "books/p006-yi-shi-de-jie-shi/rebuild-1991-original/skills/cangjie-dennett-consciousness-explained-witness-program-dismantling/SKILL.md"
-      ]
+      ],
+      "main_index_check": "index row count matches direct skills/SKILL.md count"
     },
     {
       "book_key": "phil:books/p007-zhi-jue-beng/",
@@ -520,7 +529,8 @@
         "books/p007-zhi-jue-beng/rebuild-2013-original/skills/cangjie-dennett-intuition-pumps-quality-filter-and-rhetoric-traps/SKILL.md",
         "books/p007-zhi-jue-beng/rebuild-2013-original/skills/cangjie-dennett-intuition-pumps-rapoport-charitable-criticism/SKILL.md",
         "books/p007-zhi-jue-beng/rebuild-2013-original/skills/cangjie-dennett-intuition-pumps-semantic-content-reference/SKILL.md"
-      ]
+      ],
+      "main_index_check": "index row count matches direct skills/SKILL.md count"
     },
     {
       "book_key": "phil:books/p008-lun-ren-de-zun-yan/",
@@ -548,7 +558,8 @@
         "books/p008-lun-ren-de-zun-yan/rebuild-latin-original/skills/cangjie-pico-oration-philosophy-as-self-purification/SKILL.md",
         "books/p008-lun-ren-de-zun-yan/rebuild-latin-original/skills/cangjie-pico-oration-philosophy-nonmercenary-commitment/SKILL.md",
         "books/p008-lun-ren-de-zun-yan/rebuild-latin-original/skills/cangjie-pico-oration-self-knowledge-and-philosophical-disciplines/SKILL.md"
-      ]
+      ],
+      "main_index_check": "index row count matches direct skills/SKILL.md count"
     },
     {
       "book_key": "phil:books/p009-lun-li-xue-yuan-li/",
@@ -577,7 +588,8 @@
         "books/p009-lun-li-xue-yuan-li/rebuild-1903-original/skills/cangjie-moore-principia-ethica-organic-unities-evaluation/SKILL.md",
         "books/p009-lun-li-xue-yuan-li/rebuild-1903-original/skills/cangjie-moore-principia-ethica-practical-ethics-consequences/SKILL.md",
         "books/p009-lun-li-xue-yuan-li/rebuild-1903-original/skills/cangjie-moore-principia-ethica-virtue-and-intrinsic-value/SKILL.md"
-      ]
+      ],
+      "main_index_check": "index row count matches direct skills/SKILL.md count"
     },
     {
       "book_key": "phil:books/p010-ren-lei-zhi-shi-yuan-li/",
@@ -608,7 +620,8 @@
         "books/p010-ren-lei-zhi-shi-yuan-li/rebuild-1710-original/skills/cangjie-berkeley-principles-human-knowledge-objections-and-common-sense-realism/SKILL.md",
         "books/p010-ren-lei-zhi-shi-yuan-li/rebuild-1710-original/skills/cangjie-berkeley-principles-human-knowledge-primary-secondary-qualities-critique/SKILL.md",
         "books/p010-ren-lei-zhi-shi-yuan-li/rebuild-1710-original/skills/cangjie-berkeley-principles-human-knowledge-spirit-notion-other-minds/SKILL.md"
-      ]
+      ],
+      "main_index_check": "index row count matches direct skills/SKILL.md count"
     },
     {
       "book_key": "phil:books/p011-shi-jue-xin-lun/",
@@ -1908,7 +1921,13 @@
         "books/p098-fan-e-di-pu-si/retired-skills/cangjie-deleuze-antioedipus-micro-fascism-check/SKILL.md",
         "books/p098-fan-e-di-pu-si/retired-skills/cangjie-deleuze-antioedipus-no-romanticizing-pain/SKILL.md",
         "books/p098-fan-e-di-pu-si/retired-skills/cangjie-deleuze-antioedipus-two-rulebooks-check/SKILL.md"
-      ]
+      ],
+      "ledger_archived_skill_count": 7,
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 7,
+        "unclassified": 0
+      }
     },
     {
       "book_key": "phil:books/p099-li-yu-ren/",
