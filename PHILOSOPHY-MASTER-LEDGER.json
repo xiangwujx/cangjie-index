@@ -293,7 +293,12 @@
         "project_tools": 4
       },
       "representative_dry_runs": "internal_critique_passed; second_edition_response_control_passed"
-    }
+    },
+    "p154_p156_direct_skill_files": 35,
+    "p154_p156_frontmatter_repaired": 35,
+    "p154_p156_frontmatter_source_related_ria_plus_plus_passed": 35,
+    "p154_p156_related_references": 140,
+    "p154_p156_broken_related_references": 0
   },
   "rules": {
     "primary_key": "book_key",
@@ -4043,7 +4048,7 @@
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": null,
-      "notes": null,
+      "notes": " 12张直接Skill的frontmatter结束分隔符已补齐；回读验证source_book、related_skills、RIA++六段全部通过，关联引用全部解析；本轮仅修复元数据边界，不改变项目状态。",
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
       "ledger_imported_at": "2027-01-02"
@@ -4064,7 +4069,7 @@
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": null,
-      "notes": null,
+      "notes": " 11张直接Skill的frontmatter结束分隔符已补齐；回读验证source_book、related_skills、RIA++六段全部通过，关联引用全部解析；本轮仅修复元数据边界，不改变项目状态。",
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
       "ledger_imported_at": "2027-01-02"
@@ -4085,7 +4090,7 @@
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": null,
-      "notes": null,
+      "notes": " 12张直接Skill的frontmatter结束分隔符已补齐；回读验证source_book、related_skills、RIA++六段全部通过，关联引用全部解析；本轮仅修复元数据边界，不改变项目状态。",
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
       "ledger_imported_at": "2027-01-02"
