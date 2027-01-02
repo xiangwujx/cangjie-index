@@ -25,7 +25,7 @@
 | 总索引仓库 | `xiangwujx/cangjie-index` | GitHub默认分支 `main` |
 | 卡片结构 | RIA++（R/I/A1/A2/E/B） | 既有统一规范 |
 
-以上是现有总索引公布的基准值，不代表本文件已经完成269条记录的逐条身份归一化，也不代表2,836张卡已全部完成正文质量验收。
+以上是现有总索引公布的基准值。269条身份记录已建立；2,836张仍沿用既有统计，未在本轮重新计数，也不代表全部完成正文质量验收。
 
 ## 3. 唯一身份与编号字段
 
@@ -39,15 +39,20 @@
 | `directory_path` | 当前仓库目录 | 无目录时为空并登记原因 |
 | `directory_id` | 目录名中的编号 | 例如 `p248`；不自动等于全库序号 |
 | `legacy_ids` | 历史编号与别名 | 可有多个；注明来源，不作为主键 |
-| `display_order` | 主账展示序号 | 在主账内唯一；冲突解决前不得强行赋值 |
-| `skill_count` | 实际Skill数量 | 以独立 `SKILL.md` 文件为计数对象；项目工具另列 |
-| `production_status` | 建档/产出状态 | `not_created / skills_exist / tools_only / archived` |
+| `display_order` | 主账展示序号 | 当前为1–269唯一连续序号 |
+| `source_display_order` | 原始展示序号 | 保留README原始值；允许重复，供追溯 | 
+| `skill_count` | 作者方法Skill数量 | 仅统计现行作者方法Skill；无核实值则留空 | 
+| `project_tool_count` | 项目级工具数量 | 单独计数，不并入作者方法Skill | 
+| `archived_skill_count` | 归档旧卡数量 | 不计入现行Skill | 
+| `reported_skill_text` | 来源中的原始数量描述 | 原样保留，不据混合描述臆算 |
+| `production_status` | 建档/产出状态 | 当前记录值为 `skills_or_tools_recorded`；占位项不纳入269条书目 |
 | `source_audit_status` | 原著来源核验状态 | `not_started / in_progress / limited_evidence_closed / verified` |
 | `method_acceptance_status` | 方法体系验收状态 | `not_started / in_progress / passed / passed_with_limits` |
-| `project_status` | 项目总状态 | `not_started / in_progress / closed / closed_with_limits` |
+| `project_status` | 项目总状态 | `unknown / in_progress / closed / closed_with_limits / recorded_complete_not_reaudited` |
 | `evidence_boundary` | 证据边界 | 必须说明全文、节选、目录或二手材料的范围 |
-| `last_verified` | 最近实际核验日期 | 没有实际核验不得更新 |
-| `source_records` | 来源记录 | README、索引、审计记录、提交等 |
+| `last_verified` | 最近实际核验日期 | 只有实际读取该项目现存记录才填写 | 
+| `ledger_imported_at` | 导入主账日期 | 只表示数据录入日期，不代表项目核验 |
+| `source_record` | 来源记录 | 当前主要来源为哲学库README；必要时补充项目级索引与审计文件 |
 
 ## 4. 已确认的编号与目录冲突
 
