@@ -21,7 +21,7 @@
     "project_tool_items_in_inventory_files": 113,
     "inline_project_tool_classification": "324_confirmed_minimum; all_243_direct_book_indexes_scanned; P171_and_P173_mixed_classifications_resolved; other ambiguous mixed cards not counted",
     "global_project_tool_count": null,
-    "skill_structure_sample_audit": "25_sampled_cards_passed; P04_all_18_structurally_passed; P164_frontmatter_repaired; P171_all_12_frontmatter_repaired_and_rechecked; P173_all_6_frontmatter_repaired_and_rechecked; P134_all_12_structurally_passed",
+    "skill_structure_sample_audit": "25_sampled_cards_passed; P04_all_18_structurally_passed; P164_frontmatter_repaired; P171_all_12_frontmatter_repaired_and_rechecked; P173_all_6_frontmatter_repaired_and_rechecked; P134_all_12_structurally_passed; P195_all_10_RIA++_and_links_passed",
     "skill_structure_sample_size": 25,
     "skill_structure_sample_report": "PHILOSOPHY-SKILL-STRUCTURE-SAMPLE-AUDIT-2027-01-02.md",
     "p04_structure_audit": "18_of_18_RIA++_and_metadata_passed",
@@ -212,7 +212,21 @@
     "p171_p173_broken_related_references": 0,
     "p171_p173_invocation_dry_runs": 2,
     "p171_p173_invocation_result": "2_of_2_representative_synthetic_project_tool_scenarios_passed",
-    "p171_p173_invocation_boundary": "synthetic dry runs only; not real-world deployment validation"
+    "p171_p173_invocation_boundary": "synthetic dry runs only; not real-world deployment validation",
+    "p195_skill_restructure": {
+      "active_skills": 10,
+      "frontmatter_closed": "10/10",
+      "source_book": "10/10",
+      "related_skills_field": "10/10",
+      "ria_plus_plus_six_sections": "10/10",
+      "related_links": "30/30_resolved",
+      "provenance_classification": {
+        "author_methods": 2,
+        "project_tools_from_author_arguments": 7,
+        "source_control_tool": 1
+      },
+      "representative_dry_runs": "author_case_based_inquiry_passed; affirmative_action_project_tool_passed"
+    }
   },
   "rules": {
     "primary_key": "book_key",
