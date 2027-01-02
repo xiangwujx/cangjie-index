@@ -1,0 +1,68 @@
+# 哲学库Skill结构抽样审计记录
+
+- 日期：2027-01-02
+- 被审仓库：`xiangwujx/cangjie-philosophy-skills`
+- 分支：`main`
+- 抽样时Git Tree SHA：`92f41668f92d861639ebe28412d6a8aa2cfd0817`
+- 检查范围：书目直接Skill、跨书目Skill、专项完整书目结构整改
+
+## 1. 检查标准
+
+抽样卡逐项检查：
+1. YAML frontmatter有开始和结束分隔符；
+2. 存在来源字段（单书用`source_book`，跨书用`source_books`）；
+3. 存在`related_skills`字段；
+4. 正文具有R/I/A1/A2/E/B六段；
+5. `related_skills`中可解析的Skill slug指向现行文件。
+
+## 2. 代表性抽样
+
+### 书目直接Skill（5张）
+
+| 书目 | Skill |
+|---|---|
+| Bury《思想自由史》 | `cangjie-bury-ancient-rational-inquiry` |
+| P006《意识的解释》 | `cangjie-dennett-multiple-drafts-audit` |
+| P094《查拉图斯特拉如是说》 | `cangjie-nietzsche-zarathustra-identity-as-transition` |
+| P164《人类理解论》 | `cangjie-locke-essay-concerning-human-understanding-habit-association` |
+| 《美利坚合众国宪法：分析与解释》 | `cangjie-constitution-text-and-case-reading` |
+
+结果：5/5通过；frontmatter闭合、来源字段、关联字段和六段结构均齐备；抽取到的关联Skill引用均解析成功。
+
+### 跨书目Skill（5张）
+
+| 所属书目 | Skill |
+|---|---|
+| 黑格尔《逻辑学》 | `cangjie-cross-book-hegel-logic-and-nature` |
+| 黑格尔《精神哲学》 | `cangjie-cross-book-hegel-mind-spirit-psychology-and-modern-science` |
+| 洛克《政府论（下篇）》 | `cangjie-cross-book-locke-second-treatise-hobbes-natural-state-and-sovereignty` |
+| 穆勒《逻辑体系》 | `cangjie-cross-book-mill-system-of-logic-mill-comte-social-method` |
+| P036《哲学与通信》 | `cangjie-voltaire-1734-commerce-cross-group-trust` |
+
+结果：5/5通过；跨书目卡使用`source_books`标识多来源，其他结构要求均通过，关联引用均解析成功。
+
+## 3. 专项完整结构整改
+
+### 康德《实践理性批判》
+
+- 书目卡总数：18（14项作者原著层、4项跨书目层）。
+- 原问题：17张沿用旧版R/I/A2/E/B结构，且缺少`related_skills`字段。
+- 整改：补入A1“原著中的论证线索”和`related_skills`字段；单卡“理性事实”同时补齐A1及关联字段。
+- 完整复核：18/18 frontmatter闭合，18/18来源字段与关联字段齐备，18/18具备R/I/A1/A2/E/B六段。
+- 已同步README和来源质量审计记录。
+- 代表性调用：普遍法则检验通过。
+
+### P164《人类理解论》
+
+- 修复“观念联结：自然联系与习惯联结”卡缺失frontmatter结束分隔符。
+- 确认三项`related_skills`引用均指向现行文件。
+- 完成版本分层代表性调用：区分1690年初版第二卷第十一章§13早期问题意识与1700年第四版第二卷第三十三章系统专章。
+- 保持原有结案状态，不重新开启原著核验。
+
+## 4. 结论与限制
+
+- 本轮抽样结构检查：10/10通过。
+- P04专项全量结构检查：18/18通过。
+- P164专项修复及代表性调用：通过。
+- 本记录只证明抽样和专项项目结果，不代表对哲学库2,565个书目直接Skill文件完成全量frontmatter、六段结构和关联引用扫描。
+- 后续仍按风险和异常优先原则扩展抽样；不因抽样结果良好就把全库标记为全部验收通过。
