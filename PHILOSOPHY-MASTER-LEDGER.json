@@ -16,18 +16,18 @@
     "index_path_audit": "passed_with_two_repairs",
     "index_path_audit_report": "PHILOSOPHY-INDEX-PATH-AUDIT-2027-01-02.md",
     "separate_project_application_skill_files": 2,
-    "project_tools_audit": "separate_inventory_files_113_passed; inline_confirmed_minimum_80; religion_volume_classification_closed; global_total_pending",
+    "project_tools_audit": "separate_inventory_files_113_passed; inline_confirmed_minimum_93; religion_volume_classification_closed; targeted_inline_index_scan_100_of_243; global_total_pending",
     "project_tools_audit_report": "PHILOSOPHY-PROJECT-TOOLS-AUDIT-2027-01-02.md",
     "project_tool_items_in_inventory_files": 113,
-    "inline_project_tool_classification": "identified_but_not_fully_counted",
+    "inline_project_tool_classification": "93_confirmed_minimum; full scan of 243 direct book indexes without separate PROJECT-TOOLS.md remains incomplete",
     "global_project_tool_count": null,
     "skill_structure_sample_audit": "25_sampled_cards_passed; P04_all_18_structurally_passed; P164_frontmatter_repaired",
     "skill_structure_sample_size": 25,
     "skill_structure_sample_report": "PHILOSOPHY-SKILL-STRUCTURE-SAMPLE-AUDIT-2027-01-02.md",
     "p04_structure_audit": "18_of_18_RIA++_and_metadata_passed",
     "p164_structural_repair": "frontmatter_delimiter_fixed; 3_related_refs_resolved; representative_invocation_passed",
-    "inline_project_tool_items_confirmed_minimum": 80,
-    "known_project_tool_items_confirmed_minimum": 193,
+    "inline_project_tool_items_confirmed_minimum": 93,
+    "known_project_tool_items_confirmed_minimum": 206,
     "religion_volume_books": 28,
     "religion_volume_active_skill_files": 152,
     "religion_volume_declared_subtotal": 72,
@@ -109,7 +109,16 @@
       "passed_with_limits": 27,
       "passed": 4
     },
-    "status_count_basis": "Recounted directly from 269 records in PHILOSOPHY-MASTER-LEDGER.json on 2027-01-02; dimensions are independent and must not be added across columns."
+    "status_count_basis": "Recounted directly from 269 records in PHILOSOPHY-MASTER-LEDGER.json on 2027-01-02; dimensions are independent and must not be added across columns.",
+    "inline_project_tool_additional_scan_scope": "first_100_of_243_direct_SKILL-INDEX.md_files_without_separate_PROJECT-TOOLS.md_by_path_order",
+    "inline_project_tool_newly_confirmed": 13,
+    "inline_project_tool_newly_confirmed_books": {
+      "P078": 5,
+      "P079": 1,
+      "P080": 2,
+      "P081": 2,
+      "P082": 3
+    }
   },
   "rules": {
     "primary_key": "book_key",
