@@ -36,10 +36,12 @@
     "religion_volume_count_audit_report": "PHILOSOPHY-PROJECT-TOOLS-AUDIT-2027-01-02.md",
     "skill_structure_latest_tree_sha": "67c4a0378d96d3b1002c12a73eca7bd355a9ff37",
     "religion_volume_project_tool_basis": "index_classification_and_explicit_project-tool_frontmatter_tags; minimum_confirmed",
-    "religion_volume_structure_audit": "152_of_152_passed_frontmatter_source_related_field_and_RIA++_section_presence",
+    "religion_volume_structure_audit": "152_of_152_active_book_skill_files_passed_frontmatter_source_related_field_and_RIA++_heading_scan; does_not_validate_semantic_attribution_or_reference_targets",
     "religion_volume_structure_audit_tree": "67c4a0378f96d3b1002c12a73eca7bd355a9ff37",
     "religion_volume_structure_audit_date": "2027-01-02",
-    "religion_volume_structure_audit_scope": "books/p220-p247/skills/*/SKILL.md direct book skills only; excludes cross-book, project-tool inventory files, archive/rebuild files"
+    "religion_volume_structure_audit_scope": "books/p220-p247/skills/*/SKILL.md direct book skills only; excludes cross-book, project-tool inventory files, archive/rebuild files",
+    "religion_volume_structure_tree_sha": "67c4a0378d96d3b1002c12a73eca7bd355a9ff37",
+    "religion_volume_invocation_dry_runs": 2
   },
   "rules": {
     "primary_key": "book_key",
