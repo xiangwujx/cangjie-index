@@ -16,7 +16,7 @@
     "index_path_audit": "passed_with_two_repairs",
     "index_path_audit_report": "PHILOSOPHY-INDEX-PATH-AUDIT-2027-01-02.md",
     "separate_project_application_skill_files": 2,
-    "project_tools_audit": "separate_inventory_files_113_passed; inline_confirmed_minimum_80; global_total_pending",
+    "project_tools_audit": "separate_inventory_files_113_passed; inline_confirmed_minimum_80; religion_volume_classification_closed; global_total_pending",
     "project_tools_audit_report": "PHILOSOPHY-PROJECT-TOOLS-AUDIT-2027-01-02.md",
     "project_tool_items_in_inventory_files": 113,
     "inline_project_tool_classification": "identified_but_not_fully_counted",
@@ -31,7 +31,7 @@
     "religion_volume_books": 28,
     "religion_volume_active_skill_files": 152,
     "religion_volume_declared_subtotal": 72,
-    "religion_volume_count_reconciliation": "legacy_72_count_has_no_verified_category_scope; 152_active_skill_files; 70_project_tools_classified; remaining_82_not_yet_classified_between_author_text_methods_and_additional_project_tools",
+    "religion_volume_count_reconciliation": "152_active_skill_files_fully_classified_as_70_project_tools_and_82_author_text_methods_or_theoretical_resources; historical_72_count_remains_unreconciled_and_is_10_below_current_verified_method_resource_count",
     "religion_volume_known_project_tools": 70,
     "religion_volume_count_audit_report": "PHILOSOPHY-PROJECT-TOOLS-AUDIT-2027-01-02.md",
     "skill_structure_latest_tree_sha": "67c4a0378d96d3b1002c12a73eca7bd355a9ff37",
@@ -45,7 +45,12 @@
     "religion_volume_related_skill_audit": "152_cards_scanned; 349_active_references_resolve; 2_cross_repo_refs_verified_in_economics_repo; 2_archived_candidate_refs_removed; no_remaining_broken_active_refs",
     "religion_volume_related_skill_reference_count": 349,
     "religion_volume_related_skill_cross_repo_reference_count": 2,
-    "religion_volume_related_skill_broken_reference_count": 0
+    "religion_volume_related_skill_broken_reference_count": 0,
+    "religion_volume_author_or_text_method_resources": 82,
+    "religion_volume_unclassified_active_skill_files": 0,
+    "religion_volume_classification_status": "152_of_152_classified_by_current_book_indexes_and_prior_card_level_semantic_reviews; classification_does_not_claim_per_card_source_or_method_quality_acceptance",
+    "religion_volume_classification_audit_report": "PHILOSOPHY-PROJECT-TOOLS-AUDIT-2027-01-02.md",
+    "religion_volume_classification_audit_tree": "84d80dee6fa39f8e19846107c29f7b53f3bdb62e"
   },
   "rules": {
     "primary_key": "book_key",
