@@ -1501,13 +1501,14 @@
       "title": "大卫·休谟《人类理智研究》",
       "directory_path": "books/p070-ren-lei-li-zhi-yan-jiu",
       "reported_skill_text": "5 张（重组后）",
-      "ledger_skill_count": null,
-      "ledger_cross_book_skill_count": null,
+      "ledger_skill_count": 5,
+      "ledger_cross_book_skill_count": 0,
       "direct_skills_folder_files": 5,
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
-      "nested_paths": []
+      "nested_paths": [],
+      "ledger_project_tool_count": 0
     },
     {
       "book_key": "phil:books/p071-dao-de-yuan-ze-yan-jiu/",
@@ -2811,13 +2812,14 @@
       "title": "约翰·洛克《人类理解论》",
       "directory_path": "books/p164-ren-lei-li-jie-lun",
       "reported_skill_text": "13 张（11项作者资源＋2项项目工具；以1700年第四版为底本，修正实体、性质、知识等级和版本边界；已结案）",
-      "ledger_skill_count": null,
-      "ledger_cross_book_skill_count": null,
+      "ledger_skill_count": 11,
+      "ledger_cross_book_skill_count": 0,
       "direct_skills_folder_files": 13,
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 13,
-      "nested_paths": []
+      "nested_paths": [],
+      "ledger_project_tool_count": 2
     },
     {
       "book_key": "phil:books/p165-lun-ren-lei-de-ren-shi/",
@@ -2937,13 +2939,14 @@
       "title": "莫里斯·梅洛-庞蒂《可见的与不可见的》",
       "directory_path": "books/p173-ke-jian-de-yu-bu-ke-jian",
       "reported_skill_text": "6 张（13张合并／删除为6张；以1964年法文出版文本核验，区分作者手稿、工作笔记和编者整理；受版权地域限制，未本地归档）",
-      "ledger_skill_count": null,
-      "ledger_cross_book_skill_count": null,
+      "ledger_skill_count": 4,
+      "ledger_cross_book_skill_count": 0,
       "direct_skills_folder_files": 6,
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
-      "nested_paths": []
+      "nested_paths": [],
+      "ledger_project_tool_count": 2
     },
     {
       "book_key": "phil:books/p174-zhi-jue-xian-xiang-xue/",
