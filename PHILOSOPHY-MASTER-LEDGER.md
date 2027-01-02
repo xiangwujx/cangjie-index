@@ -42,6 +42,7 @@
 | `display_order` | 主账展示序号 | 当前为1–269唯一连续序号 |
 | `source_display_order` | 原始展示序号 | 保留README原始值；允许重复，供追溯 | 
 | `skill_count` | 作者方法Skill数量 | 仅统计现行作者方法Skill；无核实值则留空 | 
+| `cross_book_skill_count` | 跨书目比较Skill数量 | 与作者方法Skill分开计数，不并入 `skill_count` | 
 | `project_tool_count` | 项目级工具数量 | 单独计数，不并入作者方法Skill | 
 | `archived_skill_count` | 归档旧卡数量 | 不计入现行Skill | 
 | `reported_skill_text` | 来源中的原始数量描述 | 原样保留，不据混合描述臆算 |
