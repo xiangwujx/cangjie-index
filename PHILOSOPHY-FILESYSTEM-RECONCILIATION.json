@@ -6718,5 +6718,479 @@
       "P101 New Essays on Human Understanding: 8 author Skills plus 4 project tools; README now separates the categories.",
       "P187 Logic and Philosophy: 6 textbook teaching procedures plus one project tool = 7; README corrected from stale 14."
     ]
+  },
+  "audit_document_inventory": {
+    "total_audit_documents": 183,
+    "books_with_audit_document": 179,
+    "books_without_audit_document": 90,
+    "books_without_audit_by_project_status": {
+      "unknown": 58,
+      "closed": 3,
+      "closed_with_limits": 2,
+      "recorded_complete_not_reaudited": 27
+    },
+    "books_without_audit_doc": [
+      {
+        "id": "p001",
+        "title": "G.E.M.安斯康姆《现代道德哲学》",
+        "status": "unknown"
+      },
+      {
+        "id": "p002",
+        "title": "H.L.门肯《尼采哲学》",
+        "status": "unknown"
+      },
+      {
+        "id": "p003",
+        "title": "J. J. C. 斯玛特《功利主义伦理学体系纲要》",
+        "status": "unknown"
+      },
+      {
+        "id": "p004",
+        "title": "W.V.O. 蒯因《论何物存在》",
+        "status": "unknown"
+      },
+      {
+        "id": "p005",
+        "title": "W.V.O. 蒯因《语词与对象》",
+        "status": "unknown"
+      },
+      {
+        "id": "p006",
+        "title": "丹尼尔·丹尼特《意识的解释》",
+        "status": "unknown"
+      },
+      {
+        "id": "p007",
+        "title": "丹尼尔·丹尼特《直觉泵》",
+        "status": "unknown"
+      },
+      {
+        "id": "p008",
+        "title": "乔万尼·皮科·德拉·米兰多拉《论人的尊严》",
+        "status": "unknown"
+      },
+      {
+        "id": "p009",
+        "title": "乔治·爱德华·摩尔《伦理学原理》",
+        "status": "unknown"
+      },
+      {
+        "id": "p010",
+        "title": "乔治·贝克莱《人类知识原理》",
+        "status": "unknown"
+      },
+      {
+        "id": "p011",
+        "title": "乔治·贝克莱《视觉新论》",
+        "status": "unknown"
+      },
+      {
+        "id": "p012",
+        "title": "乔治·赫伯特·米德《十九世纪的思想运动》",
+        "status": "unknown"
+      },
+      {
+        "id": "p013",
+        "title": "九鬼周造《「粹」的构造》",
+        "status": "unknown"
+      },
+      {
+        "id": "p014",
+        "title": "九鬼周造《九鬼周造著作精粹》",
+        "status": "unknown"
+      },
+      {
+        "id": "p016",
+        "title": "井上哲次郎《日本朱子学派之哲学》",
+        "status": "unknown"
+      },
+      {
+        "id": "p017",
+        "title": "井上哲次郎《日本阳明学派之哲学》",
+        "status": "unknown"
+      },
+      {
+        "id": "p018",
+        "title": "亚历克修斯·迈农《价值论奠基》",
+        "status": "unknown"
+      },
+      {
+        "id": "p019",
+        "title": "亚当·斯密《道德情操论》",
+        "status": "unknown"
+      },
+      {
+        "id": "p020",
+        "title": "亚瑟·叔本华《人生的智慧》",
+        "status": "unknown"
+      },
+      {
+        "id": "p021",
+        "title": "亚瑟·叔本华《作为意志和表象的世界》",
+        "status": "unknown"
+      },
+      {
+        "id": "p022",
+        "title": "亚瑟·叔本华《论哲学与智慧》",
+        "status": "unknown"
+      },
+      {
+        "id": "p023",
+        "title": "亚里士多德《尼各马可伦理学》",
+        "status": "unknown"
+      },
+      {
+        "id": "p024",
+        "title": "亚里士多德《工具论》",
+        "status": "unknown"
+      },
+      {
+        "id": "p025",
+        "title": "亚里士多德《形而上学》",
+        "status": "unknown"
+      },
+      {
+        "id": "p026",
+        "title": "亚里士多德《范畴篇》",
+        "status": "unknown"
+      },
+      {
+        "id": "p027",
+        "title": "亚里士多德《论灵魂》",
+        "status": "unknown"
+      },
+      {
+        "id": "p028",
+        "title": "亨利·柏格森《创造进化论》",
+        "status": "unknown"
+      },
+      {
+        "id": "p029",
+        "title": "亨利·柏格森《时间与自由意志》",
+        "status": "unknown"
+      },
+      {
+        "id": "p030",
+        "title": "《京房易学（京氏易）解析》",
+        "status": "unknown"
+      },
+      {
+        "id": "p031",
+        "title": "以赛亚·伯林《俄国思想家》",
+        "status": "unknown"
+      },
+      {
+        "id": "p045",
+        "title": "克里斯蒂安·沃尔夫《中国的实践哲学》",
+        "status": "unknown"
+      },
+      {
+        "id": "p046",
+        "title": "克里斯蒂安·沃尔夫《理性哲学》",
+        "status": "unknown"
+      },
+      {
+        "id": "p047",
+        "title": "冯友兰《中国哲学史》",
+        "status": "unknown"
+      },
+      {
+        "id": "p048",
+        "title": "勒内·笛卡尔《第一哲学沉思集》",
+        "status": "unknown"
+      },
+      {
+        "id": "p049",
+        "title": "勒内·笛卡尔《谈谈方法》",
+        "status": "unknown"
+      },
+      {
+        "id": "p050",
+        "title": "卡尔·波普尔《历史决定论的贫困》",
+        "status": "unknown"
+      },
+      {
+        "id": "p051",
+        "title": "卡尔·波普尔《猜想与反驳》",
+        "status": "unknown"
+      },
+      {
+        "id": "p052",
+        "title": "卢西亚诺·弗洛里迪《第四次革命》",
+        "status": "unknown"
+      },
+      {
+        "id": "p053",
+        "title": "吉勒·德勒兹《差异与重复》",
+        "status": "unknown"
+      },
+      {
+        "id": "p054",
+        "title": "吉奥乔·阿甘本《什么是哲学》",
+        "status": "unknown"
+      },
+      {
+        "id": "p055",
+        "title": "君特·菲加尔《不显现性：现象学的空间》",
+        "status": "unknown"
+      },
+      {
+        "id": "p056",
+        "title": "和辻哲郎《孔子》",
+        "status": "unknown"
+      },
+      {
+        "id": "p057",
+        "title": "和辻哲郎《日本伦理思想史》",
+        "status": "unknown"
+      },
+      {
+        "id": "p058",
+        "title": "和辻哲郎《风土》",
+        "status": "unknown"
+      },
+      {
+        "id": "p059",
+        "title": "唐·伊德《技术与生活世界》",
+        "status": "unknown"
+      },
+      {
+        "id": "p060",
+        "title": "唐纳德·戴维森《真理与意义》",
+        "status": "unknown"
+      },
+      {
+        "id": "p061",
+        "title": "埃利奥特·索伯《生物哲学（第二版）》",
+        "status": "unknown"
+      },
+      {
+        "id": "p062",
+        "title": "埃德蒙德·胡塞尔《欧洲科学的危机与超越论的现象学》",
+        "status": "unknown"
+      },
+      {
+        "id": "p074",
+        "title": "威廉·文德尔班《哲学史》",
+        "status": "closed"
+      },
+      {
+        "id": "p076",
+        "title": "威廉·詹姆斯《实用主义》",
+        "status": "closed"
+      },
+      {
+        "id": "p077",
+        "title": "孔子及其门人《论语》",
+        "status": "closed"
+      },
+      {
+        "id": "p078",
+        "title": "孙周兴《数字存在论》",
+        "status": "closed_with_limits"
+      },
+      {
+        "id": "p079",
+        "title": "孟子《孟子》",
+        "status": "closed_with_limits"
+      },
+      {
+        "id": "p206",
+        "title": "雅克·德里达《声音与现象》",
+        "status": "unknown"
+      },
+      {
+        "id": "p210",
+        "title": "马丁·海德格尔《存在与时间》",
+        "status": "unknown"
+      },
+      {
+        "id": "p211",
+        "title": "马丁·海德格尔《形而上学导论》",
+        "status": "unknown"
+      },
+      {
+        "id": "p212",
+        "title": "马丁·海德格尔《林中路》",
+        "status": "unknown"
+      },
+      {
+        "id": "p213",
+        "title": "马克·贝道、卡罗尔·克莱兰《The Nature of Life》",
+        "status": "unknown"
+      },
+      {
+        "id": "p215",
+        "title": "马可·奥勒留《沉思录》",
+        "status": "unknown"
+      },
+      {
+        "id": "p216",
+        "title": "马尔库斯·图利乌斯·西塞罗《论义务》",
+        "status": "unknown"
+      },
+      {
+        "id": "p217",
+        "title": "马尔库斯·图利乌斯·西塞罗《论占卜》",
+        "status": "unknown"
+      },
+      {
+        "id": "p218",
+        "title": "鲁道夫·卡尔纳普《世界的逻辑构造》",
+        "status": "unknown"
+      },
+      {
+        "id": "p219",
+        "title": "鲁道夫·赫尔曼·陆宰《小宇宙》",
+        "status": "unknown"
+      },
+      {
+        "id": "p221",
+        "title": "《金刚般若波罗蜜经》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p222",
+        "title": "中国社会科学院《中华宗教思想通史编》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p223",
+        "title": "休斯顿·史密斯《人的宗教》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p224",
+        "title": "传统编纂《古兰经》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p225",
+        "title": "传统编纂《奥义书》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p226",
+        "title": "伪狄奥尼修斯《论神圣名号》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p227",
+        "title": "保罗·蒂利希《信仰的动力》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p228",
+        "title": "保罗·蒂利希《存在的勇气》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p229",
+        "title": "凯伦·阿姆斯特朗《神的历史》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p230",
+        "title": "奥古斯丁《忏悔录》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p231",
+        "title": "奥古斯丁《论美与适宜》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p232",
+        "title": "威廉·詹姆斯《宗教经验之种种》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p233",
+        "title": "安瑟尔谟《论选择的自由》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p234",
+        "title": "彼得·阿伯拉尔《是与否》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p235",
+        "title": "慧能《六祖坛经》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p236",
+        "title": "戈特弗里德·莱布尼茨《论中国人的自然神学》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p237",
+        "title": "托勒密《占星四书》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p238",
+        "title": "托马斯·阿奎那《神学大全》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p239",
+        "title": "扬布利科斯《论埃及秘仪》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p240",
+        "title": "毗耶娑《薄伽梵歌》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p241",
+        "title": "玄奘《般若波罗蜜多心经》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p242",
+        "title": "护法等造、玄奘奉诏译《成唯识论》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p243",
+        "title": "米尔恰·伊利亚德《神圣与世俗》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p244",
+        "title": "《大佛顶首楞严经》T19 No.945",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p245",
+        "title": "迈蒙尼德《迷途指津》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p246",
+        "title": "铃木大拙《禅学入门》",
+        "status": "recorded_complete_not_reaudited"
+      },
+      {
+        "id": "p247",
+        "title": "龙树《中论》",
+        "status": "recorded_complete_not_reaudited"
+      }
+    ],
+    "in_progress_books_without_audit_document": [],
+    "filename_distribution": {
+      "source-and-quality-audit.md": 38,
+      "AUDIT-LOG.md": 1,
+      "SOURCE-AUDIT.md": 100,
+      "AUDIT.md": 8,
+      "PRELIMINARY-AUDIT.md": 1,
+      "12-skill-source-attribution-audit.md": 33,
+      "2027-01-01-practical-audit.md": 1,
+      "CROSS-BOOK-AUDIT.md": 1
+    }
   }
 }
