@@ -21,7 +21,7 @@
     "project_tool_items_in_inventory_files": 113,
     "inline_project_tool_classification": "324_confirmed_minimum; all_243_direct_book_indexes scanned; seven further cards confirmed by semantic review of P171 and P173; mixed cards remain pending",
     "global_project_tool_count": null,
-    "skill_structure_sample_audit": "25_sampled_cards_passed; P04_all_18_structurally_passed; P164_frontmatter_repaired",
+    "skill_structure_sample_audit": "25_sampled_cards_passed; P04_all_18_structurally_passed; P164_frontmatter_repaired; P171_all_12_frontmatter_repaired_and_rechecked; P173_all_6_frontmatter_repaired_and_rechecked",
     "skill_structure_sample_size": 25,
     "skill_structure_sample_report": "PHILOSOPHY-SKILL-STRUCTURE-SAMPLE-AUDIT-2027-01-02.md",
     "p04_structure_audit": "18_of_18_RIA++_and_metadata_passed",
@@ -185,7 +185,17 @@
       "P173": 2
     },
     "inline_project_tool_newly_confirmed_since_226_baseline": 91,
-    "inline_project_tool_newly_confirmed_since_255_baseline": 26
+    "inline_project_tool_newly_confirmed_since_255_baseline": 26,
+    "p171_p173_frontmatter_repair": {
+      "P171": 12,
+      "P173": 6,
+      "total": 18,
+      "frontmatter_closed": "18/18",
+      "source_book": "18/18",
+      "related_skills_field": "18/18",
+      "ria_plus_plus_six_sections": "18/18",
+      "related_target_resolution": "not_rechecked_in_this_repair"
+    }
   },
   "rules": {
     "primary_key": "book_key",
