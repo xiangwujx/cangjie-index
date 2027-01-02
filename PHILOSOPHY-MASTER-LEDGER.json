@@ -41,7 +41,7 @@
     "religion_volume_structure_audit_date": "2027-01-02",
     "religion_volume_structure_audit_scope": "books/p220-p247/skills/*/SKILL.md direct book skills only; excludes cross-book, project-tool inventory files, archive/rebuild files",
     "religion_volume_structure_tree_sha": "67c4a0378d96d3b1002c12a73eca7bd355a9ff37",
-    "religion_volume_invocation_dry_runs": 2,
+    "religion_volume_invocation_dry_runs": 4,
     "religion_volume_related_skill_audit": "152_cards_scanned; 349_active_references_resolve; 2_cross_repo_refs_verified_in_economics_repo; 2_archived_candidate_refs_removed; no_remaining_broken_active_refs",
     "religion_volume_related_skill_reference_count": 349,
     "religion_volume_related_skill_cross_repo_reference_count": 2,
