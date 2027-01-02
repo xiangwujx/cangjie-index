@@ -192,11 +192,13 @@
       "production_status": "skills_or_tools_recorded",
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
-      "last_verified": null,
+      "last_verified": "2027-01-02",
       "notes": null,
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
-      "ledger_imported_at": "2027-01-02"
+      "ledger_imported_at": "2027-01-02",
+      "skill_count": 20,
+      "cross_book_skill_count": 5
     },
     {
       "book_key": "phil:books/kant-critique-of-judgement/",
@@ -211,11 +213,13 @@
       "production_status": "skills_or_tools_recorded",
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
-      "last_verified": null,
+      "last_verified": "2027-01-02",
       "notes": null,
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
-      "ledger_imported_at": "2027-01-02"
+      "ledger_imported_at": "2027-01-02",
+      "skill_count": 13,
+      "cross_book_skill_count": 4
     },
     {
       "book_key": "phil:books/kant-critique-of-practical-reason/",
@@ -230,11 +234,13 @@
       "production_status": "skills_or_tools_recorded",
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
-      "last_verified": null,
+      "last_verified": "2027-01-02",
       "notes": null,
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
-      "ledger_imported_at": "2027-01-02"
+      "ledger_imported_at": "2027-01-02",
+      "skill_count": 14,
+      "cross_book_skill_count": 4
     },
     {
       "book_key": "phil:books/kant-critique-of-pure-reason/",
@@ -249,11 +255,13 @@
       "production_status": "skills_or_tools_recorded",
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
-      "last_verified": null,
+      "last_verified": "2027-01-02",
       "notes": null,
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
-      "ledger_imported_at": "2027-01-02"
+      "ledger_imported_at": "2027-01-02",
+      "skill_count": 20,
+      "cross_book_skill_count": 6
     },
     {
       "book_key": "phil:books/kant-power-of-mind-dietetics/",
@@ -268,11 +276,13 @@
       "production_status": "skills_or_tools_recorded",
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
-      "last_verified": null,
+      "last_verified": "2027-01-02",
       "notes": null,
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
-      "ledger_imported_at": "2027-01-02"
+      "ledger_imported_at": "2027-01-02",
+      "skill_count": 10,
+      "cross_book_skill_count": 3
     },
     {
       "book_key": "phil:books/locke-second-treatise/",
