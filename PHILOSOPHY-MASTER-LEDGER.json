@@ -50,7 +50,27 @@
     "religion_volume_unclassified_active_skill_files": 0,
     "religion_volume_classification_status": "152_of_152_classified_by_current_book_indexes_and_prior_card_level_semantic_reviews; classification_does_not_claim_per_card_source_or_method_quality_acceptance",
     "religion_volume_classification_audit_report": "PHILOSOPHY-PROJECT-TOOLS-AUDIT-2027-01-02.md",
-    "religion_volume_classification_audit_tree": "84d80dee6fa39f8e19846107c29f7b53f3bdb62e"
+    "religion_volume_classification_audit_tree": "84d80dee6fa39f8e19846107c29f7b53f3bdb62e",
+    "cross_book_skill_files": 85,
+    "cross_book_structure_audit": "85_of_85_cross_book_skill_files_passed_frontmatter_source_related_field_and_RIA++_after_9_repairs",
+    "cross_book_structure_audit_report": "PHILOSOPHY-SKILL-STRUCTURE-SAMPLE-AUDIT-2027-01-02.md",
+    "cross_book_structure_initial_pass": 76,
+    "cross_book_structure_repairs": 9,
+    "cross_book_structure_repair_paths": [
+      "books/hegel-philosophy-of-fine-art/cross-book/aesthetic-system-and-self-critique/SKILL.md",
+      "books/hegel-philosophy-of-fine-art/cross-book/art-history-and-civilizational-context/SKILL.md",
+      "books/hegel-philosophy-of-fine-art/cross-book/form-content-and-conceptual-analysis/SKILL.md",
+      "books/hegel-philosophy-of-fine-art/cross-book/kant-hegel-aesthetic-judgment-and-art/SKILL.md",
+      "books/kant-power-of-mind-dietetics/cross-book/critical-self-knowledge-and-limits/SKILL.md",
+      "books/kant-power-of-mind-dietetics/cross-book/moral-autonomy-and-empirical-self-regulation/SKILL.md",
+      "books/kant-power-of-mind-dietetics/cross-book/will-and-body-modern-evidence/SKILL.md",
+      "books/locke-some-thoughts-concerning-education/cross-book/cangjie-cross-book-locke-education-03-locke-montessori-observation/SKILL.md",
+      "books/locke-some-thoughts-concerning-education/cross-book/cangjie-cross-book-locke-education-06-locke-kant-moral-education/SKILL.md"
+    ],
+    "cross_book_added_related_references": 27,
+    "cross_book_added_related_references_validation": "27_of_27_resolve_to_active_skill_directories",
+    "cross_book_structure_tree_sha": "84d80dee6fa39f8e19846107c29f7b53f3bdb62e",
+    "cross_book_repair_commit": "9a6ad6b59e05c0d7562aa70866bbb58d1843dcd3"
   },
   "rules": {
     "primary_key": "book_key",
