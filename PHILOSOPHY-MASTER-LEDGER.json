@@ -1976,11 +1976,14 @@
       "production_status": "skills_or_tools_recorded",
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
-      "last_verified": null,
+      "last_verified": "2027-01-02",
       "notes": null,
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
-      "ledger_imported_at": "2027-01-02"
+      "ledger_imported_at": "2027-01-02",
+      "skill_count": 5,
+      "cross_book_skill_count": 0,
+      "project_tool_count": 0
     },
     {
       "book_key": "phil:books/p071-dao-de-yuan-ze-yan-jiu/",
@@ -3939,11 +3942,14 @@
       "production_status": "skills_or_tools_recorded",
       "project_status": "closed",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
-      "last_verified": null,
+      "last_verified": "2027-01-02",
       "notes": null,
       "source_audit_status": "verified",
       "method_acceptance_status": "unknown",
-      "ledger_imported_at": "2027-01-02"
+      "ledger_imported_at": "2027-01-02",
+      "skill_count": 11,
+      "cross_book_skill_count": 0,
+      "project_tool_count": 2
     },
     {
       "book_key": "phil:books/p165-lun-ren-lei-de-ren-shi/",
@@ -4128,11 +4134,14 @@
       "production_status": "skills_or_tools_recorded",
       "project_status": "unknown",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
-      "last_verified": null,
+      "last_verified": "2027-01-02",
       "notes": null,
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
-      "ledger_imported_at": "2027-01-02"
+      "ledger_imported_at": "2027-01-02",
+      "skill_count": 4,
+      "cross_book_skill_count": 0,
+      "project_tool_count": 2
     },
     {
       "book_key": "phil:books/p174-zhi-jue-xian-xiang-xue/",
