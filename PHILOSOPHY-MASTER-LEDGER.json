@@ -16,10 +16,10 @@
     "index_path_audit": "passed_with_two_repairs",
     "index_path_audit_report": "PHILOSOPHY-INDEX-PATH-AUDIT-2027-01-02.md",
     "separate_project_application_skill_files": 2,
-    "project_tools_audit": "separate_inventory_files_113_passed; inline_confirmed_minimum_324; all_243_direct_indexes_scanned; semantic_followup_P171_5_P173_2; global_total_pending_due_to_mixed_cards",
+    "project_tools_audit": "separate_inventory_files_113_passed; inline_confirmed_minimum_324; all_243_direct_indexes_scanned; global_total_unknown_due_to_remaining_mixed_cards",
     "project_tools_audit_report": "PHILOSOPHY-PROJECT-TOOLS-AUDIT-2027-01-02.md",
     "project_tool_items_in_inventory_files": 113,
-    "inline_project_tool_classification": "324_confirmed_minimum; all_243_direct_book_indexes scanned; seven further cards confirmed by semantic review of P171 and P173; mixed cards remain pending",
+    "inline_project_tool_classification": "324_confirmed_minimum; all_243_direct_book_indexes_scanned; P171_and_P173_mixed_classifications_resolved; other ambiguous mixed cards not counted",
     "global_project_tool_count": null,
     "skill_structure_sample_audit": "25_sampled_cards_passed; P04_all_18_structurally_passed; P164_frontmatter_repaired; P171_all_12_frontmatter_repaired_and_rechecked; P173_all_6_frontmatter_repaired_and_rechecked",
     "skill_structure_sample_size": 25,
@@ -119,7 +119,7 @@
       "P081": 2,
       "P082": 3
     },
-    "inline_project_tool_newly_confirmed_since_93_baseline": 224,
+    "inline_project_tool_newly_confirmed_since_93_baseline": 231,
     "inline_project_tool_confirmed_by_book": {
       "P078": 5,
       "P079": 1,
@@ -184,7 +184,7 @@
       "P171": 5,
       "P173": 2
     },
-    "inline_project_tool_newly_confirmed_since_226_baseline": 91,
+    "inline_project_tool_newly_confirmed_since_226_baseline": 98,
     "inline_project_tool_newly_confirmed_since_255_baseline": 26,
     "p171_p173_frontmatter_repair": {
       "P171": 12,
@@ -195,7 +195,8 @@
       "related_skills_field": "18/18",
       "ria_plus_plus_six_sections": "18/18",
       "related_target_resolution": "not_rechecked_in_this_repair"
-    }
+    },
+    "inline_project_tool_newly_confirmed_since_317_baseline": 7
   },
   "rules": {
     "primary_key": "book_key",
@@ -4310,7 +4311,7 @@
       "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": null,
-      "notes": null,
+      "notes": " P171《现象学的心》12张活动Skill分类复核：6项作者概念/研究取向资源、1项项目综合资源、5项项目级工具；12/12具备有效frontmatter、source_book、related_skills及RIA++六段，相关引用全部解析。",
       "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown",
       "ledger_imported_at": "2027-01-02"
@@ -4352,7 +4353,7 @@
       "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": "2027-01-02",
-      "notes": "依据2027-01-01 SOURCE-AUDIT.md：6张卡按现有证据范围完成审查，其中4项作者概念/方法资源、2项项目级工具；不得表述为作者完成的全书体系。",
+      "notes": "依据2027-01-01 SOURCE-AUDIT.md：6张卡按现有证据范围完成审查，其中4项作者概念/方法资源、2项项目级工具；不得表述为作者完成的全书体系。 P173《可见的与不可见的》6张活动Skill分类为4项作者概念/方法资源＋2项项目级工具（未完成遗稿文本层级审计、算法模型边界检查）；此分类依据项目README及SOURCE-AUDIT，并已同步SKILL-INDEX。",
       "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "passed_with_limits",
       "ledger_imported_at": "2027-01-02",
