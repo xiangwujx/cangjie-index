@@ -16,7 +16,7 @@
     "index_path_audit": "passed_with_two_repairs",
     "index_path_audit_report": "PHILOSOPHY-INDEX-PATH-AUDIT-2027-01-02.md",
     "separate_project_application_skill_files": 2,
-    "project_tools_audit": "separate_inventory_files_passed; inline_project_tool_total_pending",
+    "project_tools_audit": "separate_inventory_files_113_passed; inline_confirmed_minimum_46; global_total_pending",
     "project_tools_audit_report": "PHILOSOPHY-PROJECT-TOOLS-AUDIT-2027-01-02.md",
     "project_tool_items_in_inventory_files": 113,
     "inline_project_tool_classification": "identified_but_not_fully_counted",
@@ -25,7 +25,9 @@
     "skill_structure_sample_size": 10,
     "skill_structure_sample_report": "PHILOSOPHY-SKILL-STRUCTURE-SAMPLE-AUDIT-2027-01-02.md",
     "p04_structure_audit": "18_of_18_RIA++_and_metadata_passed",
-    "p164_structural_repair": "frontmatter_delimiter_fixed; 3_related_refs_resolved; representative_invocation_passed"
+    "p164_structural_repair": "frontmatter_delimiter_fixed; 3_related_refs_resolved; representative_invocation_passed",
+    "inline_project_tool_items_confirmed_minimum": 46,
+    "known_project_tool_items_confirmed_minimum": 159
   },
   "rules": {
     "primary_key": "book_key",
