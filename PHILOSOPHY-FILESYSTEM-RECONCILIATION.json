@@ -4,9 +4,9 @@
   "source": {
     "repository": "xiangwujx/cangjie-philosophy-skills",
     "branch": "main",
-    "tree_sha": "721f40c0bec7f26b1b0777bf2e15fafdace18032",
+    "tree_sha": "bc3af03e9934e299a59115ce93c35b362c1306de",
     "ledger": "xiangwujx/cangjie-index/PHILOSOPHY-MASTER-LEDGER.json",
-    "commit_sha": "1b262688f73bada9e02e1d41302a9f40ee048bf8"
+    "commit_sha": "891b9e71dd14af5bdbc9d256850963126daab098"
   },
   "scope": "Counts physical SKILL.md files by repository path only. Book-directory and top-level Skill-index counts are also recorded. Physical files do not by themselves establish author-method acceptance; nested/rebuild and project-tool classifications require index/audit evidence.",
   "summary": {
@@ -27,7 +27,8 @@
     "nested_rebuild_skill_indexes": 14,
     "rebuild_nested_skill_md_files": 178,
     "retired_archived_skill_md_files": 8,
-    "unclassified_nested_skill_md_files": 0
+    "unclassified_nested_skill_md_files": 0,
+    "unique_book_skill_indexes": 269
   },
   "readme_dirs_not_in_ledger": [],
   "records_without_readme": [],
@@ -2783,9 +2784,9 @@
       "display_order": 107,
       "title": "布鲁诺·斯内尔《精神的发现》",
       "directory_path": "books/p085-jing-shen-de-fa-xian",
-      "reported_skill_text": "18项；已校正科学思维Skill的章节映射：1953年英译本第十章对应德文第十二章；第八章独立论文的1948年为原始校样/计划出版年份，2005年正式出版，2025年重刊；第十六章1944年原始论文全文访问仍受限",
-      "ledger_skill_count": null,
-      "ledger_cross_book_skill_count": null,
+      "reported_skill_text": "18项（8项作者方法Skill＋10项项目级工具）",
+      "ledger_skill_count": 8,
+      "ledger_cross_book_skill_count": 0,
       "direct_skills_folder_files": 18,
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
@@ -2796,8 +2797,8 @@
         "retired_archived": 0,
         "unclassified": 0
       },
-      "ledger_project_tool_count": null,
-      "ledger_archived_skill_count": null,
+      "ledger_project_tool_count": 10,
+      "ledger_archived_skill_count": 0,
       "ledger_source_audit_status": "unknown",
       "ledger_method_acceptance_status": "unknown",
       "ledger_project_status": "unknown"
@@ -3071,9 +3072,9 @@
       "display_order": 119,
       "title": "德勒兹·加塔利《千高原》",
       "directory_path": "books/p097-qian-gao-yuan",
-      "reported_skill_text": "4项基于第一高原节选重构；2026-12-31按用户决定结案，完整法语原文未取得",
-      "ledger_skill_count": null,
-      "ledger_cross_book_skill_count": null,
+      "reported_skill_text": "4项现行项目级操作工具；2项待核候选不计入有效数量；6项旧卡归档；按用户决定结案",
+      "ledger_skill_count": 0,
+      "ledger_cross_book_skill_count": 0,
       "direct_skills_folder_files": 4,
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
@@ -3084,8 +3085,8 @@
         "retired_archived": 0,
         "unclassified": 0
       },
-      "ledger_project_tool_count": null,
-      "ledger_archived_skill_count": null,
+      "ledger_project_tool_count": 4,
+      "ledger_archived_skill_count": 6,
       "ledger_source_audit_status": "limited_evidence_closed",
       "ledger_method_acceptance_status": "unknown",
       "ledger_project_status": "closed_with_limits"
@@ -6700,5 +6701,22 @@
       "ledger_method_acceptance_status": "passed_with_limits",
       "ledger_project_status": "closed_with_limits"
     }
-  ]
+  ],
+  "book_index_audit_summary": {
+    "total_book_level_indexes": 269,
+    "unique_index_paths": 269,
+    "read": 269,
+    "unresolved_count_differences": 0,
+    "classified_findings": [
+      "P085: duplicate row for the same Chapter XII method removed; 18 active files and 18 index entries.",
+      "P097: four active project tools; two pending candidates are excluded from active count; six retired legacy cards remain recorded in project documentation.",
+      "P163: one superseded card moved out of active skills into retired-skills; active index and active files both 11."
+    ],
+    "readme_count_corrections": [
+      "Locke Some Thoughts on Education: 18 author methods plus 4 cross-book Skills = 22; README corrected from stale 24.",
+      "P079 Mencius: 10 source-derived methods plus one composite project tool = 11; README corrected from stale 14.",
+      "P101 New Essays on Human Understanding: 8 author Skills plus 4 project tools; README now separates the categories.",
+      "P187 Logic and Philosophy: 6 textbook teaching procedures plus one project tool = 7; README corrected from stale 14."
+    ]
+  }
 }
