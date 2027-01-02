@@ -2,22 +2,22 @@
 
 > 统一入口：15 个学科仓库 + 1 个总索引仓库。  
 > 本次核验日期：2027-01-02。  
-> 统计口径：逐仓库递归读取 GitHub 默认分支 `main` 的文件树，以独立目录中的 `SKILL.md` 文件数作为 Skill 卡数量；所有 15 个学科仓库的递归树均未被截断。
+> 统计口径：逐仓库递归读取 GitHub 默认分支 `main` 的文件树，以独立目录中的 `SKILL.md` 文件数作为物理文件数量；该数量不等同于验收通过的作者方法Skill数量，跨书目Skill、项目工具、归档卡和重建稿须按各库口径另行分类。所有 15 个学科仓库的递归树均未被截断。
 
 ## 一、全库规模
 
 - **可访问仓库：16 个**
 - **学科 Skill 仓库：15 个**
 - **总索引仓库：1 个（本仓库）**
-- **Skill 卡：13,475 张**
+- **SKILL.md 物理文件：13,475 个**
 - **书目数：1,382 册**（来自各库目录元数据；本次未逐册重新核算）
 - **统一卡片格式：RIA++：R / I / A1 / A2 / E / B**
 
-本次对 15 个学科仓库逐一读取了递归文件树，确认每个仓库均存在独立的 `SKILL.md` 卡片目录；目录统计与本索引仓库现有 `catalog.json` 中的 Skill 数量逐库一致。所有仓库均可读取，当前连接权限包含读取与推送权限。
+本次对 15 个学科仓库逐一读取了递归文件树，确认每个仓库均存在独立的 `SKILL.md` 文件；物理文件统计与本索引仓库现有 `catalog.json` 中的数量逐库一致。以上是文件规模统计，不代表全部文件均属于有效作者方法Skill或已通过方法质量验收。所有仓库均可读取，当前连接权限包含读取与推送权限。
 
 ## 二、15 个学科仓库总表
 
-| 序号 | 学科库 | 学科范围 | Skill 数 | 书目数* | GitHub 仓库 | 入口文件 |
+| 序号 | 学科库 | 学科范围 | SKILL.md 文件数（物理） | 书目数* | GitHub 仓库 | 入口文件 |
 |---:|---|---|---:|---:|---|---|
 | 1 | 哲学 | 哲学、宗教学、跨传统比较 | 2,836 | 269 | [cangjie-philosophy-skills](https://github.com/xiangwujx/cangjie-philosophy-skills) | [框架](https://github.com/xiangwujx/cangjie-philosophy-skills/blob/main/FRAMEWORK.md) · [索引](https://github.com/xiangwujx/cangjie-philosophy-skills/blob/main/SKILL-INDEX.md) |
 | 2 | 心理学 | 临床、发展、社会、认知、人格 | 1,097 | 99 | [cangjie-psych-skills](https://github.com/xiangwujx/cangjie-psych-skills) | [框架](https://github.com/xiangwujx/cangjie-psych-skills/blob/main/FRAMEWORK.md) · [索引](https://github.com/xiangwujx/cangjie-psych-skills/blob/main/SKILL-INDEX.md) |
@@ -36,7 +36,7 @@
 | 15 | 系统与工程 | 系统科学、复杂性、工程技术 | 346 | 43 | [cangjie-systems-engineering-skills](https://github.com/xiangwujx/cangjie-systems-engineering-skills) | [框架](https://github.com/xiangwujx/cangjie-systems-engineering-skills/blob/main/FRAMEWORK.md) · [索引](https://github.com/xiangwujx/cangjie-systems-engineering-skills/blob/main/SKILL-INDEX.md) |
 | | **合计** | **15 个学科库** | **13,475** | **1,382** | | |
 
-*书目数采用各仓库现有 README / catalog 元数据口径；Skill 数按本次 GitHub 实际文件树重新计数。
+*书目数采用各仓库现有 README / catalog 元数据口径；SKILL.md 数按本次 GitHub 实际文件树统计，仅表示物理文件数量。
 
 ## 三、总索引仓库
 
@@ -46,7 +46,7 @@
 - 本文件：跨学科检索与任务路由总表。
 - **哲学库唯一主账**：[PHILOSOPHY-MASTER-LEDGER.md](PHILOSOPHY-MASTER-LEDGER.md)（人类可读）· [PHILOSOPHY-MASTER-LEDGER.json](PHILOSOPHY-MASTER-LEDGER.json)（269条书目记录，机器可读）。
 
-总索引仓库本身不存放 Skill 卡片；它负责登记 15 个学科仓库、统一入口、书目数、卡片数与通用格式。
+总索引仓库本身不存放 SKILL.md 文件；它负责登记 15 个学科仓库、统一入口、书目数、物理文件数与通用格式。
 
 ## 四、按任务类型选择 Skill
 
@@ -106,7 +106,7 @@
 - 账户当前可访问 16 个仓库：15 个学科库和 1 个总索引库。
 - 15 个学科仓库的默认分支均为 `main`，递归文件树均完整返回（`truncated=false`）。
 - 15 个学科仓库均有独立 `SKILL.md` 文件，合计 13,475 张；与总索引 `catalog.json` 逐库登记数量一致。
-- 统一索引中的 15 个学科库均已列出；总索引仓库本身不计入 Skill 卡数量。
+- 统一索引中的 15 个学科库均已列出；总索引仓库本身不计入SKILL.md物理文件数量。
 - 现有仓库采用两种目录布局，不能用单一固定路径规则遍历全部仓库。
 
 ### 本轮未声称完成
@@ -116,8 +116,8 @@
 ## 八、维护规则
 
 - 新增或移除学科仓库时，同步更新 `catalog.json`、`README.md` 与本文件。
-- 新增 Skill 时，以实际 `SKILL.md` 文件计数；不得把书目数、文件总数或目录数误当 Skill 数。
-- 每次更新记录核验日期、默认分支、递归树是否截断和各库 Skill 数。
+- 新增Skill时，按实际 `SKILL.md` 文件统计物理文件数；不得将物理文件数直接等同于验收通过的作者方法Skill数。
+- 每次更新记录核验日期、默认分支、递归树是否截断和各库SKILL.md物理文件数。
 - 对跨库重复卡，先比较来源、触发条件、执行方法和边界；只有实质等价时才合并，不能仅因名称相似而删除。
 - 对存在理论分歧的学科方法，保留各自前提与适用范围，不为追求统一而抹平差异。
 
