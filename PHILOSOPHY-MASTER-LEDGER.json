@@ -7,7 +7,7 @@
   "baseline": {
     "book_count": 269,
     "skill_count": 2836,
-    "skill_count_basis": "cangjie-index/MASTER-INDEX.md and catalog.json, 2027-01-02"
+    "skill_count_basis": "Physical SKILL.md file count reported by MASTER-INDEX.md and catalog.json, 2027-01-02; not the count of accepted author-method Skills."
   },
   "rules": {
     "primary_key": "book_key",
