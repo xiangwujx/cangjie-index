@@ -4,29 +4,29 @@
   "source": {
     "repository": "xiangwujx/cangjie-philosophy-skills",
     "branch": "main",
-    "tree_sha": "27d66c73d2ed38b0239417dd3fb7e2c4990a927f",
+    "tree_sha": "721f40c0bec7f26b1b0777bf2e15fafdace18032",
     "ledger": "xiangwujx/cangjie-index/PHILOSOPHY-MASTER-LEDGER.json",
-    "commit_sha": "fe2977c2a1d4e4003961c600b229d8595556eee2"
+    "commit_sha": "1b262688f73bada9e02e1d41302a9f40ee048bf8"
   },
   "scope": "Counts physical SKILL.md files by repository path only. Book-directory and top-level Skill-index counts are also recorded. Physical files do not by themselves establish author-method acceptance; nested/rebuild and project-tool classifications require index/audit evidence.",
   "summary": {
     "ledger_book_records": 269,
     "book_readmes": 269,
     "skill_md_total": 2836,
-    "direct_skills_folder_files": 2566,
+    "direct_skills_folder_files": 2565,
     "cross_book_folder_files": 85,
-    "nested_or_other_skill_md_files": 185,
+    "nested_or_other_skill_md_files": 186,
     "records_without_readme": 0,
     "readme_dirs_not_in_ledger": 0,
     "categorized_file_totals": {
-      "direct-skills": 2566,
+      "direct-skills": 2565,
       "cross-book": 85,
-      "nested-or-other": 185
+      "nested-or-other": 186
     },
     "book_skill_indexes": 269,
     "nested_rebuild_skill_indexes": 14,
     "rebuild_nested_skill_md_files": 178,
-    "retired_archived_skill_md_files": 7,
+    "retired_archived_skill_md_files": 8,
     "unclassified_nested_skill_md_files": 0
   },
   "readme_dirs_not_in_ledger": [],
@@ -44,7 +44,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 15,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/freud-general-introduction-to-psychoanalysis/",
@@ -58,7 +68,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 13,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/hegel-logic/",
@@ -72,7 +92,17 @@
       "cross_book_folder_files": 5,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 23,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/hegel-phenomenology-of-spirit/",
@@ -86,7 +116,17 @@
       "cross_book_folder_files": 6,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 26,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/hegel-philosophy-of-fine-art/",
@@ -100,7 +140,17 @@
       "cross_book_folder_files": 4,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 23,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/hegel-philosophy-of-mind/",
@@ -114,7 +164,17 @@
       "cross_book_folder_files": 5,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 25,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/kant-critique-of-judgement/",
@@ -128,7 +188,17 @@
       "cross_book_folder_files": 4,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 17,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/kant-critique-of-practical-reason/",
@@ -142,7 +212,17 @@
       "cross_book_folder_files": 4,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 18,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/kant-critique-of-pure-reason/",
@@ -156,7 +236,17 @@
       "cross_book_folder_files": 6,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 26,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/kant-power-of-mind-dietetics/",
@@ -170,7 +260,17 @@
       "cross_book_folder_files": 3,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 13,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/locke-second-treatise/",
@@ -184,21 +284,41 @@
       "cross_book_folder_files": 5,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 21,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/locke-some-thoughts-concerning-education/",
       "display_order": 12,
       "title": "洛克《教育漫谈》项目",
       "directory_path": "books/locke-some-thoughts-concerning-education",
-      "reported_skill_text": "24 张（含跨书 6）",
-      "ledger_skill_count": null,
-      "ledger_cross_book_skill_count": null,
+      "reported_skill_text": "22项（18项原著方法论Skill＋4项跨书目研究方向）",
+      "ledger_skill_count": 18,
+      "ledger_cross_book_skill_count": 4,
       "direct_skills_folder_files": 18,
       "cross_book_folder_files": 4,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 22,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": 0,
+      "ledger_archived_skill_count": 0,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/mill-on-liberty/",
@@ -212,7 +332,17 @@
       "cross_book_folder_files": 6,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 24,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/mill-principles-of-political-economy/",
@@ -226,7 +356,17 @@
       "cross_book_folder_files": 6,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 26,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/mill-system-of-logic/",
@@ -240,7 +380,17 @@
       "cross_book_folder_files": 6,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 30,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/mill-utilitarianism/",
@@ -254,7 +404,17 @@
       "cross_book_folder_files": 6,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 23,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/montesquieu-spirit-of-laws/",
@@ -268,7 +428,17 @@
       "cross_book_folder_files": 5,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 23,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/mozi/",
@@ -282,7 +452,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 16,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/robertson-short-history-freethought/",
@@ -296,7 +476,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 16,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/rousseau-emile/",
@@ -310,7 +500,17 @@
       "cross_book_folder_files": 5,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 24,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/rousseau-social-contract-discourses/",
@@ -324,7 +524,17 @@
       "cross_book_folder_files": 5,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 23,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/us-constitution-analysis-interpretation/",
@@ -338,7 +548,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 15,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p001-xian-dai-dao-de-zhe-xue/",
@@ -362,7 +582,17 @@
         "books/p001-xian-dai-dao-de-zhe-xue/rebuild-1958-original/skills/cangjie-anscombe-anscombe-particular-justice-exemplar-reasoning/SKILL.md",
         "books/p001-xian-dai-dao-de-zhe-xue/rebuild-1958-original/skills/cangjie-anscombe-anscombe-virtue-psychology-prerequisite/SKILL.md"
       ],
-      "main_index_check": "index row count matches direct skills/SKILL.md count"
+      "main_index_check": "index row count matches direct skills/SKILL.md count",
+      "nested_classification": {
+        "rebuild": 8,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p002-ni-cai-zhe-xue/",
@@ -388,7 +618,17 @@
         "books/p002-ni-cai-zhe-xue/rebuild-1913-third-edition/skills/cangjie-mencken-primary-text-verification-reading/SKILL.md",
         "books/p002-ni-cai-zhe-xue/rebuild-1913-third-edition/skills/cangjie-mencken-superman-ideal-type-analysis/SKILL.md"
       ],
-      "main_index_check": "index row count matches direct skills/SKILL.md count"
+      "main_index_check": "index row count matches direct skills/SKILL.md count",
+      "nested_classification": {
+        "rebuild": 10,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p003-gong-li-zhu-yi-lun-li/",
@@ -414,7 +654,17 @@
         "books/p003-gong-li-zhu-yi-lun-li/rebuild-1973-cambridge-edition/skills/cangjie-smart-rules-within-act-utilitarianism/SKILL.md",
         "books/p003-gong-li-zhu-yi-lun-li/rebuild-1973-cambridge-edition/skills/cangjie-smart-utilitarianism-justice-boundary/SKILL.md"
       ],
-      "main_index_check": "index row count matches direct skills/SKILL.md count"
+      "main_index_check": "index row count matches direct skills/SKILL.md count",
+      "nested_classification": {
+        "rebuild": 10,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p004-lun-he-wu-cun-zai/",
@@ -439,7 +689,17 @@
         "books/p004-lun-he-wu-cun-zai/rebuild-1948-original/skills/cangjie-quine-ontological-tolerance/SKILL.md",
         "books/p004-lun-he-wu-cun-zai/rebuild-1948-original/skills/cangjie-quine-universals-predicates/SKILL.md"
       ],
-      "main_index_check": "index row count matches direct skills/SKILL.md count"
+      "main_index_check": "index row count matches direct skills/SKILL.md count",
+      "nested_classification": {
+        "rebuild": 9,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p005-yu-ci-yu-dui-xiang/",
@@ -467,7 +727,17 @@
         "books/p005-yu-ci-yu-dui-xiang/rebuild-1960-original/skills/cangjie-quine-word-object-synonymy-analyticity-hypotheses/SKILL.md",
         "books/p005-yu-ci-yu-dui-xiang/rebuild-1960-original/skills/cangjie-quine-word-object-theory-web-evidence-posit/SKILL.md"
       ],
-      "main_index_check": "index row count matches direct skills/SKILL.md count"
+      "main_index_check": "index row count matches direct skills/SKILL.md count",
+      "nested_classification": {
+        "rebuild": 12,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p006-yi-shi-de-jie-shi/",
@@ -497,7 +767,17 @@
         "books/p006-yi-shi-de-jie-shi/rebuild-1991-original/skills/cangjie-dennett-consciousness-explained-temporal-editing-consciousness/SKILL.md",
         "books/p006-yi-shi-de-jie-shi/rebuild-1991-original/skills/cangjie-dennett-consciousness-explained-witness-program-dismantling/SKILL.md"
       ],
-      "main_index_check": "index row count matches direct skills/SKILL.md count"
+      "main_index_check": "index row count matches direct skills/SKILL.md count",
+      "nested_classification": {
+        "rebuild": 14,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p007-zhi-jue-beng/",
@@ -530,7 +810,17 @@
         "books/p007-zhi-jue-beng/rebuild-2013-original/skills/cangjie-dennett-intuition-pumps-rapoport-charitable-criticism/SKILL.md",
         "books/p007-zhi-jue-beng/rebuild-2013-original/skills/cangjie-dennett-intuition-pumps-semantic-content-reference/SKILL.md"
       ],
-      "main_index_check": "index row count matches direct skills/SKILL.md count"
+      "main_index_check": "index row count matches direct skills/SKILL.md count",
+      "nested_classification": {
+        "rebuild": 17,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p008-lun-ren-de-zun-yan/",
@@ -559,7 +849,17 @@
         "books/p008-lun-ren-de-zun-yan/rebuild-latin-original/skills/cangjie-pico-oration-philosophy-nonmercenary-commitment/SKILL.md",
         "books/p008-lun-ren-de-zun-yan/rebuild-latin-original/skills/cangjie-pico-oration-self-knowledge-and-philosophical-disciplines/SKILL.md"
       ],
-      "main_index_check": "index row count matches direct skills/SKILL.md count"
+      "main_index_check": "index row count matches direct skills/SKILL.md count",
+      "nested_classification": {
+        "rebuild": 13,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p009-lun-li-xue-yuan-li/",
@@ -589,7 +889,17 @@
         "books/p009-lun-li-xue-yuan-li/rebuild-1903-original/skills/cangjie-moore-principia-ethica-practical-ethics-consequences/SKILL.md",
         "books/p009-lun-li-xue-yuan-li/rebuild-1903-original/skills/cangjie-moore-principia-ethica-virtue-and-intrinsic-value/SKILL.md"
       ],
-      "main_index_check": "index row count matches direct skills/SKILL.md count"
+      "main_index_check": "index row count matches direct skills/SKILL.md count",
+      "nested_classification": {
+        "rebuild": 14,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p010-ren-lei-zhi-shi-yuan-li/",
@@ -621,7 +931,17 @@
         "books/p010-ren-lei-zhi-shi-yuan-li/rebuild-1710-original/skills/cangjie-berkeley-principles-human-knowledge-primary-secondary-qualities-critique/SKILL.md",
         "books/p010-ren-lei-zhi-shi-yuan-li/rebuild-1710-original/skills/cangjie-berkeley-principles-human-knowledge-spirit-notion-other-minds/SKILL.md"
       ],
-      "main_index_check": "index row count matches direct skills/SKILL.md count"
+      "main_index_check": "index row count matches direct skills/SKILL.md count",
+      "nested_classification": {
+        "rebuild": 16,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p011-shi-jue-xin-lun/",
@@ -650,7 +970,17 @@
         "books/p011-shi-jue-xin-lun/rebuild-1709-first-edition/skills/cangjie-berkeley-new-theory-vision-visual-only-intelligence-thought-experiment/SKILL.md",
         "books/p011-shi-jue-xin-lun/rebuild-1709-first-edition/skills/cangjie-berkeley-new-theory-vision-visual-perception-and-judgment/SKILL.md",
         "books/p011-shi-jue-xin-lun/rebuild-1709-first-edition/skills/cangjie-berkeley-new-theory-vision-visual-signs-and-natural-language/SKILL.md"
-      ]
+      ],
+      "nested_classification": {
+        "rebuild": 14,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p012-shi-jiu-shi-ji-de-si/",
@@ -683,7 +1013,17 @@
         "books/p012-shi-jiu-shi-ji-de-si/rebuild-1936-edited-lectures/skills/cangjie-mead-movements-thought-society-order-change-self/SKILL.md",
         "books/p012-shi-jiu-shi-ji-de-si/rebuild-1936-edited-lectures/skills/cangjie-mead-movements-thought-utilitarianism-social-reform/SKILL.md",
         "books/p012-shi-jiu-shi-ji-de-si/rebuild-1936-edited-lectures/skills/cangjie-mead-movements-thought-vitalism-bergson-intuition/SKILL.md"
-      ]
+      ],
+      "nested_classification": {
+        "rebuild": 18,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p013-cui-de-gou-zao/",
@@ -713,7 +1053,17 @@
         "books/p013-cui-de-gou-zao/rebuild-1930-japanese-original/skills/cangjie-kuki-iki-structure-language-culture-translation-limits/SKILL.md",
         "books/p013-cui-de-gou-zao/rebuild-1930-japanese-original/skills/cangjie-kuki-iki-structure-music-rhythm-deviation/SKILL.md",
         "books/p013-cui-de-gou-zao/rebuild-1930-japanese-original/skills/cangjie-kuki-iki-structure-taste-system-relational-mapping/SKILL.md"
-      ]
+      ],
+      "nested_classification": {
+        "rebuild": 15,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p014-jiu-gui-zhou-zao-zhu-zuo/",
@@ -736,7 +1086,17 @@
         "books/p014-jiu-gui-zhou-zao-zhu-zuo/rebuild-original-essays-1930s/skills/cangjie-kuki-anthology-rebuild-lexical-feeling-semantic-difference/SKILL.md",
         "books/p014-jiu-gui-zhou-zao-zhu-zuo/rebuild-original-essays-1930s/skills/cangjie-kuki-anthology-rebuild-tradition-context-misreading-audit/SKILL.md",
         "books/p014-jiu-gui-zhou-zao-zhu-zuo/rebuild-original-essays-1930s/skills/cangjie-kuki-anthology-rebuild-tradition-innovation-mutual-correction/SKILL.md"
-      ]
+      ],
+      "nested_classification": {
+        "rebuild": 8,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p015-ri-ben-gu-xue-pai-zhi/",
@@ -750,7 +1110,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "in_progress",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "in_progress"
     },
     {
       "book_key": "phil:books/p016-ri-ben-zhu-zi-xue-pai/",
@@ -764,7 +1134,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 11,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p017-ri-ben-yang-ming-xue-pai/",
@@ -778,7 +1158,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 11,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p018-jia-zhi-lun-dian-ji/",
@@ -792,7 +1182,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p019-dao-de-qing-cao-lun/",
@@ -806,7 +1206,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p020-ren-sheng-de-zhi-hui/",
@@ -820,7 +1230,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 13,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p021-zuo-wei-yi-zhi-he-biao/",
@@ -834,7 +1254,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p022-lun-zhe-xue-yu-zhi-hui/",
@@ -848,7 +1278,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p023-ni-ge-ma-ke-lun-li-xue/",
@@ -862,7 +1302,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p024-gong-ju-lun/",
@@ -876,7 +1326,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p025-xing-er-shang-xue/",
@@ -890,7 +1350,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 13,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p026-fan-chou-pian/",
@@ -904,7 +1374,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 9,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p027-lun-ling-hun/",
@@ -918,7 +1398,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 10,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p028-chuang-zao-jin-hua-lun/",
@@ -932,7 +1422,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 10,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p029-shi-jian-yu-zi-you-yi/",
@@ -946,7 +1446,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 10,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p030-jing-fang-yi-xue-jing/",
@@ -960,7 +1470,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 10,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p031-e-guo-si-xiang-jia/",
@@ -974,7 +1494,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 10,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p032-shi-jian-li-xing-pi-pan/",
@@ -988,7 +1518,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p033-chun-cui-li-xing-pi-pan/",
@@ -1002,7 +1542,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p034-dao-de-xing-er-shang-xue/",
@@ -1016,7 +1566,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p035-dao-de-xing-er-shang-xue-2/",
@@ -1030,7 +1590,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p036-zhe-xue-tong-xin/",
@@ -1044,7 +1614,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p037-lun-kuan-rong/",
@@ -1058,7 +1638,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p038-zhe-xue-wen-ti/",
@@ -1072,7 +1662,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p039-xin-de-fen-xi/",
@@ -1086,7 +1686,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p040-xi-fang-zhe-xue-shi/",
@@ -1100,7 +1710,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p041-lun-li-xue-yu-zhe-xue-de/",
@@ -1114,7 +1734,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 13,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p042-dao-de-yun-qi/",
@@ -1128,7 +1758,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 13,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p043-zhou-yi/",
@@ -1142,7 +1782,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p044-zi-shi-yu-fan-si-jin/",
@@ -1156,7 +1806,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 8,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p045-zhong-guo-de-shi-jian/",
@@ -1170,7 +1830,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 7,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p046-li-xing-zhe-xue/",
@@ -1184,7 +1854,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p047-zhong-guo-zhe-xue-shi/",
@@ -1198,7 +1878,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p048-di-yi-zhe-xue-chen-si-ji/",
@@ -1212,7 +1902,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p049-tan-tan-fang-fa/",
@@ -1226,7 +1926,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 2,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p050-li-shi-jue-ding-lun-de/",
@@ -1240,7 +1950,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p051-cai-xiang-yu-fan-bo/",
@@ -1254,7 +1974,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p052-di-si-ci-ge-ming/",
@@ -1268,7 +1998,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 2,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p053-cha-yi-yu-chong-fu/",
@@ -1282,7 +2022,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 1,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p054-shen-me-shi-zhe-xue/",
@@ -1296,7 +2046,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 2,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p055-bu-xian-xian-xing-xian/",
@@ -1310,7 +2070,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 1,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p056-kong-zi/",
@@ -1324,7 +2094,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 2,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p057-ri-ben-lun-li-si-xiang/",
@@ -1338,7 +2118,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 1,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p058-feng-tu/",
@@ -1352,7 +2142,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 1,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p059-ji-shu-yu-sheng-huo-shi/",
@@ -1366,7 +2166,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p060-zhen-li-yu-yi-yi/",
@@ -1380,7 +2190,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 3,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p061-sheng-wu-zhe-xue-di-er/",
@@ -1394,7 +2214,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 7,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p062-ou-zhou-ke-xue-de-wei-ji/",
@@ -1408,7 +2238,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 1,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p063-jing-yan-yu-pan-duan/",
@@ -1422,7 +2262,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 3,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p064-guan-nian-i/",
@@ -1436,7 +2286,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p065-luo-ji-yan-jiu/",
@@ -1450,7 +2310,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p066-zhi-xu-yu-li-shi/",
@@ -1464,7 +2334,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 3,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p067-pi-lang-zhu-yi-gang-yao/",
@@ -1478,7 +2358,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p068-mo-zi/",
@@ -1492,7 +2382,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p069-ren-xing-lun/",
@@ -1506,7 +2406,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p070-ren-lei-li-zhi-yan-jiu/",
@@ -1521,7 +2431,16 @@
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
       "nested_paths": [],
-      "ledger_project_tool_count": 0
+      "ledger_project_tool_count": 0,
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p071-dao-de-yuan-ze-yan-jiu/",
@@ -1535,7 +2454,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 3,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p072-luo-ji-da-quan/",
@@ -1549,7 +2478,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p073-zhen-yan-shu-zhu/",
@@ -1563,7 +2502,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 9,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": 0,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p074-zhe-xue-shi-jiao-cheng/",
@@ -1577,7 +2526,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "verified",
+      "ledger_method_acceptance_status": "passed",
+      "ledger_project_status": "closed"
     },
     {
       "book_key": "phil:books/p075-ren-wen-ke-xue-dao-lun/",
@@ -1591,7 +2550,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "verified",
+      "ledger_method_acceptance_status": "passed",
+      "ledger_project_status": "closed"
     },
     {
       "book_key": "phil:books/p076-shi-yong-zhu-yi/",
@@ -1605,7 +2574,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "verified",
+      "ledger_method_acceptance_status": "passed",
+      "ledger_project_status": "closed"
     },
     {
       "book_key": "phil:books/p077-lun-yu/",
@@ -1619,7 +2598,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "verified",
+      "ledger_method_acceptance_status": "passed",
+      "ledger_project_status": "closed"
     },
     {
       "book_key": "phil:books/p078-shu-zi-cun-zai-lun/",
@@ -1633,21 +2622,41 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": 5,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p079-meng-zi/",
       "display_order": 101,
       "title": "孟子《孟子》",
       "directory_path": "books/p079-meng-zi",
-      "reported_skill_text": "14 张",
-      "ledger_skill_count": null,
-      "ledger_cross_book_skill_count": null,
+      "reported_skill_text": "11项（10项原典方法转化＋1项兼具原典解释原则与项目级溯源控制的复合卡）",
+      "ledger_skill_count": 10,
+      "ledger_cross_book_skill_count": 0,
       "direct_skills_folder_files": 11,
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 11,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": 1,
+      "ledger_archived_skill_count": 0,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p080-theoriginofthequestion/",
@@ -1661,7 +2670,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 8,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p081-xian-dai-xing-yi-ge-wei/",
@@ -1675,7 +2694,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 8,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p082-lun-zi-ran/",
@@ -1689,7 +2718,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 7,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p083-lun-li-xue/",
@@ -1703,7 +2742,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 11,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p084-shen-xue-zheng-zhi-lun/",
@@ -1717,7 +2766,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 9,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p085-jing-shen-de-fa-xian/",
@@ -1731,7 +2790,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 18,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p086-li-xing-zhen-li-he-li/",
@@ -1745,7 +2814,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 8,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p087-zhuang-zi/",
@@ -1759,7 +2838,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 14,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p088-xi-fang-zhe-xue-shi-2/",
@@ -1773,7 +2862,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 8,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "verified",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed"
     },
     {
       "book_key": "phil:books/p089-lun-li-zhi-shi-de-qi/",
@@ -1787,7 +2886,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 7,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "verified",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed"
     },
     {
       "book_key": "phil:books/p090-dao-de-de-pu-xi/",
@@ -1801,7 +2910,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 7,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "verified",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed"
     },
     {
       "book_key": "phil:books/p091-xian-yan-wei-xin-lun-ti/",
@@ -1815,7 +2934,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 7,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "verified",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed"
     },
     {
       "book_key": "phil:books/p092-kuai-le-de-ke-xue/",
@@ -1829,7 +2958,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 8,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "verified",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed"
     },
     {
       "book_key": "phil:books/p093-bei-ju-de-dan-sheng/",
@@ -1843,7 +2982,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p094-cha-la-tu-si-te-la-ru/",
@@ -1857,7 +3006,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p095-ge-ti/",
@@ -1871,7 +3030,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 7,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p096-ni-neng-zheng-jiu-de/",
@@ -1885,7 +3054,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "verified",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed"
     },
     {
       "book_key": "phil:books/p097-qian-gao-yuan/",
@@ -1899,7 +3078,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p098-fan-e-di-pu-si/",
@@ -1927,7 +3116,11 @@
         "rebuild": 0,
         "retired_archived": 7,
         "unclassified": 0
-      }
+      },
+      "ledger_project_tool_count": 0,
+      "ledger_source_audit_status": "in_progress",
+      "ledger_method_acceptance_status": "in_progress",
+      "ledger_project_status": "in_progress"
     },
     {
       "book_key": "phil:books/p099-li-yu-ren/",
@@ -1941,7 +3134,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 11,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p100-ren-lun-ren-lei-wen-hua/",
@@ -1955,21 +3158,41 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p101-ren-lei-li-zhi-xin-lun/",
       "display_order": 123,
       "title": "戈特弗里德·莱布尼茨《人类理智新论》",
       "directory_path": "books/p101-ren-lei-li-zhi-xin-lun",
-      "reported_skill_text": "12 张",
-      "ledger_skill_count": null,
-      "ledger_cross_book_skill_count": null,
+      "reported_skill_text": "8项作者方法Skill＋4项项目级研究工具",
+      "ledger_skill_count": 8,
+      "ledger_cross_book_skill_count": 0,
       "direct_skills_folder_files": 8,
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 8,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": 4,
+      "ledger_archived_skill_count": 0,
+      "ledger_source_audit_status": "verified",
+      "ledger_method_acceptance_status": "in_progress",
+      "ledger_project_status": "in_progress"
     },
     {
       "book_key": "phil:books/p102-dan-zi-lun/",
@@ -1983,7 +3206,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p103-gai-nian-yu-dui-xiang/",
@@ -1997,7 +3230,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p104-gai-nian-wen-zi/",
@@ -2011,7 +3254,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 7,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p105-suan-shu-ji-chu/",
@@ -2025,7 +3278,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 9,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p106-you-yi-shi-de-xin-ling/",
@@ -2039,7 +3302,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p107-meng-zi-zi-yi-shu-zheng/",
@@ -2053,7 +3326,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p108-shen-yuan/",
@@ -2067,7 +3350,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 2,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p109-fen-xi-zhe-xue-yu-ren/",
@@ -2081,7 +3374,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 13,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p110-xin-ling-yu-yu-zhou/",
@@ -2095,7 +3398,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 13,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p111-bi-yao-de-zhang-li/",
@@ -2109,7 +3422,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 10,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p112-lun-zi-ran-2/",
@@ -2123,7 +3446,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 9,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "verified",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed"
     },
     {
       "book_key": "phil:books/p113-si-xiang-de-li-liang/",
@@ -2137,7 +3470,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p114-ren-lei-shi-de-zi-ben/",
@@ -2151,7 +3494,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p115-si-shu-zhang-ju-ji-zhu/",
@@ -2165,7 +3518,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 8,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "verified",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed"
     },
     {
       "book_key": "phil:books/p116-jia-zhi-lun-yi-zhong-zhu/",
@@ -2179,7 +3542,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 17,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": 0,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p117-xin-li-mo-kuai-xing/",
@@ -2193,7 +3566,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p118-xin-de-yu-yan/",
@@ -2207,7 +3590,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 9,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p119-hui-yin-pian/",
@@ -2221,7 +3614,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p120-ke-li-tong-pian/",
@@ -2235,7 +3638,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p121-wen-yi-dui-hua-ji/",
@@ -2249,7 +3662,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p122-fei-duo-pian/",
@@ -2263,7 +3686,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p123-tai-a-tai-de-pian/",
@@ -2277,7 +3710,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p124-li-xiang-guo/",
@@ -2291,7 +3734,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p125-su-ge-la-di-de-shen-bian/",
@@ -2305,7 +3758,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p126-xin-nian-di-que-li/",
@@ -2319,7 +3782,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p127-ru-he-shi-wo-men-de-guan/",
@@ -2333,7 +3806,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p128-zi-wo-de-gen-yuan/",
@@ -2347,7 +3830,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p129-li-shi-yu-jie-ji-yi-shi/",
@@ -2361,7 +3854,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 10,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p130-li-shi-zhe-xue/",
@@ -2375,7 +3878,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p131-fa-zhe-xue-yuan-li/",
@@ -2389,7 +3902,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p132-jing-shen-xian-xiang-xue/",
@@ -2403,7 +3926,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p133-luo-ji-xue/",
@@ -2417,7 +3950,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p134-luo-ji-xue-jian-shi/",
@@ -2431,7 +3974,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p135-zhen-li-yu-fang-fa/",
@@ -2445,7 +3998,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p136-sheng-ming-de-xian-xiang/",
@@ -2459,7 +4022,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 8,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p137-zhe-xue-de-wei-jie/",
@@ -2473,7 +4046,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p138-wen-hua-ke-xue-he-zi-ran/",
@@ -2487,7 +4070,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p139-xin-ti-yu-xing-ti/",
@@ -2501,7 +4094,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p140-chuan-xi-lu/",
@@ -2515,7 +4118,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p141-shan-de-cui-ruo-xing/",
@@ -2529,7 +4142,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p142-zhe-xue-yu-zi-ran-zhi/",
@@ -2543,7 +4166,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p143-yu-yan-xue-de-zhuan/",
@@ -2557,7 +4190,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p144-zhi-shi-lun/",
@@ -2571,7 +4214,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p145-zuo-wei-chan-hui-dao-de/",
@@ -2585,7 +4238,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p146-zhong-de-luo-ji-de-shi/",
@@ -2599,7 +4262,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 15,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p148-ming-zhe-yan-xing-lu/",
@@ -2613,7 +4286,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p149-zhe-xue-ren-lei-xue/",
@@ -2627,7 +4310,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 9,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p150-feng-dian-yu-wen-ming/",
@@ -2641,7 +4334,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p151-zhi-shi-kao-gu-xue/",
@@ -2655,7 +4358,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p152-gui-xun-yu-cheng-fa/",
@@ -2669,7 +4382,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p153-ci-yu-wu/",
@@ -2683,7 +4406,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p154-zhe-xue-pian-duan/",
@@ -2697,7 +4430,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p155-kong-ju-yu-zhan-li/",
@@ -2711,7 +4454,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 11,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p156-ming-ming-yu-bi-ran-xing/",
@@ -2725,7 +4478,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p157-dao-de-de-ding-yi/",
@@ -2739,7 +4502,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p158-ru-he-yi-yan-xing-shi/",
@@ -2753,7 +4526,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 13,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p159-xin-ling-yu-yan-he-she/",
@@ -2767,7 +4550,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p160-lun-li-xue-ti-xi/",
@@ -2781,7 +4574,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 11,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p161-quan-bu-zhi-shi-xue-de/",
@@ -2795,7 +4598,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 8,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p162-gong-li-zhu-yi/",
@@ -2809,21 +4622,43 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 10,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p163-jing-yan-yu-zi-ran/",
       "display_order": 184,
       "title": "约翰·杜威《经验与自然》",
       "directory_path": "books/p163-jing-yan-yu-zi-ran",
-      "reported_skill_text": "11 张（9项作者资源＋2项项目工具；1925初版重蒸馏，1929修订版边界已记录）",
-      "ledger_skill_count": null,
-      "ledger_cross_book_skill_count": null,
-      "direct_skills_folder_files": 12,
+      "reported_skill_text": "11项（9项作者思想/方法资源＋2项项目级工具）；另有1张旧卡归档",
+      "ledger_skill_count": 9,
+      "ledger_cross_book_skill_count": 0,
+      "direct_skills_folder_files": 11,
       "cross_book_folder_files": 0,
-      "nested_skill_md_files": 0,
+      "nested_skill_md_files": 1,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [
+        "books/p163-jing-yan-yu-zi-ran/retired-skills/cangjie-dewey-experience-and-nature-no-dualism-check/SKILL.md"
+      ],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 1,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": 2,
+      "ledger_archived_skill_count": 1,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p164-ren-lei-li-jie-lun/",
@@ -2838,7 +4673,16 @@
       "nested_skill_md_files": 0,
       "total_skill_md_files": 13,
       "nested_paths": [],
-      "ledger_project_tool_count": 2
+      "ledger_project_tool_count": 2,
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "verified",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed"
     },
     {
       "book_key": "phil:books/p165-lun-ren-lei-de-ren-shi/",
@@ -2852,7 +4696,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 1,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p166-lun-kuan-rong-2/",
@@ -2866,7 +4720,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 8,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "verified",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed"
     },
     {
       "book_key": "phil:books/p167-lun-di-yi-yuan-li/",
@@ -2880,7 +4744,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 8,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "verified",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed"
     },
     {
       "book_key": "phil:books/p168-ren-xing-de-fa-ze/",
@@ -2894,7 +4768,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 13,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p169-zhi-shi-lun-2/",
@@ -2908,7 +4792,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p170-dao-de-jing/",
@@ -2922,7 +4816,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 10,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p171-xian-xiang-xue-de-xin/",
@@ -2936,7 +4840,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p172-lv-xing-de-yi-yi/",
@@ -2950,7 +4864,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "verified",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed"
     },
     {
       "book_key": "phil:books/p173-ke-jian-de-yu-bu-ke-jian/",
@@ -2965,7 +4889,16 @@
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
       "nested_paths": [],
-      "ledger_project_tool_count": 2
+      "ledger_project_tool_count": 2,
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p174-zhi-jue-xian-xiang-xue/",
@@ -2979,7 +4912,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p175-zhi-shi-ji-qi-xian-du/",
@@ -2993,7 +4936,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 7,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p176-bai-yi-xin-lun/",
@@ -3007,7 +4960,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 7,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p177-zhe-xue-de-gen-ben-wen/",
@@ -3021,7 +4984,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p178-shan-de-yan-jiu/",
@@ -3035,7 +5008,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 8,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p179-wu-de-zi-jue-de-xian/",
@@ -3049,7 +5032,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p180-ri-ben-wen-hua-de-wen-ti/",
@@ -3063,7 +5056,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p181-xi-meng-si-ke-li-wen/",
@@ -3077,7 +5080,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p182-di-er-xing/",
@@ -3091,7 +5104,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p183-zhi-shi/",
@@ -3105,7 +5128,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p184-cun-zai-yu-xu-wu/",
@@ -3119,7 +5152,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p185-cun-zai-zhu-yi-shi-yi/",
@@ -3133,7 +5176,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p186-lun-luo-ji-yu-ke-xue-li/",
@@ -3147,21 +5200,41 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 3,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p187-luo-ji-yu-zhe-xue/",
       "display_order": 208,
       "title": "豪斯曼&博德曼&卡哈尼《逻辑与哲学》",
       "directory_path": "books/p187-luo-ji-yu-zhe-xue",
-      "reported_skill_text": "14 张",
-      "ledger_skill_count": null,
-      "ledger_cross_book_skill_count": null,
+      "reported_skill_text": "7项（6项标准逻辑教材教学程序＋1项项目级版本控制；不声称为作者原创发明）",
+      "ledger_skill_count": 6,
+      "ledger_cross_book_skill_count": 0,
       "direct_skills_folder_files": 7,
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 7,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": 1,
+      "ledger_archived_skill_count": 0,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p188-dan-xiang-du-de-ren/",
@@ -3175,7 +5248,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 7,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p189-chun-cui-ren-shi-de-luo/",
@@ -3189,7 +5272,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p190-you-ji-ti-he-ren-de-jie/",
@@ -3203,7 +5296,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 10,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p191-qian-su-ge-la-di-can/",
@@ -3217,7 +5320,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 10,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p192-zhe-xue-yan-jiu/",
@@ -3231,7 +5344,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p193-luo-ji-zhe-xue-lun/",
@@ -3245,7 +5368,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 10,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p194-ji-du-jiao-de-ben-zhi/",
@@ -3259,7 +5392,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 3,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p195-gong-zheng-gai-ru-he-zuo/",
@@ -3273,7 +5416,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 10,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p196-zi-you-zhu-yi-yu-zheng/",
@@ -3287,7 +5440,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 9,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p197-xing-er-shang-xue-de-luo/",
@@ -3301,7 +5464,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 9,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p198-huang-ji-jing-shi/",
@@ -3315,7 +5488,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 7,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p199-xin-ling-zhe-xue/",
@@ -3329,7 +5512,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 8,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p200-zhi-shi-lun-3/",
@@ -3343,7 +5536,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 12,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p201-cun-zai-yu-shi-jian/",
@@ -3357,7 +5560,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 10,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p202-guo-cheng-yu-shi-zai/",
@@ -3371,7 +5584,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 8,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p203-xi-xi-fu-shen-hua/",
@@ -3385,7 +5608,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 9,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p204-zhui-xun-mei-de/",
@@ -3399,7 +5632,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 11,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p205-jian-ming-yu-yan-zhe-xue/",
@@ -3413,7 +5656,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 11,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p206-sheng-yin-yu-xian-xiang/",
@@ -3427,7 +5680,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 16,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p207-lun-wen-zi-xue/",
@@ -3441,7 +5704,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 10,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p208-qi-meng-bian-zheng-fa/",
@@ -3455,7 +5728,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 8,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p209-guan-yu-ji-shu-de-zhui/",
@@ -3469,7 +5752,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 9,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p210-cun-zai-yu-shi-jian-2/",
@@ -3483,7 +5776,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 23,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p211-xing-er-shang-xue-dao/",
@@ -3497,7 +5800,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 16,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p212-lin-zhong-lu/",
@@ -3511,7 +5824,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 15,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p213-thenatureoflife/",
@@ -3525,7 +5848,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 17,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p214-yu-zhou-zhong-de-ren-lei/",
@@ -3539,7 +5872,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 9,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p215-chen-si-lu/",
@@ -3553,7 +5896,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 18,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p216-lun-yi-wu/",
@@ -3567,7 +5920,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 18,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p217-lun-zhan-bu/",
@@ -3581,7 +5944,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 16,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p218-shi-jie-de-luo-ji-gou/",
@@ -3595,7 +5968,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 16,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p219-xiao-yu-zhou/",
@@ -3609,7 +5992,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 17,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "unknown"
     },
     {
       "book_key": "phil:books/p220-sheng-jing/",
@@ -3623,7 +6016,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 37,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": 4,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed_with_limits"
     },
     {
       "book_key": "phil:books/p221-jin-gang-bo-re-bo-luo-mi-jing/",
@@ -3637,7 +6040,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 6,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p222-zhong-hua-zong-jiao-si-xiang-tong-shi-bian/",
@@ -3651,7 +6064,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p223-ren-de-zong-jiao/",
@@ -3665,7 +6088,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p224-gu-lan-jing/",
@@ -3679,7 +6112,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 3,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p225-ao-yi-shu/",
@@ -3693,7 +6136,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p226-lun-shen-sheng-ming-hao/",
@@ -3707,7 +6160,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p227-xin-yang-de-dong-li/",
@@ -3721,7 +6184,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p228-cun-zai-de-yong-qi/",
@@ -3735,7 +6208,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 3,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p229-shen-de-li-shi/",
@@ -3749,7 +6232,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p230-chan-hui-lu/",
@@ -3763,7 +6256,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p231-lun-mei-yu-shi-yi/",
@@ -3777,7 +6280,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 2,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p232-zong-jiao-jing-yan-zhi-zhong-zhong/",
@@ -3791,7 +6304,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p233-lun-xuan-ze-de-zi-you/",
@@ -3805,7 +6328,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p234-shi-yu-fou/",
@@ -3819,7 +6352,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 3,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p235-liu-zu-tan-jing/",
@@ -3833,7 +6376,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 3,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p236-lun-zhong-guo-ren-de-zi-ran-shen-xue/",
@@ -3847,7 +6400,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p237-zhan-xing-si-shu/",
@@ -3861,7 +6424,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p238-shen-xue-da-quan/",
@@ -3875,7 +6448,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p239-lun-ai-ji-mi-yi/",
@@ -3889,7 +6472,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p240-bao-ga-fan-ge/",
@@ -3903,7 +6496,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p241-bo-re-bo-luo-duo-xin-jing/",
@@ -3917,7 +6520,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p242-cheng-wei-shi-lun/",
@@ -3931,7 +6544,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p243-shen-sheng-yu-shi-su/",
@@ -3945,7 +6568,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p244-da-fu-ding-shou-leng-yan-jing/",
@@ -3959,7 +6592,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p245-mi-tu-zhi-jin/",
@@ -3973,7 +6616,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p246-chan-xue-ru-men/",
@@ -3987,7 +6640,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 4,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": null,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p247-zhong-lun/",
@@ -4001,7 +6664,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 7,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": 0,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "unknown",
+      "ledger_method_acceptance_status": "unknown",
+      "ledger_project_status": "recorded_complete_not_reaudited"
     },
     {
       "book_key": "phil:books/p248-zheng-zhi-zi-you-zhu-yi/",
@@ -4015,7 +6688,17 @@
       "cross_book_folder_files": 0,
       "nested_skill_md_files": 0,
       "total_skill_md_files": 5,
-      "nested_paths": []
+      "nested_paths": [],
+      "nested_classification": {
+        "rebuild": 0,
+        "retired_archived": 0,
+        "unclassified": 0
+      },
+      "ledger_project_tool_count": 3,
+      "ledger_archived_skill_count": null,
+      "ledger_source_audit_status": "limited_evidence_closed",
+      "ledger_method_acceptance_status": "passed_with_limits",
+      "ledger_project_status": "closed_with_limits"
     }
   ]
 }
