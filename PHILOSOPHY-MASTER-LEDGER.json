@@ -226,7 +226,11 @@
         "source_control_tool": 1
       },
       "representative_dry_runs": "author_case_based_inquiry_passed; affirmative_action_project_tool_passed"
-    }
+    },
+    "p134_direct_skill_files": 12,
+    "p134_structure_audit": "12_of_12_frontmatter_source_related_and_RIA++_passed",
+    "p134_related_references": 72,
+    "p134_broken_related_references": 0
   },
   "rules": {
     "primary_key": "book_key",
@@ -3575,7 +3579,7 @@
       "project_status": "closed_with_limits",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
       "last_verified": null,
-      "notes": " 12张活动卡均为作者逻辑主题与项目级论证/训练流程的混合卡；未见独立项目工具分类，不将卡内项目步骤另计为项目工具。",
+      "notes": " 12张活动卡均为作者逻辑主题与项目级论证/训练流程的混合卡；未见独立项目工具分类，不将卡内项目步骤另计为项目工具。 P134 12张直接Skill结构检查通过：12/12 frontmatter、source_book、related_skills及RIA++六段齐全，72条关联引用全部解析；卡片属于作者逻辑主题与项目级流程混合资源，不额外拆计项目工具。",
       "source_audit_status": "limited_evidence_closed",
       "method_acceptance_status": "unknown",
       "ledger_imported_at": "2027-01-02"
