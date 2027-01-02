@@ -11,10 +11,14 @@
     "direct_book_skill_files": 2565,
     "book_cross_book_skill_files": 85,
     "nested_rebuild_or_archived_skill_files": 186,
-    "book_level_project_tools_indexes": 25,
+    "book_level_project_tools_indexes": 26,
     "book_level_skill_indexes": 269,
     "index_path_audit": "passed_with_two_repairs",
-    "index_path_audit_report": "PHILOSOPHY-INDEX-PATH-AUDIT-2027-01-02.md"
+    "index_path_audit_report": "PHILOSOPHY-INDEX-PATH-AUDIT-2027-01-02.md",
+    "declared_project_tool_items": 113,
+    "separate_project_application_skill_files": 2,
+    "project_tools_audit": "passed_with_one_metadata_repair_and_P230_inventory_added",
+    "project_tools_audit_report": "PHILOSOPHY-PROJECT-TOOLS-AUDIT-2027-01-02.md"
   },
   "rules": {
     "primary_key": "book_key",
@@ -5378,11 +5382,13 @@
       "production_status": "skills_or_tools_recorded",
       "project_status": "recorded_complete_not_reaudited",
       "source_record": "cangjie-philosophy-skills/README.md (main; 2027-01-02 baseline)",
-      "last_verified": null,
-      "notes": null,
+      "last_verified": "2027-01-02",
+      "notes": "本轮仅完成分类与索引路径核对：2项作者文本方法/思想资源、2项项目级工具；新增PROJECT-TOOLS.md清单，修复合并卡后的related_skills引用。项目仍标记为已有完成记录、未重审；本轮不代表原著来源或方法质量重新验收。",
       "source_audit_status": "unknown",
       "method_acceptance_status": "unknown",
-      "ledger_imported_at": "2027-01-02"
+      "ledger_imported_at": "2027-01-02",
+      "skill_count": 2,
+      "project_tool_count": 2
     },
     {
       "book_key": "phil:books/p231-lun-mei-yu-shi-yi/",
