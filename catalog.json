@@ -187,5 +187,6 @@
       "index": "SKILL-INDEX.md",
       "license": "LICENSE"
     }
-  ]
+  ],
+  "skill_count_basis": "Physical count of SKILL.md files in each repository's recursive main-branch tree; not the count of accepted author-method Skills. Cross-book Skills, project tools, archived cards and rebuild materials require separate classification."
 }
