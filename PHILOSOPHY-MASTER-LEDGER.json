@@ -70,7 +70,15 @@
     "cross_book_added_related_references": 27,
     "cross_book_added_related_references_validation": "27_of_27_resolve_to_active_skill_directories",
     "cross_book_structure_tree_sha": "84d80dee6fa39f8e19846107c29f7b53f3bdb62e",
-    "cross_book_repair_commit": "9a6ad6b59e05c0d7562aa70866bbb58d1843dcd3"
+    "cross_book_repair_commit": "9a6ad6b59e05c0d7562aa70866bbb58d1843dcd3",
+    "cross_book_invocation_dry_runs": 3,
+    "cross_book_invocation_result": "3_of_3_repaired_cross_book_representative_synthetic_scenarios_passed_structural_dry_run",
+    "cross_book_invocation_skills": [
+      "form-content-and-conceptual-analysis",
+      "moral-autonomy-and-empirical-self-regulation",
+      "cangjie-cross-book-locke-education-03-locke-montessori-observation"
+    ],
+    "cross_book_invocation_boundary": "synthetic structural dry runs only; not empirical validation in real education or clinical settings"
   },
   "rules": {
     "primary_key": "book_key",
