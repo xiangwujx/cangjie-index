@@ -1291,3 +1291,18 @@ catalog与索引已同步：m79书目保留、0张Skill；README和SKILL-INDEX�
 - 主账现登记：`source_audit_status=in_progress`、`method_acceptance_status=passed_with_limits`、`project_status=in_progress`。
 - 同时发现数量口径差异：README记载9张，既有正式Skill记录为8张。两者均保留，暂不擅自修改计数；后续仅需利用已有卡片目录/审计记录厘清是否包含项目工具或其他非正式卡。
 - 该修正已写入 `PHILOSOPHY-MASTER-LEDGER.json` 与 `PHILOSOPHY-MASTER-LEDGER.md`；未重新检索原著，也未重做P073已完成的审计。
+
+
+### 2027-01-02｜哲学库主账状态归一第二轮
+
+- 本轮只读取既有项目README、SKILL-INDEX、AUDIT/SOURCE-AUDIT及目录清单；未重新检索原著、未逐张复核Skill正文。
+- **P073纠正**：当前AUDIT.md与SKILL-INDEX.md均明确为9张正式Skill，skills目录也恰有9个Skill目录；方法体系审计于2027-01-01按现有证据范围结案。主账改为`skill_count=9`、`project_status=closed_with_limits`、`source_audit_status=limited_evidence_closed`、`method_acceptance_status=passed_with_limits`。此前8张记录属于旧口径，撤销；保留四卷逐段校勘未完成的边界，不把结案误写成完整校勘。
+- **P078确认**：README明确5项均为项目级工具、原书全文未取得；2026-12-31按现有可得证据结案。主账记`skill_count=0`、`project_tool_count=5`、`closed_with_limits`。
+- **P098确认**：README/SKILL-INDEX/SOURCE-AUDIT一致，6张有效Skill、7张旧卡归档；完整法语原著未取得，第三章后半、第四章及附录未核，项目保持`in_progress`。
+- **P116、P130、P220、P247、P248状态补录**：P116为17张、按现有证据结案；P130为12张、受限结案；P220为33张文本方法卡＋4项项目工具、按用户确认范围结案；P247为7张，继承已有完成记录且不重复审计；P248为5张作者方法Skill＋3项项目工具，2027-01-01实用验收通过，但完整1993年正文未取得，故记有限证据结案。
+- **P221–P246**：继承既有完成记录，标记`recorded_complete_not_reaudited`；不重复审计、不擅自升级原著核验状态。
+- **状态概览**：269条记录中，已结案16、有限证据结案47、进行中2、已有完成记录未重审27、待核177。待核表示本轮没有足够依据，不等于未完成。
+- **日期字段纠正**：此前批量导入时把`last_verified`误写为2027-01-02，现已清空未实际核验条目的日期，新增`ledger_imported_at`区分导入日期。仅9条本轮实际读取项目文件的记录保留`last_verified=2027-01-02`。
+- **计数纪律**：作者方法Skill、项目工具、归档旧卡分开记录。2,836仍沿用总索引基准，本轮没有重算。
+- **提交**：JSON状态与日期修正`a9ec792`、P248结案边界及核验日期修正`bb690ab`、主账MD状态说明更新`591df98`。
+- **下一步**：继续按已有文件证据处理剩余状态；在269条状态字段完成前，不同步哲学库README中的旧统计表，不重算2,836张卡。
